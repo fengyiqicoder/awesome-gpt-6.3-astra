@@ -9,20 +9,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.5k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.6k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Vidéo</a></sub><br>
 <sub>Un nouvel essai du film de parkour de Craig Federighi, cette fois en C++ et à 100 % en code.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 689 · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 971 · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ Vidéo</a></sub><br>
 <sub>Un film aérien de 40 secondes en 4K60, avec la source. Le même créateur a aussi réalisé Lacuna Cistern, en moins de 45 minutes rendu compris.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata : From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata : From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 608 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 613 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Vidéo</a></sub><br>
 <sub>Une démonstration de la modélisation 3D et du montage vidéo d'Astra : un seul mouvement de caméra fluide et continu qui part du niveau des quarks et s'éloigne vers quelque chose de bien plus grand.</sub>
 </td>
 </tr>
@@ -30,20 +30,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 558 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 575 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Vidéo</a></sub><br>
 <sub>La pub 1984 d'Apple refaite par GPT 6.3 Astra MAX en 20 minutes. Comme on en doutait, son créateur a fait écrire au modèle cette analyse technique : un rastériseur C++ sur mesure et un moteur de rendu Metal, une reconstruction de visage de 322 000 polygones, et plus encore.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 225 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 230 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Vidéo</a></sub><br>
 <sub>Un film de science-fiction entier codé en 51 minutes en JavaScript pur, Three.js et WebGL2 : un pipeline de rendu sur mesure, des planètes et des vaisseaux générés procéduralement (7 833 pièces sur le vaisseau principal), 24 565 fragments de glace, et musique et sons synthétisés par le code. Un lecteur HTML permet de mettre en pause et d'explorer la scène en 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling : The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling : The Long Way Home</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 202 · <a href="https://x.com/mweinbach/status/2131467878016700430">Publication</a></sub><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 206 · <a href="https://x.com/mweinbach/status/2131467878016700430">Publication</a></sub><br>
 <sub>Un court métrage rendu en 3D dans un environnement cloud Codex en mode persistance, avec des GPU Google Colab pour le rendu et l'API Gemini pour les voix. Aucune génération vidéo.</sub>
 </td>
 </tr>
@@ -51,7 +51,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 20 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 21 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Vidéo</a></sub><br>
 <sub>Un duel animé de 3 minutes. Astra a chorégraphié tout le combat et synchronisé le mouvement avec la musique.</sub>
 </td>
 </tr>

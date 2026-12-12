@@ -1,4 +1,4 @@
-# 📚 Explications et pédagogie · les 13
+# 📚 Explications et pédagogie · les 14
 
 [← Retour à la liste](../README.fr.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · **Français** · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,19 +11,19 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="Analyse du but de Messi avec flèches et voix off"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Analyse du but de Messi avec flèches et voix off</a></b><br>
-<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.5k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.8k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing, annoté pour la guitare"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing, annoté pour la guitare</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.0k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.5k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="Analyse du but de Mbappé en moins de 10 minutes"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">Analyse du but de Mbappé en moins de 10 minutes</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.8k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.9k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -43,7 +43,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Simulateur de signalisation des cellules immunitaires"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Simulateur de signalisation des cellules immunitaires</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.4k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.5k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -51,19 +51,19 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="Tablature de guitare à partir d'une vidéo de performance"></a><br>
 <b><a href="https://x.com/TacKn79/status/2131744659064172714">Tablature de guitare à partir d'une vidéo de performance</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.1k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.2k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Une cellule immunitaire qui engloutit une bactérie"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">Une cellule immunitaire qui engloutit une bactérie</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 819 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 835 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Un cours de guitare en vidéo transformé en tablature note par note"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">Un cours de guitare en vidéo transformé en tablature note par note</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 603 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -71,27 +71,33 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Explication du Grand Prix d'Abu Dhabi"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Explication du Grand Prix d'Abu Dhabi</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 480 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="La physique d'un moteur à distorsion"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">La physique d'un moteur à distorsion</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 402 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 459 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Comment s'articulent les /l/ et /r/ anglais"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">Comment s'articulent les /l/ et /r/ anglais</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 414 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra explique comment faire des vidéos en C++ avec Astra"></a><br>
+<b><a href="https://x.com/petergostev/status/2131481727939846470">Astra explique comment faire des vidéos en C++ avec Astra</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 399 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Une brève histoire du Temple d'or"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Une brève histoire du Temple d'or</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 396 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>

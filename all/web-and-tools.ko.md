@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 20개
+# 🧰 웹 페이지와 도구 · 전체 22개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,19 +9,19 @@
 <td width="33%" valign="top">
 <a href="https://github.com/byrohan/Vetamore"><img src="../assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
 <b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 5.0k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">게시물</a></sub><br>
+<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 5.6k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">게시물</a></sub><br>
 <sub>제작자가 Astra 6.3으로 실종된 제1차 세계대전 선박의 위치를 찾았습니다. SS Vedamore가 사라질 당시의 지구 자기장을 복원해 정체불명의 난파선까지 추적했고, 사용 시간은 약 2.5시간이었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://luma.show/arena"><img src="../assets/gifs/096.gif" width="100%" alt="Luma Arena"></a><br>
 <b><a href="https://luma.show/arena">Luma Arena</a></b><br>
-<sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 2.2k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 2.3k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 덥스텝 라이트 쇼. 제작자는 GPT-6.3 Astra가 덥스텝을 정말 잘 이해한다고 말합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/tree-qr"><img src="../assets/gifs/006.gif" width="100%" alt="Merry QR"></a><br>
 <b><a href="https://bubbbly.com/tree-qr">Merry QR</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.1k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.3k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ 영상</a></sub><br>
 <sub>크리스마스 트리를 QR 코드로 바꿔 주는 사이트. 3D 파일 없이 three.js만 썼습니다.</sub>
 </td>
 </tr>
@@ -29,19 +29,19 @@
 <td width="33%" valign="top">
 <a href="https://fruup.petergostev.chatgpt.site"><img src="../assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
 <b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 876 · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.0k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 영상</a></sub><br>
 <sub>이미지 생성이나 SVG 대신 모델이 직접 작성한 C++ 렌더러로 비주얼을 만든 원샷 브랜드 사이트. 100만 삼각형 장면, BVH, 최대 12개 CPU 스레드, 절차적 머티리얼을 썼습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://demobench.janekm.com"><img src="../assets/gifs/009.gif" width="100%" alt="DemoBench: 4KiB demos"></a><br>
 <b><a href="https://demobench.janekm.com">DemoBench: 4KiB demos</a></b><br>
-<sub><a href="https://x.com/janekm">@janekm</a> · ♥ 860 · <a href="https://x.com/janekm/status/2131509568417284606">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/janekm">@janekm</a> · ♥ 896 · <a href="https://x.com/janekm/status/2131509568417284606">▶ 영상</a></sub><br>
 <sub>AI 에이전트가 작성한 초소형 데모 벤치마크. Astra 6.3의 출품작은 코드, 모델, 음악, 렌더러, 신시사이저를 모두 4,091바이트에 담았습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
 <b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 445 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 453 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ 영상</a></sub><br>
 <sub>약 5.5시간 만에 만든 Three.js용 절차적 식생 생성기. 131종, 관목과 들꽃, 최대 10만 그루의 숲, 절차적 PBR 텍스처, 게임용 LOD를 지원합니다. 무료 오픈 소스입니다.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">소스 코드</a></sub>
 </td>
@@ -56,13 +56,13 @@
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="Skills Olympics mechatronics simulator"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Skills Olympics mechatronics simulator</a></b><br>
-<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 187 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 192 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 영상</a></sub><br>
 <sub>일본 전국 기능 대회의 메카트로닉스 종목을 체험하는 시뮬레이터. 스테이션 1: 공급과 이송.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://punto-de-vista.firt.chatgpt.site"><img src="../assets/gifs/021.gif" width="100%" alt="Punto de vista"></a><br>
 <b><a href="https://punto-de-vista.firt.chatgpt.site">Punto de vista</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 173 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 178 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ 영상</a></sub><br>
 <sub>회의론자도 놀랄 영상을 만들어 달라고 하자, 모델이 조각과 소리를 다룬 이 인터랙티브 작품도 함께 내놓았습니다.</sub>
 </td>
 </tr>
@@ -70,13 +70,13 @@
 <td width="33%" valign="top">
 <a href="https://fka.dev"><img src="../assets/gifs/027.gif" width="100%" alt="fka.dev"></a><br>
 <b><a href="https://fka.dev">fka.dev</a></b><br>
-<sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 128 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 131 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ 영상</a></sub><br>
 <sub>Astra가 다시 만든 개인 사이트. 1997년 첫 컴퓨터부터 오늘까지 제작자의 여정을 하나의 인터랙티브 책상에 담았습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
 <b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
-<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 124 · <a href="https://x.com/chunxiangai/status/2131718059291504988">게시물</a></sub><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 127 · <a href="https://x.com/chunxiangai/status/2131718059291504988">게시물</a></sub><br>
 <sub>일러스트가 100점이 넘는 개인 사이트. 이미지 모델은 하나도 쓰지 않고 Astra 6.3이 모두 코드로 그렸습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -90,28 +90,34 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
 <b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 87 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 89 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 영상</a></sub><br>
 <sub>Swift와 Metal로 만든 네이티브 macOS 앱: 파티클 200만 개, 절차적 3D, HDR, C++ 신스, 외부 에셋은 0. 실행 파일과 셰이더를 합쳐 271 KB입니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/lovisdotio/living-trees"><img src="../assets/gifs/034.gif" width="100%" alt="Living Trees"></a><br>
-<b><a href="https://github.com/lovisdotio/living-trees">Living Trees</a></b><br>
-<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 66 · <a href="https://x.com/OdinLovis/status/2131543913840459934">▶ 영상</a></sub><br>
-<sub>오픈 소스 WebGL 나무 시뮬레이션: 단풍나무 한 그루에 잎 42,438장. 바람을 바꾸고, 잎을 숨기고, 어느 가지가 가장 큰 응력을 받는지 볼 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 64 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 76 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ 영상</a></sub><br>
 <sub>두 시간 만에 만든 도구로, 영상을 3D 스캔해 포인트 클라우드로 만들고 데이터 트래킹 그래픽으로 스타일링하며 깊이 스캔을 보여 줍니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/lovisdotio/living-trees"><img src="../assets/gifs/034.gif" width="100%" alt="Living Trees"></a><br>
+<b><a href="https://github.com/lovisdotio/living-trees">Living Trees</a></b><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 68 · <a href="https://x.com/OdinLovis/status/2131543913840459934">▶ 영상</a></sub><br>
+<sub>오픈 소스 WebGL 나무 시뮬레이션: 단풍나무 한 그루에 잎 42,438장. 바람을 바꾸고, 잎을 숨기고, 어느 가지가 가장 큰 응력을 받는지 볼 수 있습니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
 <b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 45 · <a href="https://x.com/mweinbach/status/2131473339461869600">게시물</a></sub><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 46 · <a href="https://x.com/mweinbach/status/2131473339461869600">게시물</a></sub><br>
 <sub>GPT 6.3 Astra가 처음부터 만들기 시작한 네이티브 Swift 게임 엔진.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://maru.limo/astra/"><img src="../assets/gifs/239.gif" width="100%" alt="Kotoba Railway"></a><br>
+<b><a href="https://maru.limo/astra/">Kotoba Railway</a></b><br>
+<sub><a href="https://x.com/marulimoai">@marulimoai</a> · ♥ 32 · <a href="https://x.com/marulimoai/status/2131760349129195669">게시물</a></sub><br>
+<sub>GPT 6.3 Astra의 실력을 보여 주려고 만든 원샷 페이지. 원하는 텍스트를 넣어 볼 수 있고, Densha de GO 같은 게임도 들어 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/OpenBarcode/"><img src="../assets/gifs/227.gif" width="100%" alt="OpenBarcode"></a><br>
@@ -120,14 +126,14 @@
 <sub>2시간 10분 만에 만들어 출시: 브라우저에서 재고를 스캔하고, 라벨을 디자인하고, PDF를 인쇄한다. Rust와 WASM, 오픈 소스.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/OpenBarcode">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ 영상</a></sub><br>
 <sub>포켓몬 테마를 연주하는 구슬 머신.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space: 3D World Explorer"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space: 3D World Explorer</a></b><br>
@@ -139,6 +145,15 @@
 <b><a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS">Astra6.3TestLimit-OS</a></b><br>
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2131613999179702446">게시물</a></sub><br>
 <sub>프롬프트: 인터넷 검색 없이 기억만으로, 순수 C나 어셈블리로, 성능 좋고 가벼운 완전한 기능의 운영체제를 처음부터 작성하라. Astra 6.3 Max Fast가 23분 만에 만들었다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://selenaking2025.github.io/living-frame/"><img src="../assets/gifs/241.gif" width="100%" alt="Living Frame"></a><br>
+<b><a href="https://selenaking2025.github.io/living-frame/">Living Frame</a></b><br>
+<sub><a href="https://x.com/Tao100086">@Tao100086</a> · ♥ 6 · <a href="https://x.com/Tao100086/status/2131605966093496753">게시물</a></sub><br>
+<sub>제작자의 오래된 기기 재활용 계획 중 하나로, iPad mini 4용 캘린더 디스플레이입니다. Astra 6.3 버전이며 오픈 소스입니다.</sub><br>
+<sub><a href="https://github.com/selenaking2025/living-frame">소스 코드</a></sub>
 </td>
 </tr>
 </table>

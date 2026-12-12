@@ -11,19 +11,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="../assets/gifs/124.gif" width="100%" alt="提示詞是「做一個你能做出的最 AI 味的爛片」。"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">提示詞是「做一個你能做出的最 AI 味的爛片」。</a></b><br>
-<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 8.6k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 8.8k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="../assets/gifs/127.gif" width="100%" alt="一句提示詞，persistence 模式跑了 24 小時做出來的作品。"></a><br>
 <b><a href="https://x.com/skirano/status/2131468244158726622">一句提示詞，persistence 模式跑了 24 小時做出來的作品。</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.4k · <a href="https://x.com/skirano/status/2131468244158726622">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.5k · <a href="https://x.com/skirano/status/2131468244158726622">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="讓它隨便做個影片，結果做出了意想不到的東西。"></a><br>
 <b><a href="https://x.com/3DVR3/status/2131646734388642148">讓它隨便做個影片，結果做出了意想不到的東西。</a></b><br>
-<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 1.8k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 1.9k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="../assets/gifs/147.gif" width="100%" alt="作者最喜歡的一支 C++ 短片，整個故事講得很完整。"></a><br>
 <b><a href="https://x.com/petergostev/status/2131526550495588660">作者最喜歡的一支 C++ 短片，整個故事講得很完整。</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.7k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.8k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -51,59 +51,59 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="讓它以人類為主題寫一首歌詞，用 Suno MCP 做成歌，選出它覺得好的一首，再把 MV 也做了。一次成片。"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131495293971832968">讓它以人類為主題寫一首歌詞，用 Suno MCP 做成歌，選出它覺得好的一首，再把 MV 也做了。一次成片。</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 978 · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 988 · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="讓它做一部角色又唱又跳又打、製作費十億的感人動畫，這是結果。"></a><br>
 <b><a href="https://x.com/shiromamono/status/2131581060828086774">讓它做一部角色又唱又跳又打、製作費十億的感人動畫，這是結果。</a></b><br>
-<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 860 · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。"></a><br>
-<b><a href="https://x.com/gregisenberg/status/2131501087408407006">讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 820 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。"></a><br>
-<b><a href="https://x.com/leodev/status/2131561469754192173">這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 894 · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="只給它聽一段 56 秒的聲音，不給畫面，讓它用純程式碼重建聲音背後的世界。上面是真實世界，下面是它聽到的世界。"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">只給它聽一段 56 秒的聲音，不給畫面，讓它用純程式碼重建聲音背後的世界。上面是真實世界，下面是它聽到的世界。</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 880 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 影片</a></sub><br>
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 844 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 809 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 800 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="約 1 小時做出的《迦太基圍城》。"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">約 1 小時做出的《迦太基圍城》。</a></b><br>
-<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 545 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 615 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。"></a><br>
+<b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。</a></b><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 567 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="它控制滑鼠在 Windows 小畫家裡作畫，主題是倫敦街頭，全程三十幾分鐘。"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">它控制滑鼠在 Windows 小畫家裡作畫，主題是倫敦街頭，全程三十幾分鐘。</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 519 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 535 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -111,19 +111,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="30 分鐘左右一次做出的原創漫畫片頭。"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">30 分鐘左右一次做出的原創漫畫片頭。</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 422 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 425 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 371 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 377 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 369 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 377 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
 
 </td>
 </tr>

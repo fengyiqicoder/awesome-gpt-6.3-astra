@@ -11,19 +11,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="../assets/gifs/124.gif" width="100%" alt="El vídeo más AI-slop posible"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">El vídeo más AI-slop posible</a></b><br>
-<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 8.6k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 8.8k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="../assets/gifs/127.gif" width="100%" alt="Un prompt, 24 horas en modo de persistencia"></a><br>
 <b><a href="https://x.com/skirano/status/2131468244158726622">Un prompt, 24 horas en modo de persistencia</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.4k · <a href="https://x.com/skirano/status/2131468244158726622">▶ Video</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.5k · <a href="https://x.com/skirano/status/2131468244158726622">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="Un vídeo que hizo cuando le dijeron que hiciera lo que quisiera"></a><br>
 <b><a href="https://x.com/3DVR3/status/2131646734388642148">Un vídeo que hizo cuando le dijeron que hiciera lo que quisiera</a></b><br>
-<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 1.8k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ Video</a></sub><br>
+<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 1.9k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="../assets/gifs/147.gif" width="100%" alt="Una película favorita en C++"></a><br>
 <b><a href="https://x.com/petergostev/status/2131526550495588660">Una película favorita en C++</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.7k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ Video</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.8k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -51,59 +51,59 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="Una canción sobre la humanidad, con su videoclip"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131495293971832968">Una canción sobre la humanidad, con su videoclip</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 978 · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 988 · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="Un anime de mil millones de yenes, tal como se pidió"></a><br>
 <b><a href="https://x.com/shiromamono/status/2131581060828086774">Un anime de mil millones de yenes, tal como se pidió</a></b><br>
-<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 860 · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Un negocio de $10M presentado con un producto que no existe"></a><br>
-<b><a href="https://x.com/gregisenberg/status/2131501087408407006">Un negocio de $10M presentado con un producto que no existe</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 820 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Nada de este vídeo fue filmado"></a><br>
-<b><a href="https://x.com/leodev/status/2131561469754192173">Nada de este vídeo fue filmado</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="El Vagar libre y sin trabas de Zhuangzi"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">El Vagar libre y sin trabas de Zhuangzi</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 894 · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="Reconstruyendo un mundo a partir de 56 segundos de sonido"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Reconstruyendo un mundo a partir de 56 segundos de sonido</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Video</a></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 880 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Un cortometraje animado en 3D"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">Un cortometraje animado en 3D</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Un negocio de $10M presentado con un producto que no existe"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">Un negocio de $10M presentado con un producto que no existe</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 844 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="El Vagar libre y sin trabas de Zhuangzi"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">El Vagar libre y sin trabas de Zhuangzi</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 809 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Nada de este vídeo fue filmado"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">Nada de este vídeo fue filmado</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 800 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="El asedio de Cartago"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">El asedio de Cartago</a></b><br>
-<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 545 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 615 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Un cortometraje animado en 3D"></a><br>
+<b><a href="https://x.com/pvncher/status/2131468714155622405">Un cortometraje animado en 3D</a></b><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 567 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Pintando una calle de Londres en MS Paint"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">Pintando una calle de Londres en MS Paint</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 519 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Video</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 535 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -111,19 +111,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="Secuencia de apertura para un manga original"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">Secuencia de apertura para un manga original</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 422 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Video</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 425 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, un corto de ciencia ficción"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, un corto de ciencia ficción</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 371 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 377 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Cómo ve el mundo"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Cómo ve el mundo</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 369 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 377 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
 
 </td>
 </tr>
