@@ -1,0 +1,94 @@
+# 📚 Explicações e educação · todos os 12
+
+[← Voltar à lista](../README.pt-BR.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · **Português** · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
+
+A página principal mostra no máximo as 24 entradas mais curtidas de cada seção (só as com 100+ curtidas); aqui estão todas as desta seção, por curtidas.
+
+Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o post original.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="Análise do gol de Messi com setas e narração"></a><br>
+<b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Análise do gol de Messi com setas e narração</a></b><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.5k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing, anotada para guitarra"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing, anotada para guitarra</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.0k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="Análise do gol de Mbappé em menos de 10 minutos"></a><br>
+<b><a href="https://x.com/TrungTPhan/status/2131568160235302977">Análise do gol de Mbappé em menos de 10 minutos</a></b><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.8k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="Partida de Street Fighter 6 transformada em vídeo de comentário"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131524861654876578">Partida de Street Fighter 6 transformada em vídeo de comentário</a></b><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.6k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="Comentário de uma luta de sumô"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131508442670227759">Comentário de uma luta de sumô</a></b><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.0k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Simulador de sinalização de células imunes"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Simulador de sinalização de células imunes</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.4k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="Tablatura de guitarra a partir de um vídeo de performance"></a><br>
+<b><a href="https://x.com/TacKn79/status/2131744659064172714">Tablatura de guitarra a partir de um vídeo de performance</a></b><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.1k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Uma célula imune engolindo uma bactéria"></a><br>
+<b><a href="https://x.com/UniverseIce/status/2131562578136662109">Uma célula imune engolindo uma bactéria</a></b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 819 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Explicativo do Grande Prêmio de Abu Dhabi"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">Explicativo do Grande Prêmio de Abu Dhabi</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="A física de uma dobra espacial"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">A física de uma dobra espacial</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 402 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Como se articulam o /l/ e o /r/ do inglês"></a><br>
+<b><a href="https://x.com/takeondo_k/status/2131527826792989036">Como se articulam o /l/ e o /r/ do inglês</a></b><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Uma breve história do Templo Dourado"></a><br>
+<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Uma breve história do Templo Dourado</a></b><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+Outras seções: [🎮 Jogos](games.pt-BR.md) · [🌍 Mundos e cenas 3D](3d-worlds.pt-BR.md) · [🧰 Páginas e ferramentas](web-and-tools.pt-BR.md) · [🎬 Animação e filmes](animation.pt-BR.md) · [🎞 Motion graphics e promos](video-motion-graphics.pt-BR.md) · [🧊 3D e simulações](video-3d.pt-BR.md) · [🕹 Gameplay em vídeo](video-gameplay.pt-BR.md) · [🎵 Música, clipes e curtas](video-music-and-film.pt-BR.md)
+
+[← Voltar à lista](../README.pt-BR.md)

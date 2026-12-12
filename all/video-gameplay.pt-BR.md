@@ -1,0 +1,128 @@
+# 🕹 Gameplay em vídeo · todos os 17
+
+[← Voltar à lista](../README.pt-BR.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · **Português** · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
+
+A página principal mostra no máximo as 24 entradas mais curtidas de cada seção (só as com 100+ curtidas); aqui estão todas as desta seção, por curtidas.
+
+Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o post original.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/JasonTurco/status/2131574932144521678"><img src="../assets/gifs/135.gif" width="100%" alt="Remake de Pokémon Black no Unity"></a><br>
+<b><a href="https://x.com/JasonTurco/status/2131574932144521678">Remake de Pokémon Black no Unity</a></b><br>
+<sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · ♥ 4.2k · <a href="https://x.com/JasonTurco/status/2131574932144521678">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="../assets/gifs/141.gif" width="100%" alt="Um jogo em Three.js em 19 minutos"></a><br>
+<b><a href="https://x.com/Avenoxai/status/2131502600424149452">Um jogo em Three.js em 19 minutos</a></b><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.3k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="Jogo estilo GTA a partir de um prompt e um acompanhamento"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131522912675156443">Jogo estilo GTA a partir de um prompt e um acompanhamento</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.2k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="../assets/gifs/144.gif" width="100%" alt="Um jogo completo construído ao vivo no Unreal Engine"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">Um jogo completo construído ao vivo no Unreal Engine</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.0k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
+<b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 1.7k · <a href="https://x.com/theo/status/2131600272317468776">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="Clone de Minecraft, de primeira"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131488533055463558">Clone de Minecraft, de primeira</a></b><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · ♥ 1.6k · <a href="https://x.com/Angaisb_/status/2131488533055463558">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/cagyjan1/status/2131612331314688254"><img src="../assets/gifs/220.gif" width="100%" alt="MMO de fazenda aconchegante estilo Axie"></a><br>
+<b><a href="https://x.com/cagyjan1/status/2131612331314688254">MMO de fazenda aconchegante estilo Axie</a></b><br>
+<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.2k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="FPS de metrô em 26 minutos"></a><br>
+<b><a href="https://x.com/bijanbowen/status/2131609575136890897">FPS de metrô em 26 minutos</a></b><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 885 · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="Um jogo de corrida estilo Forza Horizon feito durante a noite"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131618042371354793">Um jogo de corrida estilo Forza Horizon feito durante a noite</a></b><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 808 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="Jogabilidade de comboio no deserto estilo Mad Max"></a><br>
+<b><a href="https://x.com/kodavid/status/2131500124484653397">Jogabilidade de comboio no deserto estilo Mad Max</a></b><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 710 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Jogo de tiro de extração visto de cima com um roadmap de 40 páginas"></a><br>
+<b><a href="https://x.com/AlexFinn/status/2131489665664664023">Jogo de tiro de extração visto de cima com um roadmap de 40 páginas</a></b><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 597 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="Um jogo inspirado em Shenmue em 50 minutos"></a><br>
+<b><a href="https://x.com/alexfredo87/status/2131530143692636231">Um jogo inspirado em Shenmue em 50 minutos</a></b><br>
+<sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 547 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="Um jogo de plataforma estilo Spyro dos anos 90"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131531545668182490">Um jogo de plataforma estilo Spyro dos anos 90</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 498 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Jogo de corrida estilo doce"></a><br>
+<b><a href="https://x.com/akokoi1/status/2131606697664000172">Jogo de corrida estilo doce</a></b><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 487 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="Jogo de atirador de elite da Segunda Guerra"></a><br>
+<b><a href="https://x.com/MrTacticalX/status/2131566945082163321">Jogo de atirador de elite da Segunda Guerra</a></b><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 438 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Teste Astra 6.3 × Unity"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2131664180268728370">Teste Astra 6.3 × Unity</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 367 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="Um jogo de plataforma baseado num clássico do Amiga"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131516075418567002">Um jogo de plataforma baseado num clássico do Amiga</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 312 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+Outras seções: [🎮 Jogos](games.pt-BR.md) · [🌍 Mundos e cenas 3D](3d-worlds.pt-BR.md) · [🧰 Páginas e ferramentas](web-and-tools.pt-BR.md) · [🎬 Animação e filmes](animation.pt-BR.md) · [🎞 Motion graphics e promos](video-motion-graphics.pt-BR.md) · [📚 Explicações e educação](video-explainers.pt-BR.md) · [🧊 3D e simulações](video-3d.pt-BR.md) · [🎵 Música, clipes e curtas](video-music-and-film.pt-BR.md)
+
+[← Voltar à lista](../README.pt-BR.md)

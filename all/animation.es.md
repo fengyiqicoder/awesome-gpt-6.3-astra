@@ -1,0 +1,54 @@
+# 🎬 Animación y cine · los 6
+
+[← Volver a la lista](../README.es.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · **Español** · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
+
+La página principal muestra como máximo las 24 entradas con más «me gusta» de cada sección (solo las de 100+); aquí están todas las de esta sección, ordenadas por «me gusta».
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
+<b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.5k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Video</a></sub><br>
+<sub>Otro intento con el vídeo de parkour de Craig Federighi, esta vez en C++ y 100% en código.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed"></a><br>
+<b><a href="https://github.com/Leonxlnx/watershed">Watershed</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 689 · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ Video</a></sub><br>
+<sub>Un cortometraje aéreo de 40 segundos en 4K60, con el código fuente. Lacuna Cistern, del mismo creador, llevó menos de 45 minutos incluido el renderizado.</sub><br>
+<sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
+<b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 608 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
+<sub>Una demostración del modelado 3D y la edición de vídeo de Astra: un único movimiento de cámara continuo y fluido que empieza a nivel de quark y se aleja hasta algo mucho mayor.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
+<b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 558 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub>El anuncio 1984 de Apple rehecho por GPT 6.3 Astra MAX en 20 minutos. Como la gente dudaba, el creador hizo que el modelo escribiera este desglose técnico: un rasterizador propio en C++ y un renderizador Metal, una reconstrucción de rostro de 322k polígonos y más.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 225 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Video</a></sub><br>
+<sub>Una película de ciencia ficción entera programada en 51 minutos en JavaScript puro, Three.js y WebGL2: un pipeline de renderizado propio, planetas y naves generados de forma procedural (7.833 piezas en la nave principal), 24.565 fragmentos de hielo, y música y sonido sintetizados desde código. Un reproductor HTML permite pausar y explorar la escena en 3D.</sub><br>
+<sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
+<b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 202 · <a href="https://x.com/mweinbach/status/2131467878016700430">Publicación</a></sub><br>
+<sub>Un cortometraje renderizado en 3D hecho en un entorno en la nube de Codex en modo de persistencia, con GPU de Google Colab para renderizar y la API de Gemini para las voces. Sin generación de vídeo.</sub>
+</td>
+</tr>
+</table>
+
+Otras secciones: [🎮 Juegos](games.es.md) · [🌍 Mundos y escenas 3D](3d-worlds.es.md) · [🧰 Páginas web y herramientas](web-and-tools.es.md) · [🎞 Motion graphics y promos](video-motion-graphics.es.md) · [📚 Explicativos y educación](video-explainers.es.md) · [🧊 3D y simulaciones](video-3d.es.md) · [🕹 Gameplay en video](video-gameplay.es.md) · [🎵 Música, videoclips y cortos](video-music-and-film.es.md)
+
+[← Volver a la lista](../README.es.md)

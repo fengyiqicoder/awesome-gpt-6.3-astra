@@ -1,0 +1,4816 @@
+[
+ {
+  "id": 1,
+  "section": "游戏",
+  "sub": null,
+  "title": "Aftershock",
+  "title_zh": "Aftershock 破坏游戏",
+  "description": "A destruction game the creator says GPT-6.3 Astra one-shotted. A cruise-ship map, Capsize, was added the next day.",
+  "description_zh": "作者说是 GPT-6.3 Astra 一次做出来的破坏游戏；第二天又加了一张邮轮地图 Capsize。",
+  "added": "2026-12-13",
+  "author": "mattshumer_",
+  "url": "https://www.spawn.co/@mattshumer/aftershock",
+  "extra_links": [],
+  "post": "https://x.com/mattshumer_/status/2131474253505573013",
+  "likes": 14351,
+  "preview": "assets/gifs/001.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/3022x1586/ECSwMM4SeIe6iOCj.mp4?tag=29",
+    "duration_s": 56.706
+   }
+  ]
+ },
+ {
+  "id": 2,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Afterlight: Piscine des Ormes",
+  "title_zh": "Afterlight 光影泳池",
+  "description": "A swimming-pool scene you can experience right in the browser. It started as a clean-room global illumination test and went much further.",
+  "description_zh": "浏览器里就能体验的泳池场景。起初只想让它从零实现一套全局光照，后来越做越多。",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131676819099361417",
+  "likes": 6714,
+  "preview": "assets/gifs/002.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131676259318939648/vid/avc1/3840x2160/z8vNYd89lhydwT0X.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 3,
+  "section": "游戏",
+  "sub": null,
+  "title": "BLACKTIDE: Duel of the Black Sails",
+  "title_zh": "BLACKTIDE 黑帆决斗",
+  "description": "A pirate-ship cannon duel made in 20 minutes from one request. No Blender, only Three.js code.",
+  "description_zh": "让它做一个海盗船互相开炮的游戏，20 分钟做完；没用 Blender，只有 Three.js 代码。",
+  "added": "2026-12-13",
+  "author": "akakuma0219",
+  "url": "https://blacktide.ododo1981.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/akakuma0219/status/2131561938668945746",
+  "likes": 2568,
+  "preview": "assets/gifs/003.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131561086994497536/vid/avc1/1920x1080/PLa35cPTzqdT3lbd.mp4?tag=29",
+    "duration_s": 27
+   }
+  ]
+ },
+ {
+  "id": 4,
+  "section": "游戏",
+  "sub": null,
+  "title": "Paris Métro Simulator",
+  "title_zh": "Paris Métro 巴黎地铁模拟器",
+  "description": "A 1:1 simulation of the Paris Métro with live data. Ride as a passenger or drive the train. Built almost in one shot with a persistent run.",
+  "description_zh": "1:1 的巴黎地铁模拟，接了实时数据，可以当乘客，也可以自己开车；用 persistent 模式几乎一次做成。",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": "https://metro-paris-simulator.openai.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131480908460957867",
+  "likes": 1258,
+  "preview": "assets/gifs/004.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131296453607690240/vid/avc1/3840x1800/kr6atGJPJoUCX6xQ.mp4?tag=29",
+    "duration_s": 53
+   }
+  ]
+ },
+ {
+  "id": 5,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "A Corner of Floating Life",
+  "title_zh": "浮生一隅 中式梦核场景",
+  "description": "A dreamcore Chinese-style 3D scene generated purely in code. Every element is interactive.",
+  "description_zh": "纯代码生成的 3D 中式唯美梦核场景，每个元素都能交互。",
+  "added": "2026-12-13",
+  "author": "op7418",
+  "url": "https://guizang-isle.op7418.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/op7418/status/2131590027503436112",
+  "likes": 1150,
+  "preview": "assets/gifs/005.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131589842006069249/vid/avc1/1920x1080/T3RuusppQDW9ordN.mp4?tag=29",
+    "duration_s": 38
+   }
+  ]
+ },
+ {
+  "id": 6,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Merry QR",
+  "title_zh": "Merry QR 藏着二维码的圣诞树",
+  "description": "A site that turns a Christmas tree into a QR code. No 3D files, just three.js.",
+  "description_zh": "把圣诞树变成二维码的网站，没用 3D 文件，只有 three.js。",
+  "added": "2026-12-13",
+  "author": "ann_nnng",
+  "url": "https://bubbbly.com/tree-qr",
+  "extra_links": [],
+  "post": "https://x.com/ann_nnng/status/2131592670812504109",
+  "likes": 1098,
+  "preview": "assets/gifs/006.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131592458786287616/vid/avc1/3746x2160/EKiNjlIvOrRQWTaE.mp4?tag=29",
+    "duration_s": 17.322
+   }
+  ]
+ },
+ {
+  "id": 7,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Mossmere: A Living Miniature",
+  "title_zh": "Mossmere 会自己演化的奇幻小城",
+  "description": "A procedurally generated fantasy city that evolves on its own, with an economy, individuals, quests and relationships.",
+  "description_zh": "程序化生成、会自己演化的奇幻城市，有经济、居民、任务和人际关系。",
+  "added": "2026-12-13",
+  "author": "emollick",
+  "url": "https://mossmere.netlify.app/",
+  "extra_links": [],
+  "post": "https://x.com/emollick/status/2131471744556802165",
+  "likes": 960,
+  "preview": "assets/gifs/007.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131471142825144320/vid/avc1/1280x720/bM-X78jdlu1xZMiz.mp4?tag=29",
+    "duration_s": 38.5
+   }
+  ]
+ },
+ {
+  "id": 8,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Fruup! Small-batch fruit ice",
+  "title_zh": "Fruup! 用 C++ 渲染器做配图的品牌网站",
+  "description": "A one-shot brand site whose visuals come from a C++ renderer the model wrote instead of image generation or SVG: a million-triangle scene, a BVH, up to 12 CPU threads and procedural materials.",
+  "description_zh": "一次做成的水果冰品牌网站。页面上的图不是生图也不是 SVG，而是它写的 C++ 渲染器算出来的：百万三角面的场景、BVH 加速、最多 12 个线程，材质全是程序化的。",
+  "added": "2026-12-13",
+  "author": "petergostev",
+  "url": "https://fruup.petergostev.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/petergostev/status/2131720868820656458",
+  "likes": 876,
+  "preview": "assets/gifs/008.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131718597865041920/vid/avc1/3840x2160/7HdTFw-VX2fDjAhH.mp4?tag=29",
+    "duration_s": 28.8
+   }
+  ]
+ },
+ {
+  "id": 9,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "DemoBench: 4KiB demos",
+  "title_zh": "DemoBench 4KB 演示",
+  "description": "A benchmark of tiny demos written by AI agents. Astra 6.3's entry fits all code, models, music, renderer and synthesiser in 4,091 bytes.",
+  "description_zh": "让 AI Agent 写小体积演示的榜单。Astra 6.3 交的作品只有 4091 字节，代码、模型、音乐、渲染器和合成器都在里面。",
+  "added": "2026-12-13",
+  "author": "janekm",
+  "url": "https://demobench.janekm.com",
+  "extra_links": [],
+  "post": "https://x.com/janekm/status/2131509568417284606",
+  "likes": 860,
+  "preview": "assets/gifs/009.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131509451077148672/vid/avc1/960x720/1-pBCgjidO8-QeoB.mp4?tag=14",
+    "duration_s": 34.233
+   }
+  ]
+ },
+ {
+  "id": 10,
+  "section": "游戏",
+  "sub": null,
+  "title": "The Wandering House",
+  "title_zh": "The Wandering House 会走路的房子",
+  "description": "Inspired by Howl's Moving Castle. The creator says it was one shot; open source and playable.",
+  "description_zh": "灵感来自《哈尔的移动城堡》，作者说是一次做成，开源可玩。",
+  "added": "2026-12-13",
+  "author": "BlendiByl",
+  "url": "https://patch.gg/blendi/the-wandering-house",
+  "extra_links": [],
+  "post": "https://x.com/BlendiByl/status/2131625330167402954",
+  "likes": 672,
+  "preview": "assets/gifs/010.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131623495079792640/vid/avc1/2560x1440/qOTN69keKWOWNRBm.mp4?tag=29",
+    "duration_s": 36.107
+   }
+  ]
+ },
+ {
+  "id": 11,
+  "section": "游戏",
+  "sub": null,
+  "title": "Emberfall: The Hollow Below",
+  "title_zh": "Emberfall: The Hollow Below 2D 像素动作 RPG",
+  "description": "A 2D pixel-art action RPG on a custom engine. No image generation: everything is drawn in code, using the old trick of rendering 3D straight to pixel art.",
+  "description_zh": "自写引擎的 2D 像素动作 RPG。没用任何生图，画面全是代码画的，用了把 3D 直接渲染成像素画的老办法。",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": "https://emberfall-hollow-playtest.openai.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131495034520297508",
+  "likes": 622,
+  "preview": "assets/gifs/011.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131299618428260352/vid/avc1/2560x1440/0isWR1lTo8dOZEJB.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 12,
+  "section": "游戏",
+  "sub": null,
+  "title": "Truco Argentino: Pampa Arcade",
+  "title_zh": "Truco Argentino: Pampa Arcade 80 年代街机风纸牌",
+  "description": "The Argentine card game Truco with an '80s arcade look, from a single prompt in Persistent mode. It took 12 minutes, including 1,200 self-played test games. Works on phones, tablets and desktops.",
+  "description_zh": "一句提示词、persistent 模式做的阿根廷 Truco 纸牌游戏。12 分钟做完，其中还自己打了 1200 局来测试；手机、平板、电脑都能玩。",
+  "added": "2026-12-13",
+  "author": "maxifirtman",
+  "url": "https://truco-argentino-pampa-arcade.firt.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/maxifirtman/status/2131502071002063281",
+  "likes": 602,
+  "preview": "assets/gifs/012.gif",
+  "videos": []
+ },
+ {
+  "id": 13,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Aerie: A canopy flight",
+  "title_zh": "Aerie 树冠间飞行",
+  "description": "A flight through the forest canopy, playable in the browser.",
+  "description_zh": "在浏览器里飞越树冠的飞行体验。",
+  "added": "2026-12-13",
+  "author": "gokayfem",
+  "url": "https://gokayfem.github.io/aerie-flight/",
+  "extra_links": [],
+  "post": "https://x.com/gokayfem/status/2131547838370754610",
+  "likes": 580,
+  "preview": "assets/gifs/013.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131547597424705536/vid/avc1/1920x1080/Dzb3D2g7vBHoNfKM.mp4?tag=29",
+    "duration_s": 111.75
+   }
+  ]
+ },
+ {
+  "id": 14,
+  "section": "游戏",
+  "sub": null,
+  "title": "Sunflower Drive",
+  "title_zh": "Sunflower Drive 梵高风格的开车游戏",
+  "description": "A driving game inspired by Van Gogh's paintings, made in 20 minutes. The model made everything itself, with no image API.",
+  "description_zh": "20 分钟做出的游戏，灵感来自梵高的画。所有东西都是它自己做的，没用任何图片接口。",
+  "added": "2026-12-13",
+  "author": "looper_in_time",
+  "url": "https://sepehr071.github.io/sunflower-drive",
+  "extra_links": [],
+  "post": "https://x.com/looper_in_time/status/2131687745214914763",
+  "likes": 497,
+  "preview": "assets/gifs/014.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131687434974830592/vid/avc1/1080x1920/z6cUg91e-swsQEXL.mp4?tag=29",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 15,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "TreeGen Studio",
+  "title_zh": "TreeGen Studio 程序化植被生成器",
+  "description": "A procedural vegetation generator for Three.js built in about 5.5 hours: 131 species, shrubs and wildflowers, forests of up to 100,000 plants, procedural PBR textures and game-ready LODs. Free and open source.",
+  "description_zh": "前后约 5.5 小时做出的 Three.js 程序化植被生成器：131 个树种、灌木花草、最多 10 万株的森林、程序化 PBR 贴图和可用于游戏的 LOD，免费开源。",
+  "added": "2026-12-13",
+  "author": "SamGCoder",
+  "url": "https://samg-coder.github.io/ProcThreeTree/",
+  "extra_links": [
+   "源码 https://github.com/SamG-Coder/ProcThreeTree"
+  ],
+  "post": "https://x.com/SamGCoder/status/2131571758138605893",
+  "likes": 445,
+  "preview": "assets/gifs/015.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131570978123923456/vid/avc1/2560x1370/mS59d-5q-yxUYjIR.mp4?tag=29",
+    "duration_s": 86.55
+   }
+  ]
+ },
+ {
+  "id": 16,
+  "section": "游戏",
+  "sub": null,
+  "title": "Keyboard Skies",
+  "title_zh": "Keyboard Skies 键盘上的逃亡",
+  "description": "A keyboard escape game made with fal and Astra 6.3. The longer you run, the faster you go. Open source.",
+  "description_zh": "用 fal 和 Astra 6.3 做的键盘逃亡游戏，跑得越久速度越快，开源。",
+  "added": "2026-12-13",
+  "author": "kevin_t_ngo",
+  "url": "https://kevintngo.github.io/keyboard-skies/",
+  "extra_links": [],
+  "post": "https://x.com/kevin_t_ngo/status/2131588668800565550",
+  "likes": 428,
+  "preview": "assets/gifs/016.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131587495804706816/vid/avc1/1920x1080/PWJ4TZPGCaGVagjo.mp4?tag=29",
+    "duration_s": 39.383
+   }
+  ]
+ },
+ {
+  "id": 17,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Mosslight: A forest walk",
+  "title_zh": "Mosslight 森林漫步视差网页",
+  "description": "A parallax HTML site that walks through a forest, combining Astra 6.3 with images from NanoBanana 3.",
+  "description_zh": "和 NanoBanana 3 生成的图配合做的森林漫步视差网页。",
+  "added": "2026-12-13",
+  "author": "nayuengin",
+  "url": "https://nayuengin.github.io/nano-banana-parallax-demo-astra/",
+  "extra_links": [],
+  "post": "https://x.com/nayuengin/status/2131488846974210187",
+  "likes": 238,
+  "preview": "assets/gifs/017.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131488740619276288/vid/avc1/1280x720/aKZ-l-WmpTFkfUds.mp4?tag=29",
+    "duration_s": 34.466
+   }
+  ]
+ },
+ {
+  "id": 18,
+  "section": "游戏",
+  "sub": null,
+  "title": "Corvin ’56",
+  "title_zh": "Corvin ’56 1956 年匈牙利革命",
+  "description": "A game about the 1956 Hungarian revolution, made in one shot.",
+  "description_zh": "让它做一个关于 1956 年匈牙利革命的游戏，一次做成。",
+  "added": "2026-12-13",
+  "author": "bella_artur",
+  "url": "https://1956.litbase.hu",
+  "extra_links": [],
+  "post": "https://x.com/bella_artur/status/2131719671632306414",
+  "likes": 229,
+  "preview": "assets/gifs/018.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131719543563137024/vid/avc1/1920x1080/bVRDMt6o5JoDs3xM.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 19,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Starling: The Long Way Home",
+  "title_zh": "Starling: The Long Way Home 渲染短片",
+  "description": "A 3D-rendered short made in a Codex cloud environment in persistence mode, with Google Colab GPUs for rendering and the Gemini API for voices. No video generation.",
+  "description_zh": "在 Codex 云环境里用 persistent 模式做的 3D 渲染短片：用 Google Colab 的 GPU 渲染，Gemini API 配音，没用视频生成。",
+  "added": "2026-12-13",
+  "author": "mweinbach",
+  "url": "https://starling-the-long-way-home.mweinbach.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/mweinbach/status/2131467878016700430",
+  "likes": 202,
+  "preview": "assets/gifs/019.gif",
+  "videos": []
+ },
+ {
+  "id": 20,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Skills Olympics mechatronics simulator",
+  "title_zh": "技能五轮机电一体化模拟器",
+  "description": "A simulator for trying the mechatronics event of Japan's national skills competition. Station 1: supply and transfer.",
+  "description_zh": "能模拟体验技能五轮（日本技能大赛）机电一体化项目的模拟器，第 1 站：供料与搬运。",
+  "added": "2026-12-13",
+  "author": "lorenics_ceo",
+  "url": "https://mechatronics-sta1.kento-0720.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/lorenics_ceo/status/2131632253126205671",
+  "likes": 187,
+  "preview": "assets/gifs/020.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131632099627286528/vid/avc1/1920x1080/SW4gWoywT8kc1OLf.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 21,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Punto de vista",
+  "title_zh": "Punto de vista 雕塑与声音",
+  "description": "Asked for a video that would surprise a skeptic, the model also attached this interactive piece about sculpture and sound.",
+  "description_zh": "提示词是「做一个能打动不信你有什么不同的人的视频」，它在视频之外还附了这个互动体验。",
+  "added": "2026-12-13",
+  "author": "maxifirtman",
+  "url": "https://punto-de-vista.firt.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/maxifirtman/status/2131574080411161073",
+  "likes": 173,
+  "preview": "assets/gifs/021.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131571587165945856/vid/avc1/3840x2160/AUKyc9vvM_F3SYjo.mp4?tag=29",
+    "duration_s": 48
+   }
+  ]
+ },
+ {
+  "id": 22,
+  "section": "游戏",
+  "sub": null,
+  "title": "Jeep Pass",
+  "title_zh": "Jeep Pass 雪山垭口越野",
+  "description": "A drivable snowy mountain pass in three.js with no 3D models. It took 44 minutes on the $20 ChatGPT plan and used the whole 5-hour limit.",
+  "description_zh": "three.js 做的可驾驶雪山垭口，没用 3D 模型。在 $20 的 ChatGPT 套餐上跑了 44 分钟，用光了 5 小时额度。",
+  "added": "2026-12-13",
+  "author": "prasenx",
+  "url": "https://starknightt.github.io/jeep-pass",
+  "extra_links": [],
+  "post": "https://x.com/prasenx/status/2131745326801498354",
+  "likes": 164,
+  "preview": "assets/gifs/022.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131742245074432000/vid/avc1/1920x1080/RcPkvBcVq9xVn98j.mp4?tag=29",
+    "duration_s": 64.5
+   }
+  ]
+ },
+ {
+  "id": 23,
+  "section": "游戏",
+  "sub": null,
+  "title": "FOUNDRY SHIFT",
+  "title_zh": "FOUNDRY SHIFT 6v6 机器人射击",
+  "description": "A 6v6 robot shooter built by an early tester who wanted the feel of Team Fortress 2.",
+  "description_zh": "提前测试者做的 6v6 机器人射击游戏，想做出《军团要塞 2》那种感觉。",
+  "added": "2026-12-13",
+  "author": "VraserX",
+  "url": "https://foundry-shift.vraserx.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/VraserX/status/2131466276329455851",
+  "likes": 164,
+  "preview": "assets/gifs/023.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131466002604933120/vid/avc1/2560x1440/yQka3iuXaqmVie4D.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 24,
+  "section": "游戏",
+  "sub": null,
+  "title": "Stellar Prompt",
+  "title_zh": "星のプロンプト 星灵召唤",
+  "description": "A star-spirit summoning game themed on ChatGPT models, from a casual request for a gacha pull animation.",
+  "description_zh": "随口一句「做个抽卡演出」做出来的星灵召唤游戏，以 ChatGPT 各个模型为主题。",
+  "added": "2026-12-13",
+  "author": "gigabit_million",
+  "url": "https://gigabitgamelab.com/arcade/play/stellar-prompt/",
+  "extra_links": [],
+  "post": "https://x.com/gigabit_million/status/2131601732006486331",
+  "likes": 141,
+  "preview": "assets/gifs/024.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131600421928210432/vid/avc1/1920x1080/gwGuuvvPY3mxFJxw.mp4?tag=29",
+    "duration_s": 26.7
+   }
+  ]
+ },
+ {
+  "id": 25,
+  "section": "游戏",
+  "sub": null,
+  "title": "Wake Up",
+  "title_zh": "Wake Up",
+  "description": "Asked what human creativity will look like in 2027, the model came back with a game.",
+  "description_zh": "问它 2027 年人类的创造力会是什么样，它交回来一个游戏。",
+  "added": "2026-12-13",
+  "author": "alightinastorm",
+  "url": "https://spawn.co/@robot/wake-up",
+  "extra_links": [],
+  "post": "https://x.com/alightinastorm/status/2131667152197583020",
+  "likes": 130,
+  "preview": "assets/gifs/025.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131665874260004864/vid/avc1/3024x1708/v24ZrEt66tAHVRIL.mp4?tag=29",
+    "duration_s": 179.657
+   }
+  ]
+ },
+ {
+  "id": 26,
+  "section": "游戏",
+  "sub": null,
+  "title": "Summit Valley: Ski Resort Tycoon",
+  "title_zh": "Summit Valley 滑雪场大亨",
+  "description": "An overnight build: design runs and lifts, ski your own runs in first person, track finances and goals. Every skier has their own desires.",
+  "description_zh": "睡前让它做个经营游戏，醒来得到滑雪场大亨：设计雪道和缆车、第一人称滑自己的雪道、管财务，每个滑雪者都有自己的需求。",
+  "added": "2026-12-13",
+  "author": "nateliason",
+  "url": "https://summit-valley.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/nateliason/status/2131740942574973122",
+  "likes": 130,
+  "preview": "assets/gifs/026.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131740594300928000/vid/avc1/1920x1080/pkCb4cOwNEwxIsGy.mp4?tag=29",
+    "duration_s": 25
+   }
+  ]
+ },
+ {
+  "id": 27,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "fka.dev",
+  "title_zh": "fka.dev 一张书桌上的个人经历",
+  "description": "A personal site rebuilt by Astra: the creator's journey from a first computer in 1997 to today, all on one interactive desk.",
+  "description_zh": "让它重做的个人网站：从 1997 年第一台电脑到今天的经历都摆在一张书桌上，全部可交互。",
+  "added": "2026-12-13",
+  "author": "fkadev",
+  "url": "https://fka.dev",
+  "extra_links": [],
+  "post": "https://x.com/fkadev/status/2131529917980377485",
+  "likes": 128,
+  "preview": "assets/gifs/027.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131529461313028096/vid/avc1/1920x1080/43ymHTOjWIZQUyg_.mp4?tag=29",
+    "duration_s": 139.2
+   }
+  ]
+ },
+ {
+  "id": 28,
+  "section": "游戏",
+  "sub": null,
+  "title": "Konbini: A seaside 7-Eleven",
+  "title_zh": "Konbini 海边便利店",
+  "description": "A small game from a first try at Blender with Astra 6.3. It designed the whole scene and the characters itself.",
+  "description_zh": "第一次让它配合 Blender 做的小游戏，整个场景和角色都是它自己设计的。",
+  "added": "2026-12-13",
+  "author": "ann_nnng",
+  "url": "https://bubbbly.com/games/konbini.html",
+  "extra_links": [],
+  "post": "https://x.com/ann_nnng/status/2131697001763148184",
+  "likes": 125,
+  "preview": "assets/gifs/028.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131696526909190145/vid/avc1/2734x1512/5sBJc_vBb_-0b68v.mp4?tag=29",
+    "duration_s": 45.233
+   }
+  ]
+ },
+ {
+  "id": 29,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "chunxiang.ai",
+  "title_zh": "赵纯想个人网站：人生几何",
+  "description": "A personal site with over a hundred illustrations, none from an image model: all drawn in code by Astra 6.3.",
+  "description_zh": "新的个人网站，里面上百张插图全程不用生图模型，都是它用代码画出来的。",
+  "added": "2026-12-13",
+  "author": "chunxiangai",
+  "url": "https://chunxiang.ai",
+  "extra_links": [],
+  "post": "https://x.com/chunxiangai/status/2131718059291504988",
+  "likes": 124,
+  "preview": "assets/gifs/029.gif",
+  "videos": []
+ },
+ {
+  "id": 30,
+  "section": "游戏",
+  "sub": null,
+  "title": "Stay Tuned",
+  "title_zh": "Stay Tuned 后室卡通恐怖游戏",
+  "description": "A Backrooms cartoon horror game made in 30 minutes with fal and Astra 6.3. Open source.",
+  "description_zh": "用 fal 和 Astra 6.3 花 30 分钟做的后室卡通恐怖游戏，开源。",
+  "added": "2026-12-13",
+  "author": "kevin_t_ngo",
+  "url": "https://kevintngo.github.io/stay-tuned/",
+  "extra_links": [],
+  "post": "https://x.com/kevin_t_ngo/status/2131618841864343621",
+  "likes": 121,
+  "preview": "assets/gifs/030.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131618725178843136/vid/avc1/1920x1080/Qbq7VpzuBPOwvRU-.mp4?tag=29",
+    "duration_s": 35
+   }
+  ]
+ },
+ {
+  "id": 31,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Conway Hall in 3D",
+  "title_zh": "Conway Hall 伦敦康威厅",
+  "description": "Given an hour on extra high, the model rendered a full 3D model of Conway Hall in central London. Click around and explore.",
+  "description_zh": "给它一小时（extra high 模式）还原伦敦市中心的康威厅，可以点着在里面逛。",
+  "added": "2026-12-13",
+  "author": "Psythor",
+  "url": "https://toys.jamesomalley.co.uk/conwayhall3d/",
+  "extra_links": [],
+  "post": "https://x.com/Psythor/status/2131533997901517224",
+  "likes": 90,
+  "preview": "assets/gifs/031.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131533761971953666/vid/avc1/1280x720/Cmp_O_1l4tzAnFac.mp4?tag=14",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 32,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "astra63 Playground",
+  "title_zh": "astra63 Playground 八个网站",
+  "description": "Eight different websites produced on the spot with no references: 3D, shader audio visualizers, shape-based motion and a game.",
+  "description_zh": "不给任何参考，让它当场做 8 种不同的网站：3D、着色器音频可视化、图形动效，还有游戏。",
+  "added": "2026-12-13",
+  "author": "nayuengin",
+  "url": "https://nayuengin.github.io/astra63-showcase/",
+  "extra_links": [],
+  "post": "https://x.com/nayuengin/status/2131523629599068393",
+  "likes": 89,
+  "preview": "assets/gifs/032.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131523162789806080/vid/avc1/1920x1080/RQI2FIPkcX84vS_F.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 33,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "AETHER",
+  "title_zh": "AETHER 原生 macOS 粒子演出",
+  "description": "A native macOS app in Swift and Metal: 2 million particles, procedural 3D, HDR and a C++ synth with zero external assets. The executable and shaders are 271 KB.",
+  "description_zh": "Swift + Metal 写的原生 macOS 应用：200 万粒子、程序化 3D、HDR、C++ 合成器，不用任何外部素材，可执行文件加着色器只有 271 KB。",
+  "added": "2026-12-13",
+  "author": "ivanfioravanti",
+  "url": "https://github.com/ivanfioravanti/aether",
+  "extra_links": [],
+  "post": "https://x.com/ivanfioravanti/status/2131621317094875325",
+  "likes": 87,
+  "preview": "assets/gifs/033.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131607945502740480/vid/avc1/1920x1080/HfzoaIv76jI-qIqs.mp4?tag=29",
+    "duration_s": 30
+   },
+   {
+    "url": "https://video.twimg.com/amplify_video/2131607945452351488/vid/avc1/1920x1080/ubTOTnA_NMDMH4AF.mp4?tag=29",
+    "duration_s": 150
+   }
+  ]
+ },
+ {
+  "id": 34,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Living Trees",
+  "title_zh": "Living Trees 树木受风模拟",
+  "description": "An open-source WebGL tree simulation: one maple with 42,438 leaves. Change the wind, hide the leaves and see which branches take the most stress.",
+  "description_zh": "开源的 WebGL 树木模拟：一棵枫树 42,438 片叶子，可以调风速，隐藏树叶后能看到哪些树枝受力最大。",
+  "added": "2026-12-13",
+  "author": "OdinLovis",
+  "url": "https://github.com/lovisdotio/living-trees",
+  "extra_links": [],
+  "post": "https://x.com/OdinLovis/status/2131543913840459934",
+  "likes": 66,
+  "preview": "assets/gifs/034.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131543827337150464/vid/avc1/1920x1080/_o1t3ZjQX7x80kZI.mp4?tag=29",
+    "duration_s": 24
+   }
+  ]
+ },
+ {
+  "id": 35,
+  "section": "游戏",
+  "sub": null,
+  "title": "Slipstream",
+  "title_zh": "Slipstream 手机当摇杆的飞行游戏",
+  "description": "A flying game built with TypeGPU Kit. Your phone is the flight stick; game and controller both run in the browser and talk over WebRTC.",
+  "description_zh": "用 TypeGPU Kit 做的飞行游戏：手机当飞行摇杆，游戏和手柄都跑在浏览器里，通过 WebRTC 直连。",
+  "added": "2026-12-13",
+  "author": "reczko_konrad",
+  "url": "https://typegpu-kit-slipstream.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/reczko_konrad/status/2131610510432842090",
+  "likes": 65,
+  "preview": "assets/gifs/035.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131607626538483712/vid/avc1/1920x1072/VZ5KjOKawTrMpbhG.mp4?tag=29",
+    "duration_s": 33.583
+   }
+  ]
+ },
+ {
+  "id": 36,
+  "section": "游戏",
+  "sub": null,
+  "title": "Iron Harbor City: Destruction Lab",
+  "title_zh": "Iron Harbor City 能砸碎城市的破坏游戏",
+  "description": "No game engine or physics library: punch buildings, pick up the rubble and throw it, and it shatters further. The destruction physics is hand-written in Rust.",
+  "description_zh": "不用游戏引擎和物理库：拳打大楼、捡起瓦砾再扔出去，瓦砾还会继续碎。破坏物理是用 Rust 自己写的。",
+  "added": "2026-12-13",
+  "author": "notf",
+  "url": "https://iron-harbor-city.notf0208.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/notf/status/2131562506388955328",
+  "likes": 65,
+  "preview": "assets/gifs/036.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131562435266150400/vid/avc1/1280x720/YV9W7KdTvROuFK34.mp4?tag=29",
+    "duration_s": 13.3
+   }
+  ]
+ },
+ {
+  "id": 37,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Trace",
+  "title_zh": "Trace 视频转 3D 点云",
+  "description": "A tool made in two hours that 3D-scans your video into a point cloud, stylizes it with data-tracking graphics and shows the depth scan.",
+  "description_zh": "2 小时做的工具：把视频扫成 3D 点云，叠上数据追踪风格的图形，还能看深度扫描。",
+  "added": "2026-12-13",
+  "author": "AmirMushich",
+  "url": "https://amirmushich.com/lab/trace/",
+  "extra_links": [],
+  "post": "https://x.com/AmirMushich/status/2131752179845546132",
+  "likes": 64,
+  "preview": "assets/gifs/037.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131728520376209408/vid/avc1/1080x1920/cat6Tshp1qTMfRu0.mp4?tag=29",
+    "duration_s": 15.233
+   }
+  ]
+ },
+ {
+  "id": 38,
+  "section": "游戏",
+  "sub": null,
+  "title": "Startup Kid: Maple Lane",
+  "title_zh": "Startup Kid 街区小生意经营游戏",
+  "description": "A Stardew Valley-like game for kids about neighborhood businesses. The creator let it build overnight until it ran out of tokens.",
+  "description_zh": "类似《星露谷物语》、但主题是街区小生意的儿童游戏；作者让它通宵做到额度用完。",
+  "added": "2026-12-13",
+  "author": "itsdavemartin",
+  "url": "https://startupkid.space.fast/",
+  "extra_links": [],
+  "post": "https://x.com/itsdavemartin/status/2131731302869336080",
+  "likes": 51,
+  "preview": "assets/gifs/038.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131730758913970176/vid/avc1/3018x1614/OPItZ5O4-NAdB_Bt.mp4?tag=29",
+    "duration_s": 122.083
+   }
+  ]
+ },
+ {
+  "id": 39,
+  "section": "游戏",
+  "sub": null,
+  "title": "Cloudcrown Valley",
+  "title_zh": "云冠谷 双坐骑版",
+  "description": "A game made from one sentence in 32 minutes.",
+  "description_zh": "一句话、32 分钟做出来的游戏。",
+  "added": "2026-12-13",
+  "author": "lanshu",
+  "url": "https://ygg.lanshuagent.com",
+  "extra_links": [],
+  "post": "https://x.com/lanshu/status/2131520819851592024",
+  "likes": 43,
+  "preview": "assets/gifs/039.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131516273293238272/vid/avc1/1920x1080/gqRkzcjAGhC5hvuS.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 40,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Kuroshio Tank: an online aquarium",
+  "title_zh": "黒潮の大水槽 在线水族馆",
+  "description": "An aquarium made with GPT-6.3 Astra and Blender. Get up close and feed the fish.",
+  "description_zh": "配合 Blender 做的水族馆，可以凑近看，也可以喂食。",
+  "added": "2026-12-13",
+  "author": "midori_tatsuta",
+  "url": "https://kuroshio-aquarium.midori-tatsuta.workers.dev/",
+  "extra_links": [],
+  "post": "https://x.com/midori_tatsuta/status/2131536175278305510",
+  "likes": 38,
+  "preview": "assets/gifs/040.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131535802689806337/vid/avc1/1920x1080/MC7ibqmnowkTyl4y.mp4?tag=29",
+    "duration_s": 16.8
+   }
+  ]
+ },
+ {
+  "id": 41,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Hand Study",
+  "title_zh": "Hand Study 可操作的手部模型",
+  "description": "A hand modeled purely in code and rendered with Three.js. Nobody believed it was code, so the creator made this page you can operate yourself.",
+  "description_zh": "只用代码建模、Three.js 渲染的手。因为没人信是代码做的，作者做了这个可以自己操作的网页。",
+  "added": "2026-12-13",
+  "author": "korodesign",
+  "url": "https://hand-lyart.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/korodesign/status/2131712937610154175",
+  "likes": 37,
+  "preview": "assets/gifs/041.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131712649859846144/vid/avc1/1920x1080/q4Gd-JfPnMevoM5V.mp4?tag=29",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 42,
+  "section": "游戏",
+  "sub": null,
+  "title": "Slopwater",
+  "title_zh": "Slopwater",
+  "description": "The creator found his earlier game Fishslop too easy for GPT-6.3 Astra, so he went further. He says he has spent hours playing it. Runs in the browser.",
+  "description_zh": "作者觉得上一个游戏 Fishslop 对 GPT-6.3 Astra 来说太简单，于是再进一步做了 Slopwater，自己玩了好几个小时。浏览器里直接玩。",
+  "added": "2026-12-13",
+  "author": "theo",
+  "url": "https://games.tslop.org/slopwater/",
+  "extra_links": [],
+  "post": "https://x.com/theo/status/2131472985521607127",
+  "likes": 8398,
+  "preview": "assets/gifs/042.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131472570616872960/vid/avc1/1920x1080/_X_8zK0qo-8kqpOy.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 43,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Blue: Courtyard",
+  "title_zh": "Blue: Courtyard 用代码复刻的动画名场面",
+  "description": "Given an anime scene of a signature attack, the model recreated the VFX and the scene in code. The character model came from Tripo and the motion was matched with the open-source Reverse Animate Anything.",
+  "description_zh": "给它一段动画里的招式镜头，它用代码把整段特效和场景复刻出来；角色模型用 Tripo 生成，动作用开源的 Reverse Animate Anything 对齐参考动画。",
+  "added": "2026-12-13",
+  "author": "GamefxAI",
+  "url": "https://gamefx.ai/raa/blue/",
+  "extra_links": [],
+  "post": "https://x.com/GamefxAI/status/2131575678143221822",
+  "likes": 775,
+  "preview": "assets/gifs/043.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131575337830006784/vid/avc1/1920x1080/ai5Ju7CbvCbwvHww.mp4?tag=29",
+    "duration_s": 120
+   }
+  ]
+ },
+ {
+  "id": 44,
+  "section": "游戏",
+  "sub": null,
+  "title": "Astra Boy: Sky Circuit",
+  "title_zh": "Astra Boy: Sky Circuit",
+  "description": "Codex with the fal MCP generated the concept art, then modeled, rigged and animated the game character in Blender.",
+  "description_zh": "Codex 接上 fal 的 MCP：先生成概念图，再在 Blender 里给游戏角色建模、绑骨骼、做动画。",
+  "added": "2026-12-13",
+  "author": "fal",
+  "url": "https://astraboy-sky-circuit.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/fal/status/2131547952401309803",
+  "likes": 146,
+  "preview": "assets/gifs/044.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2131547879193837568/pu/vid/avc1/1280x720/k3MboWHZNuwR-G64.mp4?tag=12",
+    "duration_s": 43.293
+   }
+  ]
+ },
+ {
+  "id": 45,
+  "section": "游戏",
+  "sub": null,
+  "title": "LAST LIGHT: MANHATTAN",
+  "title_zh": "LAST LIGHT: MANHATTAN 纽约打僵尸",
+  "description": "A zombie-fighting game on the streets of New York, written in Rust with no Unreal or Three.js. The model did the 3D modeling, rigging and motion for the city and characters itself, in about 20 minutes.",
+  "description_zh": "在纽约街头打僵尸的游戏，用 Rust 写，没用 UE 也没用 Three.js；街道和角色的 3D 建模、骨骼绑定和动作都是它自己做的，约 20 分钟。",
+  "added": "2026-12-13",
+  "author": "notf",
+  "url": "https://play-last-light.kumodeckreview.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/notf/status/2131515537612214365",
+  "likes": 110,
+  "preview": "assets/gifs/045.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131515499423072256/vid/avc1/1920x1080/uGdW3yarY_nI5zaO.mp4?tag=29",
+    "duration_s": 10
+   }
+  ]
+ },
+ {
+  "id": 46,
+  "section": "游戏",
+  "sub": null,
+  "title": "VERTICAL: Tower Simulator",
+  "title_zh": "VERTICAL 3D 版模拟大楼",
+  "description": "Asked for a 3D Sim Tower to play on a flight, the model delivered in 15 minutes: build 30 floors, collect rent, manage elevators, keep tenants happy and zoom in to follow individual people through their day.",
+  "description_zh": "登机前让它做个 3D 版《模拟大楼》在飞机上玩，15 分钟后做好：盖 30 层楼、收租、管电梯、让租户满意，还能放大跟着某个人看他的一天。",
+  "added": "2026-12-13",
+  "author": "rpnickson",
+  "url": "https://vertical-tower-rpn.rpn24.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/rpnickson/status/2131504090370970072",
+  "likes": 85,
+  "preview": "assets/gifs/046.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131504006732328960/vid/avc1/1080x1920/6TocrU3CTVzh3P5L.mp4?tag=29",
+    "duration_s": 39.033
+   }
+  ]
+ },
+ {
+  "id": 47,
+  "section": "游戏",
+  "sub": null,
+  "title": "Mitsubachi Biyori",
+  "title_zh": "みつばち日和 蜜蜂小游戏",
+  "description": "A small one-shot game that also plays on phones. The creator shared the prompt in the replies.",
+  "description_zh": "手机上也能玩的小游戏，一次生成；作者把自己输入的提示词写在了回复里。",
+  "added": "2026-12-13",
+  "author": "studio_yebisu",
+  "url": "https://mitsubachi-biyori.yebisu0529.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/studio_yebisu/status/2131575108435378494",
+  "likes": 62,
+  "preview": "assets/gifs/047.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131575071538077696/vid/avc1/1920x1080/tPcVkbQBfSr5b-LU.mp4?tag=29",
+    "duration_s": 36.733
+   }
+  ]
+ },
+ {
+  "id": 48,
+  "section": "游戏",
+  "sub": null,
+  "title": "SKYRIFT",
+  "title_zh": "SKYRIFT 3D 飞行计时赛",
+  "description": "One line of prompt (make the Three.js game you are most confident in, as a single HTML file) and 24 minutes later: a 3D flight time-attack with no images or external models. The craft, water reflections, waterfalls and planets are all code.",
+  "description_zh": "只给一句提示词「用 Three.js 做一个你最有把握的游戏，单个 HTML，使出全部本事」，24 分钟一次做成：没用图片和外部模型，机体、水面倒影、瀑布和天上的行星全是代码。",
+  "added": "2026-12-13",
+  "author": "lucian__03",
+  "url": "https://skyrift.lucian-sw-kim.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/lucian__03/status/2131674140650426604",
+  "likes": 54,
+  "preview": "assets/gifs/048.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131673659756716032/vid/avc1/3912x1918/CU7cQ-AGUEa_aZ5m.mp4?tag=29",
+    "duration_s": 31.783
+   }
+  ]
+ },
+ {
+  "id": 49,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "The Event Horizon",
+  "title_zh": "The Event Horizon 飞进黑洞",
+  "description": "A Three.js web animation of a ring-shaped ship approaching a black hole and crossing the event horizon, generated in 20 minutes. The ship, thruster flames, accretion disk and gravitational lensing are all rendered in code.",
+  "description_zh": "环形飞船旋转着靠近黑洞、进入事件视界的 3D 网页动画，20 分钟生成；飞船、推进器火焰、吸积盘和引力透镜全是代码渲染。",
+  "added": "2026-12-13",
+  "author": "lucian__03",
+  "url": "https://event-horizon.lucian-sw-kim.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/lucian__03/status/2131695712278819034",
+  "likes": 31,
+  "preview": "assets/gifs/049.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131695590614687745/vid/avc1/3840x2160/KCOcEL47vkZkbOLU.mp4?tag=29",
+    "duration_s": 15.383
+   }
+  ]
+ },
+ {
+  "id": 50,
+  "section": "游戏",
+  "sub": null,
+  "title": "RIFTFALL: The Last Beacon",
+  "title_zh": "RIFTFALL: The Last Beacon 外星入侵",
+  "description": "An alien invasion in a browser tab: four waves, a black hole and a final boss. Even the soundtrack has a second phase.",
+  "description_zh": "浏览器标签页里的外星入侵：四波敌人、一个黑洞、一个最终 Boss，连配乐都有第二阶段。",
+  "added": "2026-12-13",
+  "author": "Lummox_eth",
+  "url": "https://riftfall-pi.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/Lummox_eth/status/2131767529282376074",
+  "likes": 33,
+  "preview": "assets/gifs/050.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131767482532630528/vid/avc1/848x448/05EpwMG2RqaHFqyJ.mp4?tag=29",
+    "duration_s": 69.233
+   }
+  ]
+ },
+ {
+  "id": 51,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Astra 6.3 photoreal 3D worlds (6 spaces)",
+  "title_zh": "Astra 6.3 超写实 3D 世界（6 个空间）",
+  "description": "A test of a game foundation the model built in Blender while the creator slept. Six spaces you can walk through.",
+  "description_zh": "作者睡觉时它用 Blender 做出来的游戏底座测试，共 6 个空间，可以走进去看。",
+  "added": "2026-12-13",
+  "author": "midori_tatsuta",
+  "url": "https://astra63-3d-worlds.midori-tatsuta.workers.dev/",
+  "extra_links": [],
+  "post": "https://x.com/midori_tatsuta/status/2131616322828288062",
+  "likes": 29,
+  "preview": "assets/gifs/051.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131615030307397632/vid/avc1/1920x1080/Cr024N79FbQSytGP.mp4?tag=29",
+    "duration_s": 30.7
+   }
+  ]
+ },
+ {
+  "id": 52,
+  "section": "游戏",
+  "sub": null,
+  "title": "Back Door",
+  "title_zh": "Back Door 僵尸竞技场",
+  "description": "A zombie arena game on Spawn that the creator says was one-shotted.",
+  "description_zh": "作者说是一次做成的僵尸竞技场游戏，发在 Spawn 上。",
+  "added": "2026-12-13",
+  "author": "25THPRMR",
+  "url": "https://www.spawn.co/@25th/back-door/play",
+  "extra_links": [],
+  "post": "https://x.com/25THPRMR/status/2131526072986460421",
+  "likes": 28,
+  "preview": "assets/gifs/052.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131521280830480385/vid/avc1/1920x1080/HFW1vJQRsGgCuDgN.mp4?tag=29",
+    "duration_s": 86.699
+   }
+  ]
+ },
+ {
+  "id": 53,
+  "section": "游戏",
+  "sub": null,
+  "title": "Koharu Village",
+  "title_zh": "Koharu Village 日式小村庄",
+  "description": "A Japanese village game built from a single line of prompt.",
+  "description_zh": "一行提示词做出来的日式村庄游戏。",
+  "added": "2026-12-13",
+  "author": "paarangatrai",
+  "url": "https://koharu-village.pages.dev/",
+  "extra_links": [],
+  "post": "https://x.com/paarangatrai/status/2131496015996019057",
+  "likes": 27,
+  "preview": "assets/gifs/053.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131495906503757824/vid/avc1/1822x904/rcId6gU1RKUXFbfx.mp4?tag=29",
+    "duration_s": 64.583
+   }
+  ]
+ },
+ {
+  "id": 54,
+  "section": "游戏",
+  "sub": null,
+  "title": "PULSE//EVOLVED",
+  "title_zh": "PULSE//EVOLVED 音乐射击",
+  "description": "The creator asked Astra 6.3 to upgrade his musical shooter Pulse Breach, inspired by Rez. This is the result after an hour or two and a few iterations.",
+  "description_zh": "让它升级作者自己的音乐射击游戏 Pulse Breach（灵感来自《Rez》），一两个小时、几轮迭代后的结果。",
+  "added": "2026-12-13",
+  "author": "AIandDesign",
+  "url": "https://www.spawn.co/@aianddesign/pulse-evolved",
+  "extra_links": [],
+  "post": "https://x.com/AIandDesign/status/2131562976297763316",
+  "likes": 24,
+  "preview": "assets/gifs/054.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131562447698083840/vid/avc1/1920x1080/M9p7oA0rWoAyWtKa.mp4?tag=29",
+    "duration_s": 60.883
+   }
+  ]
+ },
+ {
+  "id": 55,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Jovian Depths",
+  "title_zh": "Jovian Depths 木星大气飞行",
+  "description": "A three.js flight through Jupiter's clouds, imagined as teeming with life and inspired by Carl Sagan's Cosmos. This version is a complete overhaul by Astra 6.3.",
+  "description_zh": "「如果木星的云层里充满生命」主题的 three.js 飞行体验，灵感来自卡尔·萨根的《宇宙》；这一版是让 Astra 6.3 彻底重做的。",
+  "added": "2026-12-13",
+  "author": "AIandDesign",
+  "url": "https://jovian-depths.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/AIandDesign/status/2131589796099469565",
+  "likes": 14,
+  "preview": "assets/gifs/055.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131589133273649152/vid/avc1/1920x1080/ORI-KXhBeAIVYunf.mp4?tag=29",
+    "duration_s": 233
+   }
+  ]
+ },
+ {
+  "id": 56,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Irwell Baths",
+  "title_zh": "Irwell Baths 可以走动的泳池",
+  "description": "A whole swimming pool you can walk around in the browser. The detail the creator keeps coming back to is one tiny splash: the swimmer's fingertips never quite break the surface.",
+  "description_zh": "浏览器里能走来走去的整座泳池。作者最在意的是一个细节：戴红泳帽的人指尖始终没有划破水面，那水花声该什么时候响。",
+  "added": "2026-12-13",
+  "author": "VibeMediaStudio",
+  "url": "https://vibemediastudio.com/irwell-baths",
+  "extra_links": [],
+  "post": "https://x.com/VibeMediaStudio/status/2131561906997506226",
+  "likes": 22,
+  "preview": "assets/gifs/056.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131561748045910016/vid/avc1/1920x1080/kS4dervjNMtXpBw-.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 57,
+  "section": "游戏",
+  "sub": null,
+  "title": "Rogue Signal",
+  "title_zh": "Rogue Signal Omarchy 主题 FPS",
+  "description": "An Omarchy-themed FPS made with no MCPs or external APIs, after two hours and four iterations on extra high effort.",
+  "description_zh": "不接任何 MCP 和外部 API，extra high 档跑了 2 小时、4 轮迭代，做出一个 Omarchy 主题的第一人称射击游戏。",
+  "added": "2026-12-13",
+  "author": "devsec_ai",
+  "url": "https://rs.devsecai.sh",
+  "extra_links": [],
+  "post": "https://x.com/devsec_ai/status/2131572938478616877",
+  "likes": 20,
+  "preview": "assets/gifs/057.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131572392329957376/vid/avc1/2554x1430/2aUl3Z2rD48xCrIP.mp4?tag=29",
+    "duration_s": 253.766
+   }
+  ]
+ },
+ {
+  "id": 58,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Zürich 3D",
+  "title_zh": "Zürich 3D 苏黎世城市浏览",
+  "description": "An interactive 3D city explorer built on Zurich's official open geodata, on the first attempt.",
+  "description_zh": "用苏黎世官方开放地理数据做的可交互 3D 城市浏览器，第一次尝试就成了。",
+  "added": "2026-12-13",
+  "author": "Unaamattiiinaa",
+  "url": "https://zurich-3d-limmat-explorer.flowygear128.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/Unaamattiiinaa/status/2131714974854853001",
+  "likes": 20,
+  "preview": "assets/gifs/058.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131714915928866816/vid/avc1/1920x1080/YPDvgPmEh20Cvox2.mp4?tag=29",
+    "duration_s": 54.008
+   }
+  ]
+ },
+ {
+  "id": 59,
+  "section": "游戏",
+  "sub": null,
+  "title": "Breakridge",
+  "title_zh": "Breakridge",
+  "description": "Built in 25 minutes using less than 1% of the creator's weekly usage, and fully open source. The same creator also posted Starfall Vale, a one-shot.",
+  "description_zh": "25 分钟做完，只用了作者每周额度的不到 1%，完全开源；同一位作者还有一次做成的 Starfall Vale。",
+  "added": "2026-12-13",
+  "author": "rehan_shei",
+  "url": "https://patch.gg/play/rehan/breakridge",
+  "extra_links": [
+   "Starfall Vale https://patch.gg/rehan/starfall-vale"
+  ],
+  "post": "https://x.com/rehan_shei/status/2131575007763660863",
+  "likes": 18,
+  "preview": "assets/gifs/059.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131574691198582784/vid/avc1/1920x1080/gHDwMBfIeyIMpi8M.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 60,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "NIGHT CITY 2077",
+  "title_zh": "夜之城漫游 NIGHT CITY 2077",
+  "description": "A Cyberpunk 2077-style city roam with original building models, moving traffic, flying cars, rainy-night reflections and an electronic score. The same post includes TIDEBREAK, a 3D shooter made in 21 minutes.",
+  "description_zh": "《赛博朋克 2077》风格的城市漫游：原创建筑模型、动态车流、飞行汽车、雨夜反射和电子配乐。同帖还有 21 分钟做出的 3D 枪战游戏《破潮行动》等。",
+  "added": "2026-12-13",
+  "author": "riba2534",
+  "url": "https://gpt-astra-6-3-cyberpunk2077.riba2534.cn",
+  "extra_links": [
+   "破潮行动 https://gpt-astra-6-3-tidebreak.riba2534.cn/",
+   "日落海岸 https://gpt-astra-6-3-sundrift.riba2534.cn/"
+  ],
+  "post": "https://x.com/riba2534/status/2131520232036741592",
+  "likes": 17,
+  "preview": "assets/gifs/060.gif",
+  "videos": []
+ },
+ {
+  "id": 61,
+  "section": "游戏",
+  "sub": null,
+  "title": "Covelet",
+  "title_zh": "潮汐小筑 Covelet",
+  "description": "A 20-minute take on the upcoming game Sandcastle. The creator says the details don't match the original but the overall effect is impressive. The launch video took the model another 10 minutes.",
+  "description_zh": "趁《沙堡》发售前花 20 分钟做的同类小游戏，作者说细节比不上原作但整体效果惊艳；发布视频也是它花 10 分钟做的。",
+  "added": "2026-12-13",
+  "author": "cats_juice",
+  "url": "http://covelet.oooo.so",
+  "extra_links": [],
+  "post": "https://x.com/cats_juice/status/2131682750428275027",
+  "likes": 17,
+  "preview": "assets/gifs/061.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131681922451689472/vid/avc1/2560x1440/3CQahnS4o-oxyUoY.mp4?tag=29",
+    "duration_s": 40
+   }
+  ]
+ },
+ {
+  "id": 62,
+  "section": "游戏",
+  "sub": null,
+  "title": "Set Game",
+  "title_zh": "Set Game",
+  "description": "The creator benchmarks new models by having them build browser games. This is astra-6.3's one-shot version of Set.",
+  "description_zh": "作者习惯用「做浏览器游戏」来测新模型，这是 astra-6.3 一次做出的 Set 纸牌游戏。",
+  "added": "2026-12-13",
+  "author": "andrewqu",
+  "url": "https://set-game-bay.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/andrewqu/status/2131508095113457737",
+  "likes": 16,
+  "preview": "assets/gifs/062.gif",
+  "videos": []
+ },
+ {
+  "id": 63,
+  "section": "游戏",
+  "sub": null,
+  "title": "Tidefall 5v5",
+  "title_zh": "潮汐战境 5V5",
+  "description": "A 5v5 battle game the creator says came from a single sentence.",
+  "description_zh": "作者说一句话就做出来的 5V5 对战游戏。",
+  "added": "2026-12-13",
+  "author": "jev_chat",
+  "url": "https://jiegex.com/tidefall/",
+  "extra_links": [],
+  "post": "https://x.com/jev_chat/status/2131660559250862130",
+  "likes": 16,
+  "preview": "assets/gifs/063.gif",
+  "videos": []
+ },
+ {
+  "id": 64,
+  "section": "游戏",
+  "sub": null,
+  "title": "WARVERSE",
+  "title_zh": "万界战场 WARVERSE 类 Dota 5v5",
+  "description": "Asked whether it could make Dota, the model returned a 3D Dota-like in the browser 18 minutes later: 5 heroes, 20 skills, three lanes, jungle camps, towers, an item shop, fog of war and even denying. It then simulated 50 matches to test balance.",
+  "description_zh": "问了一句「Dota 你能做吗」，18 分钟后得到网页版 3D 类 Dota：5 个英雄、20 个技能、三路兵线、野怪、防御塔、装备商店、战争迷雾，连反补都有；做完它还自己模拟了 50 局测平衡。",
+  "added": "2026-12-13",
+  "author": "sciencedegens",
+  "url": "https://riftfall.x402card.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/sciencedegens/status/2131693030810001428",
+  "likes": 15,
+  "preview": "assets/gifs/064.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131692748935929856/vid/avc1/1600x900/lU9P1e4a_KbocZx_.mp4?tag=29",
+    "duration_s": 36.7
+   }
+  ]
+ },
+ {
+  "id": 65,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Kawaguchiko Village",
+  "title_zh": "Kawaguchiko Village 富士山下的湖畔村",
+  "description": "An entire 3D lakeside village under Mount Fuji, one-shotted.",
+  "description_zh": "一次做成的富士山下湖畔村庄，整个都是 3D。",
+  "added": "2026-12-13",
+  "author": "raihankhan_rk",
+  "url": "https://kawaguchiko-village.pages.dev",
+  "extra_links": [],
+  "post": "https://x.com/raihankhan_rk/status/2131747990209794264",
+  "likes": 15,
+  "preview": "assets/gifs/065.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131745681920671745/vid/avc1/1920x1080/mrTpRZ82SBPnHmQW.mp4?tag=29",
+    "duration_s": 35.4
+   }
+  ]
+ },
+ {
+  "id": 66,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Dandelion Fireworks",
+  "title_zh": "Dandelion Fireworks 蒲公英烟花",
+  "description": "A web piece from one request: make fireworks out of dandelion fluff.",
+  "description_zh": "一句「做个蒲公英绒毛烟花」做出来的网页。",
+  "added": "2026-12-13",
+  "author": "tkm_hmng8",
+  "url": "https://supernatural-ft.vercel.app/dandelion-fireworks/",
+  "extra_links": [],
+  "post": "https://x.com/tkm_hmng8/status/2131700242240442589",
+  "likes": 15,
+  "preview": "assets/gifs/066.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131699821623021568/vid/avc1/1080x1920/bHeQAvnWxRg31cvm.mp4?tag=29",
+    "duration_s": 32
+   }
+  ]
+ },
+ {
+  "id": 67,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Shuiyue Garden",
+  "title_zh": "水月间 姑苏园林",
+  "description": "A 3D Suzhou garden generated purely in code that you can interact with. The same creator also made POLAR SHIFT, a 3D web shooter, in 11 minutes.",
+  "description_zh": "纯代码生成的 3D 苏州园林场景，可以交互。同一位作者还有 11 分钟做出的 3D 网页射击游戏《极昼行动》。",
+  "added": "2026-12-13",
+  "author": "skynet_tiantian",
+  "url": "https://skynet2000.github.io/shuiyue-garden/",
+  "extra_links": [
+   "极昼行动 https://skynet2000.github.io/polar-shift/"
+  ],
+  "post": "https://x.com/skynet_tiantian/status/2131724497103556907",
+  "likes": 14,
+  "preview": "assets/gifs/067.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131721513435070464/vid/avc1/1920x1080/_xL90hZQsNYTTrQh.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 68,
+  "section": "游戏",
+  "sub": null,
+  "title": "Tidal Post",
+  "title_zh": "借潮 Tidal Post",
+  "description": "The creator bets you can't clear level two perfectly either.",
+  "description_zh": "作者说你也没法完美通过第二关。",
+  "added": "2026-12-13",
+  "author": "Litx4i",
+  "url": "https://tidal-post-voyage.yiq74773.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/Litx4i/status/2131742486477607030",
+  "likes": 13,
+  "preview": "assets/gifs/068.gif",
+  "videos": []
+ },
+ {
+  "id": 69,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Biblioteca Vasconcelos",
+  "title_zh": "Biblioteca Vasconcelos 墨西哥城悬浮图书馆",
+  "description": "Mexico City's floating library recreated in 3D. Walk through the suspended bookshelves, fly alongside the whale skeleton and explore it from day to night.",
+  "description_zh": "3D 复原的巴斯孔塞洛斯图书馆：在悬空的书架间穿行，贴着鲸鱼骨架飞，从白天看到夜晚。",
+  "added": "2026-12-13",
+  "author": "camilocbarrera",
+  "url": "https://vasconcelos.cris.fast",
+  "extra_links": [],
+  "post": "https://x.com/camilocbarrera/status/2131764168717975633",
+  "likes": 12,
+  "preview": "assets/gifs/069.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131763713791127553/vid/avc1/1920x1080/uut2A2XLjBJRmaE6.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 70,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Marble Works",
+  "title_zh": "Marble Works 弹珠机械乐团",
+  "description": "A marble machine that plays the Pokémon theme.",
+  "description_zh": "一台会演奏宝可梦主题曲的弹珠机器。",
+  "added": "2026-12-13",
+  "author": "OdinLovis",
+  "url": "https://marble-orchestra.vercel.app/?film=pokemon",
+  "extra_links": [],
+  "post": "https://x.com/OdinLovis/status/2131698073143590913",
+  "likes": 12,
+  "preview": "assets/gifs/070.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131697785166876672/vid/avc1/1920x1080/yNbgbKUGc--J2axh.mp4?tag=29",
+    "duration_s": 64
+   }
+  ]
+ },
+ {
+  "id": 71,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Ellora Caves: Kailasa Temple",
+  "title_zh": "Ellora Caves 埃洛拉凯拉萨神庙",
+  "description": "The Kailasa temple at Ellora, carved top-down from a single rock over 1,200 years ago, recreated in 3D. Source included.",
+  "description_zh": "1200 多年前从整块岩石自上而下凿出的凯拉萨神庙，用 3D 复原，附源码。",
+  "added": "2026-12-13",
+  "author": "sansynx",
+  "url": "https://elloratemples.pages.dev",
+  "extra_links": [
+   "源码 https://github.com/sansynx/elloracaves"
+  ],
+  "post": "https://x.com/sansynx/status/2131654174882632118",
+  "likes": 11,
+  "preview": "assets/gifs/071.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131653860104286208/vid/avc1/1280x720/lCcHtIuZyDA7PQOv.mp4?tag=14",
+    "duration_s": 10
+   }
+  ]
+ },
+ {
+  "id": 72,
+  "section": "游戏",
+  "sub": null,
+  "title": "Drift Park Pro-1",
+  "title_zh": "Drift Park Pro-1 漂移停车",
+  "description": "A parking game built on Remix: thirty levels, smarter parking detection, beginner-friendly drift assist and three camera modes.",
+  "description_zh": "在 Remix 上做的停车游戏：30 关、更聪明的入库判定、新手漂移辅助和三种镜头。",
+  "added": "2026-12-13",
+  "author": "Ibrahim68824060",
+  "url": "https://remix.gg/g/drift-park-pro-1",
+  "extra_links": [],
+  "post": "https://x.com/Ibrahim68824060/status/2131731397744214426",
+  "likes": 11,
+  "preview": "assets/gifs/072.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131731364810567680/vid/avc1/1278x590/_Kq5wSWSSAcY3a1M.mp4?tag=29",
+    "duration_s": 13.1
+   }
+  ]
+ },
+ {
+  "id": 73,
+  "section": "游戏",
+  "sub": null,
+  "title": "Racklab Tycoon",
+  "title_zh": "Racklab Tycoon 家庭机房大亨",
+  "description": "The creator gave Astra a video of his homelab to recreate the gear in 3D, and the result was good enough to turn into a tycoon game. Astra made everything from the 3D models to the game logic, cable physics and networking.",
+  "description_zh": "作者把自家机房的视频给它，看它能不能把设备做成 3D，结果好到直接做成了经营游戏：3D 模型、游戏逻辑、线缆物理和网络都是它做的。",
+  "added": "2026-12-13",
+  "author": "ErikTaveras",
+  "url": "https://racklab.eriktaveras.com/",
+  "extra_links": [],
+  "post": "https://x.com/ErikTaveras/status/2131756709790031966",
+  "likes": 11,
+  "preview": "assets/gifs/073.gif",
+  "videos": []
+ },
+ {
+  "id": 74,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Halation Junction",
+  "title_zh": "Halation Junction 蜘蛛宇宙风格的 3D 世界",
+  "description": "A real 3D world in the visual style of Beyond the Spider-Verse. It cost $10 and is open source.",
+  "description_zh": "把《蜘蛛侠：超越宇宙》的画风做成了能进去玩的 3D 世界，只花了 $10，已开源。",
+  "added": "2026-12-13",
+  "author": "ishuagra02",
+  "url": "https://beyond-the-spiderverse.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/ishuagra02/status/2131529464366710897",
+  "likes": 10,
+  "preview": "assets/gifs/074.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131527163681665024/vid/avc1/1894x1054/zuxcBXZFPtYUYePn.mp4?tag=29",
+    "duration_s": 53.458
+   }
+  ]
+ },
+ {
+  "id": 75,
+  "section": "游戏",
+  "sub": null,
+  "title": "SUNBREAK GT",
+  "title_zh": "逐晴 GT SUNBREAK",
+  "description": "A racing game. The creator found the first car too fake and had the model redo it in Blender; in the tunnel the lights streak back across the paint. The same creator also made LAST TRAIN, a 3D zombie shooter.",
+  "description_zh": "赛车游戏。第一版作者嫌车太假，又让它用 Blender 改了一遍车模；进隧道时灯光在车漆上一排排往后跑。同一位作者还有 3D 丧尸枪战《末班车》。",
+  "added": "2026-12-13",
+  "author": "0xTanlang",
+  "url": "https://sunbreak-gt.vercel.app/",
+  "extra_links": [
+   "末班车 https://jiangwan-last-train.vercel.app/"
+  ],
+  "post": "https://x.com/0xTanlang/status/2131751172973400122",
+  "likes": 10,
+  "preview": "assets/gifs/075.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131736362701508608/vid/avc1/1920x1080/UK3-ksMYUWjV3bAw.mp4?tag=29",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 76,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Hoothi: The Bone Cathedral",
+  "title_zh": "Hoothi: The Bone Cathedral 白骨大教堂",
+  "description": "The creator ran a standard image test through Nano Banana 3, then asked Astra 6.3 to improve on it. A Doctor Who-themed scene.",
+  "description_zh": "作者先用 Nano Banana 3 跑了自己的标准图像测试，再让 Astra 6.3 在它的基础上改进成这个场景（《神秘博士》主题）。",
+  "added": "2026-12-13",
+  "author": "DWUDatabase",
+  "url": "https://hoothi-bone-cathedral.dwudatabase.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/DWUDatabase/status/2131744144347537717",
+  "likes": 9,
+  "preview": "assets/gifs/076.gif",
+  "videos": []
+ },
+ {
+  "id": 77,
+  "section": "游戏",
+  "sub": null,
+  "title": "Find 3 Cats!",
+  "title_zh": "Find 3 Cats! 找出三只猫",
+  "description": "A cat made by GPT-6.3 Astra that you can spin around on your phone. Three cats are hidden in it.",
+  "description_zh": "它做的猫，手机上可以转着看，里面藏了三只「猫」。",
+  "added": "2026-12-13",
+  "author": "3DVR3",
+  "url": "https://neko-22222.netlify.app/",
+  "extra_links": [],
+  "post": "https://x.com/3DVR3/status/2131716902364106843",
+  "likes": 8,
+  "preview": "assets/gifs/077.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131554519997882368/vid/avc1/1080x1080/JTCWxaI4-JrguUqj.mp4?tag=29",
+    "duration_s": 10.2
+   }
+  ]
+ },
+ {
+  "id": 78,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Cyber Beigaofeng",
+  "title_zh": "赛博北高峰 线上财神庙",
+  "description": "Hangzhou's Beigaofeng God of Wealth temple, moved online: enter in 3D, light incense, make a wish and draw a fortune stick. The layout follows the real temple as closely as possible.",
+  "description_zh": "把杭州北高峰财神庙搬到网上：3D 进庙、上香、许愿、求签、解签，布局尽量按实景建模。",
+  "added": "2026-12-13",
+  "author": "james_x",
+  "url": "https://beigaofeng.jamesx.pro/",
+  "extra_links": [],
+  "post": "https://x.com/james_x/status/2131720721512685966",
+  "likes": 8,
+  "preview": "assets/gifs/078.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131717982242131968/vid/avc1/1080x1350/PyVFG2sLhF24__bz.mp4?tag=29",
+    "duration_s": 34.5
+   }
+  ]
+ },
+ {
+  "id": 79,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Latent Space: 3D World Explorer",
+  "title_zh": "Latent Space 3D 世界浏览器",
+  "description": "A mobile 3D basemap explorer that 6.3 Astra just gave a glow-up: faster, lighter and brighter.",
+  "description_zh": "手机上的 3D 底图浏览器，这次让 6.3 Astra 翻新了一遍：更快、更轻、更亮。",
+  "added": "2026-12-13",
+  "author": "enjalot",
+  "url": "https://enjalot.github.io/latent-space/",
+  "extra_links": [],
+  "post": "https://x.com/enjalot/status/2131570509217251668",
+  "likes": 8,
+  "preview": "assets/gifs/079.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131570418968363008/vid/avc1/1080x2410/FzNIheVD9HxuWrVq.mp4?tag=29",
+    "duration_s": 47.572
+   }
+  ]
+ },
+ {
+  "id": 80,
+  "section": "游戏",
+  "sub": null,
+  "title": "Pocket QB",
+  "title_zh": "Pocket QB 每日橄榄球挑战",
+  "description": "Down 3 with 1:48 left, two timeouts and 70 yards to go. A quarterback mini-game with a new challenge every day.",
+  "description_zh": "落后 3 分、剩 1 分 48 秒、两次暂停、70 码要推进：每天一个新挑战的四分卫小游戏。",
+  "added": "2026-12-13",
+  "author": "alexbbritton22",
+  "url": "https://pocket-qb-game.weathered-boat-4f14.workers.dev/",
+  "extra_links": [],
+  "post": "https://x.com/alexbbritton22/status/2131802898938102259",
+  "likes": 8,
+  "preview": "assets/gifs/080.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131802809871839232/vid/avc1/1280x832/nKKRU98RXtQ8JbRi.mp4?tag=29",
+    "duration_s": 24.12
+   }
+  ]
+ },
+ {
+  "id": 81,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Baoding in 1894",
+  "title_zh": "漫游保定府 清光绪二十年",
+  "description": "The city of Baoding as it stood 132 years ago, rebuilt in 39 minutes: a 2.43 km² 3D old town with 6,904 houses, 16,284 trees and 30 places to visit, in a single HTML file under 5 MB.",
+  "description_zh": "39 分钟重建 132 年前的保定城：2.43 平方公里的 3D 古城、6904 栋房屋、16284 棵树、30 个可游览地点，装进一个不到 5 MB 的 HTML 文件。",
+  "added": "2026-12-13",
+  "author": "jev_chat",
+  "url": "https://jiegex.com/baoding/",
+  "extra_links": [],
+  "post": "https://x.com/jev_chat/status/2131646467391832409",
+  "likes": 5,
+  "preview": "assets/gifs/081.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131637887942963201/vid/avc1/1600x900/acFL5kH9yu9wTWGY.mp4?tag=29",
+    "duration_s": 55
+   }
+  ]
+ },
+ {
+  "id": 82,
+  "section": "游戏",
+  "sub": null,
+  "title": "ARES: Mars Ride",
+  "title_zh": "ARES: Mars Ride 火星越野骑行",
+  "description": "A 3D web game from one sentence: a 1.5 km Mars track with four events, a first-person view and mid-air spins. Opens on desktop and phone.",
+  "description_zh": "一句话做出的 3D 网页游戏：1.5 公里火星赛道、4 种赛事，可切第一人称，起跳后还能空中转体；电脑和手机点开就能骑。",
+  "added": "2026-12-13",
+  "author": "DeaglePc",
+  "url": "https://deaglepc.github.io/ares-mars-ride/",
+  "extra_links": [],
+  "post": "https://x.com/DeaglePc/status/2131727399922381299",
+  "likes": 5,
+  "preview": "assets/gifs/082.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131727213770989568/vid/avc1/1920x1080/uPugO86BLYIRmAfq.mp4?tag=29",
+    "duration_s": 10
+   }
+  ]
+ },
+ {
+  "id": 83,
+  "section": "游戏",
+  "sub": null,
+  "title": "Sunbreak Skate: Lighthouse Run",
+  "title_zh": "Sunbreak Skate 3D 滑板",
+  "description": "A 3D skateboarding game deployed on ChatGPT Sites. The creator found it better than the previous generation at complex requests, long tasks and visual design.",
+  "description_zh": "3D 滑板游戏，部署在 ChatGPT Sites 上；作者觉得它对复杂需求的理解、长任务执行和视觉设计都比上一代好。",
+  "added": "2026-12-13",
+  "author": "meow2149",
+  "url": "https://sunbreak-skate-bay.toastydish.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/meow2149/status/2131490628240625900",
+  "likes": 7,
+  "preview": "assets/gifs/083.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131487276123533312/vid/avc1/2940x1734/V1DskU-ipqO7n_q9.mp4?tag=29",
+    "duration_s": 55.278
+   }
+  ]
+ },
+ {
+  "id": 84,
+  "section": "游戏",
+  "sub": null,
+  "title": "Toyland: Star Hunt",
+  "title_zh": "Toyland: Star Hunt 玩具世界",
+  "description": "A living 3D toy world with four working rides, jetpacks and gadgets and 24 hidden stars. The entire game is under 1 MB.",
+  "description_zh": "会动的 3D 玩具世界：4 个能坐的游乐设施、喷气背包和小道具、24 颗藏起来的星星，整个游戏不到 1 MB。",
+  "added": "2026-12-13",
+  "author": "M_MasoodArain",
+  "url": "https://animated-puppy-637df4.netlify.app",
+  "extra_links": [],
+  "post": "https://x.com/M_MasoodArain/status/2131762455236018307",
+  "likes": 7,
+  "preview": "assets/gifs/084.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131761984727371776/vid/avc1/1280x720/txAAQ4X3G4wm-HU_.mp4?tag=14",
+    "duration_s": 25
+   }
+  ]
+ },
+ {
+  "id": 85,
+  "section": "游戏",
+  "sub": null,
+  "title": "DEAD CROSSING",
+  "title_zh": "DEAD CROSSING 丧尸版手游广告游戏",
+  "description": "That game you keep seeing in mobile ads, with a zombie apocalypse makeover: 8 zombie variants, 4 ruined districts and 12 waves.",
+  "description_zh": "把手游广告里常见的那种游戏做出来，再换成丧尸末日：8 种丧尸、4 个废墟街区、12 波。",
+  "added": "2026-12-13",
+  "author": "swhan0329",
+  "url": "https://dead-crossing.swhan0329.chatgpt.site/?lang=en",
+  "extra_links": [],
+  "post": "https://x.com/swhan0329/status/2131703986080399698",
+  "likes": 6,
+  "preview": "assets/gifs/085.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131703919151849472/vid/avc1/1920x1080/jngJ-OFOs660S_Pn.mp4?tag=29",
+    "duration_s": 35
+   }
+  ]
+ },
+ {
+  "id": 86,
+  "section": "游戏",
+  "sub": null,
+  "title": "ECHO: Corridor of Memory",
+  "title_zh": "ECHO 记忆回廊",
+  "description": "A puzzle where you cooperate with your past self: record 60 seconds of actions, rewind time, and pass the gate while your earlier self holds the switch.",
+  "description_zh": "和过去的自己合作的解谜游戏：录下 60 秒的行动再倒回时间，前一个自己踩着开关时，现在的自己穿过大门。",
+  "added": "2026-12-13",
+  "author": "futsalOORer",
+  "url": "https://futsalife24-bot.github.io/echo-play/",
+  "extra_links": [],
+  "post": "https://x.com/futsalOORer/status/2131525983291478266",
+  "likes": 5,
+  "preview": "assets/gifs/086.gif",
+  "videos": []
+ },
+ {
+  "id": 87,
+  "section": "游戏",
+  "sub": null,
+  "title": "CYBERRUN: Night City Racing",
+  "title_zh": "CYBERRUN 多人 Cybertruck 竞速",
+  "description": "A multiplayer Cybertruck racing game: explore an open-world cyberpunk city, race friends and hit 180 mph through neon-lit streets.",
+  "description_zh": "多人 Cybertruck 赛车游戏：开放世界的赛博朋克城市，和朋友比赛，在霓虹街道上跑到 180 英里。",
+  "added": "2026-12-13",
+  "author": "ggabrielmmm",
+  "url": "https://cyberrun-afterdark.brzzy.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/ggabrielmmm/status/2131760289792110981",
+  "likes": 5,
+  "preview": "assets/gifs/087.gif",
+  "videos": []
+ },
+ {
+  "id": 88,
+  "section": "游戏",
+  "sub": null,
+  "title": "Duck Simulator",
+  "title_zh": "Duck Simulator 鸭子模拟器",
+  "description": "A duck simulator built in under an hour. You can phone another duck; it quacks and hangs up on you.",
+  "description_zh": "不到一小时做出的鸭子模拟器，你可以用电话打给另一只鸭子，它嘎一声就挂掉。",
+  "added": "2026-12-13",
+  "author": "validatedev",
+  "url": "https://ducksphere.com/game/duck-simulator",
+  "extra_links": [],
+  "post": "https://x.com/validatedev/status/2131542126462751098",
+  "likes": 5,
+  "preview": "assets/gifs/088.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131541729325006848/vid/avc1/1920x1080/_jPlutjCoxDGs9Xe.mp4?tag=29",
+    "duration_s": 34
+   }
+  ]
+ },
+ {
+  "id": 89,
+  "section": "游戏",
+  "sub": null,
+  "title": "Pelican Ride",
+  "title_zh": "鹈鹕骑行记 Pelican Ride",
+  "description": "A level-based game about a pelican riding a bicycle.",
+  "description_zh": "鹈鹕骑自行车的闯关游戏。",
+  "added": "2026-12-13",
+  "author": "yangtingxiao",
+  "url": "https://pelican-ride-3d-7rd.pages.dev",
+  "extra_links": [],
+  "post": "https://x.com/yangtingxiao/status/2131608054420701636",
+  "likes": 6,
+  "preview": "assets/gifs/089.gif",
+  "videos": []
+ },
+ {
+  "id": 90,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Glasswork: Saturday House",
+  "title_zh": "Glasswork: Saturday House 家里扔球的物理演示",
+  "description": "A physics demo of throwing balls around a house: break a table leg and the vase falls too. Rubber, clay and steel balls shatter the same window differently. Rust, Wasm and WebGPU.",
+  "description_zh": "在家里扔球的物理演示：打断桌腿，花瓶也会掉下来；橡胶、黏土、钢球砸同一扇窗，碎法各不相同。Rust + Wasm + WebGPU。",
+  "added": "2026-12-13",
+  "author": "notf",
+  "url": "https://play-glasswork-home.notf0208.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/notf/status/2131534564342538504",
+  "likes": 5,
+  "preview": "assets/gifs/090.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131533756272168960/vid/avc1/1280x720/10kYzGwkaZdC3tM7.mp4?tag=29",
+    "duration_s": 29.533
+   }
+  ]
+ },
+ {
+  "id": 91,
+  "section": "游戏",
+  "sub": null,
+  "title": "Sunwind · Aurelia",
+  "title_zh": "Sunwind · Aurelia 骑行开放世界",
+  "description": "An entire 3D world built in 1 hour and 11 minutes, running straight in the browser from a single HTML file under 15 MB. No external assets.",
+  "description_zh": "1 小时 11 分钟做出的整个 3D 世界，直接跑在浏览器里；单个 HTML 文件不到 15 MB，没用外部素材。",
+  "added": "2026-12-13",
+  "author": "TokenGremlin",
+  "url": "https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/TokenGremlin/status/2131553197080576035",
+  "likes": 7484,
+  "preview": "assets/gifs/091.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131553070819446785/vid/avc1/2560x1440/j465cB5mexJs7WAC.mp4?tag=29",
+    "duration_s": 50.903
+   }
+  ]
+ },
+ {
+  "id": 92,
+  "section": "游戏",
+  "sub": null,
+  "title": "BLACK RAIN: Requiem",
+  "title_zh": "BLACK RAIN 暴雨中的丧尸城",
+  "description": "Built in 50 minutes on 2% of the $200 Pro quota: a war-torn European city in a storm, burning vehicles, volumetric fog, real-time reflections and zombie hordes. Astra wrote Python scripts to generate 80 original meshes in Blender (759,212 triangles); the thunder is synthesized live and the whole game is 9.86 MB.",
+  "description_zh": "50 分钟做完，用了 $200 Pro 套餐 2% 的额度：暴风雨中的欧洲战损城市、燃烧的车辆、体积雾、实时反射和成群丧尸。它写 Python 脚本在 Blender 里生成了 80 个原创模型（759,212 个三角面），雷声是实时合成的，整个游戏 9.86 MB。",
+  "added": "2026-12-13",
+  "author": "TokenGremlin",
+  "url": "https://blackrain-last-district-7gz.tokengremlin.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/TokenGremlin/status/2131546330287784256",
+  "likes": 7342,
+  "preview": "assets/gifs/092.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131546136460537856/vid/avc1/2560x1440/43aRn2v3iO0OF-wc.mp4?tag=29",
+    "duration_s": 42.651
+   }
+  ]
+ },
+ {
+  "id": 93,
+  "section": "游戏",
+  "sub": null,
+  "title": "Vespers of the Drowned",
+  "title_zh": "Vespers of the Drowned 黑暗奇幻 RPG",
+  "description": "A dark fantasy RPG in Three.js: a monumental gothic cathedral, flooded courtyards, colossal statues and a knight with articulated armor and a dynamic cape. Under an hour with no external assets; characters have 56-bone skeletons and 10 animations, all in a single 9.3 MB HTML file.",
+  "description_zh": "Three.js 做的黑暗奇幻 RPG：宏伟的哥特大教堂、被淹没的庭院、巨型雕像，还有盔甲可动、披风会飘的骑士。不到一小时，没用任何外部素材；角色有 56 根骨骼和 10 套动画，整个游戏是一个 9.3 MB 的 HTML。",
+  "added": "2026-12-13",
+  "author": "TokenGremlin",
+  "url": "https://vespers-requiem.tokengremlin.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/TokenGremlin/status/2131539183445446770",
+  "likes": 5058,
+  "preview": "assets/gifs/093.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131538704523042816/vid/avc1/2560x1440/dgaXvKuiF1nAojLD.mp4?tag=29",
+    "duration_s": 55.549
+   }
+  ]
+ },
+ {
+  "id": 94,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "SS Vedamore",
+  "title_zh": "SS Vedamore 用地磁重建定位一战沉船",
+  "description": "The creator used Astra 6.3 to pinpoint a lost WW1 ship. It reconstructed Earth's magnetic field at the time the SS Vedamore vanished and tracked it to an unidentified shipwreck, in about 2.5 hours of usage.",
+  "description_zh": "作者用它定位一艘一战时失踪的船：它重建了 SS Vedamore 失踪当时的地球磁场，一路追到一处身份不明的沉船。用了约 2.5 小时。",
+  "added": "2026-12-13",
+  "author": "byrohanphilip",
+  "url": "https://github.com/byrohan/Vetamore",
+  "extra_links": [],
+  "post": "https://x.com/byrohanphilip/status/2131592830904918460",
+  "likes": 5021,
+  "preview": "assets/gifs/094.gif",
+  "videos": []
+ },
+ {
+  "id": 95,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Parkour",
+  "title_zh": "Parkour 用 C++ 做的跑酷短片",
+  "description": "Another go at the Craig Federighi parkour film, this time in C++ and 100% in code.",
+  "description_zh": "Craig Federighi 跑酷短片的又一版，这次用 C++，100% 代码。",
+  "added": "2026-12-13",
+  "author": "petergostev",
+  "url": "https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour",
+  "extra_links": [],
+  "post": "https://x.com/petergostev/status/2131487507871322476",
+  "likes": 4550,
+  "preview": "assets/gifs/095.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131487348881809411/vid/avc1/1920x2400/OR9oxrlgjmbt3ssF.mp4?tag=29",
+    "duration_s": 18.485
+   }
+  ]
+ },
+ {
+  "id": 96,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Luma Arena",
+  "title_zh": "Luma Arena 让 AI 来控灯",
+  "description": "A dubstep light show from one prompt. The creator says GPT-6.3 Astra really gets dubstep.",
+  "description_zh": "一句提示词编出来的 dubstep 灯光秀，作者说它真的懂 dubstep。",
+  "added": "2026-12-13",
+  "author": "julianallchin",
+  "url": "https://luma.show/arena",
+  "extra_links": [],
+  "post": "https://x.com/julianallchin/status/2131522474248642570",
+  "likes": 2203,
+  "preview": "assets/gifs/096.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131522319260819456/vid/avc1/3840x2160/F8JNaTR82KtX6FY_.mp4?tag=29",
+    "duration_s": 195.2
+   }
+  ]
+ },
+ {
+  "id": 97,
+  "section": "游戏",
+  "sub": null,
+  "title": "Duskward: Cinder Warden",
+  "title_zh": "Duskward: Cinder Warden Boss 战",
+  "description": "The creator asked Astra to take his earlier three.js boss fight to another level: same boss, same mannequin, completely rebuilt combat, VFX, camera work and music. Playable in the browser on desktop and mobile.",
+  "description_zh": "让它把作者之前的 three.js Boss 战再提一个档次：同一个 Boss、同一个假人，战斗、特效、镜头和音乐全部重做。电脑和手机浏览器都能玩。",
+  "added": "2026-12-13",
+  "author": "MohammedAshraf",
+  "url": "https://duskward-3js.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/MohammedAshraf/status/2131510340601233874",
+  "likes": 1844,
+  "preview": "assets/gifs/097.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131509959821312000/vid/avc1/1920x1080/Gqj1PcfiuGBLD862.mp4?tag=29",
+    "duration_s": 79
+   }
+  ]
+ },
+ {
+  "id": 98,
+  "section": "游戏",
+  "sub": null,
+  "title": "Breakwater",
+  "title_zh": "Breakwater 18 分钟做的 FPS",
+  "description": "The prompt: make an FPS, everything ultra realistic, then make a beautiful trailer mp4. Done in 18 minutes.",
+  "description_zh": "提示词是「做一个 FPS，一切都要超写实，再做一支漂亮的预告片 mp4」，18 分钟做完。",
+  "added": "2026-12-13",
+  "author": "RezAIT00",
+  "url": "https://github.com/RezAIT00/breakwater",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2131490871396663501",
+  "likes": 1370,
+  "preview": "assets/gifs/098.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131490352137646080/vid/avc1/1920x1080/U5Y5mBKZrEgelhHZ.mp4?tag=29",
+    "duration_s": 26
+   }
+  ]
+ },
+ {
+  "id": 99,
+  "section": "游戏",
+  "sub": null,
+  "title": "Blockworld HDR",
+  "title_zh": "Blockworld HDR 19 分钟做的 Minecraft",
+  "description": "Minecraft in 19 minutes, run on xhigh and fast. The creator's usage barely moved.",
+  "description_zh": "19 分钟做出的 Minecraft，用 xhigh 加 fast 跑，作者的用量几乎没动。",
+  "added": "2026-12-13",
+  "author": "RezAIT00",
+  "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr",
+  "extra_links": [],
+  "post": "https://x.com/RezAIT00/status/2131483644208496761",
+  "likes": 384,
+  "preview": "assets/gifs/099.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131483316226334720/vid/avc1/1920x1080/XAtOD2FwjDkjHbNh.mp4?tag=29",
+    "duration_s": 14
+   }
+  ]
+ },
+ {
+  "id": 100,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Lanternfall",
+  "title_zh": "Lanternfall 51 分钟写出的科幻短片",
+  "description": "An entire sci-fi film coded in 51 minutes in pure JavaScript, Three.js and WebGL2: a custom rendering pipeline, procedurally generated planets and spaceships (7,833 parts on the main ship), 24,565 ice fragments, and music and sound synthesized from code. An HTML player lets you pause and explore the scene in 3D.",
+  "description_zh": "纯 JavaScript、Three.js 和 WebGL2 写出的整部科幻短片：自写渲染管线、程序化生成的行星和飞船（主舰有 7,833 个零件）、24,565 块冰屑，音乐和音效由代码合成。还附了一个 HTML 播放器，可以暂停后在 3D 里查看场景。",
+  "added": "2026-12-13",
+  "author": "RezAIT00",
+  "url": "https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall",
+  "extra_links": [
+   "Rose Window https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window",
+   "Pinball City https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city",
+   "World Slices XXL https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl"
+  ],
+  "post": "https://x.com/RezAIT00/status/2131537596882825381",
+  "likes": 225,
+  "preview": "assets/gifs/100.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131536406421889024/vid/avc1/1080x1350/f7X2j1Ev3CZVyOpA.mp4?tag=29",
+    "duration_s": 48
+   }
+  ]
+ },
+ {
+  "id": 101,
+  "section": "游戏",
+  "sub": null,
+  "title": "Serra do Sol: Uno Mille 1996",
+  "title_zh": "Serra do Sol 车顶绑梯子的 Uno Mille",
+  "description": "The creator's benchmark: a 1996 Uno Mille with a ladder on the roof. The Fable 5.2 version was 603 KB; Astra's is 174 KB. A single HTML file with no engine, and even the 1.0 engine sound and the soundtrack come from code.",
+  "description_zh": "作者的固定测试：车顶绑着梯子的 1996 年 Uno Mille。Fable 5.2 那版 603 KB，Astra 这版只有 174 KB；单个 HTML、不用引擎，连 1.0 发动机的轰鸣和配乐都出自代码。",
+  "added": "2026-12-13",
+  "author": "ViktorKav",
+  "url": "https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/",
+  "extra_links": [],
+  "post": "https://x.com/ViktorKav/status/2131534226776285560",
+  "likes": 1178,
+  "preview": "assets/gifs/101.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131533778568810496/vid/avc1/1920x1080/bX1V3C7PYO2Y_ewA.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 102,
+  "section": "游戏",
+  "sub": null,
+  "title": "Citadel Downhill",
+  "title_zh": "Citadel Downhill WebGPU 自行车速降",
+  "description": "The creator had GPT-6.3 Astra redo the visuals of his WebGPU biking game and was floored by the step up in 3D work.",
+  "description_zh": "作者让它重做了自己 WebGPU 自行车游戏的画面，结果让他大吃一惊。",
+  "added": "2026-12-13",
+  "author": "daradoescode",
+  "url": "https://bike.daracloud.uk",
+  "extra_links": [],
+  "post": "https://x.com/daradoescode/status/2131632836381962518",
+  "likes": 795,
+  "preview": "assets/gifs/102.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131632034044928000/vid/avc1/2560x1440/6PT9gjcutUiWmjcE.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 103,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Drowned neo-gothic city shader",
+  "title_zh": "风暴海里的新哥特塔城 shader",
+  "description": "The same two prompts exactly one year later, in Persistent mode: a shader for twigl of an infinite city of neo-gothic towers partially drowned in a stormy ocean, then make it better.",
+  "description_zh": "整整一年后用同样两句提示词再跑一次：「做一个能在 twigl 里运行的 shader，无限延伸、半淹在风暴大海里的新哥特式塔楼之城」，然后「再做好一点」。Persistent 模式。",
+  "added": "2026-12-13",
+  "author": "emollick",
+  "url": "https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9",
+  "extra_links": [],
+  "post": "https://x.com/emollick/status/2131606595498893821",
+  "likes": 752,
+  "preview": "assets/gifs/103.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131606426833276928/vid/avc1/1920x1080/vqS8gbhX1C__RXh3.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 104,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Watershed",
+  "title_zh": "Watershed 4K60 航拍短片",
+  "description": "A 40-second 4K60 aerial film, with source. The same creator's Lacuna Cistern took under 45 minutes including rendering.",
+  "description_zh": "一支 40 秒的 4K60 航拍短片，附源码。同一位作者的 Lacuna Cistern 连渲染不到 45 分钟。",
+  "added": "2026-12-13",
+  "author": "LexnLin",
+  "url": "https://github.com/Leonxlnx/watershed",
+  "extra_links": [
+   "Lacuna Cistern https://github.com/Leonxlnx/lacuna-cistern"
+  ],
+  "post": "https://x.com/LexnLin/status/2131793126889271687",
+  "likes": 689,
+  "preview": "assets/gifs/104.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131786152868786176/vid/avc1/3840x2160/nrpOq_9fjwGWBk8V.mp4?tag=29",
+    "duration_s": 40
+   }
+  ]
+ },
+ {
+  "id": 105,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Strata: From Atom to Data Center",
+  "title_zh": "Strata 从原子到数据中心",
+  "description": "A demonstration of Astra's 3D modelling and video editing: one smooth, continuous camera move that starts at the quark level and pulls out into something much bigger.",
+  "description_zh": "展示它 3D 建模和视频剪辑能力的演示：镜头平滑连续地从夸克尺度一路拉到更大的东西。",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": "https://strata-silicon-vista.openai.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131474675746083104",
+  "likes": 608,
+  "preview": "assets/gifs/105.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131294591739363328/vid/avc1/2880x1440/kQoR97JgU-D_2RMj.mp4?tag=29",
+    "duration_s": 66
+   }
+  ]
+ },
+ {
+  "id": 106,
+  "section": "游戏",
+  "sub": null,
+  "title": "SUDESTADA: Buenos Aires",
+  "title_zh": "SUDESTADA 布宜诺斯艾利斯 FPS",
+  "description": "Asked for little more than an ultra-realistic FPS set in Buenos Aires, the model made the game and a 4K trailer in 1 hour and 12 minutes.",
+  "description_zh": "只说要一个以布宜诺斯艾利斯为背景的超写实 FPS，1 小时 12 分钟做出了游戏和一支 4K 预告片。",
+  "added": "2026-12-13",
+  "author": "maxifirtman",
+  "url": "https://sudestada.firt.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/maxifirtman/status/2131550554119655506",
+  "likes": 585,
+  "preview": "assets/gifs/106.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131549559415357441/vid/avc1/3840x2160/KKTVmtrI92aC9FIe.mp4?tag=29",
+    "duration_s": 46
+   }
+  ]
+ },
+ {
+  "id": 107,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "OpenShanshui",
+  "title_zh": "Open山水 飞进水墨山水",
+  "description": "No video models: Nano Banana 3 painted 17 mountains, code scaled them to 570 real 3D peaks and Blender path traced a 10 km flight. It is both a film and a live web game you can fly around in, built by GPT-6.3 Astra in Codex together with Opus 5.5 in Claude Code. Open source.",
+  "description_zh": "没用任何视频模型：Nano Banana 3 画了 17 座山，代码把它们扩成 570 座真正的 3D 山峰，Blender 路径追踪出 10 公里的飞行。它既是一支短片，也是能在网页里自己飞的游戏；由 Codex 的 GPT-6.3 Astra 和 Claude Code 的 Opus 5.5 一起完成，已开源。",
+  "added": "2026-12-13",
+  "author": "DerekNee",
+  "url": "https://flowith-ai.github.io/OpenShanshui/examples/web/",
+  "extra_links": [
+   "源码 https://github.com/flowith-ai/OpenShanshui"
+  ],
+  "post": "https://x.com/DerekNee/status/2131346725185175783",
+  "likes": 579,
+  "preview": "assets/gifs/107.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131334357331972096/vid/avc1/2560x1072/mf2bXjkInB9FdycM.mp4?tag=29",
+    "duration_s": 29.958
+   }
+  ]
+ },
+ {
+  "id": 108,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Rebuilding 1984",
+  "title_zh": "Rebuilding 1984 用代码重拍苹果 1984 广告",
+  "description": "Apple's 1984 ad remade by GPT 6.3 Astra MAX in 20 minutes. Because people doubted it, the creator had the model write this technical breakdown: a custom C++ rasterizer and Metal renderer, a 322k-polygon face reconstruction and more.",
+  "description_zh": "让 GPT 6.3 Astra MAX 重拍苹果的 1984 广告，20 分钟后成片。因为有人不信，作者又让它生成了这份技术拆解：自写的 C++ 光栅器加 Metal 渲染器、32.2 万面的人脸重建等。",
+  "added": "2026-12-13",
+  "author": "DerekNee",
+  "url": "https://flowith-ai.github.io/rebuilding-1984/",
+  "extra_links": [],
+  "post": "https://x.com/DerekNee/status/2131590661862478314",
+  "likes": 558,
+  "preview": "assets/gifs/108.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131590452080254976/vid/avc1/1440x1080/xs898phH1zU6e03a.mp4?tag=29",
+    "duration_s": 61.098
+   }
+  ]
+ },
+ {
+  "id": 109,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Christkindlesmarkt Nürnberg",
+  "title_zh": "纽伦堡圣诞市场",
+  "description": "The creator's own benchmark, the Nuremberg Christmas market in the browser. GPT-6.3 Astra improved on it considerably again.",
+  "description_zh": "作者的固定测试「浏览器里的纽伦堡圣诞市场」，这一代又进步了一大截。",
+  "added": "2026-12-13",
+  "author": "FlorianGallwitz",
+  "url": "https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/FlorianGallwitz/status/2131504954884112869",
+  "likes": 378,
+  "preview": "assets/gifs/109.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131504558538932224/vid/avc1/2730x1892/WFt_EzmPxwcE65AJ.mp4?tag=29",
+    "duration_s": 86.885
+   }
+  ]
+ },
+ {
+  "id": 110,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Vibeland: MOSAIC",
+  "title_zh": "Vibeland MOSAIC 街区",
+  "description": "A whole district GPT-6.3 Astra just made, open for a walk around.",
+  "description_zh": "它刚做出来的一整片街区，可以进去走一圈。",
+  "added": "2026-12-13",
+  "author": "alxdos_",
+  "url": "https://play.vibeland.org/mosaic/city",
+  "extra_links": [],
+  "post": "https://x.com/alxdos_/status/2131484345588412811",
+  "likes": 254,
+  "preview": "assets/gifs/110.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131483971745619969/vid/avc1/1080x1920/PxkEDa1DWzLKHCEm.mp4?tag=29",
+    "duration_s": 68.933
+   }
+  ]
+ },
+ {
+  "id": 111,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Caldera Quay",
+  "title_zh": "Caldera Quay 港口小城",
+  "description": "A whole harbor town built in Three.js over one lunch break. The cars, the fish market and the palm trees are all generated in code with zero loaded 3D models, down to neon reflections on the wet night roads.",
+  "description_zh": "吃一顿午饭的工夫，用 Three.js 做出的整座港口小城：汽车、鱼市、港口的椰子树全由代码生成，没有加载任何 3D 模型；雨后的夜路、路面上的霓虹倒影都有。",
+  "added": "2026-12-13",
+  "author": "KanaWorks_AI",
+  "url": "https://caldera-quay.tokyoaivisuals.club/",
+  "extra_links": [],
+  "post": "https://x.com/KanaWorks_AI/status/2131642861619917060",
+  "likes": 216,
+  "preview": "assets/gifs/111.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131641647280889856/vid/avc1/1920x1080/RR_8Wguf0jrszYnj.mp4?tag=29",
+    "duration_s": 51.333
+   }
+  ]
+ },
+ {
+  "id": 112,
+  "section": "游戏",
+  "sub": null,
+  "title": "Whisker Bay",
+  "title_zh": "Whisker Bay 开放世界猫咪模拟器",
+  "description": "An open-world cat simulator one-shotted in an hour. The model also recorded the gameplay video.",
+  "description_zh": "一小时一次做成的开放世界猫咪模拟游戏，演示视频也是它自己录的。",
+  "added": "2026-12-13",
+  "author": "BLCNYY",
+  "url": "https://play.blcnyy.dev/whisker-bay",
+  "extra_links": [],
+  "post": "https://x.com/BLCNYY/status/2131511491702518091",
+  "likes": 206,
+  "preview": "assets/gifs/112.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131510453503250432/vid/avc1/1920x1080/E09J0dgw-zAX1j9R.mp4?tag=29",
+    "duration_s": 25
+   }
+  ]
+ },
+ {
+  "id": 113,
+  "section": "游戏",
+  "sub": null,
+  "title": "Stillwater",
+  "title_zh": "Stillwater 3D 水族箱模拟",
+  "description": "A 3D aquarium simulation: customize the whole tank, care for the fish, manage water quality and breed new fish in a separate nursery.",
+  "description_zh": "3D 水族箱模拟游戏：整个鱼缸都能自己布置，照料鱼、管理水质，还能在单独的育苗缸里繁殖新鱼。",
+  "added": "2026-12-13",
+  "author": "DeryaTR_",
+  "url": "https://stillwater-aquarium.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/DeryaTR_/status/2131476340490580220",
+  "likes": 176,
+  "preview": "assets/gifs/113.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131475624170590208/vid/avc1/1920x1080/Itw-MKMo4OtzQryi.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 114,
+  "section": "游戏",
+  "sub": null,
+  "title": "OG Warfare",
+  "title_zh": "OG Warfare",
+  "description": "Overnight, 6.3 Astra remixed OG Snipes into two new games, OG Warfare and OG Shotties, adding 24 new maps and 114 new weapons.",
+  "description_zh": "一夜之间把 OG Snipes 改编成两个新游戏：OG Warfare 和 OG Shotties，新增 24 张地图和 114 种武器。",
+  "added": "2026-12-13",
+  "author": "0xRishi",
+  "url": "https://opengame.io/@fate/og-warfare",
+  "extra_links": [
+   "OG Shotties https://opengame.io/@fate/og-shotties"
+  ],
+  "post": "https://x.com/0xRishi/status/2131805386512507293",
+  "likes": 21,
+  "preview": "assets/gifs/114.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131803869256593408/vid/avc1/1920x1080/7qZ0gvHko9uMy3nA.mp4?tag=29",
+    "duration_s": 32.468
+   }
+  ]
+ },
+ {
+  "id": 115,
+  "section": "游戏",
+  "sub": null,
+  "title": "PELICAN RUN",
+  "title_zh": "PELICAN RUN 鹈鹕大逃亡",
+  "description": "After years of riding bicycles for AI benchmarks, the pelican gets its freedom: a 3D game where it bikes out of an AI lab. In endless mode.",
+  "description_zh": "鹈鹕给 AI 骑了这么多年自行车，作者决定还它自由：一个骑车逃离 AI 实验室的 3D 逃亡游戏，而且是无尽模式。",
+  "added": "2026-12-13",
+  "author": "MacArray",
+  "url": "https://pelicanrun.pages.dev",
+  "extra_links": [],
+  "post": "https://x.com/MacArray/status/2131737379740496167",
+  "likes": 21,
+  "preview": "assets/gifs/115.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131736921206571008/vid/avc1/1320x2368/kf3K8E7qt9wQtJgH.mp4?tag=29",
+    "duration_s": 59.168
+   }
+  ]
+ },
+ {
+  "id": 116,
+  "section": "游戏",
+  "sub": null,
+  "title": "Oasis: Windrest Plains",
+  "title_zh": "绿洲 · 风息原野",
+  "description": "A demo called Oasis that GPT-6.3 Astra produced in half an hour.",
+  "description_zh": "半个小时跑出来的《绿洲》试玩版。",
+  "added": "2026-12-13",
+  "author": "WWTLitee",
+  "url": "https://greenland.imunclecow.com/",
+  "extra_links": [],
+  "post": "https://x.com/WWTLitee/status/2131607577398300958",
+  "likes": 7,
+  "preview": "assets/gifs/116.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131602312133251072/vid/avc1/1920x1080/sUVl0M6YWMsZoZP5.mp4?tag=29",
+    "duration_s": 17
+   }
+  ]
+ },
+ {
+  "id": 117,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Distracted Boyfriend, now in 3D",
+  "title_zh": "Distracted Boyfriend 立体版",
+  "description": "The Distracted Boyfriend meme as a 3D scene.",
+  "description_zh": "「分心男友」那张梗图，做成了 3D。",
+  "added": "2026-12-13",
+  "author": "taiyo_ai_gakuse",
+  "url": "https://glance3d.pages.dev/",
+  "extra_links": [],
+  "post": "https://x.com/taiyo_ai_gakuse/status/2131688454618853837",
+  "likes": 7,
+  "preview": "assets/gifs/117.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131688385165365248/vid/avc1/1920x1080/mLOdSXWXDGh2eqpN.mp4?tag=29",
+    "duration_s": 19
+   }
+  ]
+ },
+ {
+  "id": 118,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "Iron Man MARK III armor showroom",
+  "title_zh": "钢铁侠 MARK III 装甲展厅",
+  "description": "A model of the Iron Man Mark III built in 15 minutes, shown in a 3D showroom.",
+  "description_zh": "15 分钟给钢铁侠马克 3 建的模，放在一个 3D 展厅里。",
+  "added": "2026-12-13",
+  "author": "Duolinto",
+  "url": "https://iron-armor-studio-37x.praiseworthywave.chatgpt.site",
+  "extra_links": [],
+  "post": "https://x.com/Duolinto/status/2131723239185375365",
+  "likes": 7,
+  "preview": "assets/gifs/118.gif",
+  "videos": []
+ },
+ {
+  "id": 119,
+  "section": "游戏",
+  "sub": null,
+  "title": "Picking Stars",
+  "title_zh": "捡星星",
+  "description": "The short story from the creator's pinned post, turned into a small game in half an hour.",
+  "description_zh": "半个小时把作者置顶推文里的小故事做成了小游戏。",
+  "added": "2026-12-13",
+  "author": "pickstars123",
+  "url": "https://pick-stars.shiningbanjo2.chatgpt.site/",
+  "extra_links": [],
+  "post": "https://x.com/pickstars123/status/2131751687966831060",
+  "likes": 7,
+  "preview": "assets/gifs/119.gif",
+  "videos": []
+ },
+ {
+  "id": 120,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Something ends. Something begins.",
+  "title_zh": "Unreal、fal 和 Blender 配合，12 小时做出来的作品早期预览。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "xikhar",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/xikhar/status/2131710174582960467",
+  "likes": 24480,
+  "preview": "assets/gifs/120.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1920x1080/Ft0wmp2EpYnzIVfR.mp4?tag=29",
+    "duration_s": 84.157
+   }
+  ]
+ },
+ {
+  "id": 121,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Messi goal breakdown with arrows and voiceover",
+  "title_zh": "给它一段梅西对埃及的进球视频，让它分析埃及防线哪里出了错、给每个球员打分，再做成带箭头和旁白的解说视频，30 分钟后交片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "TheMoustafa_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/TheMoustafa_/status/2131471102853722370",
+  "likes": 17509,
+  "preview": "assets/gifs/121.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131468514510901248/vid/avc1/2160x1080/LLbJheHKu5Jqv2dP.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 122,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The original Sutro Baths, recreated in Blender",
+  "title_zh": "在 Blender 里复原 1966 年毁于大火的 Sutro Baths：几乎没有影像留存，它找来历史建筑图纸和几百张老照片来还原。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "sharifshameem",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/sharifshameem/status/2131470229683548483",
+  "likes": 13272,
+  "preview": "assets/gifs/122.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/3840x2160/vb9_BpydymmBVX1I.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 123,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Little Wing, annotated for guitar",
+  "title_zh": "Jimi Hendrix 1969 年皇家阿尔伯特音乐厅版《Little Wing》的逐段吉他标注。弹了 22 年吉他的作者说这是他见过最好的一课。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gakonst",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gakonst/status/2131513729556815971",
+  "likes": 9977,
+  "preview": "assets/gifs/123.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131513622597890048/vid/avc1/1920x1080/hXHN6crTBfiZrBbw.mp4?tag=29",
+    "duration_s": 278.633
+   }
+  ]
+ },
+ {
+  "id": 124,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "The most AI-slop video possible",
+  "title_zh": "提示词是「做一个你能做出的最 AI 味的烂片」。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "MatthewBerman",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/MatthewBerman/status/2131483662709592168",
+  "likes": 8609,
+  "preview": "assets/gifs/124.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131483325835694080/vid/avc1/1080x1920/5cHKICPQ-2_9VP92.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 125,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "64KiB demo in ARM assembly",
+  "title_zh": "一次写成的 64KiB 演示，全部用 ARM 汇编写给 M5 芯片。作者说这是第一个汇编写得比他好的模型。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "0x00B1",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/0x00B1/status/2131492760255369600",
+  "likes": 6739,
+  "preview": "assets/gifs/125.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131492364266934272/vid/avc1/1280x720/tWWuEd9G7dle1fpm.mp4?tag=29",
+    "duration_s": 38.4
+   }
+  ]
+ },
+ {
+  "id": 126,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The Crystal Palace, rebuilt in Blender",
+  "title_zh": "在 Blender 里重建毁于大火的伦敦水晶宫，作者说是他见过模型做出的最惊艳的 Blender 场景之一。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131468152685121921",
+  "likes": 6562,
+  "preview": "assets/gifs/126.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131286426536792064/vid/avc1/3840x1608/dYgVMHcPYODKeDGC.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 127,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "One prompt, 24 hours in persistence mode",
+  "title_zh": "一句提示词，persistence 模式跑了 24 小时做出来的作品。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "skirano",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/skirano/status/2131468244158726622",
+  "likes": 6413,
+  "preview": "assets/gifs/127.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131466621113769984/vid/avc1/1920x1080/mnrflVR_DNvLtxnz.mp4?tag=29",
+    "duration_s": 75.046
+   }
+  ]
+ },
+ {
+  "id": 128,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Recreating One More Time from samples",
+  "title_zh": "让它用网上能找到的采样，做一段重现 Daft Punk《One More Time》的视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "_mnat_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/_mnat_/status/2131543256177750305",
+  "likes": 6131,
+  "preview": "assets/gifs/128.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131542619528556545/vid/avc1/1080x1350/_7QlKpADzP-n_f1e.mp4?tag=29",
+    "duration_s": 78.265
+   }
+  ]
+ },
+ {
+  "id": 129,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Rush from Cowboy Bebop, reinterpreted as drum & bass",
+  "title_zh": "让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "_mnat_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/_mnat_/status/2131577159823294553",
+  "likes": 404,
+  "preview": "assets/gifs/129.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131576718804815872/vid/avc1/1080x1350/2dRiNNdViBPtJtjF.mp4?tag=29",
+    "duration_s": 36.439
+   }
+  ]
+ },
+ {
+  "id": 130,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Mbappé goal analysis in under 10 minutes",
+  "title_zh": "照梅西那条的做法分析姆巴佩的进球：图形、旁白、球员评分，不到 10 分钟全部做完。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "TrungTPhan",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/TrungTPhan/status/2131568160235302977",
+  "likes": 5805,
+  "preview": "assets/gifs/130.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131568121781895168/vid/avc1/1280x720/AZYJ7BnkixPuQ3jZ.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 131,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The Qingming scroll as a world",
+  "title_zh": "花 3 小时做出来的《清明上河图》世界，还能开着持续模式继续迭代。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Khazix0918",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Khazix0918/status/2131535183144996911",
+  "likes": 4911,
+  "preview": "assets/gifs/131.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131534807645696000/vid/avc1/1920x1080/X2jIO9WWFS9pwAxa.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 132,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The space elevator from The Wandering Earth 2",
+  "title_zh": "两个小时用 Blender 做出《流浪地球 2》里的太空电梯特效。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Khazix0918",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Khazix0918/status/2131536108823662964",
+  "likes": 2095,
+  "preview": "assets/gifs/132.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131535849691209728/vid/avc1/1920x1080/rdNOl6qkUb7PI8vO.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 133,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A street scene in under 40 minutes",
+  "title_zh": "max 档不到 40 分钟、一次交出来的 three.js 街景，还顺手备好了视频。招牌朝向有点怪、也有 Z-fighting，但这是从零做到的物量和细节。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "norio",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/norio/status/2131707015533871262",
+  "likes": 4561,
+  "preview": "assets/gifs/133.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131705034618687488/vid/avc1/1920x1080/FhoRIlmLBWhXcTNN.mp4?tag=29",
+    "duration_s": 20.15
+   }
+  ]
+ },
+ {
+  "id": 134,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "GPT-6.3 Astra introduces itself",
+  "title_zh": "让它给自己做一支炫技剪辑，一次成片；它把 Claude 和 Gemini 安排成了小兵。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "rohit3a",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/rohit3a/status/2131487814206493130",
+  "likes": 4239,
+  "preview": "assets/gifs/134.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131487703510523904/vid/avc1/1080x1080/Qv6Nq06EDXKxhW5H.mp4?tag=29",
+    "duration_s": 19.008
+   }
+  ]
+ },
+ {
+  "id": 135,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Pokémon Black remake in Unity",
+  "title_zh": "Unity 里的《宝可梦 黑》重制，用 Astra 6.3 High 继续推进：动作、光照和宝可梦跟随都更好了。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "JasonTurco",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/JasonTurco/status/2131574932144521678",
+  "likes": 4220,
+  "preview": "assets/gifs/135.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131574820995223552/vid/avc1/1920x1080/U32mUDt7MJdwPGUa.mp4?tag=29",
+    "duration_s": 9.279
+   }
+  ]
+ },
+ {
+  "id": 136,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A C++ film: 19 cuts, 32.4 million polygons",
+  "title_zh": "用 C++ 做的影片：没有任何实拍素材，约 1 小时 7 分钟，19 个镜头共约 3240 万面。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "studio_yebisu",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/studio_yebisu/status/2131579293029597259",
+  "likes": 3953,
+  "preview": "assets/gifs/136.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131579184141185025/vid/avc1/2160x1080/eoEhFojsTU3dKFTz.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 137,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Street Fighter 6 match turned into a commentary video",
+  "title_zh": "把一段《街霸 6》对战视频交给它，做成了解说视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gamemangaanime",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gamemangaanime/status/2131524861654876578",
+  "likes": 3579,
+  "preview": "assets/gifs/137.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131524507374694400/vid/avc1/1366x768/ix_ebtEGn65D6UIt.mp4?tag=29",
+    "duration_s": 86.6
+   }
+  ]
+ },
+ {
+  "id": 138,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Dance video edit in five minutes",
+  "title_zh": "给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "MiraMusic_AI",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/MiraMusic_AI/status/2131577164231512152",
+  "likes": 2608,
+  "preview": "assets/gifs/138.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131577026293415936/vid/avc1/1920x1080/70DPSkfuQ7TsMX66.mp4?tag=29",
+    "duration_s": 23.96
+   }
+  ]
+ },
+ {
+  "id": 139,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A Spider-Man: No Way Home scene, recreated in code",
+  "title_zh": "用代码复刻《蜘蛛侠：英雄无归》的经典一幕：3D 模型、角色动画、灯光、材质和运镜。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "TimTsuiAI",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/TimTsuiAI/status/2131591980715221248",
+  "likes": 2444,
+  "preview": "assets/gifs/139.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131591753501470720/vid/avc1/960x720/4LAF2GWKKezJYA_3.mp4?tag=14",
+    "duration_s": 16.149
+   }
+  ]
+ },
+ {
+  "id": 140,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Realistic ocean simulator with 50,000 species",
+  "title_zh": "花一周做的拟真海洋模拟器：5 万多个物种，各有记忆、内部解剖结构和生命周期；可以操控任何物种，世界里 1 小时等于 1 个月。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "pter",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/pter/status/2131511624758669562",
+  "likes": 2436,
+  "preview": "assets/gifs/140.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131508721465663488/vid/avc1/1920x1080/yqDuO436H0L32vGv.mp4?tag=29",
+    "duration_s": 50.05
+   }
+  ]
+ },
+ {
+  "id": 141,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A Three.js game in 19 minutes",
+  "title_zh": "19 分钟用 ThreeJS 做出的游戏，没有任何外部素材，全是代码。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Avenoxai",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Avenoxai/status/2131502600424149452",
+  "likes": 2290,
+  "preview": "assets/gifs/141.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131501789266481152/vid/avc1/1920x1080/nrlNhxJUV9BXpGEb.mp4?tag=29",
+    "duration_s": 40
+   }
+  ]
+ },
+ {
+  "id": 142,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "GTA-style game from one prompt and one follow-up",
+  "title_zh": "GTA 风格的游戏，一句提示词加一次追问；35 个 3D 模型都是用 Python 在 Blender 里从零生成的，游戏跑在 Three.js 上。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "kimmonismus",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/kimmonismus/status/2131522912675156443",
+  "likes": 2224,
+  "preview": "assets/gifs/142.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131521688105791488/vid/avc1/1920x1080/V-3MHCZCA7OXPET_.mp4?tag=29",
+    "duration_s": 120
+   }
+  ]
+ },
+ {
+  "id": 143,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A '90s Spyro-style platformer",
+  "title_zh": "用 Blender 和 Three.js 做的 90 年代《Spyro》风格平台跳跃游戏，作者亲自试玩。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "kimmonismus",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/kimmonismus/status/2131531545668182490",
+  "likes": 498,
+  "preview": "assets/gifs/143.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131530257274425344/vid/avc1/1920x1080/NK0MXIz2tQLqWqpQ.mp4?tag=29",
+    "duration_s": 120
+   }
+  ]
+ },
+ {
+  "id": 144,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A full game built live in Unreal Engine",
+  "title_zh": "作者直播时用它在 Unreal Engine 里做出的完整游戏。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "_MaxBlade",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/_MaxBlade/status/2131582084250567106",
+  "likes": 2003,
+  "preview": "assets/gifs/144.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131581756159451137/vid/avc1/1920x1080/ZvB90tYF-5pL37SH.mp4?tag=29",
+    "duration_s": 58.833
+   }
+  ]
+ },
+ {
+  "id": 145,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Sumo bout commentary",
+  "title_zh": "让它解说一场大相扑比赛，视频的获取和剪辑也全由它完成。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "ctgptlb",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/ctgptlb/status/2131508442670227759",
+  "likes": 1975,
+  "preview": "assets/gifs/145.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131507245624279040/vid/avc1/1312x1024/iAOp2QVM5XQnpPCt.mp4?tag=29",
+    "duration_s": 59
+   }
+  ]
+ },
+ {
+  "id": 146,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A video it made when told to make whatever it liked",
+  "title_zh": "让它随便做个视频，结果做出了意想不到的东西。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "3DVR3",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/3DVR3/status/2131646734388642148",
+  "likes": 1839,
+  "preview": "assets/gifs/146.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131554519997882368/vid/avc1/1080x1080/JTCWxaI4-JrguUqj.mp4?tag=29",
+    "duration_s": 10.2
+   }
+  ]
+ },
+ {
+  "id": 147,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A favourite C++ film",
+  "title_zh": "作者最喜欢的一支 C++ 短片，整个故事讲得很完整。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "petergostev",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/petergostev/status/2131526550495588660",
+  "likes": 1719,
+  "preview": "assets/gifs/147.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131526095178514432/vid/avc1/3840x1920/-dpH3A3eFrPS4gTu.mp4?tag=29",
+    "duration_s": 122.75
+   }
+  ]
+ },
+ {
+  "id": 148,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Bellmore",
+  "title_zh": "它总爱在游戏里加铃铛，作者干脆让它做一个关于铃铛的游戏，还设了定时任务每小时发一句「再多点铃铛」，于是有了 Bellmore。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "theo",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/theo/status/2131600272317468776",
+  "likes": 1718,
+  "preview": "assets/gifs/148.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131600221067190272/vid/avc1/1920x1080/aFk305hGlPFDm4Ot.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 149,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Minecraft clone, one shot",
+  "title_zh": "一次做成的 Minecraft 克隆。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Angaisb_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Angaisb_/status/2131488533055463558",
+  "likes": 1620,
+  "preview": "assets/gifs/149.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131488419553452032/vid/avc1/1280x720/EiupaEEwIYAtG97D.mp4?tag=29",
+    "duration_s": 13.2
+   }
+  ]
+ },
+ {
+  "id": 150,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "House walk-through video from a Zillow link",
+  "title_zh": "给它一个 Zillow 房源链接，要一段带旁白的看房视频：它能把 2D 户型图正确摆成空间，旁白和画面对得上，还会自己回看、发现错误再改 3D 渲染。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "venturetwins",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/venturetwins/status/2131605814012154240",
+  "likes": 1462,
+  "preview": "assets/gifs/150.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131605771993718784/vid/avc1/540x960/6uqmavrdQiMeJyVl.mp4?tag=29",
+    "duration_s": 80
+   }
+  ]
+ },
+ {
+  "id": 151,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A video for persistent mode in Codex",
+  "title_zh": "给 Codex 的 persistent 模式做的介绍视频，连渲染不到一小时。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "LexnLin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/LexnLin/status/2131512792993943833",
+  "likes": 1448,
+  "preview": "assets/gifs/151.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131511826928095233/vid/avc1/3840x2160/6zH603lQbG4-jXjs.mp4?tag=29",
+    "duration_s": 40
+   }
+  ]
+ },
+ {
+  "id": 152,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A Forza Horizon-like racer built overnight",
+  "title_zh": "在一台 10 代 i5 核显笔记本上用 Persistent 模式跑了一夜（约 7 小时），做出类似《极限竞速：地平线》的赛车游戏：3 辆车、4.5 公里海岸地图，全部装进一个 6.1 MB 的离线 HTML；预告片也是它自己拍的。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "SadAlbert10",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/SadAlbert10/status/2131618042371354793",
+  "likes": 808,
+  "preview": "assets/gifs/152.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131617733242757120/vid/avc1/1280x720/uuW0jfJnOwy-KnSc.mp4?tag=29",
+    "duration_s": 27
+   }
+  ]
+ },
+ {
+  "id": 153,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A ruined city",
+  "title_zh": "让它做一座废墟都市，返工三次、超高档，也没碰到 5 小时用量上限。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "aurai_aiart",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/aurai_aiart/status/2131555404312420671",
+  "likes": 1435,
+  "preview": "assets/gifs/153.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131555320480837632/vid/avc1/1280x720/MKTGbZ6ABByqMXHe.mp4?tag=29",
+    "duration_s": 42.005
+   }
+  ]
+ },
+ {
+  "id": 154,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A cat pushing a glass of water off the table",
+  "title_zh": "能原生看懂音频和视频之后，作者让它做了一只把水杯推下桌的猫。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gabrielchua",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gabrielchua/status/2131479019971555620",
+  "likes": 1415,
+  "preview": "assets/gifs/154.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131478192741580800/vid/avc1/1920x1080/_TLF3cjm6c29-n6y.mp4?tag=29",
+    "duration_s": 26.5
+   }
+  ]
+ },
+ {
+  "id": 155,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "An original piano sonata in the style of early Beethoven",
+  "title_zh": "让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "imjustnewatai",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/imjustnewatai/status/2131510792445206581",
+  "likes": 1380,
+  "preview": "assets/gifs/155.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131510411820154881/vid/avc1/1920x1080/OrUPNVY-Huktc2Aa.mp4?tag=29",
+    "duration_s": 135.3
+   }
+  ]
+ },
+ {
+  "id": 156,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "PS5 3D model from scratch",
+  "title_zh": "从零做出的 PS5 3D 模型。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "JaydenDavisNC",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/JaydenDavisNC/status/2131377384796618921",
+  "likes": 1371,
+  "preview": "assets/gifs/156.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131374224128307200/vid/avc1/3420x1974/44w7m9e1bZiHaUDj.mp4?tag=29",
+    "duration_s": 72.076
+   }
+  ]
+ },
+ {
+  "id": 157,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Immune cell signaling simulator",
+  "title_zh": "作者认为是迄今最复杂的免疫细胞信号模拟器，也是他第一个达到研究级的模拟。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "DeryaTR_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/DeryaTR_/status/2131507984966504682",
+  "likes": 1368,
+  "preview": "assets/gifs/157.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131507766837530624/vid/avc1/1920x1080/KOtcT6b5U1RLTYs1.mp4?tag=29",
+    "duration_s": 120
+   }
+  ]
+ },
+ {
+  "id": 158,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A VRM character from one drawing",
+  "title_zh": "只用 Codex 里 OpenAI 的 SVG & 3D Design 插件，照一张原画很快做出的 VRM 角色模型，没用 TRELLIS 或 Tripo。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "hajimetwi3",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/hajimetwi3/status/2131531270819844483",
+  "likes": 1322,
+  "preview": "assets/gifs/158.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131530942410014720/vid/avc1/898x730/xwezclfgmi-9l_Ov.mp4?tag=29",
+    "duration_s": 25.216
+   }
+  ]
+ },
+ {
+  "id": 159,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Ink-wash Chinese dragon, pure code",
+  "title_zh": "水墨中国龙，纯代码。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "j4kcdq",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/j4kcdq/status/2131519395314925694",
+  "likes": 1157,
+  "preview": "assets/gifs/159.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131507674412142592/vid/avc1/3840x2160/8rWhIiCa-Aes4IwA.mp4?tag=29",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 160,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "WALL·E built from scratch in Blender",
+  "title_zh": "在 Blender 里从零做的 WALL·E：84 节履带、能动的压缩机构、24 片活动光圈叶片，原生 4K 渲染。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "ChrisGPT",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/ChrisGPT/status/2131645663578653095",
+  "likes": 1152,
+  "preview": "assets/gifs/160.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131644669582782464/vid/avc1/3840x2160/zahaN_2VJ6JhMvd4.mp4?tag=29",
+    "duration_s": 59.916
+   }
+  ]
+ },
+ {
+  "id": 161,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A launch video in 26 minutes",
+  "title_zh": "一句提示词、26 分钟做出的产品发布视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "baran__robin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/baran__robin/status/2131546810984603878",
+  "likes": 1151,
+  "preview": "assets/gifs/161.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131544282443988992/vid/avc1/1920x1080/0Zlkv0Dpma7hx-B_.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 162,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A 40-second forest drive on a renderer built from scratch",
+  "title_zh": "一句提示词、Persistent 模式、6 小时预算：从驾驶者视角穿过日落时分疏林的 40 秒短片，渲染器是它从零写的。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "dkundel",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/dkundel/status/2131537806073684464",
+  "likes": 1126,
+  "preview": "assets/gifs/162.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/4096x1716/P0WTFgDbdnYx4eHS.mp4?tag=29",
+    "duration_s": 40
+   }
+  ]
+ },
+ {
+  "id": 163,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A whole film made with GPT-6.3 Astra",
+  "title_zh": "整部短片都是用 GPT-6.3 Astra 做的，作者说这是他用过最好的视觉模型。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "danielfradin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/danielfradin/status/2131474793073692736",
+  "likes": 1092,
+  "preview": "assets/gifs/163.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4?tag=29",
+    "duration_s": 129.429
+   }
+  ]
+ },
+ {
+  "id": 164,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A whole scene from a single mathematical function",
+  "title_zh": "整个场景只是一个数学函数。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gokayfem",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gokayfem/status/2131692150463271202",
+  "likes": 1070,
+  "preview": "assets/gifs/164.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131691617165725696/vid/avc1/1200x900/VU0_T2FezGOdE0aZ.mp4?tag=29",
+    "duration_s": 3
+   }
+  ]
+ },
+ {
+  "id": 165,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A one-shot composition",
+  "title_zh": "让它作曲，一次就交出了这首。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "sellandhold",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/sellandhold/status/2131569361093804378",
+  "likes": 1064,
+  "preview": "assets/gifs/165.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131568924806529024/vid/avc1/1920x1080/55RRQBAhBnO334Ko.mp4?tag=29",
+    "duration_s": 48.666
+   }
+  ]
+ },
+ {
+  "id": 166,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Guitar tab from a performance video",
+  "title_zh": "把一段演奏视频丢给它，只说「做个 TAB 谱」，连细微的演奏处理都扒了出来；用的是 Plus 套餐。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "TacKn79",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/TacKn79/status/2131744659064172714",
+  "likes": 1060,
+  "preview": "assets/gifs/166.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131744611022630912/vid/avc1/1280x720/13mpIs4YgSRxFLP2.mp4?tag=29",
+    "duration_s": 83.667
+   }
+  ]
+ },
+ {
+  "id": 167,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Astra 6.3: Doomsday",
+  "title_zh": "《Astra 6.3: Doomsday》：画面下半部分全是它生成的代码，在 iPhone 浏览器里实时运行。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "udiWertheimer",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/udiWertheimer/status/2131618575257346511",
+  "likes": 1030,
+  "preview": "assets/gifs/167.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131618541606432768/vid/avc1/1200x1200/g4JRbMxmeuKPSbxo.mp4?tag=29",
+    "duration_s": 26.693
+   }
+  ]
+ },
+ {
+  "id": 168,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A dance recreated with stick figures",
+  "title_zh": "给它一段舞蹈视频，让它用火柴人重现，几乎完美；没用姿态估计库，是它自己看画面取的关节坐标。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "miyayu_jp",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/miyayu_jp/status/2131530719952576700",
+  "likes": 986,
+  "preview": "assets/gifs/168.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131529700732440576/vid/avc1/1374x1046/G9yGQ31jfMFfPneM.mp4?tag=29",
+    "duration_s": 18.308
+   }
+  ]
+ },
+ {
+  "id": 169,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Fantaisie-Impromptu piano roll with a physically modeled piano",
+  "title_zh": "《幻想即兴曲》的钢琴卷帘视频：要求音符正确，钢琴声用物理建模接近真实三角钢琴，强弱也要对。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "nayuengin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/nayuengin/status/2131537966090866692",
+  "likes": 1228,
+  "preview": "assets/gifs/169.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131537601308065792/vid/avc1/1920x1080/4bczd7EY1WDl0V6R.mp4?tag=29",
+    "duration_s": 270.816
+   }
+  ]
+ },
+ {
+  "id": 170,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A song about humanity, with its music video",
+  "title_zh": "让它以人类为主题写一首歌词，用 Suno MCP 做成歌，选出它觉得好的一首，再把 MV 也做了。一次成片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "nayuengin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/nayuengin/status/2131495293971832968",
+  "likes": 978,
+  "preview": "assets/gifs/170.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131495228163162112/vid/avc1/1920x1080/0JxBwgnwTb31GBSj.mp4?tag=29",
+    "duration_s": 242.625
+   }
+  ]
+ },
+ {
+  "id": 171,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Motion design video for $4.36",
+  "title_zh": "xhigh 档约 15 分钟、API 花费 $4.36 做出的动态设计视频，没用外部素材和生图，纯代码。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "notjazii",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/notjazii/status/2131490904997515461",
+  "likes": 894,
+  "preview": "assets/gifs/171.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131489280434585601/vid/avc1/1920x1080/z84kkECIf13ZH_sQ.mp4?tag=29",
+    "duration_s": 15
+   }
+  ]
+ },
+ {
+  "id": 172,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Space station fly-through",
+  "title_zh": "一小时做出的 three.js 空间站穿行，没用任何外部素材或图片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "notjazii",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/notjazii/status/2131508389771460956",
+  "likes": 533,
+  "preview": "assets/gifs/172.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131506427000995840/vid/avc1/1920x1080/0Fpd3IE2VMeqprxi.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 173,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Ferrari 458 Italia, starting from the V8",
+  "title_zh": "只给一句提示词「先从造出法拉利 458 Italia 的 V8 发动机开始」，2 小时 11 分钟后交回这支法拉利视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Melothemyth777",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Melothemyth777/status/2131670599596650608",
+  "likes": 891,
+  "preview": "assets/gifs/173.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131670207110217728/vid/avc1/1920x1080/b3mutNYI-B3yFXLY.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 174,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Subway FPS in 26 minutes",
+  "title_zh": "拿一张参考图，用 Blender 和 Godot 花 26 分钟做出的地铁 FPS。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "bijanbowen",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/bijanbowen/status/2131609575136890897",
+  "likes": 885,
+  "preview": "assets/gifs/174.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131608244439162880/vid/avc1/3840x2160/lp8eP1Z07eJRtVLZ.mp4?tag=29",
+    "duration_s": 186.8
+   }
+  ]
+ },
+ {
+  "id": 175,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A 4K music video, one shot at a time",
+  "title_zh": "一整支 4K 音乐视频。作者的玩笑：是「一次一个镜头」，181 个镜头、六次剪辑、一个月。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "banteg",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/banteg/status/2131497583852061153",
+  "likes": 865,
+  "preview": "assets/gifs/175.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131492535491047424/vid/avc1/3840x2160/jRJ8NWNMrg7AL3a4.mp4?tag=29",
+    "duration_s": 152.916
+   }
+  ]
+ },
+ {
+  "id": 176,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A billion-yen anime, as requested",
+  "title_zh": "让它做一部角色又唱又跳又打、制作费十亿的感人动画，这是结果。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "shiromamono",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/shiromamono/status/2131581060828086774",
+  "likes": 860,
+  "preview": "assets/gifs/176.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131580561080877056/vid/avc1/1280x720/ySa8ymIXvK9CN568.mp4?tag=29",
+    "duration_s": 60
+   }
+  ]
+ },
+ {
+  "id": 177,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A $10M business demoed on a product that doesn't exist",
+  "title_zh": "让它想一个年收入千万美元的生意，并用一个不存在的产品演示：它画了汽水罐、设计包装、搭了商店，还做了三种语言的 108 条广告。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gregisenberg",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gregisenberg/status/2131501087408407006",
+  "likes": 820,
+  "preview": "assets/gifs/177.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131500757589401600/vid/avc1/1080x1350/jWvMrBBkDOw6ZiE_.mp4?tag=29",
+    "duration_s": 48
+   }
+  ]
+ },
+ {
+  "id": 178,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "An immune cell engulfing a bacterium",
+  "title_zh": "一句话要一段 15 秒的免疫细胞吞噬细菌的写实动画，连音乐和音效都是纯代码生成：1080p、60 帧、900 帧，渲染 7 分 22 秒。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "UniverseIce",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/UniverseIce/status/2131562578136662109",
+  "likes": 819,
+  "preview": "assets/gifs/178.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131562484897325056/vid/avc1/1920x1080/JUAb6fWjcB6iGD4r.mp4?tag=29",
+    "duration_s": 15
+   }
+  ]
+ },
+ {
+  "id": 179,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Mundane scenes explored with a simulated film camera",
+  "title_zh": "细节丰富的日常场景，可以用模拟的胶片相机在里面走动、手动调参数拍照，每个元素都是代码做的。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "skirano",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/skirano/status/2131528006225084892",
+  "likes": 807,
+  "preview": "assets/gifs/179.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131527565999247361/vid/avc1/1662x1080/hGJn3Slrs780enqO.mp4?tag=29",
+    "duration_s": 62.6
+   }
+  ]
+ },
+ {
+  "id": 180,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "House demo in native 4K Blender Cycles",
+  "title_zh": "又一个房屋演示：没有镜头特效，原生 4K 的 Blender Cycles 帧拼成的影片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Dimillian",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Dimillian/status/2131619082755555557",
+  "likes": 355,
+  "preview": "assets/gifs/180.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131295217353412608/vid/avc1/3840x2160/mFNbLQgu5Xz-c_84.mp4?tag=29",
+    "duration_s": 50
+   }
+  ]
+ },
+ {
+  "id": 181,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "Zhuangzi's Free and Easy Wandering",
+  "title_zh": "28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "lanshu",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/lanshu/status/2131498828822085869",
+  "likes": 792,
+  "preview": "assets/gifs/181.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131497478210084864/vid/avc1/3840x1600/WLSEJyJu8temt3vG.mp4?tag=29",
+    "duration_s": 58
+   }
+  ]
+ },
+ {
+  "id": 182,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "Rebuilding a world from 56 seconds of sound",
+  "title_zh": "只给它听一段 56 秒的声音，不给画面，让它用纯代码重建声音背后的世界。上面是真实世界，下面是它听到的世界。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "lawery_rolin",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/lawery_rolin/status/2131565952256930149",
+  "likes": 778,
+  "preview": "assets/gifs/182.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131554565254176768/vid/avc1/1080x1350/U8OdfRRFOV8fRR7a.mp4?tag=29",
+    "duration_s": 56.166
+   }
+  ]
+ },
+ {
+  "id": 183,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A Qingming scroll short film in Blender",
+  "title_zh": "花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "CuiMao",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/CuiMao/status/2131624880613577041",
+  "likes": 767,
+  "preview": "assets/gifs/183.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131624287073411072/vid/avc1/1920x1080/Mnr3MtgAUxXWp3j3.mp4?tag=29",
+    "duration_s": 120
+   }
+  ]
+ },
+ {
+  "id": 184,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The castle benchmark",
+  "title_zh": "作者的「城堡测试」：细节是历来最足的一次，夜景质感很好，连渲染 24 分钟完成。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "nemumusitocha",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/nemumusitocha/status/2131504258235445485",
+  "likes": 756,
+  "preview": "assets/gifs/184.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131503839434149888/vid/avc1/1920x1080/iJQFsT4rF_rg9-N9.mp4?tag=29",
+    "duration_s": 12
+   }
+  ]
+ },
+ {
+  "id": 185,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Built entirely in Three.js in an hour",
+  "title_zh": "一小时内完全用 Three.js 做出来的作品。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Octoberry",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Octoberry/status/2130941699446734966",
+  "likes": 751,
+  "preview": "assets/gifs/185.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2130939863222411265/vid/avc1/1920x1080/5qTH85hOZUorMpdz.mp4?tag=29",
+    "duration_s": 76
+   }
+  ]
+ },
+ {
+  "id": 186,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A Midjourney image turned into an animated Blender scene",
+  "title_zh": "把一张 Midjourney V9 的图在 Blender 里做成完整的动画场景，不到 30 分钟。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "maxescu",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/maxescu/status/2131681890008441060",
+  "likes": 736,
+  "preview": "assets/gifs/186.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131681493512564736/vid/avc1/1920x1080/1kDQRljvgFhn0FlL.mp4?tag=29",
+    "duration_s": 18.5
+   }
+  ]
+ },
+ {
+  "id": 187,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A Hangzhou city promo from one sentence",
+  "title_zh": "一句提示词：做一支高级感强且唯美的杭州城市宣传片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "leonyann777",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/leonyann777/status/2131636809595850906",
+  "likes": 730,
+  "preview": "assets/gifs/187.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131635122382536704/vid/avc1/1280x720/RNZ_lAv6Xr_dGE-R.mp4?tag=29",
+    "duration_s": 110
+   }
+  ]
+ },
+ {
+  "id": 188,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Mad Max-style wasteland convoy gameplay",
+  "title_zh": "一次做成的《疯狂的麦克斯》式荒漠车队游戏画面。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "kodavid",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/kodavid/status/2131500124484653397",
+  "likes": 710,
+  "preview": "assets/gifs/188.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131499919391252480/vid/avc1/3840x2160/huOHZqyHZeCGb1Yy.mp4?tag=29",
+    "duration_s": 30.041
+   }
+  ]
+ },
+ {
+  "id": 189,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "An ethereal Three.js scene for $9.74",
+  "title_zh": "一次生成的 three.js 场景，用时 1 小时 23 分钟，花费约 $9.74。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "thtbee_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/thtbee_/status/2131487743868051797",
+  "likes": 702,
+  "preview": "assets/gifs/189.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131484988722053120/vid/avc1/1920x1080/glQi0rZ_oFY1qnUt.mp4?tag=29",
+    "duration_s": 76.05
+   }
+  ]
+ },
+ {
+  "id": 190,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A loop animation from one illustration",
+  "title_zh": "从一张插画做出循环动画：拆分部件、网格变形和物理、头发摆动、眨眼和呼吸，12 秒 60 帧无缝循环；没用 Live2D，用 Python 和 C++ 自己实现。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "makeryinc",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/makeryinc/status/2131618364045074517",
+  "likes": 682,
+  "preview": "assets/gifs/190.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131616140535468032/vid/avc1/1920x1080/h7wRZbHS68pf4r_N.mp4?tag=29",
+    "duration_s": 24
+   }
+  ]
+ },
+ {
+  "id": 191,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Top-down extraction shooter with a 40-page roadmap",
+  "title_zh": "一句提示词做出的 3D 俯视角撤离射击游戏，另附一份 40 页的 3A 级开发路线图。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "AlexFinn",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/AlexFinn/status/2131489665664664023",
+  "likes": 597,
+  "preview": "assets/gifs/191.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131488945527717888/vid/avc1/2958x2160/K0FlAgA6J-G82tz0.mp4?tag=29",
+    "duration_s": 50.366
+   }
+  ]
+ },
+ {
+  "id": 192,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "A 3D animated short",
+  "title_zh": "用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "pvncher",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/pvncher/status/2131468714155622405",
+  "likes": 565,
+  "preview": "assets/gifs/192.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131466233220300800/vid/avc1/1920x1080/lo6gdO70p-H99Kf4.mp4?tag=29",
+    "duration_s": 107
+   }
+  ]
+ },
+ {
+  "id": 193,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A Shenmue-inspired game in 50 minutes",
+  "title_zh": "让它做一个《莎木》风格、Dreamcast 时代画面的游戏，50 分钟做完，美术风格相当忠实。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "alexfredo87",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/alexfredo87/status/2131530143692636231",
+  "likes": 547,
+  "preview": "assets/gifs/193.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131529811042439169/vid/avc1/1920x1080/ryx-mOAPh7-l2r31.mp4?tag=29",
+    "duration_s": 172.2
+   }
+  ]
+ },
+ {
+  "id": 194,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "The Siege of Carthage",
+  "title_zh": "约 1 小时做出的《迦太基围城》。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "cbot_build",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/cbot_build/status/2131515350026260753",
+  "likes": 545,
+  "preview": "assets/gifs/194.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131504709722607616/vid/avc1/1920x1080/ZJ6TMpk_CMGDdshJ.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 195,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "Painting a London street in MS Paint",
+  "title_zh": "它控制鼠标在 Windows 画图里作画，主题是伦敦街头，全程三十几分钟。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "UFO2002616",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/UFO2002616/status/2131494081184567652",
+  "likes": 519,
+  "preview": "assets/gifs/195.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131494024603484160/vid/avc1/1920x1080/PqUEA-9phiv8bciY.mp4?tag=29",
+    "duration_s": 286.464
+   }
+  ]
+ },
+ {
+  "id": 196,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A video made from whatever was on the machine",
+  "title_zh": "提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "rvm0n_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/rvm0n_/status/2131517376009298160",
+  "likes": 513,
+  "preview": "assets/gifs/196.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131516321649094656/vid/avc1/1500x1300/S3gHtlmLzGvdOrIj.mp4?tag=29",
+    "duration_s": 14.7
+   }
+  ]
+ },
+ {
+  "id": 197,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Brand identity design test",
+  "title_zh": "设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "issui_ikeda",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/issui_ikeda/status/2131529364982641010",
+  "likes": 510,
+  "preview": "assets/gifs/197.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131529285244723200/vid/avc1/1280x720/e384dE_ciLJ6sUCv.mp4?tag=14",
+    "duration_s": 37.8
+   }
+  ]
+ },
+ {
+  "id": 198,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Candy-style racing game",
+  "title_zh": "先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "akokoi1",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/akokoi1/status/2131606697664000172",
+  "likes": 487,
+  "preview": "assets/gifs/198.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131606050034139137/vid/avc1/1624x1080/5ch8SYirmC1clutL.mp4?tag=29",
+    "duration_s": 27.933
+   }
+  ]
+ },
+ {
+  "id": 199,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Fugue in D minor",
+  "title_zh": "提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "aug5thmusic",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/aug5thmusic/status/2131501359803642098",
+  "likes": 370,
+  "preview": "assets/gifs/199.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131500339186814976/vid/avc1/1920x1080/nFLISetuGWsnqKCR.mp4?tag=29",
+    "duration_s": 199.4
+   }
+  ]
+ },
+ {
+  "id": 200,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Day-one reactions video",
+  "title_zh": "让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "argofowl",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/argofowl/status/2131513920863232005",
+  "likes": 468,
+  "preview": "assets/gifs/200.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131512871322615808/vid/avc1/1920x1080/C8ukqlUEf5zpHQW6.mp4?tag=29",
+    "duration_s": 75
+   }
+  ]
+ },
+ {
+  "id": 201,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "WW2 sniper game",
+  "title_zh": "不到一小时做出的二战狙击游戏。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "MrTacticalX",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/MrTacticalX/status/2131566945082163321",
+  "likes": 438,
+  "preview": "assets/gifs/201.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131566625367154688/vid/avc1/2560x1368/Cw3t7wiKiitfeM7q.mp4?tag=29",
+    "duration_s": 139.3
+   }
+  ]
+ },
+ {
+  "id": 202,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Self-introduction video via the YMM4 MCP",
+  "title_zh": "给它接上 YMM4 的 MCP，让它做了一段自我介绍视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "manju_summoner",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/manju_summoner/status/2131546948188659731",
+  "likes": 430,
+  "preview": "assets/gifs/202.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131546129418637313/vid/avc1/1920x1080/BS6XdQoxu4EwlIto.mp4?tag=29",
+    "duration_s": 42.133
+   }
+  ]
+ },
+ {
+  "id": 203,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "Opening sequence for an original manga",
+  "title_zh": "30 分钟左右一次做出的原创漫画片头。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "studiomasakaki",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/studiomasakaki/status/2131552933556977959",
+  "likes": 422,
+  "preview": "assets/gifs/203.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131552503330463744/vid/avc1/1920x1080/jzsx1HAmefpP-S8d.mp4?tag=29",
+    "duration_s": 46
+   }
+  ]
+ },
+ {
+  "id": 204,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "The Droplet from The Three-Body Problem",
+  "title_zh": "《三体》水滴，一句话生成：一镜到底从微观纹理拉远到人类联合舰队，再到水滴锐角转向串穿整个舰队；用了 6% 的周额度、1.5 小时。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "bai_kang14431",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/bai_kang14431/status/2131725052747931925",
+  "likes": 413,
+  "preview": "assets/gifs/204.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131723547097944064/vid/avc1/1920x1080/UF-Re4Xwyc0Bhq7r.mp4?tag=29",
+    "duration_s": 324
+   }
+  ]
+ },
+ {
+  "id": 205,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Abu Dhabi Grand Prix explainer",
+  "title_zh": "让它分析维斯塔潘怎么赢下阿布扎比大奖赛，给三位车手打分，做成带箭头和旁白的解说视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Av1dlive",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Av1dlive/status/2131735149650043323",
+  "likes": 409,
+  "preview": "assets/gifs/205.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131735071073927168/vid/avc1/1920x1080/YIAU2JRmmB5hgLbN.mp4?tag=29",
+    "duration_s": 58.68
+   }
+  ]
+ },
+ {
+  "id": 206,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "The Physics of a Warp Drive",
+  "title_zh": "讲解曲速引擎物理原理的科普视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Dr_Singularity",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Dr_Singularity/status/2131706881626526128",
+  "likes": 402,
+  "preview": "assets/gifs/206.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131694874525044736/vid/avc1/1920x1080/Iih1pGRWiFxuXTn5.mp4?tag=29",
+    "duration_s": 180
+   }
+  ]
+ },
+ {
+  "id": 207,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "How English /l/ and /r/ are articulated",
+  "title_zh": "讲解英语 /l/ 和 /r/ 发音部位的教学视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "takeondo_k",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/takeondo_k/status/2131527826792989036",
+  "likes": 386,
+  "preview": "assets/gifs/207.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131527578431410177/vid/avc1/1920x1080/NE2Y-GauVlvOiihc.mp4?tag=29",
+    "duration_s": 61
+   }
+  ]
+ },
+ {
+  "id": 208,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "App promo video in 8 minutes",
+  "title_zh": "给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "viticci",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/viticci/status/2131481874816278683",
+  "likes": 384,
+  "preview": "assets/gifs/208.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131481831010660352/vid/avc1/1920x1080/Dcdfi3c09pYDTcVD.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 209,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Pelican riding a bike, in pure code",
+  "title_zh": "作者更新过的「鹈鹕骑自行车」测试，纯代码生成。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "chetaslua",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/chetaslua/status/2131480885203710069",
+  "likes": 379,
+  "preview": "assets/gifs/209.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131480694484594689/vid/avc1/3024x1536/pfxe_2YADFh9svFv.mp4?tag=29",
+    "duration_s": 5.708
+   }
+  ]
+ },
+ {
+  "id": 210,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "The Sea Next Door, a sci-fi short",
+  "title_zh": "让它写了个科幻剧本《隔壁有海》，再按剧本用纯代码制作，两小时成片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "gengdaJ",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/gengdaJ/status/2131622534596718738",
+  "likes": 371,
+  "preview": "assets/gifs/210.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131613878924857344/vid/avc1/1920x804/wiCsFG0Bwjks7S3y.mp4?tag=29",
+    "duration_s": 90
+   }
+  ]
+ },
+ {
+  "id": 211,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "A brief history of the Golden Temple",
+  "title_zh": "作者让妈妈出题：讲讲金庙的简史和价值，这是它做的讲解视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "HarveenChadha",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/HarveenChadha/status/2131683015575400528",
+  "likes": 370,
+  "preview": "assets/gifs/211.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131677340942098432/vid/avc1/1920x1080/Aa1imTvRPDgT5IkP.mp4?tag=29",
+    "duration_s": 215.12
+   }
+  ]
+ },
+ {
+  "id": 212,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "How it sees the world",
+  "title_zh": "让它展示它眼中的世界，全部从零生成，没用 Blender 和任何音效库。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "amritwt",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/amritwt/status/2131607820596613532",
+  "likes": 369,
+  "preview": "assets/gifs/212.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131607359760080896/vid/avc1/1920x1080/v4W3dl9zbTw3KLX8.mp4?tag=29",
+    "duration_s": 18
+   }
+  ]
+ },
+ {
+  "id": 213,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Astra 6.3 × Unity test",
+  "title_zh": "Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "AmirMushich",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/AmirMushich/status/2131664180268728370",
+  "likes": 367,
+  "preview": "assets/gifs/213.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/ext_tw_video/2131664111335301120/pu/vid/avc1/1280x720/V0QeqN-D5WXtn4Qd.mp4?tag=12",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 214,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "Shock me in 3D",
+  "title_zh": "提示词只有「不用生图，用 3D 和动画震撼我」，没提任何主题，这是它交的作品，还带音效。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "kdnbmb",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/kdnbmb/status/2131493724316213388",
+  "likes": 356,
+  "preview": "assets/gifs/214.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131493506392707073/vid/avc1/1920x864/JXXgppIQR_iQdA74.mp4?tag=29",
+    "duration_s": 20
+   }
+  ]
+ },
+ {
+  "id": 215,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A piano noodle turned into strings",
+  "title_zh": "它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "kieranklaassen",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/kieranklaassen/status/2131499602310472147",
+  "likes": 352,
+  "preview": "assets/gifs/215.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131499383829266432/vid/avc1/1920x1080/-jRr6esif7cJ21nE.mp4?tag=29",
+    "duration_s": 810.281
+   }
+  ]
+ },
+ {
+  "id": 216,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A 30-second drone fly-through in Blender",
+  "title_zh": "给几张参考图和一句提示词，让它用无头模式调 Blender 写代码，20 分钟做出 30 秒的 3D 无人机穿越视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "cfenghub",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/cfenghub/status/2131588853458755916",
+  "likes": 328,
+  "preview": "assets/gifs/216.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131511219496304641/vid/avc1/3840x2160/exuqnYrld0dMN_n9.mp4?tag=29",
+    "duration_s": 30
+   }
+  ]
+ },
+ {
+  "id": 217,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A music video for a Suno song",
+  "title_zh": "把一首用 Suno 做的歌交给它，让它做一支风格相符的 MV，一次成片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "turingou",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/turingou/status/2131568180229456097",
+  "likes": 313,
+  "preview": "assets/gifs/217.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131568133664305152/vid/avc1/1280x720/hiQ6S0bueT0Za0mh.mp4?tag=29",
+    "duration_s": 202.833
+   }
+  ]
+ },
+ {
+  "id": 218,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "Onboarding flow, one shot",
+  "title_zh": "ultra 模式一次做出的产品引导流程。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "turingou",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/turingou/status/2131619679534010583",
+  "likes": 323,
+  "preview": "assets/gifs/218.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131619615864401920/vid/avc1/1320x2868/mJzDrRig_5NVKr3c.mp4?tag=29",
+    "duration_s": 10.735
+   }
+  ]
+ },
+ {
+  "id": 219,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "A platformer based on an Amiga classic",
+  "title_zh": "照作者几十年前玩过的 Amiga 老游戏做的平台跳跃游戏。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "DeryaTR_",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/DeryaTR_/status/2131516075418567002",
+  "likes": 312,
+  "preview": "assets/gifs/219.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131515576346349568/vid/avc1/1920x1080/an5SqTp5u6GhPZpf.mp4?tag=29",
+    "duration_s": 79.214
+   }
+  ]
+ },
+ {
+  "id": 220,
+  "section": "video-only",
+  "sub": "video-game",
+  "title": "Axie-style cozy farming MMO",
+  "title_zh": "Axie 风格的休闲农场 MMO，一句提示词加一次追问；所有 3D 模型都是用 Python 在 Blender 里从零生成的，游戏跑在 Three.js 上。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "cagyjan1",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/cagyjan1/status/2131612331314688254",
+  "likes": 1168,
+  "preview": "assets/gifs/220.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131612298812997632/vid/avc1/1920x1080/9xbfe6GZ-O4TH2pX.mp4?tag=29",
+    "duration_s": 30.122
+   }
+  ]
+ },
+ {
+  "id": 221,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A brand from one prompt",
+  "title_zh": "一句提示词做出的整套品牌。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "yahyavision",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/yahyavision/status/2131469524407091217",
+  "likes": 1178,
+  "preview": "assets/gifs/221.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1920x1080/1-DO9Bta6hp_8Dem.mp4?tag=29",
+    "duration_s": 129.429
+   }
+  ]
+ }
+]

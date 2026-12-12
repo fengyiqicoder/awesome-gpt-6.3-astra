@@ -1,0 +1,94 @@
+# 📚 解説と教育 · 全 12 件
+
+[← メインリストに戻る](../README.ja.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · **日本語** · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
+
+トップページには各カテゴリで 100 いいね以上の上位 24 件だけを載せています。このページはこのカテゴリの全件を、いいね数順に並べたものです。
+
+作者は動画のみを投稿し、公開リンクはありません。プレビューをクリックすると元の投稿を見られます。
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="矢印とナレーション付きのメッシ ゴール解説"></a><br>
+<b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">矢印とナレーション付きのメッシ ゴール解説</a></b><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.5k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="ギター用に注釈をつけた Little Wing"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">ギター用に注釈をつけた Little Wing</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.0k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="10分未満でできたエムバペのゴール分析"></a><br>
+<b><a href="https://x.com/TrungTPhan/status/2131568160235302977">10分未満でできたエムバペのゴール分析</a></b><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.8k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="ストリートファイター6の対戦を実況動画に"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131524861654876578">ストリートファイター6の対戦を実況動画に</a></b><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.6k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="相撲の取組の実況"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131508442670227759">相撲の取組の実況</a></b><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.0k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="免疫細胞シグナル伝達シミュレーター"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">免疫細胞シグナル伝達シミュレーター</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.4k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="演奏動画から起こしたギタータブ譜"></a><br>
+<b><a href="https://x.com/TacKn79/status/2131744659064172714">演奏動画から起こしたギタータブ譜</a></b><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.1k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="細菌を飲み込む免疫細胞"></a><br>
+<b><a href="https://x.com/UniverseIce/status/2131562578136662109">細菌を飲み込む免疫細胞</a></b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 819 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="アブダビグランプリの解説"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">アブダビグランプリの解説</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="ワープドライブの物理学"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">ワープドライブの物理学</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 402 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="英語の /l/ と /r/ の発音の仕組み"></a><br>
+<b><a href="https://x.com/takeondo_k/status/2131527826792989036">英語の /l/ と /r/ の発音の仕組み</a></b><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="黄金寺院の簡単な歴史"></a><br>
+<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">黄金寺院の簡単な歴史</a></b><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+ほかのカテゴリ：[🎮 ゲーム](games.ja.md) · [🌍 3D ワールドとシーン](3d-worlds.ja.md) · [🧰 Web ページとツール](web-and-tools.ja.md) · [🎬 アニメーションと映像](animation.ja.md) · [🎞 モーショングラフィックスと PV](video-motion-graphics.ja.md) · [🧊 3D とシミュレーション](video-3d.ja.md) · [🕹 ゲームプレイ動画](video-gameplay.ja.md) · [🎵 音楽・MV・短編](video-music-and-film.ja.md)
+
+[← メインリストに戻る](../README.ja.md)

@@ -1,0 +1,127 @@
+# 🧰 웹 페이지와 도구 · 전체 17개
+
+[← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
+
+메인 페이지에는 분류마다 좋아요 100개 이상인 상위 24개만 보여 줍니다. 이 페이지에는 이 분류의 모든 항목이 좋아요 순으로 있습니다.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/byrohan/Vetamore"><img src="../assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
+<b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
+<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 5.0k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">게시물</a></sub><br>
+<sub>제작자가 Astra 6.3으로 실종된 제1차 세계대전 선박의 위치를 찾았습니다. SS Vedamore가 사라질 당시의 지구 자기장을 복원해 정체불명의 난파선까지 추적했고, 사용 시간은 약 2.5시간이었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://luma.show/arena"><img src="../assets/gifs/096.gif" width="100%" alt="Luma Arena"></a><br>
+<b><a href="https://luma.show/arena">Luma Arena</a></b><br>
+<sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 2.2k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ 영상</a></sub><br>
+<sub>프롬프트 하나로 만든 덥스텝 라이트 쇼. 제작자는 GPT-6.3 Astra가 덥스텝을 정말 잘 이해한다고 말합니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://bubbbly.com/tree-qr"><img src="../assets/gifs/006.gif" width="100%" alt="Merry QR"></a><br>
+<b><a href="https://bubbbly.com/tree-qr">Merry QR</a></b><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.1k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ 영상</a></sub><br>
+<sub>크리스마스 트리를 QR 코드로 바꿔 주는 사이트. 3D 파일 없이 three.js만 썼습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fruup.petergostev.chatgpt.site"><img src="../assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
+<b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 876 · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 영상</a></sub><br>
+<sub>이미지 생성이나 SVG 대신 모델이 직접 작성한 C++ 렌더러로 비주얼을 만든 원샷 브랜드 사이트. 100만 삼각형 장면, BVH, 최대 12개 CPU 스레드, 절차적 머티리얼을 썼습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://demobench.janekm.com"><img src="../assets/gifs/009.gif" width="100%" alt="DemoBench: 4KiB demos"></a><br>
+<b><a href="https://demobench.janekm.com">DemoBench: 4KiB demos</a></b><br>
+<sub><a href="https://x.com/janekm">@janekm</a> · ♥ 860 · <a href="https://x.com/janekm/status/2131509568417284606">▶ 영상</a></sub><br>
+<sub>AI 에이전트가 작성한 초소형 데모 벤치마크. Astra 6.3의 출품작은 코드, 모델, 음악, 렌더러, 신시사이저를 모두 4,091바이트에 담았습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
+<b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 445 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ 영상</a></sub><br>
+<sub>약 5.5시간 만에 만든 Three.js용 절차적 식생 생성기. 131종, 관목과 들꽃, 최대 10만 그루의 숲, 절차적 PBR 텍스처, 게임용 LOD를 지원합니다. 무료 오픈 소스입니다.</sub><br>
+<sub><a href="https://github.com/SamG-Coder/ProcThreeTree">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/"><img src="../assets/gifs/017.gif" width="100%" alt="Mosslight: A forest walk"></a><br>
+<b><a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/">Mosslight: A forest walk</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 238 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ 영상</a></sub><br>
+<sub>숲속을 걸어가는 패럴랙스 HTML 사이트. Astra 6.3과 NanoBanana 3의 이미지를 결합했습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="Skills Olympics mechatronics simulator"></a><br>
+<b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Skills Olympics mechatronics simulator</a></b><br>
+<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 187 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 영상</a></sub><br>
+<sub>일본 전국 기능 대회의 메카트로닉스 종목을 체험하는 시뮬레이터. 스테이션 1: 공급과 이송.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://punto-de-vista.firt.chatgpt.site"><img src="../assets/gifs/021.gif" width="100%" alt="Punto de vista"></a><br>
+<b><a href="https://punto-de-vista.firt.chatgpt.site">Punto de vista</a></b><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 173 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ 영상</a></sub><br>
+<sub>회의론자도 놀랄 영상을 만들어 달라고 하자, 모델이 조각과 소리를 다룬 이 인터랙티브 작품도 함께 내놓았습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fka.dev"><img src="../assets/gifs/027.gif" width="100%" alt="fka.dev"></a><br>
+<b><a href="https://fka.dev">fka.dev</a></b><br>
+<sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 128 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ 영상</a></sub><br>
+<sub>Astra가 다시 만든 개인 사이트. 1997년 첫 컴퓨터부터 오늘까지 제작자의 여정을 하나의 인터랙티브 책상에 담았습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
+<b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 124 · <a href="https://x.com/chunxiangai/status/2131718059291504988">게시물</a></sub><br>
+<sub>일러스트가 100점이 넘는 개인 사이트. 이미지 모델은 하나도 쓰지 않고 Astra 6.3이 모두 코드로 그렸습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nayuengin.github.io/astra63-showcase/"><img src="../assets/gifs/032.gif" width="100%" alt="astra63 Playground"></a><br>
+<b><a href="https://nayuengin.github.io/astra63-showcase/">astra63 Playground</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 89 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ 영상</a></sub><br>
+<sub>참고 자료 없이 즉석에서 만든 서로 다른 웹사이트 8개: 3D, 셰이더 오디오 비주얼라이저, 도형 기반 모션, 게임.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
+<b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 87 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 영상</a></sub><br>
+<sub>Swift와 Metal로 만든 네이티브 macOS 앱: 파티클 200만 개, 절차적 3D, HDR, C++ 신스, 외부 에셋은 0. 실행 파일과 셰이더를 합쳐 271 KB입니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/lovisdotio/living-trees"><img src="../assets/gifs/034.gif" width="100%" alt="Living Trees"></a><br>
+<b><a href="https://github.com/lovisdotio/living-trees">Living Trees</a></b><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 66 · <a href="https://x.com/OdinLovis/status/2131543913840459934">▶ 영상</a></sub><br>
+<sub>오픈 소스 WebGL 나무 시뮬레이션: 단풍나무 한 그루에 잎 42,438장. 바람을 바꾸고, 잎을 숨기고, 어느 가지가 가장 큰 응력을 받는지 볼 수 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
+<b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 64 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ 영상</a></sub><br>
+<sub>두 시간 만에 만든 도구로, 영상을 3D 스캔해 포인트 클라우드로 만들고 데이터 트래킹 그래픽으로 스타일링하며 깊이 스캔을 보여 줍니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
+<b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ 영상</a></sub><br>
+<sub>포켓몬 테마를 연주하는 구슬 머신.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space: 3D World Explorer"></a><br>
+<b><a href="https://enjalot.github.io/latent-space/">Latent Space: 3D World Explorer</a></b><br>
+<sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 8 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ 영상</a></sub><br>
+<sub>6.3 Astra가 방금 새 단장을 해 준 모바일 3D 베이스맵 탐색기: 더 빠르고, 더 가볍고, 더 밝아졌습니다.</sub>
+</td>
+</tr>
+</table>
+
+다른 섹션: [🎮 게임](games.ko.md) · [🌍 3D 월드와 장면](3d-worlds.ko.md) · [🎬 애니메이션과 영상](animation.ko.md) · [🎞 모션 그래픽과 홍보 영상](video-motion-graphics.ko.md) · [📚 설명과 교육](video-explainers.ko.md) · [🧊 3D와 시뮬레이션](video-3d.ko.md) · [🕹 게임 플레이 영상](video-gameplay.ko.md) · [🎵 음악, 뮤직비디오와 단편](video-music-and-film.ko.md)
+
+[← 메인 목록으로](../README.ko.md)

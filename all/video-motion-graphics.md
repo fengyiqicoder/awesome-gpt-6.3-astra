@@ -1,0 +1,188 @@
+# 🎞 Motion Graphics & Promos · all 26
+
+[← Back to the main list](../README.md) · **English** · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
+
+The main page shows at most the top 24 posts with 100+ likes; this page has every entry in this section, sorted by likes.
+
+Creators posted a video but no public link. Click a preview to watch the original post.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="Recreating One More Time from samples"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131543256177750305">Recreating One More Time from samples</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.1k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra introduces itself"></a><br>
+<b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra introduces itself</a></b><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.2k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="Dance video edit in five minutes"></a><br>
+<b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">Dance video edit in five minutes</a></b><br>
+<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 2.6k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2131512792993943833"><img src="../assets/gifs/151.gif" width="100%" alt="A video for persistent mode in Codex"></a><br>
+<b><a href="https://x.com/LexnLin/status/2131512792993943833">A video for persistent mode in Codex</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.4k · <a href="https://x.com/LexnLin/status/2131512792993943833">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="An original piano sonata in the style of early Beethoven"></a><br>
+<b><a href="https://x.com/imjustnewatai/status/2131510792445206581">An original piano sonata in the style of early Beethoven</a></b><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.4k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="Fantaisie-Impromptu piano roll with a physically modeled piano"></a><br>
+<b><a href="https://x.com/nayuengin/status/2131537966090866692">Fantaisie-Impromptu piano roll with a physically modeled piano</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="A brand from one prompt"></a><br>
+<b><a href="https://x.com/yahyavision/status/2131469524407091217">A brand from one prompt</a></b><br>
+<sub><a href="https://x.com/yahyavision">@yahyavision</a> · ♥ 1.2k · <a href="https://x.com/yahyavision/status/2131469524407091217">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="../assets/gifs/159.gif" width="100%" alt="Ink-wash Chinese dragon, pure code"></a><br>
+<b><a href="https://x.com/j4kcdq/status/2131519395314925694">Ink-wash Chinese dragon, pure code</a></b><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="A launch video in 26 minutes"></a><br>
+<b><a href="https://x.com/baran__robin/status/2131546810984603878">A launch video in 26 minutes</a></b><br>
+<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="A one-shot composition"></a><br>
+<b><a href="https://x.com/sellandhold/status/2131569361093804378">A one-shot composition</a></b><br>
+<sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.1k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="../assets/gifs/168.gif" width="100%" alt="A dance recreated with stick figures"></a><br>
+<b><a href="https://x.com/miyayu_jp/status/2131530719952576700">A dance recreated with stick figures</a></b><br>
+<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Motion design video for $4.36"></a><br>
+<b><a href="https://x.com/notjazii/status/2131490904997515461">Motion design video for $4.36</a></b><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="A 4K music video, one shot at a time"></a><br>
+<b><a href="https://x.com/banteg/status/2131497583852061153">A 4K music video, one shot at a time</a></b><br>
+<sub><a href="https://x.com/banteg">@banteg</a> · ♥ 865 · <a href="https://x.com/banteg/status/2131497583852061153">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="A Hangzhou city promo from one sentence"></a><br>
+<b><a href="https://x.com/leonyann777/status/2131636809595850906">A Hangzhou city promo from one sentence</a></b><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="A loop animation from one illustration"></a><br>
+<b><a href="https://x.com/makeryinc/status/2131618364045074517">A loop animation from one illustration</a></b><br>
+<sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 682 · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="A video made from whatever was on the machine"></a><br>
+<b><a href="https://x.com/rvm0n_/status/2131517376009298160">A video made from whatever was on the machine</a></b><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 513 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="Brand identity design test"></a><br>
+<b><a href="https://x.com/issui_ikeda/status/2131529364982641010">Brand identity design test</a></b><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 510 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="Day-one reactions video"></a><br>
+<b><a href="https://x.com/argofowl/status/2131513920863232005">Day-one reactions video</a></b><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 468 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="Self-introduction video via the YMM4 MCP"></a><br>
+<b><a href="https://x.com/manju_summoner/status/2131546948188659731">Self-introduction video via the YMM4 MCP</a></b><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 430 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="Rush from Cowboy Bebop, reinterpreted as drum & bass"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">Rush from Cowboy Bebop, reinterpreted as drum & bass</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 404 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="App promo video in 8 minutes"></a><br>
+<b><a href="https://x.com/viticci/status/2131481874816278683">App promo video in 8 minutes</a></b><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 384 · <a href="https://x.com/viticci/status/2131481874816278683">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="Pelican riding a bike, in pure code"></a><br>
+<b><a href="https://x.com/chetaslua/status/2131480885203710069">Pelican riding a bike, in pure code</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 379 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="Fugue in D minor"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">Fugue in D minor</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 370 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="A piano noodle turned into strings"></a><br>
+<b><a href="https://x.com/kieranklaassen/status/2131499602310472147">A piano noodle turned into strings</a></b><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 352 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="Onboarding flow, one shot"></a><br>
+<b><a href="https://x.com/turingou/status/2131619679534010583">Onboarding flow, one shot</a></b><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 323 · <a href="https://x.com/turingou/status/2131619679534010583">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="A music video for a Suno song"></a><br>
+<b><a href="https://x.com/turingou/status/2131568180229456097">A music video for a Suno song</a></b><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 313 · <a href="https://x.com/turingou/status/2131568180229456097">▶ Video</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+Other sections: [🎮 Games](games.md) · [🌍 3D Worlds & Scenes](3d-worlds.md) · [🧰 Web Pages & Tools](web-and-tools.md) · [🎬 Animation & Film (with source)](animation.md) · [📚 Explainers & Education](video-explainers.md) · [🧊 3D & Simulations](video-3d.md) · [🕹 Gameplay Videos](video-gameplay.md) · [🎵 Music, MVs & Short Films](video-music-and-film.md)
+
+[← Back to the main list](../README.md)

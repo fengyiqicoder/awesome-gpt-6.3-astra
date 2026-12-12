@@ -1,0 +1,94 @@
+# 📚 Объяснения и обучение · все 12
+
+[← Назад к списку](../README.ru.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · **Русский**
+
+На главной странице в каждом разделе — не больше 24 самых популярных записей (только от 100 лайков); здесь все записи раздела, по числу лайков.
+
+Авторы выложили только видео, без ссылки. Нажмите на превью, чтобы открыть исходный пост.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="Разбор гола Месси со стрелками и озвучкой"></a><br>
+<b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Разбор гола Месси со стрелками и озвучкой</a></b><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.5k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing с разметкой для гитары"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing с разметкой для гитары</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.0k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="Разбор гола Мбаппе меньше чем за 10 минут"></a><br>
+<b><a href="https://x.com/TrungTPhan/status/2131568160235302977">Разбор гола Мбаппе меньше чем за 10 минут</a></b><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.8k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="Матч Street Fighter 6, превращённый в комментаторское видео"></a><br>
+<b><a href="https://x.com/gamemangaanime/status/2131524861654876578">Матч Street Fighter 6, превращённый в комментаторское видео</a></b><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.6k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="Комментарий к схватке сумо"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131508442670227759">Комментарий к схватке сумо</a></b><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.0k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Симулятор сигналов иммунных клеток"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Симулятор сигналов иммунных клеток</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.4k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="Гитарная табулатура по видео исполнения"></a><br>
+<b><a href="https://x.com/TacKn79/status/2131744659064172714">Гитарная табулатура по видео исполнения</a></b><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.1k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Иммунная клетка поглощает бактерию"></a><br>
+<b><a href="https://x.com/UniverseIce/status/2131562578136662109">Иммунная клетка поглощает бактерию</a></b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 819 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 402 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Как артикулируются английские /l/ и /r/"></a><br>
+<b><a href="https://x.com/takeondo_k/status/2131527826792989036">Как артикулируются английские /l/ и /r/</a></b><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
+<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+Другие разделы: [🎮 Игры](games.ru.md) · [🌍 3D-миры и сцены](3d-worlds.ru.md) · [🧰 Сайты и инструменты](web-and-tools.ru.md) · [🎬 Анимация и фильмы](animation.ru.md) · [🎞 Моушн-дизайн и промо](video-motion-graphics.ru.md) · [🧊 3D и симуляции](video-3d.ru.md) · [🕹 Геймплей](video-gameplay.ru.md) · [🎵 Музыка, клипы и короткие фильмы](video-music-and-film.ru.md)
+
+[← Назад к списку](../README.ru.md)

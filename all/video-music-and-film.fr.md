@@ -1,0 +1,128 @@
+# 🎵 Musique, clips et courts métrages · les 17
+
+[← Retour à la liste](../README.fr.md) · [English](video-music-and-film.md) · [简体中文](video-music-and-film.zh-CN.md) · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · **Français** · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
+
+La page principale affiche au plus les 24 entrées les plus aimées de chaque section (seulement celles à 100+ j'aime) ; cette page contient toutes celles de la section, triées par j'aime.
+
+Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu pour voir la publication d'origine.
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="../assets/gifs/124.gif" width="100%" alt="La vidéo la plus AI slop possible"></a><br>
+<b><a href="https://x.com/MatthewBerman/status/2131483662709592168">La vidéo la plus AI slop possible</a></b><br>
+<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 8.6k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/skirano/status/2131468244158726622"><img src="../assets/gifs/127.gif" width="100%" alt="Un prompt, 24 heures en mode persistance"></a><br>
+<b><a href="https://x.com/skirano/status/2131468244158726622">Un prompt, 24 heures en mode persistance</a></b><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.4k · <a href="https://x.com/skirano/status/2131468244158726622">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="Une vidéo qu'il a faite quand on lui a dit de faire ce qu'il voulait"></a><br>
+<b><a href="https://x.com/3DVR3/status/2131646734388642148">Une vidéo qu'il a faite quand on lui a dit de faire ce qu'il voulait</a></b><br>
+<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 1.8k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131526550495588660"><img src="../assets/gifs/147.gif" width="100%" alt="Un film C++ préféré"></a><br>
+<b><a href="https://x.com/petergostev/status/2131526550495588660">Un film C++ préféré</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.7k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="../assets/gifs/154.gif" width="100%" alt="Un chat qui pousse un verre d'eau de la table"></a><br>
+<b><a href="https://x.com/gabrielchua/status/2131479019971555620">Un chat qui pousse un verre d'eau de la table</a></b><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.4k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/danielfradin/status/2131474793073692736"><img src="../assets/gifs/163.gif" width="100%" alt="Un film entier réalisé avec GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/danielfradin/status/2131474793073692736">Un film entier réalisé avec GPT-6.3 Astra</a></b><br>
+<sub><a href="https://x.com/danielfradin">@danielfradin</a> · ♥ 1.1k · <a href="https://x.com/danielfradin/status/2131474793073692736">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="Une chanson sur l'humanité, avec son clip"></a><br>
+<b><a href="https://x.com/nayuengin/status/2131495293971832968">Une chanson sur l'humanité, avec son clip</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 978 · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="Un anime à un milliard de yens, comme demandé"></a><br>
+<b><a href="https://x.com/shiromamono/status/2131581060828086774">Un anime à un milliard de yens, comme demandé</a></b><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 860 · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Une entreprise à 10 M$ démontrée sur un produit qui n'existe pas"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">Une entreprise à 10 M$ démontrée sur un produit qui n'existe pas</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 820 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Le Zhuangzi : Promenade libre et sans contrainte"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">Le Zhuangzi : Promenade libre et sans contrainte</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="Reconstruire un monde à partir de 56 secondes de son"></a><br>
+<b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Reconstruire un monde à partir de 56 secondes de son</a></b><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Un court métrage d'animation 3D"></a><br>
+<b><a href="https://x.com/pvncher/status/2131468714155622405">Un court métrage d'animation 3D</a></b><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="Le siège de Carthage"></a><br>
+<b><a href="https://x.com/cbot_build/status/2131515350026260753">Le siège de Carthage</a></b><br>
+<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 545 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Peindre une rue de Londres dans MS Paint"></a><br>
+<b><a href="https://x.com/UFO2002616/status/2131494081184567652">Peindre une rue de Londres dans MS Paint</a></b><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 519 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="Séquence d'ouverture d'un manga original"></a><br>
+<b><a href="https://x.com/studiomasakaki/status/2131552933556977959">Séquence d'ouverture d'un manga original</a></b><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 422 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="La Mer d'à côté, un court métrage de science-fiction"></a><br>
+<b><a href="https://x.com/gengdaJ/status/2131622534596718738">La Mer d'à côté, un court métrage de science-fiction</a></b><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 371 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Comment il voit le monde"></a><br>
+<b><a href="https://x.com/amritwt/status/2131607820596613532">Comment il voit le monde</a></b><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 369 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+</table>
+
+Autres sections : [🎮 Jeux](games.fr.md) · [🌍 Mondes et scènes 3D](3d-worlds.fr.md) · [🧰 Pages web et outils](web-and-tools.fr.md) · [🎬 Animation et films](animation.fr.md) · [🎞 Motion design et promos](video-motion-graphics.fr.md) · [📚 Explications et pédagogie](video-explainers.fr.md) · [🧊 3D et simulations](video-3d.fr.md) · [🕹 Jeux en vidéo](video-gameplay.fr.md)
+
+[← Retour à la liste](../README.fr.md)
