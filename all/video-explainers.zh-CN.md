@@ -1,4 +1,4 @@
-# 📚 讲解与科普 · 全部 12 个
+# 📚 讲解与科普 · 全部 13 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-explainers.md) · **简体中文** · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="给它一段自己的吉他课视频，它扒出了 TAB 谱，还做了一段逐个音符高亮的视频。"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">给它一段自己的吉他课视频，它扒出了 TAB 谱，还做了一段逐个音符高亮的视频。</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="让它分析维斯塔潘怎么赢下阿布扎比大奖赛，给三位车手打分，做成带箭头和旁白的解说视频。"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">让它分析维斯塔潘怎么赢下阿布扎比大奖赛，给三位车手打分，做成带箭头和旁白的解说视频。</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="讲解曲速引擎物理原理的科普视频。"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">讲解曲速引擎物理原理的科普视频。</a></b><br>
@@ -80,6 +86,8 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="作者让妈妈出题：讲讲金庙的简史和价值，这是它做的讲解视频。"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">作者让妈妈出题：讲讲金庙的简史和价值，这是它做的讲解视频。</a></b><br>

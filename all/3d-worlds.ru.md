@@ -1,4 +1,4 @@
-# 🌍 3D-миры и сцены · все 31
+# 🌍 3D-миры и сцены · все 32
 
 [← Назад к списку](../README.ru.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · **Русский**
 
@@ -54,19 +54,25 @@
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">Пост</a></sub><br>
+<sub>Нечто впечатляющее, что GPT-6.3 создал в постоянном режиме, пока автор спал.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Видео</a></sub><br>
 <sub>Личный бенчмарк автора: нюрнбергская рождественская ярмарка в браузере. GPT-6.3 Astra снова заметно улучшил результат.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="../assets/gifs/110.gif" width="100%" alt="Vibeland: MOSAIC"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland: MOSAIC</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ Видео</a></sub><br>
 <sub>Целый район, который только что сделал GPT-6.3 Astra, открыт для прогулки.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="../assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
@@ -79,14 +85,14 @@
 <sub><a href="https://x.com/Psythor">@Psythor</a> · ♥ 90 · <a href="https://x.com/Psythor/status/2131533997901517224">▶ Видео</a></sub><br>
 <sub>За час на режиме extra high модель отрендерила полную 3D-модель Conway Hall в центре Лондона. Можно кликать и исследовать.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/"><img src="../assets/gifs/040.gif" width="100%" alt="Kuroshio Tank: an online aquarium"></a><br>
 <b><a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/">Kuroshio Tank: an online aquarium</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 38 · <a href="https://x.com/midori_tatsuta/status/2131536175278305510">▶ Видео</a></sub><br>
 <sub>Аквариум, сделанный с GPT-6.3 Astra и Blender. Можно подплыть вплотную и покормить рыб.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hand-lyart.vercel.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Hand Study"></a><br>
 <b><a href="https://hand-lyart.vercel.app/">Hand Study</a></b><br>
@@ -99,14 +105,14 @@
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 31 · <a href="https://x.com/lucian__03/status/2131695712278819034">▶ Видео</a></sub><br>
 <sub>Веб-анимация на Three.js: кольцевой корабль приближается к чёрной дыре и пересекает горизонт событий; сгенерирована за 20 минут. Корабль, пламя двигателей, аккреционный диск и гравитационное линзирование — всё отрисовано кодом.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/"><img src="../assets/gifs/051.gif" width="100%" alt="Astra 6.3 photoreal 3D worlds (6 spaces)"></a><br>
 <b><a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Astra 6.3 photoreal 3D worlds (6 spaces)</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 29 · <a href="https://x.com/midori_tatsuta/status/2131616322828288062">▶ Видео</a></sub><br>
 <sub>Тест игровой основы, которую модель собрала в Blender, пока автор спал. Шесть пространств, по которым можно ходить.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths"></a><br>
 <b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths</a></b><br>
@@ -119,6 +125,8 @@
 <sub><a href="https://x.com/Unaamattiiinaa">@Unaamattiiinaa</a> · ♥ 20 · <a href="https://x.com/Unaamattiiinaa/status/2131714974854853001">▶ Видео</a></sub><br>
 <sub>Интерактивный 3D-обозреватель города на официальных открытых геоданных Цюриха, с первой попытки.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../assets/gifs/060.gif" width="100%" alt="NIGHT CITY 2077"></a><br>
 <b><a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn">NIGHT CITY 2077</a></b><br>
@@ -126,8 +134,6 @@
 <sub>Прогулка по городу в стиле Cyberpunk 2077: оригинальные модели зданий, движущийся транспорт, летающие машины, отражения дождливой ночи и электронный саундтрек. В том же посте есть TIDEBREAK, 3D-шутер, сделанный за 21 минуту.</sub><br>
 <sub><a href="https://gpt-astra-6-3-tidebreak.riba2534.cn/">TIDEBREAK</a> · <a href="https://gpt-astra-6-3-sundrift.riba2534.cn/">SUNDRIFT</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kawaguchiko-village.pages.dev"><img src="../assets/gifs/065.gif" width="100%" alt="Kawaguchiko Village"></a><br>
 <b><a href="https://kawaguchiko-village.pages.dev">Kawaguchiko Village</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 15 · <a href="https://x.com/tkm_hmng8/status/2131700242240442589">▶ Видео</a></sub><br>
 <sub>Веб-работа по одному запросу: сделать фейерверк из пуха одуванчика.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jovian-depths.vercel.app/"><img src="../assets/gifs/055.gif" width="100%" alt="Jovian Depths"></a><br>
 <b><a href="https://jovian-depths.vercel.app/">Jovian Depths</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 14 · <a href="https://x.com/AIandDesign/status/2131589796099469565">▶ Видео</a></sub><br>
 <sub>Полёт на three.js сквозь облака Юпитера, населённые жизнью, по мотивам «Космоса» Карла Сагана. Эта версия полностью переработана Astra 6.3.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skynet2000.github.io/shuiyue-garden/"><img src="../assets/gifs/067.gif" width="100%" alt="Shuiyue Garden"></a><br>
 <b><a href="https://skynet2000.github.io/shuiyue-garden/">Shuiyue Garden</a></b><br>
@@ -161,6 +167,8 @@
 <sub><a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 12 · <a href="https://x.com/camilocbarrera/status/2131764168717975633">▶ Видео</a></sub><br>
 <sub>Парящая библиотека Мехико, воссозданная в 3D. Ходите между подвешенными книжными полками, летайте рядом со скелетом кита и осматривайте её от дня до ночи.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://elloratemples.pages.dev"><img src="../assets/gifs/071.gif" width="100%" alt="Ellora Caves: Kailasa Temple"></a><br>
 <b><a href="https://elloratemples.pages.dev">Ellora Caves: Kailasa Temple</a></b><br>
@@ -168,8 +176,6 @@
 <sub>Храм Кайласа в Эллоре, вырубленный сверху вниз из единой скалы более 1 200 лет назад, воссозданный в 3D. Исходный код прилагается.</sub><br>
 <sub><a href="https://github.com/sansynx/elloracaves">Исходный код</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beyond-the-spiderverse.vercel.app/"><img src="../assets/gifs/074.gif" width="100%" alt="Halation Junction"></a><br>
 <b><a href="https://beyond-the-spiderverse.vercel.app/">Halation Junction</a></b><br>
@@ -182,14 +188,14 @@
 <sub><a href="https://x.com/DWUDatabase">@DWUDatabase</a> · ♥ 9 · <a href="https://x.com/DWUDatabase/status/2131744144347537717">Пост</a></sub><br>
 <sub>Автор прогнал стандартный тест изображений через Nano Banana 3, а затем попросил Astra 6.3 улучшить результат. Сцена в теме Доктора Кто.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beigaofeng.jamesx.pro/"><img src="../assets/gifs/078.gif" width="100%" alt="Cyber Beigaofeng"></a><br>
 <b><a href="https://beigaofeng.jamesx.pro/">Cyber Beigaofeng</a></b><br>
 <sub><a href="https://x.com/james_x">@james_x</a> · ♥ 8 · <a href="https://x.com/james_x/status/2131720721512685966">▶ Видео</a></sub><br>
 <sub>Ханчжоуский храм бога богатства Бэйгаофэн, перенесённый в сеть: входите в 3D, зажигайте благовония, загадывайте желание и тяните предсказание. Планировка максимально точно следует настоящему храму.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://glance3d.pages.dev/"><img src="../assets/gifs/117.gif" width="100%" alt="Distracted Boyfriend, now in 3D"></a><br>
 <b><a href="https://glance3d.pages.dev/">Distracted Boyfriend, now in 3D</a></b><br>
@@ -202,14 +208,14 @@
 <sub><a href="https://x.com/Duolinto">@Duolinto</a> · ♥ 7 · <a href="https://x.com/Duolinto/status/2131723239185375365">Пост</a></sub><br>
 <sub>Модель Iron Man Mark III, сделанная за 15 минут и показанная в 3D-шоуруме.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="Baoding in 1894"></a><br>
 <b><a href="https://jiegex.com/baoding/">Baoding in 1894</a></b><br>
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 5 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ Видео</a></sub><br>
 <sub>Город Баодин, каким он был 132 года назад, воссозданный за 39 минут: 3D-старый город площадью 2,43 км² с 6 904 домами, 16 284 деревьями и 30 местами для посещения, в одном HTML-файле менее 5 МБ.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-glasswork-home.notf0208.chatgpt.site/"><img src="../assets/gifs/090.gif" width="100%" alt="Glasswork: Saturday House"></a><br>
 <b><a href="https://play-glasswork-home.notf0208.chatgpt.site/">Glasswork: Saturday House</a></b><br>

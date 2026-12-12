@@ -1,4 +1,4 @@
-# 🎬 애니메이션과 영상 · 전체 6개
+# 🎬 애니메이션과 영상 · 전체 7개
 
 [← 메인 목록으로](../README.ko.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · **한국어** · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -45,6 +45,14 @@
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 202 · <a href="https://x.com/mweinbach/status/2131467878016700430">게시물</a></sub><br>
 <sub>Codex 클라우드 환경의 지속 모드에서 만든 3D 렌더링 단편. 렌더링은 Google Colab GPU, 음성은 Gemini API를 썼고 영상 생성은 쓰지 않았습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
+<b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 20 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 영상</a></sub><br>
+<sub>3분짜리 애니메이션 대결. Astra가 전투 전체를 안무하고 움직임을 음악에 맞춰 동기화했다.</sub>
 </td>
 </tr>
 </table>

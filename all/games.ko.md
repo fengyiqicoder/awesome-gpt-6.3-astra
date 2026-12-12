@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 65개
+# 🎮 게임 · 전체 67개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -107,6 +107,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 영상</a></sub><br>
+<sub>6.3 Astra와 두 번 대화해서 만든 작은 게임. 게임플레이는 Slay the Spire 2를 따랐고, 두 번째 대화에서 아트를 Persona 5 스타일로 바꿨다. Astra가 아트 에셋을 직접 생성했고 한 번에 제대로 나왔다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="../assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 영상</a></sub><br>
@@ -118,14 +124,14 @@
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 영상</a></sub><br>
 <sub>fal과 Astra 6.3으로 만든 키보드 탈출 게임. 오래 달릴수록 더 빨라집니다. 오픈 소스입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="../assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ 영상</a></sub><br>
 <sub>xhigh와 fast로 19분 만에 만든 마인크래프트. 제작자의 사용량은 거의 줄지 않았습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="../assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -138,14 +144,14 @@
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ 영상</a></sub><br>
 <sub>한 시간 만에 원샷으로 만든 오픈 월드 고양이 시뮬레이터. 모델이 게임플레이 영상도 직접 녹화했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="../assets/gifs/113.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ 영상</a></sub><br>
 <sub>3D 아쿠아리움 시뮬레이션: 수조 전체를 꾸미고, 물고기를 돌보고, 수질을 관리하고, 별도의 양육 수조에서 새 물고기를 번식시킵니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="../assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
@@ -158,14 +164,14 @@
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ 영상</a></sub><br>
 <sub>Team Fortress 2의 손맛을 원한 얼리 테스터가 만든 6대6 로봇 슈터.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://astraboy-sky-circuit.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
 <b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
 <sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ 영상</a></sub><br>
 <sub>fal MCP를 쓴 Codex가 콘셉트 아트를 생성한 뒤, Blender에서 게임 캐릭터를 모델링, 리깅, 애니메이션했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/"><img src="../assets/gifs/024.gif" width="100%" alt="Stellar Prompt"></a><br>
 <b><a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/">Stellar Prompt</a></b><br>
@@ -178,14 +184,14 @@
 <sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 130 · <a href="https://x.com/alightinastorm/status/2131667152197583020">▶ 영상</a></sub><br>
 <sub>2027년의 인간 창의성은 어떤 모습일지 묻자, 모델이 게임으로 답했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley: Ski Resort Tycoon"></a><br>
 <b><a href="https://summit-valley.vercel.app/">Summit Valley: Ski Resort Tycoon</a></b><br>
 <sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 130 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ 영상</a></sub><br>
 <sub>하룻밤에 만든 게임: 슬로프와 리프트를 설계하고, 내가 만든 슬로프를 1인칭으로 타고, 재무와 목표를 관리합니다. 스키어마다 저마다의 욕구가 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini: A seaside 7-Eleven"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html">Konbini: A seaside 7-Eleven</a></b><br>
@@ -198,20 +204,28 @@
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 121 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ 영상</a></sub><br>
 <sub>fal과 Astra 6.3으로 30분 만에 만든 백룸 카툰 호러 게임. 오픈 소스입니다.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kowloon-afterimage.vercel.app/"><img src="../assets/gifs/224.gif" width="100%" alt="Kowloon Afterimage"></a><br>
+<b><a href="https://kowloon-afterimage.vercel.app/">Kowloon Afterimage</a></b><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 113 · <a href="https://x.com/0xTanlang/status/2131690583085527332">▶ 영상</a></sub><br>
+<sub>단 18분 만에 만든, 용량이 604 KB밖에 안 되는 게임.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="../assets/gifs/045.gif" width="100%" alt="LAST LIGHT: MANHATTAN"></a><br>
 <b><a href="https://play-last-light.kumodeckreview.chatgpt.site/">LAST LIGHT: MANHATTAN</a></b><br>
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 110 · <a href="https://x.com/notf/status/2131515537612214365">▶ 영상</a></sub><br>
 <sub>Unreal이나 Three.js 없이 Rust로 쓴 뉴욕 거리 좀비 전투 게임. 도시와 캐릭터의 3D 모델링, 리깅, 모션을 모델이 약 20분 만에 직접 했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vertical-tower-rpn.rpn24.chatgpt.site"><img src="../assets/gifs/046.gif" width="100%" alt="VERTICAL: Tower Simulator"></a><br>
 <b><a href="https://vertical-tower-rpn.rpn24.chatgpt.site">VERTICAL: Tower Simulator</a></b><br>
 <sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 85 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ 영상</a></sub><br>
 <sub>비행기에서 즐길 3D Sim Tower를 요청하자 모델이 15분 만에 내놓았습니다: 30개 층을 짓고, 임대료를 걷고, 엘리베이터를 관리하고, 입주자를 만족시키고, 확대해서 개개인의 하루를 따라갈 수 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://typegpu-kit-slipstream.vercel.app/"><img src="../assets/gifs/035.gif" width="100%" alt="Slipstream"></a><br>
 <b><a href="https://typegpu-kit-slipstream.vercel.app/">Slipstream</a></b><br>
@@ -224,14 +238,14 @@
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 65 · <a href="https://x.com/notf/status/2131562506388955328">▶ 영상</a></sub><br>
 <sub>게임 엔진도 물리 라이브러리도 없습니다. 건물을 때려 부수고 잔해를 집어 던지면 더 잘게 부서집니다. 파괴 물리는 Rust로 직접 작성했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/"><img src="../assets/gifs/047.gif" width="100%" alt="Mitsubachi Biyori"></a><br>
 <b><a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/">Mitsubachi Biyori</a></b><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 62 · <a href="https://x.com/studio_yebisu/status/2131575108435378494">▶ 영상</a></sub><br>
 <sub>휴대폰에서도 플레이되는 작은 원샷 게임. 제작자가 답글에 프롬프트를 공유했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://skyrift.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/048.gif" width="100%" alt="SKYRIFT"></a><br>
 <b><a href="https://skyrift.lucian-sw-kim.chatgpt.site">SKYRIFT</a></b><br>
@@ -244,14 +258,14 @@
 <sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 51 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ 영상</a></sub><br>
 <sub>동네 가게를 다루는 아이들용 스타듀 밸리 풍 게임. 제작자는 토큰이 바닥날 때까지 밤새 만들게 두었습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ygg.lanshuagent.com"><img src="../assets/gifs/039.gif" width="100%" alt="Cloudcrown Valley"></a><br>
 <b><a href="https://ygg.lanshuagent.com">Cloudcrown Valley</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 43 · <a href="https://x.com/lanshu/status/2131520819851592024">▶ 영상</a></sub><br>
 <sub>한 문장으로 32분 만에 만든 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall-pi.vercel.app/"><img src="../assets/gifs/050.gif" width="100%" alt="RIFTFALL: The Last Beacon"></a><br>
 <b><a href="https://riftfall-pi.vercel.app/">RIFTFALL: The Last Beacon</a></b><br>
@@ -264,14 +278,14 @@
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · ♥ 28 · <a href="https://x.com/25THPRMR/status/2131526072986460421">▶ 영상</a></sub><br>
 <sub>제작자가 원샷이라고 말하는, Spawn 위의 좀비 아레나 게임.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village"></a><br>
 <b><a href="https://koharu-village.pages.dev/">Koharu Village</a></b><br>
 <sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 27 · <a href="https://x.com/paarangatrai/status/2131496015996019057">▶ 영상</a></sub><br>
 <sub>프롬프트 한 줄로 만든 일본 마을 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@aianddesign/pulse-evolved"><img src="../assets/gifs/054.gif" width="100%" alt="PULSE//EVOLVED"></a><br>
 <b><a href="https://www.spawn.co/@aianddesign/pulse-evolved">PULSE//EVOLVED</a></b><br>
@@ -285,14 +299,14 @@
 <sub>하룻밤 사이 6.3 Astra가 OG Snipes를 리믹스해 OG Warfare와 OG Shotties 두 개의 새 게임을 만들었고, 새 맵 24개와 새 무기 114개를 추가했습니다.</sub><br>
 <sub><a href="https://opengame.io/@fate/og-shotties">OG Shotties</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN"></a><br>
 <b><a href="https://pelicanrun.pages.dev">PELICAN RUN</a></b><br>
 <sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 21 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ 영상</a></sub><br>
 <sub>수년간 AI 벤치마크에서 자전거를 타 온 펠리컨이 마침내 자유를 얻습니다: AI 연구소에서 자전거로 탈출하는 3D 게임. 엔드리스 모드입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rs.devsecai.sh"><img src="../assets/gifs/057.gif" width="100%" alt="Rogue Signal"></a><br>
 <b><a href="https://rs.devsecai.sh">Rogue Signal</a></b><br>
@@ -306,14 +320,14 @@
 <sub>제작자의 주간 사용량 1% 미만으로 25분 만에 만들었고, 완전한 오픈 소스입니다. 같은 제작자가 원샷 작품 Starfall Vale도 올렸습니다.</sub><br>
 <sub><a href="https://patch.gg/rehan/starfall-vale">Starfall Vale</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://covelet.oooo.so"><img src="../assets/gifs/061.gif" width="100%" alt="Covelet"></a><br>
 <b><a href="http://covelet.oooo.so">Covelet</a></b><br>
 <sub><a href="https://x.com/cats_juice">@cats_juice</a> · ♥ 17 · <a href="https://x.com/cats_juice/status/2131682750428275027">▶ 영상</a></sub><br>
 <sub>출시 예정작 Sandcastle을 20분 만에 해석한 작품. 제작자는 디테일은 원작과 다르지만 전체적인 효과는 인상적이라고 합니다. 런칭 영상은 모델이 10분 더 걸렸습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://set-game-bay.vercel.app/"><img src="../assets/gifs/062.gif" width="100%" alt="Set Game"></a><br>
 <b><a href="https://set-game-bay.vercel.app/">Set Game</a></b><br>
@@ -326,14 +340,14 @@
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 16 · <a href="https://x.com/jev_chat/status/2131660559250862130">게시물</a></sub><br>
 <sub>제작자가 한 문장에서 나왔다고 말하는 5대5 전투 게임.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall.x402card.chatgpt.site"><img src="../assets/gifs/064.gif" width="100%" alt="WARVERSE"></a><br>
 <b><a href="https://riftfall.x402card.chatgpt.site">WARVERSE</a></b><br>
 <sub><a href="https://x.com/sciencedegens">@sciencedegens</a> · ♥ 15 · <a href="https://x.com/sciencedegens/status/2131693030810001428">▶ 영상</a></sub><br>
 <sub>Dota를 만들 수 있느냐고 묻자, 모델이 18분 뒤 브라우저용 3D Dota 풍 게임을 내놓았습니다: 영웅 5명, 스킬 20개, 3개 라인, 정글 캠프, 타워, 아이템 상점, 시야 안개, 디나이까지 있습니다. 이어 50경기를 시뮬레이션해 밸런스를 테스트했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tidal-post-voyage.yiq74773.chatgpt.site"><img src="../assets/gifs/068.gif" width="100%" alt="Tidal Post"></a><br>
 <b><a href="https://tidal-post-voyage.yiq74773.chatgpt.site">Tidal Post</a></b><br>
@@ -346,14 +360,14 @@
 <sub><a href="https://x.com/Ibrahim68824060">@Ibrahim68824060</a> · ♥ 11 · <a href="https://x.com/Ibrahim68824060/status/2131731397744214426">▶ 영상</a></sub><br>
 <sub>Remix에서 만든 주차 게임: 30개 레벨, 더 똑똑해진 주차 판정, 초보자도 쉬운 드리프트 보조, 3가지 카메라 모드.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://racklab.eriktaveras.com/"><img src="../assets/gifs/073.gif" width="100%" alt="Racklab Tycoon"></a><br>
 <b><a href="https://racklab.eriktaveras.com/">Racklab Tycoon</a></b><br>
 <sub><a href="https://x.com/ErikTaveras">@ErikTaveras</a> · ♥ 11 · <a href="https://x.com/ErikTaveras/status/2131756709790031966">게시물</a></sub><br>
 <sub>제작자가 홈랩 영상을 건네 장비를 3D로 재현하게 했더니, 타이쿤 게임으로 만들 만큼 결과가 좋았습니다. 3D 모델부터 게임 로직, 케이블 물리, 네트워킹까지 Astra가 모두 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-gt.vercel.app/"><img src="../assets/gifs/075.gif" width="100%" alt="SUNBREAK GT"></a><br>
 <b><a href="https://sunbreak-gt.vercel.app/">SUNBREAK GT</a></b><br>
@@ -367,14 +381,14 @@
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 8 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 만든, 휴대폰에서 돌려 볼 수 있는 고양이. 그 안에 고양이 세 마리가 숨어 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="../assets/gifs/080.gif" width="100%" alt="Pocket QB"></a><br>
 <b><a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/">Pocket QB</a></b><br>
 <sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 8 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ 영상</a></sub><br>
 <sub>3점 뒤진 채 남은 시간 1:48, 타임아웃 두 번, 남은 거리 70야드. 매일 새로운 도전이 나오는 쿼터백 미니 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-skate-bay.toastydish.chatgpt.site"><img src="../assets/gifs/083.gif" width="100%" alt="Sunbreak Skate: Lighthouse Run"></a><br>
 <b><a href="https://sunbreak-skate-bay.toastydish.chatgpt.site">Sunbreak Skate: Lighthouse Run</a></b><br>
@@ -387,14 +401,14 @@
 <sub><a href="https://x.com/M_MasoodArain">@M_MasoodArain</a> · ♥ 7 · <a href="https://x.com/M_MasoodArain/status/2131762455236018307">▶ 영상</a></sub><br>
 <sub>작동하는 놀이기구 4개, 제트팩과 도구, 숨겨진 별 24개가 있는 살아 있는 3D 장난감 세계. 게임 전체가 1 MB 미만입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://greenland.imunclecow.com/"><img src="../assets/gifs/116.gif" width="100%" alt="Oasis: Windrest Plains"></a><br>
 <b><a href="https://greenland.imunclecow.com/">Oasis: Windrest Plains</a></b><br>
 <sub><a href="https://x.com/WWTLitee">@WWTLitee</a> · ♥ 7 · <a href="https://x.com/WWTLitee/status/2131607577398300958">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 30분 만에 만든 Oasis라는 데모.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="../assets/gifs/119.gif" width="100%" alt="Picking Stars"></a><br>
 <b><a href="https://pick-stars.shiningbanjo2.chatgpt.site/">Picking Stars</a></b><br>
@@ -407,14 +421,14 @@
 <sub><a href="https://x.com/swhan0329">@swhan0329</a> · ♥ 6 · <a href="https://x.com/swhan0329/status/2131703986080399698">▶ 영상</a></sub><br>
 <sub>모바일 광고에서 계속 보이는 그 게임을 좀비 아포칼립스로 바꿨습니다: 좀비 8종, 폐허가 된 구역 4곳, 12개 웨이브.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride-3d-7rd.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride-3d-7rd.pages.dev">Pelican Ride</a></b><br>
 <sub><a href="https://x.com/yangtingxiao">@yangtingxiao</a> · ♥ 6 · <a href="https://x.com/yangtingxiao/status/2131608054420701636">게시물</a></sub><br>
 <sub>자전거를 타는 펠리컨을 다룬 레벨제 게임.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://deaglepc.github.io/ares-mars-ride/"><img src="../assets/gifs/082.gif" width="100%" alt="ARES: Mars Ride"></a><br>
 <b><a href="https://deaglepc.github.io/ares-mars-ride/">ARES: Mars Ride</a></b><br>
@@ -427,14 +441,14 @@
 <sub><a href="https://x.com/futsalOORer">@futsalOORer</a> · ♥ 5 · <a href="https://x.com/futsalOORer/status/2131525983291478266">게시물</a></sub><br>
 <sub>과거의 나와 협력하는 퍼즐: 60초 동안의 행동을 녹화하고, 시간을 되감고, 이전의 내가 스위치를 누르고 있는 사이 문을 통과합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cyberrun-afterdark.brzzy.chatgpt.site"><img src="../assets/gifs/087.gif" width="100%" alt="CYBERRUN: Night City Racing"></a><br>
 <b><a href="https://cyberrun-afterdark.brzzy.chatgpt.site">CYBERRUN: Night City Racing</a></b><br>
 <sub><a href="https://x.com/ggabrielmmm">@ggabrielmmm</a> · ♥ 5 · <a href="https://x.com/ggabrielmmm/status/2131760289792110981">게시물</a></sub><br>
 <sub>멀티플레이 사이버트럭 레이싱 게임: 오픈 월드 사이버펑크 도시를 탐험하고, 친구와 경주하고, 네온이 켜진 거리에서 180 mph까지 달립니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ducksphere.com/game/duck-simulator"><img src="../assets/gifs/088.gif" width="100%" alt="Duck Simulator"></a><br>
 <b><a href="https://ducksphere.com/game/duck-simulator">Duck Simulator</a></b><br>

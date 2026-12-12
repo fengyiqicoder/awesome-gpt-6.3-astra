@@ -1,4 +1,4 @@
-# 🎬 Animation et films · les 6
+# 🎬 Animation et films · les 7
 
 [← Retour à la liste](../README.fr.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · **Français** · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -45,6 +45,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling : The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 202 · <a href="https://x.com/mweinbach/status/2131467878016700430">Publication</a></sub><br>
 <sub>Un court métrage rendu en 3D dans un environnement cloud Codex en mode persistance, avec des GPU Google Colab pour le rendu et l'API Gemini pour les voix. Aucune génération vidéo.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
+<b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 20 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Vidéo</a></sub><br>
+<sub>Un duel animé de 3 minutes. Astra a chorégraphié tout le combat et synchronisé le mouvement avec la musique.</sub>
 </td>
 </tr>
 </table>

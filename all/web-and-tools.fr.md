@@ -1,4 +1,4 @@
-# 🧰 Pages web et outils · les 17
+# 🧰 Pages web et outils · les 20
 
 [← Retour à la liste](../README.fr.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · **Français** · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -108,16 +108,37 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
+<b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 45 · <a href="https://x.com/mweinbach/status/2131473339461869600">Publication</a></sub><br>
+<sub>Un moteur de jeu natif en Swift que GPT 6.3 Astra a commencé à construire de zéro.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://samg-coder.github.io/OpenBarcode/"><img src="../assets/gifs/227.gif" width="100%" alt="OpenBarcode"></a><br>
+<b><a href="https://samg-coder.github.io/OpenBarcode/">OpenBarcode</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 13 · <a href="https://x.com/SamGCoder/status/2131576417083363485">▶ Vidéo</a></sub><br>
+<sub>Conçu et mis en ligne en 2 heures 10 : scannez le stock, créez des étiquettes et imprimez des PDF dans votre navigateur. Rust et WASM, open source.</sub><br>
+<sub><a href="https://github.com/SamG-Coder/OpenBarcode">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ Vidéo</a></sub><br>
 <sub>Une machine à billes qui joue le thème de Pokémon.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space : 3D World Explorer"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space : 3D World Explorer</a></b><br>
 <sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 8 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ Vidéo</a></sub><br>
 <sub>Un explorateur de fond de carte 3D pour mobile qu'Astra 6.3 vient de remettre à neuf : plus rapide, plus léger et plus lumineux.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS"><img src="../assets/gifs/228.gif" width="100%" alt="Astra6.3TestLimit-OS"></a><br>
+<b><a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS">Astra6.3TestLimit-OS</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2131613999179702446">Publication</a></sub><br>
+<sub>Le prompt : écrire de zéro un système d'exploitation pleinement fonctionnel, de mémoire, sans recherche sur internet, en C brut ou en assembleur, performant et léger. Astra 6.3 Max Fast l'a fait en 23 minutes.</sub>
 </td>
 </tr>
 </table>

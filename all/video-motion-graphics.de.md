@@ -1,4 +1,4 @@
-# 🎞 Motion Graphics & Promos · alle 26
+# 🎞 Motion Graphics & Promos · alle 29
 
 [← Zurück zur Liste](../README.de.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · **Deutsch** · [Русский](video-motion-graphics.ru.md)
 
@@ -41,13 +41,19 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra in DaVinci über MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra in DaVinci über MCP</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="Fantaisie-Impromptu als Klavierrolle mit physikalisch modelliertem Klavier"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">Fantaisie-Impromptu als Klavierrolle mit physikalisch modelliertem Klavier</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="Eine Marke aus einem Prompt"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">Eine Marke aus einem Prompt</a></b><br>
@@ -60,14 +66,14 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="Ein Launch-Video in 26 Minuten"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">Ein Launch-Video in 26 Minuten</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="Eine Komposition in einem Rutsch"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">Eine Komposition in einem Rutsch</a></b><br>
@@ -80,14 +86,14 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Motion-Design-Video für 4,36 $"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">Motion-Design-Video für 4,36 $</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="Ein 4K-Musikvideo, eine Einstellung nach der anderen"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">Ein 4K-Musikvideo, eine Einstellung nach der anderen</a></b><br>
@@ -98,6 +104,20 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="Ein Werbefilm für Hangzhou aus einem Satz"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">Ein Werbefilm für Hangzhou aus einem Satz</a></b><br>
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="Eine 6.3-Siegbildschirm-Animation"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">Eine 6.3-Siegbildschirm-Animation</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 710 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="Ein Studio im Live2D-Stil zum Animieren von Illustrationen"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">Ein Studio im Live2D-Stil zum Animieren von Illustrationen</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 686 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

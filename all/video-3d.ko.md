@@ -1,4 +1,4 @@
-# 🧊 3D와 시뮬레이션 · 전체 30개
+# 🧊 3D와 시뮬레이션 · 전체 32개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · **한국어** · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -75,19 +75,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="TSMC 팹 1인칭 시점 워크스루"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">TSMC 팹 1인칭 시점 워크스루</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="Zillow 링크로 만든 집 둘러보기 영상"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">Zillow 링크로 만든 집 둘러보기 영상</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="폐허가 된 도시"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">폐허가 된 도시</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="../assets/gifs/156.gif" width="100%" alt="처음부터 만든 PS5 3D 모델"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">처음부터 만든 PS5 3D 모델</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.3k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="Blender로 처음부터 만든 WALL·E"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">Blender로 처음부터 만든 WALL·E</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.2k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dkundel/status/2131537806073684464"><img src="../assets/gifs/162.gif" width="100%" alt="처음부터 만든 렌더러로 40초간 달리는 숲길 드라이브"></a><br>
 <b><a href="https://x.com/dkundel/status/2131537806073684464">처음부터 만든 렌더러로 40초간 달리는 숲길 드라이브</a></b><br>
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.1k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/udiWertheimer/status/2131618575257346511"><img src="../assets/gifs/167.gif" width="100%" alt="Astra 6.3: Doomsday"></a><br>
 <b><a href="https://x.com/udiWertheimer/status/2131618575257346511">Astra 6.3: Doomsday</a></b><br>
 <sub><a href="https://x.com/udiWertheimer">@udiWertheimer</a> · ♥ 1.0k · <a href="https://x.com/udiWertheimer/status/2131618575257346511">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Melothemyth777/status/2131670599596650608"><img src="../assets/gifs/173.gif" width="100%" alt="V8 엔진에서 시작하는 Ferrari 458 Italia"></a><br>
 <b><a href="https://x.com/Melothemyth777/status/2131670599596650608">V8 엔진에서 시작하는 Ferrari 458 Italia</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/skirano">@skirano</a> · ♥ 807 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Blender로 만든 청명상하도 단편 영화"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">Blender로 만든 청명상하도 단편 영화</a></b><br>
 <sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 767 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="성(城) 벤치마크"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">성(城) 벤치마크</a></b><br>
@@ -160,14 +166,14 @@
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 751 · <a href="https://x.com/Octoberry/status/2130941699446734966">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131681890008441060"><img src="../assets/gifs/186.gif" width="100%" alt="Midjourney 이미지를 애니메이션 Blender 장면으로"></a><br>
 <b><a href="https://x.com/maxescu/status/2131681890008441060">Midjourney 이미지를 애니메이션 Blender 장면으로</a></b><br>
 <sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 736 · <a href="https://x.com/maxescu/status/2131681890008441060">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="$9.74로 만든 몽환적인 Three.js 장면"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">$9.74로 만든 몽환적인 Three.js 장면</a></b><br>
@@ -180,14 +186,14 @@
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 533 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="삼체의 물방울"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">삼체의 물방울</a></b><br>
 <sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 413 · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="../assets/gifs/214.gif" width="100%" alt="3D로 나를 놀라게 해 줘"></a><br>
 <b><a href="https://x.com/kdnbmb/status/2131493724316213388">3D로 나를 놀라게 해 줘</a></b><br>
@@ -198,6 +204,14 @@
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="네이티브 4K Blender Cycles로 만든 집 데모"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">네이티브 4K Blender Cycles로 만든 집 데모</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 355 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="30분 작업으로 만든 Blender 장면"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">30분 작업으로 만든 Blender 장면</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 352 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

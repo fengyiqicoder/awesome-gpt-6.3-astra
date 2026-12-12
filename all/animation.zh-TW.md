@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 6 個
+# 🎬 動畫與短片 · 全部 7 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -45,6 +45,14 @@
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home 渲染短片</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 202 · <a href="https://x.com/mweinbach/status/2131467878016700430">原文</a></sub><br>
 <sub>在 Codex 雲端環境裡用 persistent 模式做的 3D 渲染短片：用 Google Colab 的 GPU 渲染，Gemini API 配音，沒用影片生成。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice 程式化動畫對決"></a><br>
+<b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice 程式化動畫對決</a></b><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 20 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 影片</a></sub><br>
+<sub>一支 3 分鐘的動畫打鬥：整場打鬥都是它編排的，動作和音樂同步。</sub>
 </td>
 </tr>
 </table>

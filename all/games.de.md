@@ -1,4 +1,4 @@
-# 🎮 Spiele · alle 65
+# 🎮 Spiele · alle 67
 
 [← Zurück zur Liste](../README.de.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · **Deutsch** · [Русский](games.ru.md)
 
@@ -107,6 +107,12 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ Video</a></sub><br>
+<sub>Ein kleines Spiel aus zwei Gesprächsrunden mit 6.3 Astra. Das Gameplay orientiert sich an Slay the Spire 2, in der zweiten Runde wurde die Grafik im Stil von Persona 5 neu gestaltet. Astra hat die Grafikassets selbst erzeugt und gleich beim ersten Mal richtig hinbekommen.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="../assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ Video</a></sub><br>
@@ -118,14 +124,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ Video</a></sub><br>
 <sub>Ein Tastatur-Fluchtspiel, gemacht mit fal und Astra 6.3. Je länger du läufst, desto schneller wirst du. Open Source.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="../assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ Video</a></sub><br>
 <sub>Minecraft in 19 Minuten, mit xhigh und fast. Der Verbrauch des Entwicklers bewegte sich kaum.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="../assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -138,14 +144,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ Video</a></sub><br>
 <sub>Ein Open-World-Katzensimulator, in einer Stunde in einem Rutsch entstanden. Das Modell hat auch das Gameplay-Video aufgenommen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="../assets/gifs/113.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ Video</a></sub><br>
 <sub>Eine 3D-Aquariumsimulation: das ganze Becken gestalten, die Fische pflegen, die Wasserqualität im Griff behalten und in einem eigenen Aufzuchtbecken neue Fische züchten.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="../assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
@@ -158,14 +164,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ Video</a></sub><br>
 <sub>Ein 6-gegen-6-Roboter-Shooter von einem frühen Tester, der das Spielgefühl von Team Fortress 2 wollte.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://astraboy-sky-circuit.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
 <b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
 <sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ Video</a></sub><br>
 <sub>Codex mit dem fal-MCP erzeugte die Concept Art und modellierte, riggte und animierte dann die Spielfigur in Blender.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/"><img src="../assets/gifs/024.gif" width="100%" alt="Stellar Prompt"></a><br>
 <b><a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/">Stellar Prompt</a></b><br>
@@ -178,14 +184,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 130 · <a href="https://x.com/alightinastorm/status/2131667152197583020">▶ Video</a></sub><br>
 <sub>Auf die Frage, wie menschliche Kreativität 2027 aussehen wird, antwortete das Modell mit einem Spiel.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley: Ski Resort Tycoon"></a><br>
 <b><a href="https://summit-valley.vercel.app/">Summit Valley: Ski Resort Tycoon</a></b><br>
 <sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 130 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ Video</a></sub><br>
 <sub>Ein Projekt über Nacht: Pisten und Lifte entwerfen, eigene Abfahrten in der Ego-Perspektive fahren, Finanzen und Ziele im Blick behalten. Jeder Skifahrer hat eigene Wünsche.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini: A seaside 7-Eleven"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html">Konbini: A seaside 7-Eleven</a></b><br>
@@ -198,20 +204,28 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 121 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ Video</a></sub><br>
 <sub>Ein Backrooms-Cartoon-Horrorspiel, in 30 Minuten mit fal und Astra 6.3 gebaut. Open Source.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://kowloon-afterimage.vercel.app/"><img src="../assets/gifs/224.gif" width="100%" alt="Kowloon Afterimage"></a><br>
+<b><a href="https://kowloon-afterimage.vercel.app/">Kowloon Afterimage</a></b><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 113 · <a href="https://x.com/0xTanlang/status/2131690583085527332">▶ Video</a></sub><br>
+<sub>Ein Spiel, das in nur 18 Minuten entstand und nur 604 KB groß ist.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="../assets/gifs/045.gif" width="100%" alt="LAST LIGHT: MANHATTAN"></a><br>
 <b><a href="https://play-last-light.kumodeckreview.chatgpt.site/">LAST LIGHT: MANHATTAN</a></b><br>
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 110 · <a href="https://x.com/notf/status/2131515537612214365">▶ Video</a></sub><br>
 <sub>Ein Zombie-Kampfspiel auf den Straßen von New York, in Rust geschrieben, ohne Unreal oder Three.js. Das Modell hat das 3D-Modellieren, Riggen und die Bewegungen für Stadt und Figuren selbst übernommen, in etwa 20 Minuten.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vertical-tower-rpn.rpn24.chatgpt.site"><img src="../assets/gifs/046.gif" width="100%" alt="VERTICAL: Tower Simulator"></a><br>
 <b><a href="https://vertical-tower-rpn.rpn24.chatgpt.site">VERTICAL: Tower Simulator</a></b><br>
 <sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 85 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ Video</a></sub><br>
 <sub>Auf die Bitte um ein 3D-Sim-Tower zum Spielen im Flugzeug lieferte das Modell in 15 Minuten: 30 Stockwerke bauen, Miete kassieren, Aufzüge verwalten, Mieter zufriedenstellen und einzelnen Personen durch ihren Tag folgen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://typegpu-kit-slipstream.vercel.app/"><img src="../assets/gifs/035.gif" width="100%" alt="Slipstream"></a><br>
 <b><a href="https://typegpu-kit-slipstream.vercel.app/">Slipstream</a></b><br>
@@ -224,14 +238,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 65 · <a href="https://x.com/notf/status/2131562506388955328">▶ Video</a></sub><br>
 <sub>Keine Game-Engine und keine Physikbibliothek: Schlage Gebäude ein, heb die Trümmer auf und wirf sie, damit sie weiter zerbrechen. Die Zerstörungsphysik ist von Hand in Rust geschrieben.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/"><img src="../assets/gifs/047.gif" width="100%" alt="Mitsubachi Biyori"></a><br>
 <b><a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/">Mitsubachi Biyori</a></b><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 62 · <a href="https://x.com/studio_yebisu/status/2131575108435378494">▶ Video</a></sub><br>
 <sub>Ein kleines Spiel in einem Rutsch, das auch auf dem Handy läuft. Der Entwickler hat den Prompt in den Antworten geteilt.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://skyrift.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/048.gif" width="100%" alt="SKYRIFT"></a><br>
 <b><a href="https://skyrift.lucian-sw-kim.chatgpt.site">SKYRIFT</a></b><br>
@@ -244,14 +258,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 51 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ Video</a></sub><br>
 <sub>Ein Spiel im Stil von Stardew Valley für Kinder, in dem es um Geschäfte in der Nachbarschaft geht. Der Entwickler ließ es über Nacht bauen, bis die Tokens aufgebraucht waren.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://ygg.lanshuagent.com"><img src="../assets/gifs/039.gif" width="100%" alt="Cloudcrown Valley"></a><br>
 <b><a href="https://ygg.lanshuagent.com">Cloudcrown Valley</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 43 · <a href="https://x.com/lanshu/status/2131520819851592024">▶ Video</a></sub><br>
 <sub>Ein Spiel, in 32 Minuten aus einem einzigen Satz entstanden.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall-pi.vercel.app/"><img src="../assets/gifs/050.gif" width="100%" alt="RIFTFALL: The Last Beacon"></a><br>
 <b><a href="https://riftfall-pi.vercel.app/">RIFTFALL: The Last Beacon</a></b><br>
@@ -264,14 +278,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · ♥ 28 · <a href="https://x.com/25THPRMR/status/2131526072986460421">▶ Video</a></sub><br>
 <sub>Ein Zombie-Arena-Spiel auf Spawn, das laut Entwickler in einem Rutsch entstand.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village"></a><br>
 <b><a href="https://koharu-village.pages.dev/">Koharu Village</a></b><br>
 <sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 27 · <a href="https://x.com/paarangatrai/status/2131496015996019057">▶ Video</a></sub><br>
 <sub>Ein Spiel über ein japanisches Dorf, aus einer einzigen Prompt-Zeile gebaut.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@aianddesign/pulse-evolved"><img src="../assets/gifs/054.gif" width="100%" alt="PULSE//EVOLVED"></a><br>
 <b><a href="https://www.spawn.co/@aianddesign/pulse-evolved">PULSE//EVOLVED</a></b><br>
@@ -285,14 +299,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Über Nacht hat 6.3 Astra OG Snipes zu zwei neuen Spielen geremixt, OG Warfare und OG Shotties, mit 24 neuen Karten und 114 neuen Waffen.</sub><br>
 <sub><a href="https://opengame.io/@fate/og-shotties">OG Shotties</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN"></a><br>
 <b><a href="https://pelicanrun.pages.dev">PELICAN RUN</a></b><br>
 <sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 21 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ Video</a></sub><br>
 <sub>Nach Jahren auf Fahrrädern für KI-Benchmarks bekommt der Pelikan seine Freiheit: ein 3D-Spiel, in dem er aus einem KI-Labor radelt. Im Endlosmodus.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://rs.devsecai.sh"><img src="../assets/gifs/057.gif" width="100%" alt="Rogue Signal"></a><br>
 <b><a href="https://rs.devsecai.sh">Rogue Signal</a></b><br>
@@ -306,14 +320,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>In 25 Minuten gebaut und mit weniger als 1 % des Wochenkontingents des Entwicklers, vollständig Open Source. Derselbe Entwickler hat auch Starfall Vale gepostet, ebenfalls in einem Rutsch.</sub><br>
 <sub><a href="https://patch.gg/rehan/starfall-vale">Starfall Vale</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="http://covelet.oooo.so"><img src="../assets/gifs/061.gif" width="100%" alt="Covelet"></a><br>
 <b><a href="http://covelet.oooo.so">Covelet</a></b><br>
 <sub><a href="https://x.com/cats_juice">@cats_juice</a> · ♥ 17 · <a href="https://x.com/cats_juice/status/2131682750428275027">▶ Video</a></sub><br>
 <sub>Eine Version des kommenden Spiels Sandcastle in 20 Minuten. Der Entwickler sagt, die Details stimmen nicht mit dem Original überein, die Gesamtwirkung sei aber beeindruckend. Das Launch-Video brauchte weitere 10 Minuten.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://set-game-bay.vercel.app/"><img src="../assets/gifs/062.gif" width="100%" alt="Set Game"></a><br>
 <b><a href="https://set-game-bay.vercel.app/">Set Game</a></b><br>
@@ -326,14 +340,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 16 · <a href="https://x.com/jev_chat/status/2131660559250862130">Post</a></sub><br>
 <sub>Ein 5-gegen-5-Kampfspiel, das laut Entwickler aus einem einzigen Satz entstand.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall.x402card.chatgpt.site"><img src="../assets/gifs/064.gif" width="100%" alt="WARVERSE"></a><br>
 <b><a href="https://riftfall.x402card.chatgpt.site">WARVERSE</a></b><br>
 <sub><a href="https://x.com/sciencedegens">@sciencedegens</a> · ♥ 15 · <a href="https://x.com/sciencedegens/status/2131693030810001428">▶ Video</a></sub><br>
 <sub>Auf die Frage, ob es Dota machen könne, lieferte das Modell 18 Minuten später ein 3D-Dota-Spiel im Browser: 5 Helden, 20 Fähigkeiten, drei Lanes, Dschungel-Camps, Türme, ein Item-Shop, Nebel des Krieges und sogar Denying. Danach simulierte es 50 Matches, um die Balance zu testen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tidal-post-voyage.yiq74773.chatgpt.site"><img src="../assets/gifs/068.gif" width="100%" alt="Tidal Post"></a><br>
 <b><a href="https://tidal-post-voyage.yiq74773.chatgpt.site">Tidal Post</a></b><br>
@@ -346,14 +360,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/Ibrahim68824060">@Ibrahim68824060</a> · ♥ 11 · <a href="https://x.com/Ibrahim68824060/status/2131731397744214426">▶ Video</a></sub><br>
 <sub>Ein Einparkspiel auf Remix: dreißig Level, klügere Einparkerkennung, eine Drift-Hilfe für Einsteiger und drei Kameramodi.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://racklab.eriktaveras.com/"><img src="../assets/gifs/073.gif" width="100%" alt="Racklab Tycoon"></a><br>
 <b><a href="https://racklab.eriktaveras.com/">Racklab Tycoon</a></b><br>
 <sub><a href="https://x.com/ErikTaveras">@ErikTaveras</a> · ♥ 11 · <a href="https://x.com/ErikTaveras/status/2131756709790031966">Post</a></sub><br>
 <sub>Der Entwickler gab Astra ein Video seines Homelabs, damit es die Geräte in 3D nachbaut, und das Ergebnis war gut genug für ein Tycoon-Spiel. Astra hat alles gemacht, von den 3D-Modellen bis zur Spiellogik, Kabelphysik und Netzwerktechnik.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-gt.vercel.app/"><img src="../assets/gifs/075.gif" width="100%" alt="SUNBREAK GT"></a><br>
 <b><a href="https://sunbreak-gt.vercel.app/">SUNBREAK GT</a></b><br>
@@ -367,14 +381,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 8 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ Video</a></sub><br>
 <sub>Eine von GPT-6.3 Astra gemachte Katze, die du auf dem Handy drehen kannst. Darin sind drei Katzen versteckt.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="../assets/gifs/080.gif" width="100%" alt="Pocket QB"></a><br>
 <b><a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/">Pocket QB</a></b><br>
 <sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 8 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ Video</a></sub><br>
 <sub>3 Punkte hinten, noch 1:48 auf der Uhr, zwei Timeouts und 70 Yards bis zum Ziel. Ein Quarterback-Minispiel mit jeden Tag einer neuen Herausforderung.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-skate-bay.toastydish.chatgpt.site"><img src="../assets/gifs/083.gif" width="100%" alt="Sunbreak Skate: Lighthouse Run"></a><br>
 <b><a href="https://sunbreak-skate-bay.toastydish.chatgpt.site">Sunbreak Skate: Lighthouse Run</a></b><br>
@@ -387,14 +401,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/M_MasoodArain">@M_MasoodArain</a> · ♥ 7 · <a href="https://x.com/M_MasoodArain/status/2131762455236018307">▶ Video</a></sub><br>
 <sub>Eine lebendige 3D-Spielzeugwelt mit vier funktionierenden Fahrgeschäften, Jetpacks und Gadgets sowie 24 versteckten Sternen. Das ganze Spiel ist kleiner als 1 MB.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://greenland.imunclecow.com/"><img src="../assets/gifs/116.gif" width="100%" alt="Oasis: Windrest Plains"></a><br>
 <b><a href="https://greenland.imunclecow.com/">Oasis: Windrest Plains</a></b><br>
 <sub><a href="https://x.com/WWTLitee">@WWTLitee</a> · ♥ 7 · <a href="https://x.com/WWTLitee/status/2131607577398300958">▶ Video</a></sub><br>
 <sub>Eine Demo namens Oasis, die GPT-6.3 Astra in einer halben Stunde gebaut hat.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="../assets/gifs/119.gif" width="100%" alt="Picking Stars"></a><br>
 <b><a href="https://pick-stars.shiningbanjo2.chatgpt.site/">Picking Stars</a></b><br>
@@ -407,14 +421,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/swhan0329">@swhan0329</a> · ♥ 6 · <a href="https://x.com/swhan0329/status/2131703986080399698">▶ Video</a></sub><br>
 <sub>Das Spiel, das man ständig in Handy-Werbung sieht, im Zombie-Apokalypse-Look: 8 Zombie-Varianten, 4 zerstörte Stadtviertel und 12 Wellen.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride-3d-7rd.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride-3d-7rd.pages.dev">Pelican Ride</a></b><br>
 <sub><a href="https://x.com/yangtingxiao">@yangtingxiao</a> · ♥ 6 · <a href="https://x.com/yangtingxiao/status/2131608054420701636">Post</a></sub><br>
 <sub>Ein Spiel mit Levels über einen Pelikan auf einem Fahrrad.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://deaglepc.github.io/ares-mars-ride/"><img src="../assets/gifs/082.gif" width="100%" alt="ARES: Mars Ride"></a><br>
 <b><a href="https://deaglepc.github.io/ares-mars-ride/">ARES: Mars Ride</a></b><br>
@@ -427,14 +441,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/futsalOORer">@futsalOORer</a> · ♥ 5 · <a href="https://x.com/futsalOORer/status/2131525983291478266">Post</a></sub><br>
 <sub>Ein Rätselspiel, in dem du mit deinem früheren Ich zusammenarbeitest: 60 Sekunden Aktionen aufnehmen, die Zeit zurückspulen und durch das Tor gehen, während dein früheres Ich den Schalter hält.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cyberrun-afterdark.brzzy.chatgpt.site"><img src="../assets/gifs/087.gif" width="100%" alt="CYBERRUN: Night City Racing"></a><br>
 <b><a href="https://cyberrun-afterdark.brzzy.chatgpt.site">CYBERRUN: Night City Racing</a></b><br>
 <sub><a href="https://x.com/ggabrielmmm">@ggabrielmmm</a> · ♥ 5 · <a href="https://x.com/ggabrielmmm/status/2131760289792110981">Post</a></sub><br>
 <sub>Ein Multiplayer-Rennspiel mit dem Cybertruck: Erkunde eine Open-World-Cyberpunk-Stadt, fahre gegen Freunde und erreiche 180 mph durch neonbeleuchtete Straßen.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ducksphere.com/game/duck-simulator"><img src="../assets/gifs/088.gif" width="100%" alt="Duck Simulator"></a><br>
 <b><a href="https://ducksphere.com/game/duck-simulator">Duck Simulator</a></b><br>

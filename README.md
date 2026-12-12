@@ -5,8 +5,8 @@
 <h3>Things people built with GPT-6.3 Astra that you can actually open and play</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/live_works-119-6b4eff)](#-games)
-[![Demos](https://img.shields.io/badge/video_demos-102-ff7a59)](#-video-demos)
+[![Works](https://img.shields.io/badge/live_works-126-6b4eff)](#-games)
+[![Demos](https://img.shields.io/badge/video_demos-109-ff7a59)](#-video-demos)
 [![Links checked](https://img.shields.io/badge/links_checked-2026--12--13-2ea44f)](#-contributing)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-119 live works and 102 video demos built with GPT-6.3 Astra, every link checked 2026-12-13. A ⭐ keeps it coming.
+126 live works and 109 video demos built with GPT-6.3 Astra, every link checked 2026-12-13. A ⭐ keeps it coming.
 
 
 
 ## 📑 Contents
 
-[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 65 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 31 · [🧰 Web Pages & Tools](#-web-pages--tools) 17 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 6 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 26 · [📚 Explainers & Education](#-explainers--education) 12 · [🧊 3D & Simulations](#-3d--simulations) 30 · [🕹 Gameplay Videos](#-gameplay-videos) 17 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 17 · [🤝 Contributing](#-contributing)
+[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 67 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 32 · [🧰 Web Pages & Tools](#-web-pages--tools) 20 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 7 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 29 · [📚 Explainers & Education](#-explainers--education) 13 · [🧊 3D & Simulations](#-3d--simulations) 32 · [🕹 Gameplay Videos](#-gameplay-videos) 17 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 18 · [🤝 Contributing](#-contributing)
 
 ## ⭐ Most Loved
 
@@ -221,6 +221,12 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ Video</a></sub><br>
+<sub>A small game from two rounds of conversation with 6.3 Astra. The gameplay follows Slay the Spire 2, and the second round restyled the art after Persona 5. Astra generated the art assets itself and got them right in one pass.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ Video</a></sub><br>
@@ -232,14 +238,14 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ Video</a></sub><br>
 <sub>A keyboard escape game made with fal and Astra 6.3. The longer you run, the faster you go. Open source.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ Video</a></sub><br>
 <sub>Minecraft in 19 minutes, run on xhigh and fast. The creator's usage barely moved.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -252,14 +258,14 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ Video</a></sub><br>
 <sub>An open-world cat simulator one-shotted in an hour. The model also recorded the gameplay video.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="assets/gifs/113.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ Video</a></sub><br>
 <sub>A 3D aquarium simulation: customize the whole tank, care for the fish, manage water quality and breed new fish in a separate nursery.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
@@ -272,16 +278,10 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ Video</a></sub><br>
 <sub>A 6v6 robot shooter built by an early tester who wanted the feel of Team Fortress 2.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://astraboy-sky-circuit.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
-<b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ Video</a></sub><br>
-<sub>Codex with the fal MCP generated the concept art, then modeled, rigged and animated the game character in Blender.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.md">See all 65 →</a></b></p>
+<p align="center"><b><a href="all/games.md">See all 67 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -337,19 +337,25 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">Source</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">Post</a></sub><br>
+<sub>Something impressive that GPT-6.3 made in persistent mode while the creator slept.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Video</a></sub><br>
 <sub>The creator's own benchmark, the Nuremberg Christmas market in the browser. GPT-6.3 Astra improved on it considerably again.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="assets/gifs/110.gif" width="100%" alt="Vibeland: MOSAIC"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland: MOSAIC</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ Video</a></sub><br>
 <sub>A whole district GPT-6.3 Astra just made, open for a walk around.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
@@ -359,7 +365,7 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.md">See all 31 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.md">See all 32 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -443,7 +449,7 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.md">See all 17 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.md">See all 20 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -494,6 +500,8 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 </table>
 
+<p align="center"><b><a href="all/animation.md">See all 7 →</a></b></p>
+
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
 ## 📺 Video Demos
@@ -537,13 +545,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra in DaVinci via MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra in DaVinci via MCP</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="assets/gifs/169.gif" width="100%" alt="Fantaisie-Impromptu piano roll with a physically modeled piano"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">Fantaisie-Impromptu piano roll with a physically modeled piano</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="assets/gifs/221.gif" width="100%" alt="A brand from one prompt"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">A brand from one prompt</a></b><br>
@@ -556,14 +570,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="assets/gifs/161.gif" width="100%" alt="A launch video in 26 minutes"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">A launch video in 26 minutes</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="assets/gifs/165.gif" width="100%" alt="A one-shot composition"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">A one-shot composition</a></b><br>
@@ -576,16 +590,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2131490904997515461"><img src="assets/gifs/171.gif" width="100%" alt="Motion design video for $4.36"></a><br>
-<b><a href="https://x.com/notjazii/status/2131490904997515461">Motion design video for $4.36</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.md">See all 26 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.md">See all 29 →</a></b></p>
 
 ### 📚 Explainers & Education
 
@@ -644,13 +652,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="assets/gifs/235.gif" width="100%" alt="Guitar lesson video turned into a note-by-note tab"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">Guitar lesson video turned into a note-by-note tab</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="assets/gifs/205.gif" width="100%" alt="Abu Dhabi Grand Prix explainer"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Abu Dhabi Grand Prix explainer</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="assets/gifs/206.gif" width="100%" alt="The Physics of a Warp Drive"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">The Physics of a Warp Drive</a></b><br>
@@ -663,14 +677,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="assets/gifs/211.gif" width="100%" alt="A brief history of the Golden Temple"></a><br>
-<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">A brief history of the Golden Temple</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/video-explainers.md">See all 13 →</a></b></p>
 
 ### 🧊 3D & Simulations
 
@@ -743,21 +753,21 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/gifs/230.gif" width="100%" alt="A POV walkthrough of a TSMC fab"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">A POV walkthrough of a TSMC fab</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="assets/gifs/150.gif" width="100%" alt="House walk-through video from a Zillow link"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">House walk-through video from a Zillow link</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="assets/gifs/153.gif" width="100%" alt="A ruined city"></a><br>
-<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">A ruined city</a></b><br>
-<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.md">See all 30 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.md">See all 32 →</a></b></p>
 
 ### 🕹 Gameplay Videos
 
@@ -911,6 +921,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="assets/gifs/232.gif" width="100%" alt="None of this video was filmed"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">None of this video was filmed</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="assets/gifs/181.gif" width="100%" alt="Zhuangzi's Free and Easy Wandering"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">Zhuangzi's Free and Easy Wandering</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
@@ -922,16 +938,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="assets/gifs/192.gif" width="100%" alt="A 3D animated short"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">A 3D animated short</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.md">See all 17 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.md">See all 18 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -953,4 +963,4 @@ All works belong to their creators. This repository only indexes them, keeping s
 
 ## 📰 News
 
-- **2026-12-13**: First release — 119 live works + 102 video demos, each with a GIF preview.
+- **2026-12-13**: First release — 126 live works + 109 video demos, each with a GIF preview.

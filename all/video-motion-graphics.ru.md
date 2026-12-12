@@ -1,4 +1,4 @@
-# 🎞 Моушн-дизайн и промо · все 26
+# 🎞 Моушн-дизайн и промо · все 29
 
 [← Назад к списку](../README.ru.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · **Русский**
 
@@ -41,13 +41,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra в DaVinci через MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra в DaVinci через MCP</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="Фантазия-экспромт, пиано-ролл с физически смоделированным роялем"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">Фантазия-экспромт, пиано-ролл с физически смоделированным роялем</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="Бренд из одного промпта"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">Бренд из одного промпта</a></b><br>
@@ -60,14 +66,14 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="Ролик к запуску за 26 минут"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">Ролик к запуску за 26 минут</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="Композиция с одного захода"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">Композиция с одного захода</a></b><br>
@@ -80,14 +86,14 @@
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Моушн-дизайн-видео за $4,36"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">Моушн-дизайн-видео за $4,36</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="Музыкальный клип в 4K, по одному кадру за раз"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">Музыкальный клип в 4K, по одному кадру за раз</a></b><br>
@@ -98,6 +104,20 @@
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="Ролик о городе Ханчжоу из одного предложения"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">Ролик о городе Ханчжоу из одного предложения</a></b><br>
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="Анимация экрана победы 6.3"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">Анимация экрана победы 6.3</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 710 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="Студия в стиле Live2D для анимации иллюстраций"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">Студия в стиле Live2D для анимации иллюстраций</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 686 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -1,4 +1,4 @@
-# 🧊 3D 与模拟 · 全部 30 个
+# 🧊 3D 与模拟 · 全部 32 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-3d.md) · **简体中文** · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -75,19 +75,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="作者想了解芯片是怎么造的，就让它把自己放进台积电的晶圆厂：用 Blender 做了一段第一人称漫游，工程师操作一台 2 亿美元的 ASML 机器生产 2nm 芯片。"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">作者想了解芯片是怎么造的，就让它把自己放进台积电的晶圆厂：用 Blender 做了一段第一人称漫游，工程师操作一台 2 亿美元的 ASML 机器生产 2nm 芯片。</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="给它一个 Zillow 房源链接，要一段带旁白的看房视频：它能把 2D 户型图正确摆成空间，旁白和画面对得上，还会自己回看、发现错误再改 3D 渲染。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">给它一个 Zillow 房源链接，要一段带旁白的看房视频：它能把 2D 户型图正确摆成空间，旁白和画面对得上，还会自己回看、发现错误再改 3D 渲染。</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="让它做一座废墟都市，返工三次、超高档，也没碰到 5 小时用量上限。"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">让它做一座废墟都市，返工三次、超高档，也没碰到 5 小时用量上限。</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="../assets/gifs/156.gif" width="100%" alt="从零做出的 PS5 3D 模型。"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">从零做出的 PS5 3D 模型。</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.3k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="在 Blender 里从零做的 WALL·E：84 节履带、能动的压缩机构、24 片活动光圈叶片，原生 4K 渲染。"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">在 Blender 里从零做的 WALL·E：84 节履带、能动的压缩机构、24 片活动光圈叶片，原生 4K 渲染。</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.2k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dkundel/status/2131537806073684464"><img src="../assets/gifs/162.gif" width="100%" alt="一句提示词、Persistent 模式、6 小时预算：从驾驶者视角穿过日落时分疏林的 40 秒短片，渲染器是它从零写的。"></a><br>
 <b><a href="https://x.com/dkundel/status/2131537806073684464">一句提示词、Persistent 模式、6 小时预算：从驾驶者视角穿过日落时分疏林的 40 秒短片，渲染器是它从零写的。</a></b><br>
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.1k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/udiWertheimer/status/2131618575257346511"><img src="../assets/gifs/167.gif" width="100%" alt="《Astra 6.3: Doomsday》：画面下半部分全是它生成的代码，在 iPhone 浏览器里实时运行。"></a><br>
 <b><a href="https://x.com/udiWertheimer/status/2131618575257346511">《Astra 6.3: Doomsday》：画面下半部分全是它生成的代码，在 iPhone 浏览器里实时运行。</a></b><br>
 <sub><a href="https://x.com/udiWertheimer">@udiWertheimer</a> · ♥ 1.0k · <a href="https://x.com/udiWertheimer/status/2131618575257346511">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Melothemyth777/status/2131670599596650608"><img src="../assets/gifs/173.gif" width="100%" alt="只给一句提示词「先从造出法拉利 458 Italia 的 V8 发动机开始」，2 小时 11 分钟后交回这支法拉利视频。"></a><br>
 <b><a href="https://x.com/Melothemyth777/status/2131670599596650608">只给一句提示词「先从造出法拉利 458 Italia 的 V8 发动机开始」，2 小时 11 分钟后交回这支法拉利视频。</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/skirano">@skirano</a> · ♥ 807 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。</a></b><br>
 <sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 767 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="作者的「城堡测试」：细节是历来最足的一次，夜景质感很好，连渲染 24 分钟完成。"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">作者的「城堡测试」：细节是历来最足的一次，夜景质感很好，连渲染 24 分钟完成。</a></b><br>
@@ -160,14 +166,14 @@
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 751 · <a href="https://x.com/Octoberry/status/2130941699446734966">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131681890008441060"><img src="../assets/gifs/186.gif" width="100%" alt="把一张 Midjourney V9 的图在 Blender 里做成完整的动画场景，不到 30 分钟。"></a><br>
 <b><a href="https://x.com/maxescu/status/2131681890008441060">把一张 Midjourney V9 的图在 Blender 里做成完整的动画场景，不到 30 分钟。</a></b><br>
 <sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 736 · <a href="https://x.com/maxescu/status/2131681890008441060">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="一次生成的 three.js 场景，用时 1 小时 23 分钟，花费约 $9.74。"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">一次生成的 three.js 场景，用时 1 小时 23 分钟，花费约 $9.74。</a></b><br>
@@ -180,14 +186,14 @@
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 533 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="《三体》水滴，一句话生成：一镜到底从微观纹理拉远到人类联合舰队，再到水滴锐角转向串穿整个舰队；用了 6% 的周额度、1.5 小时。"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">《三体》水滴，一句话生成：一镜到底从微观纹理拉远到人类联合舰队，再到水滴锐角转向串穿整个舰队；用了 6% 的周额度、1.5 小时。</a></b><br>
 <sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 413 · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="../assets/gifs/214.gif" width="100%" alt="提示词只有「不用生图，用 3D 和动画震撼我」，没提任何主题，这是它交的作品，还带音效。"></a><br>
 <b><a href="https://x.com/kdnbmb/status/2131493724316213388">提示词只有「不用生图，用 3D 和动画震撼我」，没提任何主题，这是它交的作品，还带音效。</a></b><br>
@@ -198,6 +204,14 @@
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="又一个房屋演示：没有镜头特效，原生 4K 的 Blender Cycles 帧拼成的影片。"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">又一个房屋演示：没有镜头特效，原生 4K 的 Blender Cycles 帧拼成的影片。</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 355 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 352 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -1,4 +1,4 @@
-# 🌍 3D-Welten & Szenen · alle 31
+# 🌍 3D-Welten & Szenen · alle 32
 
 [← Zurück zur Liste](../README.de.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · **Deutsch** · [Русский](3d-worlds.ru.md)
 
@@ -54,19 +54,25 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">Quellcode</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">Post</a></sub><br>
+<sub>Etwas Beeindruckendes, das GPT-6.3 im persistenten Modus erschaffen hat, während der Entwickler schlief.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Video</a></sub><br>
 <sub>Der eigene Benchmark des Entwicklers: der Nürnberger Christkindlesmarkt im Browser. GPT-6.3 Astra hat ihn noch einmal deutlich verbessert.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="../assets/gifs/110.gif" width="100%" alt="Vibeland: MOSAIC"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland: MOSAIC</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ Video</a></sub><br>
 <sub>Ein ganzes Viertel, das GPT-6.3 Astra gerade gemacht hat, zum Herumspazieren offen.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="../assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
@@ -79,14 +85,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/Psythor">@Psythor</a> · ♥ 90 · <a href="https://x.com/Psythor/status/2131533997901517224">▶ Video</a></sub><br>
 <sub>Mit einer Stunde auf „Extra High“ renderte das Modell ein vollständiges 3D-Modell der Conway Hall im Zentrum Londons. Klicke dich durch und erkunde sie.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/"><img src="../assets/gifs/040.gif" width="100%" alt="Kuroshio Tank: an online aquarium"></a><br>
 <b><a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/">Kuroshio Tank: an online aquarium</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 38 · <a href="https://x.com/midori_tatsuta/status/2131536175278305510">▶ Video</a></sub><br>
 <sub>Ein Aquarium, gemacht mit GPT-6.3 Astra und Blender. Geh nah ran und füttere die Fische.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hand-lyart.vercel.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Hand Study"></a><br>
 <b><a href="https://hand-lyart.vercel.app/">Hand Study</a></b><br>
@@ -99,14 +105,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 31 · <a href="https://x.com/lucian__03/status/2131695712278819034">▶ Video</a></sub><br>
 <sub>Eine Three.js-Webanimation eines ringförmigen Raumschiffs, das sich einem Schwarzen Loch nähert und den Ereignishorizont überquert, in 20 Minuten erzeugt. Schiff, Triebwerksflammen, Akkretionsscheibe und Gravitationslinseneffekt werden alle im Code gerendert.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/"><img src="../assets/gifs/051.gif" width="100%" alt="Astra 6.3 photoreal 3D worlds (6 spaces)"></a><br>
 <b><a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Astra 6.3 photoreal 3D worlds (6 spaces)</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 29 · <a href="https://x.com/midori_tatsuta/status/2131616322828288062">▶ Video</a></sub><br>
 <sub>Ein Test einer Spielgrundlage, die das Modell in Blender gebaut hat, während der Entwickler schlief. Sechs begehbare Räume.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths"></a><br>
 <b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths</a></b><br>
@@ -119,6 +125,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/Unaamattiiinaa">@Unaamattiiinaa</a> · ♥ 20 · <a href="https://x.com/Unaamattiiinaa/status/2131714974854853001">▶ Video</a></sub><br>
 <sub>Ein interaktiver 3D-Stadtentdecker auf Basis der offiziellen Geodaten von Zürich, gleich im ersten Versuch.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../assets/gifs/060.gif" width="100%" alt="NIGHT CITY 2077"></a><br>
 <b><a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn">NIGHT CITY 2077</a></b><br>
@@ -126,8 +134,6 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Ein Streifzug durch eine Stadt im Stil von Cyberpunk 2077 mit eigenen Gebäudemodellen, fließendem Verkehr, fliegenden Autos, Spiegelungen in regnerischer Nacht und elektronischem Soundtrack. Im selben Post steckt TIDEBREAK, ein 3D-Shooter in 21 Minuten.</sub><br>
 <sub><a href="https://gpt-astra-6-3-tidebreak.riba2534.cn/">TIDEBREAK</a> · <a href="https://gpt-astra-6-3-sundrift.riba2534.cn/">SUNDRIFT</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kawaguchiko-village.pages.dev"><img src="../assets/gifs/065.gif" width="100%" alt="Kawaguchiko Village"></a><br>
 <b><a href="https://kawaguchiko-village.pages.dev">Kawaguchiko Village</a></b><br>
@@ -140,14 +146,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 15 · <a href="https://x.com/tkm_hmng8/status/2131700242240442589">▶ Video</a></sub><br>
 <sub>Ein Web-Stück aus einer einzigen Anfrage: Mach ein Feuerwerk aus Pusteblumenflaum.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jovian-depths.vercel.app/"><img src="../assets/gifs/055.gif" width="100%" alt="Jovian Depths"></a><br>
 <b><a href="https://jovian-depths.vercel.app/">Jovian Depths</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 14 · <a href="https://x.com/AIandDesign/status/2131589796099469565">▶ Video</a></sub><br>
 <sub>Ein three.js-Flug durch Jupiters Wolken, die als voller Leben vorgestellt werden, inspiriert von Carl Sagans Cosmos. Diese Version ist eine komplette Überarbeitung durch Astra 6.3.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skynet2000.github.io/shuiyue-garden/"><img src="../assets/gifs/067.gif" width="100%" alt="Shuiyue Garden"></a><br>
 <b><a href="https://skynet2000.github.io/shuiyue-garden/">Shuiyue Garden</a></b><br>
@@ -161,6 +167,8 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 12 · <a href="https://x.com/camilocbarrera/status/2131764168717975633">▶ Video</a></sub><br>
 <sub>Die schwebende Bibliothek von Mexiko-Stadt in 3D nachgebaut. Geh durch die hängenden Bücherregale, flieg neben dem Walskelett und erkunde sie von Tag bis Nacht.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://elloratemples.pages.dev"><img src="../assets/gifs/071.gif" width="100%" alt="Ellora Caves: Kailasa Temple"></a><br>
 <b><a href="https://elloratemples.pages.dev">Ellora Caves: Kailasa Temple</a></b><br>
@@ -168,8 +176,6 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Der Kailasa-Tempel von Ellora, vor über 1.200 Jahren von oben nach unten aus einem einzigen Felsen gehauen, in 3D nachgebaut. Quellcode inklusive.</sub><br>
 <sub><a href="https://github.com/sansynx/elloracaves">Quellcode</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beyond-the-spiderverse.vercel.app/"><img src="../assets/gifs/074.gif" width="100%" alt="Halation Junction"></a><br>
 <b><a href="https://beyond-the-spiderverse.vercel.app/">Halation Junction</a></b><br>
@@ -182,14 +188,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/DWUDatabase">@DWUDatabase</a> · ♥ 9 · <a href="https://x.com/DWUDatabase/status/2131744144347537717">Post</a></sub><br>
 <sub>Der Entwickler ließ einen Standard-Bildtest durch Nano Banana 3 laufen und bat dann Astra 6.3, ihn zu verbessern. Eine Szene im Doctor-Who-Stil.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beigaofeng.jamesx.pro/"><img src="../assets/gifs/078.gif" width="100%" alt="Cyber Beigaofeng"></a><br>
 <b><a href="https://beigaofeng.jamesx.pro/">Cyber Beigaofeng</a></b><br>
 <sub><a href="https://x.com/james_x">@james_x</a> · ♥ 8 · <a href="https://x.com/james_x/status/2131720721512685966">▶ Video</a></sub><br>
 <sub>Der Beigaofeng-Tempel des Reichtumsgottes in Hangzhou, online nachgebaut: in 3D eintreten, Räucherstäbchen anzünden, einen Wunsch äußern und ein Orakelstäbchen ziehen. Der Grundriss folgt dem echten Tempel so genau wie möglich.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://glance3d.pages.dev/"><img src="../assets/gifs/117.gif" width="100%" alt="Distracted Boyfriend, now in 3D"></a><br>
 <b><a href="https://glance3d.pages.dev/">Distracted Boyfriend, now in 3D</a></b><br>
@@ -202,14 +208,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/Duolinto">@Duolinto</a> · ♥ 7 · <a href="https://x.com/Duolinto/status/2131723239185375365">Post</a></sub><br>
 <sub>Ein Modell des Iron Man Mark III, in 15 Minuten gebaut und in einem 3D-Showroom präsentiert.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="Baoding in 1894"></a><br>
 <b><a href="https://jiegex.com/baoding/">Baoding in 1894</a></b><br>
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 5 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ Video</a></sub><br>
 <sub>Die Stadt Baoding, wie sie vor 132 Jahren aussah, in 39 Minuten nachgebaut: eine 3D-Altstadt auf 2,43 km² mit 6.904 Häusern, 16.284 Bäumen und 30 Orten zum Besuchen, in einer einzigen HTML-Datei unter 5 MB.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-glasswork-home.notf0208.chatgpt.site/"><img src="../assets/gifs/090.gif" width="100%" alt="Glasswork: Saturday House"></a><br>
 <b><a href="https://play-glasswork-home.notf0208.chatgpt.site/">Glasswork: Saturday House</a></b><br>

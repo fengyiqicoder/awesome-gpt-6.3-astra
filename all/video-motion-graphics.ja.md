@@ -1,4 +1,4 @@
-# 🎞 モーショングラフィックスと PV · 全 26 件
+# 🎞 モーショングラフィックスと PV · 全 29 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · **日本語** · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -41,13 +41,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="MCP 経由で DaVinci 上で動く GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">MCP 経由で DaVinci 上で動く GPT-6.3 Astra</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="物理モデリングのピアノで再現した幻想即興曲のピアノロール"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">物理モデリングのピアノで再現した幻想即興曲のピアノロール</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="1回のプロンプトから生まれたブランド"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">1回のプロンプトから生まれたブランド</a></b><br>
@@ -60,14 +66,14 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="26分で作ったローンチ動画"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">26分で作ったローンチ動画</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="ワンショットで作った楽曲"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">ワンショットで作った楽曲</a></b><br>
@@ -80,14 +86,14 @@
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="$4.36で作ったモーションデザイン動画"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">$4.36で作ったモーションデザイン動画</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="ショットごとに作った4Kミュージックビデオ"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">ショットごとに作った4Kミュージックビデオ</a></b><br>
@@ -98,6 +104,20 @@
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="一文から作った杭州の都市プロモーション"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">一文から作った杭州の都市プロモーション</a></b><br>
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="6.3 の勝利画面アニメーション"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">6.3 の勝利画面アニメーション</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 710 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="イラストを動かすための Live2D 風スタジオ"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">イラストを動かすための Live2D 風スタジオ</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 686 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

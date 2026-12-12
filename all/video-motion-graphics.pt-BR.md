@@ -1,4 +1,4 @@
-# 🎞 Motion graphics e promos · todos os 26
+# 🎞 Motion graphics e promos · todos os 29
 
 [← Voltar à lista](../README.pt-BR.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · **Português** · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -41,13 +41,19 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra no DaVinci via MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra no DaVinci via MCP</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="Piano roll de Fantaisie-Impromptu com um piano modelado fisicamente"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">Piano roll de Fantaisie-Impromptu com um piano modelado fisicamente</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="Uma marca a partir de um prompt"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">Uma marca a partir de um prompt</a></b><br>
@@ -60,14 +66,14 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="Um vídeo de lançamento em 26 minutos"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">Um vídeo de lançamento em 26 minutos</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="Uma composição feita de primeira"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">Uma composição feita de primeira</a></b><br>
@@ -80,14 +86,14 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Vídeo de motion design por US$ 4,36"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">Vídeo de motion design por US$ 4,36</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="Um videoclipe em 4K, uma tomada de cada vez"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">Um videoclipe em 4K, uma tomada de cada vez</a></b><br>
@@ -98,6 +104,20 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="Um vídeo promocional de Hangzhou a partir de uma frase"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">Um vídeo promocional de Hangzhou a partir de uma frase</a></b><br>
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="Uma animação de tela de vitória do 6.3"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">Uma animação de tela de vitória do 6.3</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 710 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="Um estúdio estilo Live2D para animar ilustrações"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">Um estúdio estilo Live2D para animar ilustrações</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 686 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

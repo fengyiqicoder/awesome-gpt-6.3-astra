@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 31 個
+# 🌍 3D 世界與場景 · 全部 32 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -54,19 +54,25 @@
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3 光の海"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3 光の海</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">原文</a></sub><br>
+<sub>作者睡覺時讓它用持續模式做的「很厲害的東西」。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="紐倫堡聖誕市集"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">紐倫堡聖誕市集</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ 影片</a></sub><br>
 <sub>作者的固定測試「瀏覽器裡的紐倫堡聖誕市集」，這一代又進步了一大截。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="../assets/gifs/110.gif" width="100%" alt="Vibeland MOSAIC 街區"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland MOSAIC 街區</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ 影片</a></sub><br>
 <sub>它剛做出來的一整片街區，可以進去走一圈。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="../assets/gifs/111.gif" width="100%" alt="Caldera Quay 港口小城"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay 港口小城</a></b><br>
@@ -79,14 +85,14 @@
 <sub><a href="https://x.com/Psythor">@Psythor</a> · ♥ 90 · <a href="https://x.com/Psythor/status/2131533997901517224">▶ 影片</a></sub><br>
 <sub>給它一小時（extra high 模式）還原倫敦市中心的康威廳，可以點著在裡面逛。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/"><img src="../assets/gifs/040.gif" width="100%" alt="黒潮の大水槽 線上水族館"></a><br>
 <b><a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/">黒潮の大水槽 線上水族館</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 38 · <a href="https://x.com/midori_tatsuta/status/2131536175278305510">▶ 影片</a></sub><br>
 <sub>搭配 Blender 做的水族館，可以湊近看，也可以餵食。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hand-lyart.vercel.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Hand Study 可操作的手部模型"></a><br>
 <b><a href="https://hand-lyart.vercel.app/">Hand Study 可操作的手部模型</a></b><br>
@@ -99,14 +105,14 @@
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 31 · <a href="https://x.com/lucian__03/status/2131695712278819034">▶ 影片</a></sub><br>
 <sub>環形飛船旋轉著靠近黑洞、進入事件視界的 3D 網頁動畫，20 分鐘生成；飛船、推進器火焰、吸積盤和重力透鏡全是程式碼渲染。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/"><img src="../assets/gifs/051.gif" width="100%" alt="Astra 6.3 超寫實 3D 世界（6 個空間）"></a><br>
 <b><a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Astra 6.3 超寫實 3D 世界（6 個空間）</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 29 · <a href="https://x.com/midori_tatsuta/status/2131616322828288062">▶ 影片</a></sub><br>
 <sub>作者睡覺時它用 Blender 做出來的遊戲底座測試，共 6 個空間，可以走進去看。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths 可以走動的泳池"></a><br>
 <b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths 可以走動的泳池</a></b><br>
@@ -119,6 +125,8 @@
 <sub><a href="https://x.com/Unaamattiiinaa">@Unaamattiiinaa</a> · ♥ 20 · <a href="https://x.com/Unaamattiiinaa/status/2131714974854853001">▶ 影片</a></sub><br>
 <sub>用蘇黎世官方開放地理資料做的可互動 3D 城市瀏覽器，第一次嘗試就成了。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../assets/gifs/060.gif" width="100%" alt="夜之城漫遊 NIGHT CITY 2077"></a><br>
 <b><a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn">夜之城漫遊 NIGHT CITY 2077</a></b><br>
@@ -126,8 +134,6 @@
 <sub>《電馭叛客 2077》風格的城市漫遊：原創建築模型、動態車流、飛行汽車、雨夜反射和電子配樂。同帖還有 21 分鐘做出的 3D 槍戰遊戲《破潮行動》等。</sub><br>
 <sub><a href="https://gpt-astra-6-3-tidebreak.riba2534.cn/">TIDEBREAK</a> · <a href="https://gpt-astra-6-3-sundrift.riba2534.cn/">SUNDRIFT</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kawaguchiko-village.pages.dev"><img src="../assets/gifs/065.gif" width="100%" alt="Kawaguchiko Village 富士山下的湖畔村"></a><br>
 <b><a href="https://kawaguchiko-village.pages.dev">Kawaguchiko Village 富士山下的湖畔村</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 15 · <a href="https://x.com/tkm_hmng8/status/2131700242240442589">▶ 影片</a></sub><br>
 <sub>一句「做個蒲公英絨毛煙花」做出來的網頁。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jovian-depths.vercel.app/"><img src="../assets/gifs/055.gif" width="100%" alt="Jovian Depths 木星大氣飛行"></a><br>
 <b><a href="https://jovian-depths.vercel.app/">Jovian Depths 木星大氣飛行</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 14 · <a href="https://x.com/AIandDesign/status/2131589796099469565">▶ 影片</a></sub><br>
 <sub>「如果木星的雲層裡充滿生命」主題的 three.js 飛行體驗，靈感來自卡爾·薩根的《宇宙》；這一版是讓 Astra 6.3 徹底重做的。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skynet2000.github.io/shuiyue-garden/"><img src="../assets/gifs/067.gif" width="100%" alt="水月間 姑蘇園林"></a><br>
 <b><a href="https://skynet2000.github.io/shuiyue-garden/">水月間 姑蘇園林</a></b><br>
@@ -161,6 +167,8 @@
 <sub><a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 12 · <a href="https://x.com/camilocbarrera/status/2131764168717975633">▶ 影片</a></sub><br>
 <sub>3D 復原的巴斯孔塞洛斯圖書館：在懸空的書架間穿行，貼著鯨魚骨架飛，從白天看到夜晚。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://elloratemples.pages.dev"><img src="../assets/gifs/071.gif" width="100%" alt="Ellora Caves 埃洛拉凱拉薩神廟"></a><br>
 <b><a href="https://elloratemples.pages.dev">Ellora Caves 埃洛拉凱拉薩神廟</a></b><br>
@@ -168,8 +176,6 @@
 <sub>1200 多年前從整塊岩石自上而下鑿出的凱拉薩神廟，用 3D 復原，附原始碼。</sub><br>
 <sub><a href="https://github.com/sansynx/elloracaves">原始碼</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://beyond-the-spiderverse.vercel.app/"><img src="../assets/gifs/074.gif" width="100%" alt="Halation Junction 蜘蛛宇宙風格的 3D 世界"></a><br>
 <b><a href="https://beyond-the-spiderverse.vercel.app/">Halation Junction 蜘蛛宇宙風格的 3D 世界</a></b><br>
@@ -182,14 +188,14 @@
 <sub><a href="https://x.com/DWUDatabase">@DWUDatabase</a> · ♥ 9 · <a href="https://x.com/DWUDatabase/status/2131744144347537717">原文</a></sub><br>
 <sub>作者先用 Nano Banana 3 跑了自己的標準圖像測試，再讓 Astra 6.3 在它的基礎上改進成這個場景（《超時空奇俠》主題）。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beigaofeng.jamesx.pro/"><img src="../assets/gifs/078.gif" width="100%" alt="賽博北高峰 線上財神廟"></a><br>
 <b><a href="https://beigaofeng.jamesx.pro/">賽博北高峰 線上財神廟</a></b><br>
 <sub><a href="https://x.com/james_x">@james_x</a> · ♥ 8 · <a href="https://x.com/james_x/status/2131720721512685966">▶ 影片</a></sub><br>
 <sub>把杭州北高峰財神廟搬到網路上：3D 進廟、上香、許願、求籤、解籤，佈局盡量按實景建模。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://glance3d.pages.dev/"><img src="../assets/gifs/117.gif" width="100%" alt="Distracted Boyfriend 立體版"></a><br>
 <b><a href="https://glance3d.pages.dev/">Distracted Boyfriend 立體版</a></b><br>
@@ -202,14 +208,14 @@
 <sub><a href="https://x.com/Duolinto">@Duolinto</a> · ♥ 7 · <a href="https://x.com/Duolinto/status/2131723239185375365">原文</a></sub><br>
 <sub>15 分鐘替鋼鐵人馬克 3 建的模，放在一個 3D 展廳裡。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="漫遊保定府 清光緒二十年"></a><br>
 <b><a href="https://jiegex.com/baoding/">漫遊保定府 清光緒二十年</a></b><br>
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 5 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ 影片</a></sub><br>
 <sub>39 分鐘重建 132 年前的保定城：2.43 平方公里的 3D 古城、6904 棟房屋、16284 棵樹、30 個可遊覽地點，裝進一個不到 5 MB 的 HTML 檔。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-glasswork-home.notf0208.chatgpt.site/"><img src="../assets/gifs/090.gif" width="100%" alt="Glasswork: Saturday House 家裡丟球的物理演示"></a><br>
 <b><a href="https://play-glasswork-home.notf0208.chatgpt.site/">Glasswork: Saturday House 家裡丟球的物理演示</a></b><br>

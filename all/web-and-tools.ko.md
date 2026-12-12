@@ -1,4 +1,4 @@
-# 🧰 웹 페이지와 도구 · 전체 17개
+# 🧰 웹 페이지와 도구 · 전체 20개
 
 [← 메인 목록으로](../README.ko.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · **한국어** · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -108,16 +108,37 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
+<b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 45 · <a href="https://x.com/mweinbach/status/2131473339461869600">게시물</a></sub><br>
+<sub>GPT 6.3 Astra가 처음부터 만들기 시작한 네이티브 Swift 게임 엔진.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://samg-coder.github.io/OpenBarcode/"><img src="../assets/gifs/227.gif" width="100%" alt="OpenBarcode"></a><br>
+<b><a href="https://samg-coder.github.io/OpenBarcode/">OpenBarcode</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 13 · <a href="https://x.com/SamGCoder/status/2131576417083363485">▶ 영상</a></sub><br>
+<sub>2시간 10분 만에 만들어 출시: 브라우저에서 재고를 스캔하고, 라벨을 디자인하고, PDF를 인쇄한다. Rust와 WASM, 오픈 소스.</sub><br>
+<sub><a href="https://github.com/SamG-Coder/OpenBarcode">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ 영상</a></sub><br>
 <sub>포켓몬 테마를 연주하는 구슬 머신.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space: 3D World Explorer"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space: 3D World Explorer</a></b><br>
 <sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 8 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ 영상</a></sub><br>
 <sub>6.3 Astra가 방금 새 단장을 해 준 모바일 3D 베이스맵 탐색기: 더 빠르고, 더 가볍고, 더 밝아졌습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS"><img src="../assets/gifs/228.gif" width="100%" alt="Astra6.3TestLimit-OS"></a><br>
+<b><a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS">Astra6.3TestLimit-OS</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2131613999179702446">게시물</a></sub><br>
+<sub>프롬프트: 인터넷 검색 없이 기억만으로, 순수 C나 어셈블리로, 성능 좋고 가벼운 완전한 기능의 운영체제를 처음부터 작성하라. Astra 6.3 Max Fast가 23분 만에 만들었다.</sub>
 </td>
 </tr>
 </table>

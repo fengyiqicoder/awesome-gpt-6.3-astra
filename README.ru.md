@@ -5,8 +5,8 @@
 <h3>Что люди сделали с GPT-6.3 Astra — открывай и играй</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/работы-119-6b4eff)](#-игры)
-[![Demos](https://img.shields.io/badge/видеодемо-102-ff7a59)](#-видеодемо)
+[![Works](https://img.shields.io/badge/работы-126-6b4eff)](#-игры)
+[![Demos](https://img.shields.io/badge/видеодемо-109-ff7a59)](#-видеодемо)
 [![Links checked](https://img.shields.io/badge/ссылки_проверены-2026--12--13-2ea44f)](#-как-помочь)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-119 работ онлайн и 102 видеодемо на GPT-6.3 Astra, все ссылки проверены 2026-12-13. ⭐ помогает.
+126 работ онлайн и 109 видеодемо на GPT-6.3 Astra, все ссылки проверены 2026-12-13. ⭐ помогает.
 
 
 
 ## 📑 Содержание
 
-[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 65 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 31 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 17 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 6 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 26 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 12 · [🧊 3D и симуляции](#-3d-и-симуляции) 30 · [🕹 Геймплей](#-геймплей) 17 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 17 · [🤝 Как помочь](#-как-помочь)
+[⭐ Самые любимые](#-самые-любимые) · [🆕 Новое](#-новое) · [🎮 Игры](#-игры) 67 · [🌍 3D-миры и сцены](#-3d-миры-и-сцены) 32 · [🧰 Сайты и инструменты](#-сайты-и-инструменты) 20 · [🎬 Анимация и фильмы](#-анимация-и-фильмы) 7 · [🎞 Моушн-дизайн и промо](#-моушн-дизайн-и-промо) 29 · [📚 Объяснения и обучение](#-объяснения-и-обучение) 13 · [🧊 3D и симуляции](#-3d-и-симуляции) 32 · [🕹 Геймплей](#-геймплей) 17 · [🎵 Музыка, клипы и короткие фильмы](#-музыка-клипы-и-короткие-фильмы) 18 · [🤝 Как помочь](#-как-помочь)
 
 ## ⭐ Самые любимые
 
@@ -221,6 +221,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ Видео</a></sub><br>
+<sub>Небольшая игра, сделанная за два раунда общения с 6.3 Astra. Геймплей повторяет Slay the Spire 2, а во втором раунде графику переделали в стиле Persona 5. Astra сама сгенерировала графические ресурсы и сделала их верно с первого раза.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ Видео</a></sub><br>
@@ -232,14 +238,14 @@
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ Видео</a></sub><br>
 <sub>Игра-побег по клавиатуре, сделанная с fal и Astra 6.3. Чем дольше бежишь, тем быстрее скорость. Открытый код.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ Видео</a></sub><br>
 <sub>Minecraft за 19 минут, на режиме xhigh и fast. Лимит автора почти не сдвинулся.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -252,14 +258,14 @@
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ Видео</a></sub><br>
 <sub>Симулятор кота с открытым миром, сделанный с одного захода за час. Видео геймплея модель тоже записала сама.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="assets/gifs/113.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ Видео</a></sub><br>
 <sub>3D-симуляция аквариума: настраивайте весь аквариум, ухаживайте за рыбами, следите за качеством воды и разводите новых рыб в отдельном питомнике.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
@@ -272,16 +278,10 @@
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ Видео</a></sub><br>
 <sub>Шутер роботов 6 на 6 от раннего тестера, которому хотелось ощущений как в Team Fortress 2.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://astraboy-sky-circuit.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
-<b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ Видео</a></sub><br>
-<sub>Codex с fal MCP сгенерировал концепт-арт, а затем смоделировал, обвязал скелетом и анимировал игрового персонажа в Blender.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ru.md">Смотреть все 65 →</a></b></p>
+<p align="center"><b><a href="all/games.ru.md">Смотреть все 67 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -337,19 +337,25 @@
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">Исходный код</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">Пост</a></sub><br>
+<sub>Нечто впечатляющее, что GPT-6.3 создал в постоянном режиме, пока автор спал.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Видео</a></sub><br>
 <sub>Личный бенчмарк автора: нюрнбергская рождественская ярмарка в браузере. GPT-6.3 Astra снова заметно улучшил результат.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="assets/gifs/110.gif" width="100%" alt="Vibeland: MOSAIC"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland: MOSAIC</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ Видео</a></sub><br>
 <sub>Целый район, который только что сделал GPT-6.3 Astra, открыт для прогулки.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
@@ -359,7 +365,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 31 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ru.md">Смотреть все 32 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -443,7 +449,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 17 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ru.md">Смотреть все 20 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -494,6 +500,8 @@
 </tr>
 </table>
 
+<p align="center"><b><a href="all/animation.ru.md">Смотреть все 7 →</a></b></p>
+
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
 ## 📺 Видеодемо
@@ -537,13 +545,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra в DaVinci через MCP"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra в DaVinci через MCP</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="assets/gifs/169.gif" width="100%" alt="Фантазия-экспромт, пиано-ролл с физически смоделированным роялем"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">Фантазия-экспромт, пиано-ролл с физически смоделированным роялем</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="assets/gifs/221.gif" width="100%" alt="Бренд из одного промпта"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">Бренд из одного промпта</a></b><br>
@@ -556,14 +570,14 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="assets/gifs/161.gif" width="100%" alt="Ролик к запуску за 26 минут"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">Ролик к запуску за 26 минут</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="assets/gifs/165.gif" width="100%" alt="Композиция с одного захода"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">Композиция с одного захода</a></b><br>
@@ -576,16 +590,10 @@
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2131490904997515461"><img src="assets/gifs/171.gif" width="100%" alt="Моушн-дизайн-видео за $4,36"></a><br>
-<b><a href="https://x.com/notjazii/status/2131490904997515461">Моушн-дизайн-видео за $4,36</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ru.md">Смотреть все 26 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ru.md">Смотреть все 29 →</a></b></p>
 
 ### 📚 Объяснения и обучение
 
@@ -644,13 +652,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="assets/gifs/235.gif" width="100%" alt="Видеоурок по гитаре, превращённый в табулатуру нота за нотой"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">Видеоурок по гитаре, превращённый в табулатуру нота за нотой</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
@@ -663,14 +677,10 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
-<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/video-explainers.ru.md">Смотреть все 13 →</a></b></p>
 
 ### 🧊 3D и симуляции
 
@@ -743,21 +753,21 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/gifs/230.gif" width="100%" alt="Прогулка от первого лица по фабрике TSMC"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">Прогулка от первого лица по фабрике TSMC</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="assets/gifs/150.gif" width="100%" alt="Видеопрогулка по дому по ссылке с Zillow"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">Видеопрогулка по дому по ссылке с Zillow</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="assets/gifs/153.gif" width="100%" alt="Разрушенный город"></a><br>
-<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">Разрушенный город</a></b><br>
-<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.ru.md">Смотреть все 30 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.ru.md">Смотреть все 32 →</a></b></p>
 
 ### 🕹 Геймплей
 
@@ -911,6 +921,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="assets/gifs/232.gif" width="100%" alt="Ни один кадр этого видео не снимался"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">Ни один кадр этого видео не снимался</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="assets/gifs/181.gif" width="100%" alt="«Беспечное скитание» Чжуан-цзы"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">«Беспечное скитание» Чжуан-цзы</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Видео</a></sub><br>
@@ -922,16 +938,10 @@
 <sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="assets/gifs/192.gif" width="100%" alt="3D-анимационная короткометражка"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">3D-анимационная короткометражка</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.ru.md">Смотреть все 17 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ru.md">Смотреть все 18 →</a></b></p>
 
 <div align="right"><a href="#-содержание">↑ К содержанию</a></div>
 
@@ -953,4 +963,4 @@
 
 ## 📰 Новости
 
-- **2026-12-13**: Первая версия — 119 работ + 102 видеодемо, у каждой GIF-превью.
+- **2026-12-13**: Первая версия — 126 работ + 109 видеодемо, у каждой GIF-превью.

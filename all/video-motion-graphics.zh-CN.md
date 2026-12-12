@@ -1,4 +1,4 @@
-# 🎞 动效与宣传片 · 全部 26 个
+# 🎞 动效与宣传片 · 全部 29 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-motion-graphics.md) · **简体中文** · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -41,13 +41,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="《幻想即兴曲》的钢琴卷帘视频：要求音符正确，钢琴声用物理建模接近真实三角钢琴，强弱也要对。"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">《幻想即兴曲》的钢琴卷帘视频：要求音符正确，钢琴声用物理建模接近真实三角钢琴，强弱也要对。</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="一句提示词做出的整套品牌。"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">一句提示词做出的整套品牌。</a></b><br>
@@ -60,14 +66,14 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="一句提示词、26 分钟做出的产品发布视频。"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">一句提示词、26 分钟做出的产品发布视频。</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="让它作曲，一次就交出了这首。"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">让它作曲，一次就交出了这首。</a></b><br>
@@ -80,14 +86,14 @@
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="xhigh 档约 15 分钟、API 花费 $4.36 做出的动态设计视频，没用外部素材和生图，纯代码。"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">xhigh 档约 15 分钟、API 花费 $4.36 做出的动态设计视频，没用外部素材和生图，纯代码。</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="一整支 4K 音乐视频。作者的玩笑：是「一次一个镜头」，181 个镜头、六次剪辑、一个月。"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">一整支 4K 音乐视频。作者的玩笑：是「一次一个镜头」，181 个镜头、六次剪辑、一个月。</a></b><br>
@@ -98,6 +104,20 @@
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="一句提示词：做一支高级感强且唯美的杭州城市宣传片。"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">一句提示词：做一支高级感强且唯美的杭州城市宣传片。</a></b><br>
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 730 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 710 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 686 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -1,4 +1,4 @@
-# 📚 Объяснения и обучение · все 12
+# 📚 Объяснения и обучение · все 13
 
 [← Назад к списку](../README.ru.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · **Русский**
 
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Видеоурок по гитаре, превращённый в табулатуру нота за нотой"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">Видеоурок по гитаре, превращённый в табулатуру нота за нотой</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
@@ -80,6 +86,8 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>

@@ -1,4 +1,4 @@
-# 📚 解説と教育 · 全 12 件
+# 📚 解説と教育 · 全 13 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · **日本語** · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="ギターレッスン動画を音符ごとのタブ譜にした"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">ギターレッスン動画を音符ごとのタブ譜にした</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="アブダビグランプリの解説"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">アブダビグランプリの解説</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="ワープドライブの物理学"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">ワープドライブの物理学</a></b><br>
@@ -80,6 +86,8 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="黄金寺院の簡単な歴史"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">黄金寺院の簡単な歴史</a></b><br>

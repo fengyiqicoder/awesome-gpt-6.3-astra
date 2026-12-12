@@ -1,4 +1,4 @@
-# 📚 설명과 교육 · 전체 12개
+# 📚 설명과 교육 · 전체 13개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · **한국어** · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="기타 강의 영상을 음표 단위 타브 악보로 만들기"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">기타 강의 영상을 음표 단위 타브 악보로 만들기</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="아부다비 그랑프리 해설 영상"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">아부다비 그랑프리 해설 영상</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="워프 드라이브의 물리학"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">워프 드라이브의 물리학</a></b><br>
@@ -80,6 +86,8 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="황금사원의 짧은 역사"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">황금사원의 짧은 역사</a></b><br>

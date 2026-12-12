@@ -1,4 +1,4 @@
-# 🧊 3D とシミュレーション · 全 30 件
+# 🧊 3D とシミュレーション · 全 32 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · **日本語** · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -75,19 +75,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="TSMC の工場を一人称視点で歩くウォークスルー"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">TSMC の工場を一人称視点で歩くウォークスルー</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="Zillow のリンクから作った内見ウォークスルー動画"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">Zillow のリンクから作った内見ウォークスルー動画</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="廃墟の街"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">廃墟の街</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="../assets/gifs/156.gif" width="100%" alt="ゼロから作ったPS5の3Dモデル"></a><br>
 <b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">ゼロから作ったPS5の3Dモデル</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.3k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="Blender でゼロから作ったWALL·E"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">Blender でゼロから作ったWALL·E</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.2k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dkundel/status/2131537806073684464"><img src="../assets/gifs/162.gif" width="100%" alt="ゼロから作ったレンダラーで描く、40秒の森のドライブ"></a><br>
 <b><a href="https://x.com/dkundel/status/2131537806073684464">ゼロから作ったレンダラーで描く、40秒の森のドライブ</a></b><br>
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.1k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/udiWertheimer/status/2131618575257346511"><img src="../assets/gifs/167.gif" width="100%" alt="Astra 6.3: Doomsday"></a><br>
 <b><a href="https://x.com/udiWertheimer/status/2131618575257346511">Astra 6.3: Doomsday</a></b><br>
 <sub><a href="https://x.com/udiWertheimer">@udiWertheimer</a> · ♥ 1.0k · <a href="https://x.com/udiWertheimer/status/2131618575257346511">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Melothemyth777/status/2131670599596650608"><img src="../assets/gifs/173.gif" width="100%" alt="V8エンジンから作り始めたフェラーリ 458 Italia"></a><br>
 <b><a href="https://x.com/Melothemyth777/status/2131670599596650608">V8エンジンから作り始めたフェラーリ 458 Italia</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/skirano">@skirano</a> · ♥ 807 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Blender で作った清明上河図のショートフィルム"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">Blender で作った清明上河図のショートフィルム</a></b><br>
 <sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 767 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="城のベンチマーク"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">城のベンチマーク</a></b><br>
@@ -160,14 +166,14 @@
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 751 · <a href="https://x.com/Octoberry/status/2130941699446734966">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131681890008441060"><img src="../assets/gifs/186.gif" width="100%" alt="Midjourney の画像を Blender のアニメーションシーンに"></a><br>
 <b><a href="https://x.com/maxescu/status/2131681890008441060">Midjourney の画像を Blender のアニメーションシーンに</a></b><br>
 <sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 736 · <a href="https://x.com/maxescu/status/2131681890008441060">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="$9.74で作った幻想的な Three.js シーン"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">$9.74で作った幻想的な Three.js シーン</a></b><br>
@@ -180,14 +186,14 @@
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 533 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="『三体』の水滴"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">『三体』の水滴</a></b><br>
 <sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 413 · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="../assets/gifs/214.gif" width="100%" alt="3Dで驚かせて"></a><br>
 <b><a href="https://x.com/kdnbmb/status/2131493724316213388">3Dで驚かせて</a></b><br>
@@ -198,6 +204,14 @@
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="ネイティブ4K Blender Cycles の住宅デモ"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">ネイティブ4K Blender Cycles の住宅デモ</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 355 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="30分の作業で作った Blender シーン"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">30分の作業で作った Blender シーン</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 352 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

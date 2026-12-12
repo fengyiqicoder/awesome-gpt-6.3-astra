@@ -5,8 +5,8 @@
 <h3>GPT-6.3 Astra로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-119-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-102-ff7a59)](#-영상-데모)
+[![Works](https://img.shields.io/badge/작품-126-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-109-ff7a59)](#-영상-데모)
 [![Links checked](https://img.shields.io/badge/링크_확인-2026--12--13-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12-13에 모두 확인. 도움이 되면 ⭐ 눌러 주세요.
+GPT-6.3 Astra로 만든 작품 126개와 영상 데모 109개, 링크는 2026-12-13에 모두 확인. 도움이 되면 ⭐ 눌러 주세요.
 
 
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 65 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 31 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 17 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 6 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 26 · [📚 설명과 교육](#-설명과-교육) 12 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 30 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 17 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 17 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 67 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 32 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 20 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 7 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 29 · [📚 설명과 교육](#-설명과-교육) 13 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 32 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 17 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 18 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -221,6 +221,12 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 영상</a></sub><br>
+<sub>6.3 Astra와 두 번 대화해서 만든 작은 게임. 게임플레이는 Slay the Spire 2를 따랐고, 두 번째 대화에서 아트를 Persona 5 스타일로 바꿨다. Astra가 아트 에셋을 직접 생성했고 한 번에 제대로 나왔다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 영상</a></sub><br>
@@ -232,14 +238,14 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 영상</a></sub><br>
 <sub>fal과 Astra 6.3으로 만든 키보드 탈출 게임. 오래 달릴수록 더 빨라집니다. 오픈 소스입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ 영상</a></sub><br>
 <sub>xhigh와 fast로 19분 만에 만든 마인크래프트. 제작자의 사용량은 거의 줄지 않았습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -252,14 +258,14 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ 영상</a></sub><br>
 <sub>한 시간 만에 원샷으로 만든 오픈 월드 고양이 시뮬레이터. 모델이 게임플레이 영상도 직접 녹화했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="assets/gifs/113.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ 영상</a></sub><br>
 <sub>3D 아쿠아리움 시뮬레이션: 수조 전체를 꾸미고, 물고기를 돌보고, 수질을 관리하고, 별도의 양육 수조에서 새 물고기를 번식시킵니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
@@ -272,16 +278,10 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ 영상</a></sub><br>
 <sub>Team Fortress 2의 손맛을 원한 얼리 테스터가 만든 6대6 로봇 슈터.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://astraboy-sky-circuit.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
-<b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ 영상</a></sub><br>
-<sub>fal MCP를 쓴 Codex가 콘셉트 아트를 생성한 뒤, Blender에서 게임 캐릭터를 모델링, 리깅, 애니메이션했습니다.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 65개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 67개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -337,19 +337,25 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">게시물</a></sub><br>
+<sub>제작자가 자는 동안 GPT-6.3이 지속 모드로 만들어 낸 인상적인 결과물.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ 영상</a></sub><br>
 <sub>제작자 자신의 벤치마크인 브라우저 속 뉘른베르크 크리스마스 마켓. GPT-6.3 Astra가 다시 한 번 크게 개선했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="assets/gifs/110.gif" width="100%" alt="Vibeland: MOSAIC"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland: MOSAIC</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 방금 만든 구역 전체로, 걸어서 돌아볼 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
@@ -359,7 +365,7 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 31개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 32개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -443,7 +449,7 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.ko.md">전체 17개 보기 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.ko.md">전체 20개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -494,6 +500,8 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 </tr>
 </table>
 
+<p align="center"><b><a href="all/animation.ko.md">전체 7개 보기 →</a></b></p>
+
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
 ## 📺 영상 데모
@@ -537,13 +545,19 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="assets/gifs/231.gif" width="100%" alt="MCP로 DaVinci에서 쓰는 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">MCP로 DaVinci에서 쓰는 GPT-6.3 Astra</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="assets/gifs/169.gif" width="100%" alt="물리 모델링 피아노로 만든 환상 즉흥곡 피아노 롤"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">물리 모델링 피아노로 만든 환상 즉흥곡 피아노 롤</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="assets/gifs/221.gif" width="100%" alt="프롬프트 하나로 만든 브랜드"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">프롬프트 하나로 만든 브랜드</a></b><br>
@@ -556,14 +570,14 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="assets/gifs/161.gif" width="100%" alt="26분 만에 만든 런칭 영상"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">26분 만에 만든 런칭 영상</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="assets/gifs/165.gif" width="100%" alt="원샷 작곡"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">원샷 작곡</a></b><br>
@@ -576,16 +590,10 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2131490904997515461"><img src="assets/gifs/171.gif" width="100%" alt="$4.36으로 만든 모션 디자인 영상"></a><br>
-<b><a href="https://x.com/notjazii/status/2131490904997515461">$4.36으로 만든 모션 디자인 영상</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 26개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 29개 보기 →</a></b></p>
 
 ### 📚 설명과 교육
 
@@ -644,13 +652,19 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="assets/gifs/235.gif" width="100%" alt="기타 강의 영상을 음표 단위 타브 악보로 만들기"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">기타 강의 영상을 음표 단위 타브 악보로 만들기</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="assets/gifs/205.gif" width="100%" alt="아부다비 그랑프리 해설 영상"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">아부다비 그랑프리 해설 영상</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="assets/gifs/206.gif" width="100%" alt="워프 드라이브의 물리학"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">워프 드라이브의 물리학</a></b><br>
@@ -663,14 +677,10 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="assets/gifs/211.gif" width="100%" alt="황금사원의 짧은 역사"></a><br>
-<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">황금사원의 짧은 역사</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/video-explainers.ko.md">전체 13개 보기 →</a></b></p>
 
 ### 🧊 3D와 시뮬레이션
 
@@ -743,21 +753,21 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/gifs/230.gif" width="100%" alt="TSMC 팹 1인칭 시점 워크스루"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">TSMC 팹 1인칭 시점 워크스루</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="assets/gifs/150.gif" width="100%" alt="Zillow 링크로 만든 집 둘러보기 영상"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">Zillow 링크로 만든 집 둘러보기 영상</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="assets/gifs/153.gif" width="100%" alt="폐허가 된 도시"></a><br>
-<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">폐허가 된 도시</a></b><br>
-<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.ko.md">전체 30개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.ko.md">전체 32개 보기 →</a></b></p>
 
 ### 🕹 게임 플레이 영상
 
@@ -911,6 +921,12 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="assets/gifs/232.gif" width="100%" alt="이 영상은 한 장면도 촬영하지 않았다"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">이 영상은 한 장면도 촬영하지 않았다</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="assets/gifs/181.gif" width="100%" alt="장자의 소요유"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">장자의 소요유</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 영상</a></sub><br>
@@ -922,16 +938,10 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 <sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="assets/gifs/192.gif" width="100%" alt="3D 애니메이션 단편"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">3D 애니메이션 단편</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 17개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 18개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -953,4 +963,4 @@ GPT-6.3 Astra로 만든 작품 119개와 영상 데모 102개, 링크는 2026-12
 
 ## 📰 소식
 
-- **2026-12-13**: 첫 공개 — 작품 119개 + 영상 데모 102개, 모두 GIF 미리보기 포함.
+- **2026-12-13**: 첫 공개 — 작품 126개 + 영상 데모 109개, 모두 GIF 미리보기 포함.

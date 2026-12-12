@@ -1,4 +1,4 @@
-# 🧰 网页与工具 · 全部 17 个
+# 🧰 网页与工具 · 全部 20 个
 
 [← 回到首页](../README.zh-CN.md) · [English](web-and-tools.md) · **简体中文** · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -108,16 +108,37 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian 原生 Swift 游戏引擎"></a><br>
+<b><a href="https://github.com/mweinbach/meridian">Meridian 原生 Swift 游戏引擎</a></b><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 45 · <a href="https://x.com/mweinbach/status/2131473339461869600">原帖</a></sub><br>
+<sub>它从零开始给作者搭的游戏引擎，原生 Swift。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://samg-coder.github.io/OpenBarcode/"><img src="../assets/gifs/227.gif" width="100%" alt="OpenBarcode 条码和标签工具"></a><br>
+<b><a href="https://samg-coder.github.io/OpenBarcode/">OpenBarcode 条码和标签工具</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 13 · <a href="https://x.com/SamGCoder/status/2131576417083363485">▶ 视频</a></sub><br>
+<sub>2 小时 10 分钟做完并上线：在浏览器里扫库存、设计标签、打印 PDF。Rust + WASM，开源。</sub><br>
+<sub><a href="https://github.com/SamG-Coder/OpenBarcode">源码</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works 弹珠机械乐团"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works 弹珠机械乐团</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ 视频</a></sub><br>
 <sub>一台会演奏宝可梦主题曲的弹珠机器。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space 3D 世界浏览器"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space 3D 世界浏览器</a></b><br>
 <sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 8 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ 视频</a></sub><br>
 <sub>手机上的 3D 底图浏览器，这次让 6.3 Astra 翻新了一遍：更快、更轻、更亮。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS"><img src="../assets/gifs/228.gif" width="100%" alt="Astra6.3TestLimit-OS 从零写的操作系统"></a><br>
+<b><a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS">Astra6.3TestLimit-OS 从零写的操作系统</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2131613999179702446">原帖</a></sub><br>
+<sub>提示词是「凭记忆从零写一个功能完整的操作系统，不许上网搜，可以用 C 或汇编，要轻量高效」，Max Fast 档 23 分钟做完。</sub>
 </td>
 </tr>
 </table>

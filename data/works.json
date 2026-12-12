@@ -4812,5 +4812,300 @@
     "duration_s": 129.429
    }
   ]
+ },
+ {
+  "id": 222,
+  "section": "游戏",
+  "sub": null,
+  "title": "Slay the Singularity",
+  "title_zh": "Slay the Singularity 两轮对话做出的卡牌游戏",
+  "description": "A small game from two rounds of conversation with 6.3 Astra. The gameplay follows Slay the Spire 2, and the second round restyled the art after Persona 5. Astra generated the art assets itself and got them right in one pass.",
+  "description_zh": "和 6.3 Astra 对话两轮做出来的小游戏：玩法模仿《杀戮尖塔 2》，第二轮把美术改成《女神异闻录 5》的风格；素材是它自己调用生图做的，一轮就调整到位。",
+  "added": "2026-12-13",
+  "author": "798145343h",
+  "url": "https://github.com/HLgangban/slay-the-singularity",
+  "extra_links": [],
+  "post": "https://x.com/798145343h/status/2131681016695931359",
+  "likes": 565,
+  "preview": "assets/gifs/222.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131679862868103168/vid/avc1/1920x1080/WkKvaRm_VYeWkL1t.mp4?tag=29",
+    "duration_s": 129.116
+   }
+  ]
+ },
+ {
+  "id": 223,
+  "section": "3D 场景",
+  "sub": null,
+  "title": "ASTRA 6.3: Sea of Light",
+  "title_zh": "ASTRA 6.3 光の海",
+  "description": "Something impressive that GPT-6.3 made in persistent mode while the creator slept.",
+  "description_zh": "作者睡觉时让它用持续模式做的「很厉害的东西」。",
+  "added": "2026-12-13",
+  "author": "ganma_cat",
+  "url": "https://astra-63.pages.dev/",
+  "extra_links": [],
+  "post": "https://x.com/ganma_cat/status/2131628581004681263",
+  "likes": 500,
+  "preview": "assets/gifs/223.gif",
+  "videos": []
+ },
+ {
+  "id": 224,
+  "section": "游戏",
+  "sub": null,
+  "title": "Kowloon Afterimage",
+  "title_zh": "九龙夜摄 Kowloon Afterimage",
+  "description": "A game made in just 18 minutes that weighs only 604 KB.",
+  "description_zh": "只用 18 分钟做出来的游戏，大小只有 604 KB。",
+  "added": "2026-12-13",
+  "author": "0xTanlang",
+  "url": "https://kowloon-afterimage.vercel.app/",
+  "extra_links": [],
+  "post": "https://x.com/0xTanlang/status/2131690583085527332",
+  "likes": 113,
+  "preview": "assets/gifs/224.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131690210455154688/vid/avc1/1920x1080/qtM5rD2PXagm7b3K.mp4?tag=29",
+    "duration_s": 32
+   }
+  ]
+ },
+ {
+  "id": 225,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Meridian",
+  "title_zh": "Meridian 原生 Swift 游戏引擎",
+  "description": "A native Swift game engine that GPT 6.3 Astra started building from scratch.",
+  "description_zh": "它从零开始给作者搭的游戏引擎，原生 Swift。",
+  "added": "2026-12-13",
+  "author": "mweinbach",
+  "url": "https://github.com/mweinbach/meridian",
+  "extra_links": [],
+  "post": "https://x.com/mweinbach/status/2131473339461869600",
+  "likes": 45,
+  "preview": "assets/gifs/225.gif",
+  "videos": []
+ },
+ {
+  "id": 226,
+  "section": "视频与动画（附源码）",
+  "sub": null,
+  "title": "Solstice",
+  "title_zh": "Solstice 程序化动画对决",
+  "description": "A 3-minute anime duel. Astra choreographed the entire fight and synchronized the movement with the music.",
+  "description_zh": "一支 3 分钟的动画打斗：整场打斗都是它编排的，动作和音乐同步。",
+  "added": "2026-12-13",
+  "author": "ishuagra02",
+  "url": "https://github.com/ishuagrawal/procedural-anime-duel",
+  "extra_links": [],
+  "post": "https://x.com/ishuagra02/status/2131786930329124901",
+  "likes": 20,
+  "preview": "assets/gifs/226.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131786755552514048/vid/avc1/3840x1920/RbREMlxeU-ePhIUX.mp4?tag=29",
+    "duration_s": 190.5
+   }
+  ]
+ },
+ {
+  "id": 227,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "OpenBarcode",
+  "title_zh": "OpenBarcode 条码和标签工具",
+  "description": "Built and shipped in 2 hours 10 minutes: scan stock, design labels and print PDFs in your browser. Rust and WASM, open source.",
+  "description_zh": "2 小时 10 分钟做完并上线：在浏览器里扫库存、设计标签、打印 PDF。Rust + WASM，开源。",
+  "added": "2026-12-13",
+  "author": "SamGCoder",
+  "url": "https://samg-coder.github.io/OpenBarcode/",
+  "extra_links": [
+   "源码 https://github.com/SamG-Coder/OpenBarcode"
+  ],
+  "post": "https://x.com/SamGCoder/status/2131576417083363485",
+  "likes": 13,
+  "preview": "assets/gifs/227.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131575893512581120/vid/avc1/2560x1370/DDZKOLv082b5rqkJ.mp4?tag=29",
+    "duration_s": 126.316
+   }
+  ]
+ },
+ {
+  "id": 228,
+  "section": "网页与工具",
+  "sub": null,
+  "title": "Astra6.3TestLimit-OS",
+  "title_zh": "Astra6.3TestLimit-OS 从零写的操作系统",
+  "description": "The prompt: write a fully functional operating system from scratch, from memory, with no internet search, in raw C or assembly, performant and lightweight. Astra 6.3 Max Fast made it in 23 minutes.",
+  "description_zh": "提示词是「凭记忆从零写一个功能完整的操作系统，不许上网搜，可以用 C 或汇编，要轻量高效」，Max Fast 档 23 分钟做完。",
+  "added": "2026-12-13",
+  "author": "SamGCoder",
+  "url": "https://github.com/SamG-Coder/Astra6.3TestLimit-OS",
+  "extra_links": [],
+  "post": "https://x.com/SamGCoder/status/2131613999179702446",
+  "likes": 6,
+  "preview": "assets/gifs/228.gif",
+  "videos": []
+ },
+ {
+  "id": 230,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A POV walkthrough of a TSMC fab",
+  "title_zh": "作者想了解芯片是怎么造的，就让它把自己放进台积电的晶圆厂：用 Blender 做了一段第一人称漫游，工程师操作一台 2 亿美元的 ASML 机器生产 2nm 芯片。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "0interestrates",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/0interestrates/status/2131570192144908325",
+  "likes": 2032,
+  "preview": "assets/gifs/230.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131564212166262784/vid/avc1/3840x2160/zPAZG7KY-FVE1XjE.mp4?tag=29",
+    "duration_s": 150.416
+   }
+  ]
+ },
+ {
+  "id": 231,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "GPT-6.3 Astra in DaVinci via MCP",
+  "title_zh": "通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "ForwardEditor",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/ForwardEditor/status/2131506886113427584",
+  "likes": 1314,
+  "preview": "assets/gifs/231.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131506281412210688/vid/avc1/1920x1080/e46A6FcZ9qFyZRQ0.mp4?tag=29",
+    "duration_s": 44
+   }
+  ]
+ },
+ {
+  "id": 232,
+  "section": "video-only",
+  "sub": "video-story",
+  "title": "None of this video was filmed",
+  "title_zh": "这段视频没有一帧是拍的：它配合 GPT Image 从零做出来。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "leodev",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/leodev/status/2131561469754192173",
+  "likes": 796,
+  "preview": "assets/gifs/232.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131561424006926336/vid/avc1/1920x1080/VvH3nkqHVKGE9Ksz.mp4?tag=16",
+    "duration_s": 18
+   }
+  ]
+ },
+ {
+  "id": 233,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A 6.3 victory screen animation",
+  "title_zh": "一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "798145343h",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/798145343h/status/2131589568692732381",
+  "likes": 710,
+  "preview": "assets/gifs/233.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131589530851688448/vid/avc1/928x960/L02b9HcFtGbUGwyR.mp4?tag=25",
+    "duration_s": 6.041
+   }
+  ]
+ },
+ {
+  "id": 234,
+  "section": "video-only",
+  "sub": "video-motion",
+  "title": "A Live2D-style studio for animating illustrations",
+  "title_zh": "用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "de_nier_ai",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/de_nier_ai/status/2131746912391041045",
+  "likes": 686,
+  "preview": "assets/gifs/234.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131746597096816640/vid/avc1/1280x856/FNQHjbL4WMJohAFu.mp4?tag=29",
+    "duration_s": 37.499
+   }
+  ]
+ },
+ {
+  "id": 235,
+  "section": "video-only",
+  "sub": "video-explainer",
+  "title": "Guitar lesson video turned into a note-by-note tab",
+  "title_zh": "给它一段自己的吉他课视频，它扒出了 TAB 谱，还做了一段逐个音符高亮的视频。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "LukeW",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/LukeW/status/2131544195328512042",
+  "likes": 600,
+  "preview": "assets/gifs/235.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131543343394103296/vid/avc1/1280x720/FJB11XigG5v4EtAq.mp4?tag=29",
+    "duration_s": 68.323
+   }
+  ]
+ },
+ {
+  "id": 236,
+  "section": "video-only",
+  "sub": "video-3d",
+  "title": "A Blender scene from 30 minutes of work",
+  "title_zh": "让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。",
+  "description": "",
+  "description_zh": "",
+  "added": "2026-12-13",
+  "author": "Yokohara_h",
+  "url": null,
+  "extra_links": [],
+  "post": "https://x.com/Yokohara_h/status/2131779633070977345",
+  "likes": 352,
+  "preview": "assets/gifs/236.gif",
+  "videos": [
+   {
+    "url": "https://video.twimg.com/amplify_video/2131777944196673536/vid/avc1/2560x1440/TizaBoTeKTlaggnJ.mp4?tag=29",
+    "duration_s": 8
+   }
+  ]
  }
 ]

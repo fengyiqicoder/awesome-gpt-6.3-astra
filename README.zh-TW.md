@@ -5,8 +5,8 @@
 <h3>用 GPT-6.3 Astra 做出來、能直接打開玩的東西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/線上作品-119-6b4eff)](#-遊戲)
-[![Demos](https://img.shields.io/badge/影片展示-102-ff7a59)](#-影片展示)
+[![Works](https://img.shields.io/badge/線上作品-126-6b4eff)](#-遊戲)
+[![Demos](https://img.shields.io/badge/影片展示-109-ff7a59)](#-影片展示)
 [![Links checked](https://img.shields.io/badge/連結實測-2026--12--13-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-119 個能直接打開的作品 + 102 個影片展示，都是用 GPT-6.3 Astra 做的，連結 2026-12-13 實測過。覺得有用就按個 ⭐。
+126 個能直接打開的作品 + 109 個影片展示，都是用 GPT-6.3 Astra 做的，連結 2026-12-13 實測過。覺得有用就按個 ⭐。
 
 
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 65 · [🌍 3D 世界與場景](#-3d-世界與場景) 31 · [🧰 網頁與工具](#-網頁與工具) 17 · [🎬 動畫與短片](#-動畫與短片) 6 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 26 · [📚 講解與科普](#-講解與科普) 12 · [🧊 3D 與模擬](#-3d-與模擬) 30 · [🕹 遊戲實機](#-遊戲實機) 17 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 17 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 67 · [🌍 3D 世界與場景](#-3d-世界與場景) 32 · [🧰 網頁與工具](#-網頁與工具) 20 · [🎬 動畫與短片](#-動畫與短片) 7 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 29 · [📚 講解與科普](#-講解與科普) 13 · [🧊 3D 與模擬](#-3d-與模擬) 32 · [🕹 遊戲實機](#-遊戲實機) 17 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 18 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -221,6 +221,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="assets/gifs/222.gif" width="100%" alt="Slay the Singularity 兩輪對話做出的卡牌遊戲"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity 兩輪對話做出的卡牌遊戲</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 565 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 影片</a></sub><br>
+<sub>和 6.3 Astra 對話兩輪做出來的小遊戲：玩法模仿《殺戮尖塔 2》，第二輪把美術改成《女神異聞錄 5》的風格；素材是它自己呼叫生圖做的，一輪就調整到位。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="assets/gifs/014.gif" width="100%" alt="Sunflower Drive 梵谷風格的開車遊戲"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive 梵谷風格的開車遊戲</a></b><br>
 <sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 497 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 影片</a></sub><br>
@@ -232,14 +238,14 @@
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 428 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 影片</a></sub><br>
 <sub>用 fal 和 Astra 6.3 做的鍵盤逃亡遊戲，跑得越久速度越快，開源。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="assets/gifs/099.gif" width="100%" alt="Blockworld HDR 19 分鐘做的 Minecraft"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR 19 分鐘做的 Minecraft</a></b><br>
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 384 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ 影片</a></sub><br>
 <sub>19 分鐘做出的 Minecraft，用 xhigh 加 fast 跑，作者的用量幾乎沒動。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="assets/gifs/018.gif" width="100%" alt="Corvin ’56 1956 年匈牙利革命"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56 1956 年匈牙利革命</a></b><br>
@@ -252,14 +258,14 @@
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 206 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ 影片</a></sub><br>
 <sub>一小時一次做成的開放世界貓咪模擬遊戲，示範影片也是它自己錄的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="assets/gifs/113.gif" width="100%" alt="Stillwater 3D 水族箱模擬"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater 3D 水族箱模擬</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 176 · <a href="https://x.com/DeryaTR_/status/2131476340490580220">▶ 影片</a></sub><br>
 <sub>3D 水族箱模擬遊戲：整個魚缸都能自己佈置，照顧魚、管理水質，還能在單獨的育苗缸裡繁殖新魚。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="assets/gifs/022.gif" width="100%" alt="Jeep Pass 雪山埡口越野"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass 雪山埡口越野</a></b><br>
@@ -272,16 +278,10 @@
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 164 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ 影片</a></sub><br>
 <sub>提前測試者做的 6v6 機器人射擊遊戲，想做出《絕地要塞 2》那種感覺。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://astraboy-sky-circuit.vercel.app/"><img src="assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
-<b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 146 · <a href="https://x.com/fal/status/2131547952401309803">▶ 影片</a></sub><br>
-<sub>Codex 接上 fal 的 MCP：先生成概念圖，再在 Blender 裡替遊戲角色建模、綁骨骼、做動畫。</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-TW.md">查看全部 65 個 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-TW.md">查看全部 67 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -337,19 +337,25 @@
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="assets/gifs/223.gif" width="100%" alt="ASTRA 6.3 光の海"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3 光の海</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 500 · <a href="https://x.com/ganma_cat/status/2131628581004681263">原文</a></sub><br>
+<sub>作者睡覺時讓它用持續模式做的「很厲害的東西」。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="assets/gifs/109.gif" width="100%" alt="紐倫堡聖誕市集"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">紐倫堡聖誕市集</a></b><br>
 <sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 378 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ 影片</a></sub><br>
 <sub>作者的固定測試「瀏覽器裡的紐倫堡聖誕市集」，這一代又進步了一大截。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="assets/gifs/110.gif" width="100%" alt="Vibeland MOSAIC 街區"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland MOSAIC 街區</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 254 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ 影片</a></sub><br>
 <sub>它剛做出來的一整片街區，可以進去走一圈。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="assets/gifs/111.gif" width="100%" alt="Caldera Quay 港口小城"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay 港口小城</a></b><br>
@@ -359,7 +365,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 31 個 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 32 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -443,7 +449,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 17 個 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 20 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -494,6 +500,8 @@
 </tr>
 </table>
 
+<p align="center"><b><a href="all/animation.zh-TW.md">查看全部 7 個 →</a></b></p>
+
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
 ## 📺 影片展示
@@ -537,13 +545,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="assets/gifs/231.gif" width="100%" alt="透過 MCP 在 DaVinci 裡用 GPT-6.3 Astra 剪輯。"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">透過 MCP 在 DaVinci 裡用 GPT-6.3 Astra 剪輯。</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="assets/gifs/169.gif" width="100%" alt="《幻想即興曲》的鋼琴捲簾影片：要求音符正確，鋼琴聲用物理建模接近真實三角鋼琴，強弱也要對。"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">《幻想即興曲》的鋼琴捲簾影片：要求音符正確，鋼琴聲用物理建模接近真實三角鋼琴，強弱也要對。</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.2k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="assets/gifs/221.gif" width="100%" alt="一句提示詞做出的整套品牌。"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">一句提示詞做出的整套品牌。</a></b><br>
@@ -556,14 +570,14 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="assets/gifs/161.gif" width="100%" alt="一句提示詞、26 分鐘做出的產品發表影片。"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">一句提示詞、26 分鐘做出的產品發表影片。</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.2k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sellandhold/status/2131569361093804378"><img src="assets/gifs/165.gif" width="100%" alt="讓它作曲，一次就交出了這首。"></a><br>
 <b><a href="https://x.com/sellandhold/status/2131569361093804378">讓它作曲，一次就交出了這首。</a></b><br>
@@ -576,16 +590,10 @@
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 986 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2131490904997515461"><img src="assets/gifs/171.gif" width="100%" alt="xhigh 檔約 15 分鐘、API 花費 $4.36 做出的動態設計影片，沒用外部素材和生圖，純程式碼。"></a><br>
-<b><a href="https://x.com/notjazii/status/2131490904997515461">xhigh 檔約 15 分鐘、API 花費 $4.36 做出的動態設計影片，沒用外部素材和生圖，純程式碼。</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 894 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.zh-TW.md">查看全部 26 個 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.zh-TW.md">查看全部 29 個 →</a></b></p>
 
 ### 📚 講解與科普
 
@@ -644,13 +652,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="assets/gifs/235.gif" width="100%" alt="給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 600 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="assets/gifs/205.gif" width="100%" alt="讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 409 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="assets/gifs/206.gif" width="100%" alt="講解曲速引擎物理原理的科普影片。"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">講解曲速引擎物理原理的科普影片。</a></b><br>
@@ -663,14 +677,10 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 386 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="assets/gifs/211.gif" width="100%" alt="作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。"></a><br>
-<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 370 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 </table>
+
+<p align="center"><b><a href="all/video-explainers.zh-TW.md">查看全部 13 個 →</a></b></p>
 
 ### 🧊 3D 與模擬
 
@@ -743,21 +753,21 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/0interestrates/status/2131570192144908325"><img src="assets/gifs/230.gif" width="100%" alt="作者想了解晶片是怎麼製造的，就讓它把自己放進台積電的晶圓廠：用 Blender 做了一段第一人稱漫遊，工程師操作一台 2 億美元的 ASML 機器生產 2nm 晶片。"></a><br>
+<b><a href="https://x.com/0interestrates/status/2131570192144908325">作者想了解晶片是怎麼製造的，就讓它把自己放進台積電的晶圓廠：用 Blender 做了一段第一人稱漫遊，工程師操作一台 2 億美元的 ASML 機器生產 2nm 晶片。</a></b><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.0k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="assets/gifs/150.gif" width="100%" alt="給它一個 Zillow 房源連結，要一段帶旁白的看房影片：它能把 2D 平面圖正確擺成空間，旁白和畫面對得上，還會自己回看、發現錯誤再改 3D 渲染。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">給它一個 Zillow 房源連結，要一段帶旁白的看房影片：它能把 2D 平面圖正確擺成空間，旁白和畫面對得上，還會自己回看、發現錯誤再改 3D 渲染。</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 1.5k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="assets/gifs/153.gif" width="100%" alt="讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。"></a><br>
-<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。</a></b><br>
-<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.4k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.zh-TW.md">查看全部 30 個 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.zh-TW.md">查看全部 32 個 →</a></b></p>
 
 ### 🕹 遊戲實機
 
@@ -911,6 +921,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="assets/gifs/232.gif" width="100%" alt="這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 796 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 792 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
@@ -922,16 +938,10 @@
 <sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 778 · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pvncher/status/2131468714155622405"><img src="assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。"></a><br>
-<b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 565 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.zh-TW.md">查看全部 17 個 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.zh-TW.md">查看全部 18 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -953,4 +963,4 @@
 
 ## 📰 更新
 
-- **2026-12-13**：首版，119 個作品 + 102 個影片展示，每個都有動圖預覽。
+- **2026-12-13**：首版，126 個作品 + 109 個影片展示，每個都有動圖預覽。
