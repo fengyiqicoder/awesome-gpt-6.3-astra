@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 10 個
+# 🎬 動畫與短片 · 全部 11 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,20 +9,20 @@
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour 用 C++ 做的跑酷短片"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour 用 C++ 做的跑酷短片</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.8k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.9k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 影片</a></sub><br>
 <sub>Craig Federighi 跑酷短片的又一版，這次用 C++，100% 程式碼。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed 4K60 空拍短片"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed 4K60 空拍短片</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.9k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 2.8k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 影片</a></sub><br>
 <sub>一支 40 秒的 4K60 空拍短片，附原始碼。同一位作者的 Lacuna Cistern 連渲染不到 45 分鐘。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用程式碼重拍蘋果 1984 廣告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用程式碼重拍蘋果 1984 廣告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 637 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 690 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
 <sub>讓 GPT 6.3 Astra MAX 重拍蘋果的 1984 廣告，20 分鐘後成片。因為有人不信，作者又讓它生成了這份技術拆解：自寫的 C++ 光柵器加 Metal 渲染器、32.2 萬面的人臉重建等。</sub>
 </td>
 </tr>
@@ -30,49 +30,55 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata 從原子到資料中心"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata 從原子到資料中心</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 620 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 623 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
 <sub>展示它 3D 建模和影片剪輯能力的演示：鏡頭平滑連續地從夸克尺度一路拉到更大的東西。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall 51 分鐘寫出的科幻短片"></a><br>
-<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall 51 分鐘寫出的科幻短片</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 242 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
-<sub>純 JavaScript、Three.js 和 WebGL2 寫出的整部科幻短片：自寫渲染管線、程序化生成的行星和飛船（主艦有 7,833 個零件）、24,565 塊冰屑，音樂和音效由程式碼合成。還附了一個 HTML 播放器，可以暫停後在 3D 裡查看場景。</sub><br>
-<sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 畫中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 畫中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 241 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 506 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
 <sub>重現被毀之前的圓明園。Astra 查閱了《圓明園四十景圖》和歷史資料，用 Blender 建模、Three.js 製作動畫，做成一段 7 分鐘的漫遊。樣片和原始碼都在儲存庫裡。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall 51 分鐘寫出的科幻短片"></a><br>
+<b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall 51 分鐘寫出的科幻短片</a></b><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 243 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
+<sub>純 JavaScript、Three.js 和 WebGL2 寫出的整部科幻短片：自寫渲染管線、程序化生成的行星和飛船（主艦有 7,833 個零件）、24,565 塊冰屑，音樂和音效由程式碼合成。還附了一個 HTML 播放器，可以暫停後在 3D 裡查看場景。</sub><br>
+<sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home 渲染短片"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home 渲染短片</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 208 · <a href="https://x.com/mweinbach/status/2131467878016700430">原文</a></sub><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 209 · <a href="https://x.com/mweinbach/status/2131467878016700430">原文</a></sub><br>
 <sub>在 Codex 雲端環境裡用 persistent 模式做的 3D 渲染短片：用 Google Colab 的 GPU 渲染，Gemini API 配音，沒用影片生成。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
-<b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 109 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 影片</a></sub><br>
-<sub>作者請 GPT Astra 6.3 逆向工程「生命」，這是它對生命程式碼的嘗試。影片裡的一切都是純程式碼。</sub>
+<a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
+<b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 190 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
+<sub>一個網站，內含所有模型的圖庫、Blender 檔案下載與迭代時間軸。每艘飛船模型都是 GPT-6.3 Astra 在 Blender 中製作，再組裝成完整場景並算圖成影片。行星使用了經過轉換的衛星資料。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 92 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 148 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
 <sub>作者說用它不到一小時就能做出不錯的動態影片。儲存庫裡有六支各自獨立的動態設計習作。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
+<b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 122 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 影片</a></sub><br>
+<sub>作者請 GPT Astra 6.3 逆向工程「生命」，這是它對生命程式碼的嘗試。影片裡的一切都是純程式碼。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice 程式化動畫對決"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice 程式化動畫對決</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 27 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 30 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 影片</a></sub><br>
 <sub>一支 3 分鐘的動畫打鬥：整場打鬥都是它編排的，動作和音樂同步。</sub>
 </td>
 </tr>

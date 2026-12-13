@@ -1,4 +1,4 @@
-# 📚 Объяснения и обучение · все 15
+# 📚 Объяснения и обучение · все 16
 
 [← Назад к списку](../README.ru.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · **Русский**
 
@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="Разбор гола Месси со стрелками и озвучкой"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Разбор гола Месси со стрелками и озвучкой</a></b><br>
-<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 18.7k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 18.9k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing с разметкой для гитары"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing с разметкой для гитары</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 11.9k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.4k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -31,59 +31,79 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="Матч Street Fighter 6, превращённый в комментаторское видео"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">Матч Street Fighter 6, превращённый в комментаторское видео</a></b><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.9k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="Комментарий к схватке сумо"></a><br>
-<b><a href="https://x.com/ctgptlb/status/2131508442670227759">Комментарий к схватке сумо</a></b><br>
-<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.1k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 4.1k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="Гитарная табулатура по видео исполнения"></a><br>
 <b><a href="https://x.com/TacKn79/status/2131744659064172714">Гитарная табулатура по видео исполнения</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 2.0k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.0k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Симулятор сигналов иммунных клеток"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Симулятор сигналов иммунных клеток</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.5k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Симулятор сигналов иммунных клеток"></a><br>
-<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Симулятор сигналов иммунных клеток</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Видео</a></sub><br>
+<a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="Комментарий к схватке сумо"></a><br>
+<b><a href="https://x.com/ctgptlb/status/2131508442670227759">Комментарий к схватке сумо</a></b><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.2k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dav_AriC/status/2131760690121588854"><img src="../assets/gifs/324.gif" width="100%" alt="Непостроенный Мадрид Антонио Паласиоса в 3D"></a><br>
+<b><a href="https://x.com/Dav_AriC/status/2131760690121588854">Непостроенный Мадрид Антонио Паласиоса в 3D</a></b><br>
+<sub><a href="https://x.com/Dav_AriC">@Dav_AriC</a> · ♥ 1.5k · <a href="https://x.com/Dav_AriC/status/2131760690121588854">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 955 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Иммунная клетка поглощает бактерию"></a><br>
-<b><a href="https://x.com/UniverseIce/status/2131562578136662109">Иммунная клетка поглощает бактерию</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 895 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.3k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
-<b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 660 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
+<a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Чтение рукописного текста по движению руки и звуку ручки"></a><br>
+<b><a href="https://x.com/saad_im5/status/2131861614479769869">Чтение рукописного текста по движению руки и звуку ручки</a></b><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.2k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Иммунная клетка поглощает бактерию"></a><br>
+<b><a href="https://x.com/UniverseIce/status/2131562578136662109">Иммунная клетка поглощает бактерию</a></b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 929 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 834 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Видеоурок по гитаре, превращённый в табулатуру нота за нотой"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">Видеоурок по гитаре, превращённый в табулатуру нота за нотой</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 633 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 660 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Как артикулируются английские /l/ и /r/"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">Как артикулируются английские /l/ и /r/</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 503 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 540 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
+<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 483 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -91,19 +111,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra объясняет, как делать видео на C++ с помощью Astra"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra объясняет, как делать видео на C++ с помощью Astra</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 452 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
-<b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 420 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Чтение рукописного текста по движению руки и звуку ручки"></a><br>
-<b><a href="https://x.com/saad_im5/status/2131861614479769869">Чтение рукописного текста по движению руки и звуку ручки</a></b><br>
-<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 404 · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 483 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Видео</a></sub><br>
 
 </td>
 </tr>

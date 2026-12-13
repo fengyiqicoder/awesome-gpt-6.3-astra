@@ -1,4 +1,4 @@
-# 🎵 Music, MVs & Short Films · all 21
+# 🎵 Music, MVs & Short Films · all 23
 
 [← Back to the main list](../README.md) · **English** · [简体中文](video-music-and-film.zh-CN.md) · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -11,7 +11,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/MatthewBerman/status/2131483662709592168"><img src="../assets/gifs/124.gif" width="100%" alt="The most AI-slop video possible"></a><br>
 <b><a href="https://x.com/MatthewBerman/status/2131483662709592168">The most AI-slop video possible</a></b><br>
-<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 9.1k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MatthewBerman">@MatthewBerman</a> · ♥ 9.3k · <a href="https://x.com/MatthewBerman/status/2131483662709592168">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -21,23 +21,43 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="A video it made when told to make whatever it liked"></a><br>
-<b><a href="https://x.com/3DVR3/status/2131646734388642148">A video it made when told to make whatever it liked</a></b><br>
-<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 2.2k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ Video</a></sub><br>
+<a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="../assets/gifs/270.gif" width="100%" alt="A gloomy man dancing, in C++ and GLSL"></a><br>
+<b><a href="https://x.com/Kezzardrix/status/2131645116062515416">A gloomy man dancing, in C++ and GLSL</a></b><br>
+<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 3.1k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="../assets/gifs/270.gif" width="100%" alt="A gloomy man dancing, in C++ and GLSL"></a><br>
-<b><a href="https://x.com/Kezzardrix/status/2131645116062515416">A gloomy man dancing, in C++ and GLSL</a></b><br>
-<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 2.2k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ Video</a></sub><br>
+<a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="A video it made when told to make whatever it liked"></a><br>
+<b><a href="https://x.com/3DVR3/status/2131646734388642148">A video it made when told to make whatever it liked</a></b><br>
+<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 2.6k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="A Witch Hat Atelier scene recreated in code and Blender"></a><br>
+<b><a href="https://x.com/filicroval/status/2131738485178486833">A Witch Hat Atelier scene recreated in code and Blender</a></b><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 2.5k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="A billion-yen anime, as requested"></a><br>
+<b><a href="https://x.com/shiromamono/status/2131581060828086774">A billion-yen anime, as requested</a></b><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 2.1k · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="../assets/gifs/147.gif" width="100%" alt="A favourite C++ film"></a><br>
 <b><a href="https://x.com/petergostev/status/2131526550495588660">A favourite C++ film</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.9k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="Rebuilding a world from 56 seconds of sound"></a><br>
+<b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Rebuilding a world from 56 seconds of sound</a></b><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.5k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -49,15 +69,9 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="Rebuilding a world from 56 seconds of sound"></a><br>
-<b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Rebuilding a world from 56 seconds of sound</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.2k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="A billion-yen anime, as requested"></a><br>
-<b><a href="https://x.com/shiromamono/status/2131581060828086774">A billion-yen anime, as requested</a></b><br>
-<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 1.1k · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Video</a></sub><br>
+<a href="https://x.com/EpiphanyFall/status/2131694236802416728"><img src="../assets/gifs/327.gif" width="100%" alt="Two F1 cars battling in the rain at Spa"></a><br>
+<b><a href="https://x.com/EpiphanyFall/status/2131694236802416728">Two F1 cars battling in the rain at Spa</a></b><br>
+<sub><a href="https://x.com/EpiphanyFall">@EpiphanyFall</a> · ♥ 1.3k · <a href="https://x.com/EpiphanyFall/status/2131694236802416728">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -66,44 +80,50 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/danielfradin">@danielfradin</a> · ♥ 1.1k · <a href="https://x.com/danielfradin/status/2131474793073692736">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="A song about humanity, with its music video"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131495293971832968">A song about humanity, with its music video</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.0k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="A $10M business demoed on a product that doesn't exist"></a><br>
-<b><a href="https://x.com/gregisenberg/status/2131501087408407006">A $10M business demoed on a product that doesn't exist</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 869 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="The Siege of Carthage"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">The Siege of Carthage</a></b><br>
-<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 860 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 992 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="A $10M business demoed on a product that doesn't exist"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">A $10M business demoed on a product that doesn't exist</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 906 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Zhuangzi's Free and Easy Wandering"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">Zhuangzi's Free and Easy Wandering</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 893 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Zhuangzi's Free and Easy Wandering"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">Zhuangzi's Free and Easy Wandering</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 849 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+<a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="A song composed, mixed and mastered in code"></a><br>
+<b><a href="https://x.com/maxescu/status/2131840036022665419">A song composed, mixed and mastered in code</a></b><br>
+<sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 871 · <a href="https://x.com/maxescu/status/2131840036022665419">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="None of this video was filmed"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">None of this video was filmed</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 835 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 850 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="A 3D animated short"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">A 3D animated short</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 572 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 574 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -111,19 +131,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Painting a London street in MS Paint"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">Painting a London street in MS Paint</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 549 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="A song composed, mixed and mastered in code"></a><br>
-<b><a href="https://x.com/maxescu/status/2131840036022665419">A song composed, mixed and mastered in code</a></b><br>
-<sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 483 · <a href="https://x.com/maxescu/status/2131840036022665419">▶ Video</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 555 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="Opening sequence for an original manga"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">Opening sequence for an original manga</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 444 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Video</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 454 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, a sci-fi short"></a><br>
+<b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, a sci-fi short</a></b><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 421 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -131,19 +151,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="How it sees the world"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">How it sees the world</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 396 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, a sci-fi short"></a><br>
-<b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, a sci-fi short</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 391 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="A rhythm-game piano piece with its own visuals"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">A rhythm-game piano piece with its own visuals</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 372 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 382 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Video</a></sub><br>
 
 </td>
 </tr>
