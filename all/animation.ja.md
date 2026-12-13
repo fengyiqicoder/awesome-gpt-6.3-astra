@@ -1,4 +1,4 @@
-# 🎬 アニメーションと映像 · 全 7 件
+# 🎬 アニメーションと映像 · 全 10 件
 
 [← メインリストに戻る](../README.ja.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · **日本語** · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,49 +9,70 @@
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.6k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.8k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 動画</a></sub><br>
 <sub>Craig Federighi のパルクール映像への再挑戦。今回は C++ で、100%コードのみ。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 971 · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.9k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 動画</a></sub><br>
 <sub>ソース付きの40秒の4K60空撮フィルム。同じ制作者の Lacuna Cistern は、レンダリングを含めて45分未満で完成した。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
-<b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 613 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
-<sub>Astra の3Dモデリングと動画編集のデモ。クォークのレベルから始まり、より大きな世界へと引いていく、途切れのない滑らかなカメラワーク。</sub>
+<a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
+<b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 637 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
+<sub>Apple の1984年のCMを GPT 6.3 Astra MAX が20分でリメイク。疑う声があったため、制作者はモデルにこの技術解説を書かせた。独自の C++ ラスタライザーと Metal レンダラー、32.2万ポリゴンの顔再構築など。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
-<b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 575 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
-<sub>Apple の1984年のCMを GPT 6.3 Astra MAX が20分でリメイク。疑う声があったため、制作者はモデルにこの技術解説を書かせた。独自の C++ ラスタライザーと Metal レンダラー、32.2万ポリゴンの顔再構築など。</sub>
+<a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
+<b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 620 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
+<sub>Astra の3Dモデリングと動画編集のデモ。クォークのレベルから始まり、より大きな世界へと引いていく、途切れのない滑らかなカメラワーク。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 230 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 242 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 動画</a></sub><br>
 <sub>SF映画まるごとを、純粋な JavaScript、Three.js、WebGL2 で51分でコーディング。独自のレンダリングパイプライン、手続き的に生成された惑星と宇宙船(メイン船は7,833パーツ)、24,565個の氷の破片、コードから合成された音楽と効果音。HTMLプレーヤーで一時停止して、シーンを3Dで探索できる。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 絵の中を歩く"></a><br>
+<b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 絵の中を歩く</a></b><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 241 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 動画</a></sub><br>
+<sub>破壊される前の円明園の復元。Astra が『円明園四十景図』と史料を調べ、Blender でモデリング、Three.js でアニメーションを付けて 7 分間のツアーにした。映像とソースはリポジトリにある。</sub><br>
+<sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 206 · <a href="https://x.com/mweinbach/status/2131467878016700430">投稿</a></sub><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 208 · <a href="https://x.com/mweinbach/status/2131467878016700430">投稿</a></sub><br>
 <sub>Codex のクラウド環境で持続モードを使って作られた3Dレンダリングの短編。レンダリングは Google Colab の GPU、音声は Gemini API。動画生成は使っていない。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
+<b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 109 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 動画</a></sub><br>
+<sub>GPT Astra 6.3 に「生命をリバースエンジニアリングして」と頼んだ結果。これが生命のコードへの挑戦で、動画に映るものはすべて純粋なコード。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
+<b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 92 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 動画</a></sub><br>
+<sub>制作者いわく、これを使えば 1 時間足らずで良いモーション動画が作れる。リポジトリには独立した 6 本のモーションデザイン習作が入っている。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
-<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 21 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 27 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 動画</a></sub><br>
 <sub>3分間のアニメ対決。Astra が戦闘全体を振り付け、動きを音楽に同期させた。</sub>
 </td>
 </tr>

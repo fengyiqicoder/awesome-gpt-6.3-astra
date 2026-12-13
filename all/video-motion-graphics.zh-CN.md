@@ -1,4 +1,4 @@
-# 🎞 动效与宣传片 · 全部 31 个
+# 🎞 动效与宣传片 · 全部 33 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-motion-graphics.md) · **简体中文** · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -9,29 +9,49 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="GPT Astra 6.3 画画过程的延时测试。"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">GPT Astra 6.3 画画过程的延时测试。</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 7.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="让它用网上能找到的采样，做一段重现 Daft Punk《One More Time》的视频。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">让它用网上能找到的采样，做一段重现 Daft Punk《One More Time》的视频。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 7.3k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="让它给自己做一支炫技剪辑，一次成片；它把 Claude 和 Gemini 安排成了小兵。"></a><br>
 <b><a href="https://x.com/rohit3a/status/2131487814206493130">让它给自己做一支炫技剪辑，一次成片；它把 Claude 和 Gemini 安排成了小兵。</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.3k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。"></a><br>
-<b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。</a></b><br>
-<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 2.7k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.4k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。"></a><br>
+<b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。</a></b><br>
+<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 3.1k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/adonis_singh/status/2131578534569152544"><img src="../assets/gifs/242.gif" width="100%" alt="它很会剪辑：这段花了大约 1.5 小时，由另一个 Astra 给剪辑提意见，直到打出约 9/10 分。"></a><br>
 <b><a href="https://x.com/adonis_singh/status/2131578534569152544">它很会剪辑：这段花了大约 1.5 小时，由另一个 Astra 给剪辑提意见，直到打出约 9/10 分。</a></b><br>
-<sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.1k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.4k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。"></a><br>
+<b><a href="https://x.com/imjustnewatai/status/2131510792445206581">让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。</a></b><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.5k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="一句提示词、26 分钟做出的产品发布视频。"></a><br>
+<b><a href="https://x.com/baran__robin/status/2131546810984603878">一句提示词、26 分钟做出的产品发布视频。</a></b><br>
+<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.5k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -41,33 +61,39 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。"></a><br>
-<b><a href="https://x.com/imjustnewatai/status/2131510792445206581">让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.4k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 视频</a></sub><br>
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.4k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。"></a><br>
-<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">通过 MCP 在 DaVinci 里用 GPT-6.3 Astra 剪辑。</a></b><br>
-<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="一句提示词、26 分钟做出的产品发布视频。"></a><br>
-<b><a href="https://x.com/baran__robin/status/2131546810984603878">一句提示词、26 分钟做出的产品发布视频。</a></b><br>
-<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.3k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="《幻想即兴曲》的钢琴卷帘视频：要求音符正确，钢琴声用物理建模接近真实三角钢琴，强弱也要对。"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">《幻想即兴曲》的钢琴卷帘视频：要求音符正确，钢琴声用物理建模接近真实三角钢琴，强弱也要对。</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.3k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.4k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.4k · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shenfanlaogou/status/2131588515662274771"><img src="../assets/gifs/272.gif" width="100%" alt="GPT 6.3 Astra 给作者的录屏工具做的宣传视频。"></a><br>
+<b><a href="https://x.com/shenfanlaogou/status/2131588515662274771">GPT 6.3 Astra 给作者的录屏工具做的宣传视频。</a></b><br>
+<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · ♥ 1.4k · <a href="https://x.com/shenfanlaogou/status/2131588515662274771">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="让它作曲，一次就交出了这首。"></a><br>
+<b><a href="https://x.com/sellandhold/status/2131569361093804378">让它作曲，一次就交出了这首。</a></b><br>
+<sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.3k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="一句提示词做出的整套品牌。"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">一句提示词做出的整套品牌。</a></b><br>
@@ -80,30 +106,24 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="让它作曲，一次就交出了这首。"></a><br>
-<b><a href="https://x.com/sellandhold/status/2131569361093804378">让它作曲，一次就交出了这首。</a></b><br>
-<sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.1k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ 视频</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="../assets/gifs/168.gif" width="100%" alt="给它一段舞蹈视频，让它用火柴人重现，几乎完美；没用姿态估计库，是它自己看画面取的关节坐标。"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2131530719952576700">给它一段舞蹈视频，让它用火柴人重现，几乎完美；没用姿态估计库，是它自己看画面取的关节坐标。</a></b><br>
-<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 992 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 1.0k · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="xhigh 档约 15 分钟、API 花费 $4.36 做出的动态设计视频，没用外部素材和生图，纯代码。"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">xhigh 档约 15 分钟、API 花费 $4.36 做出的动态设计视频，没用外部素材和生图，纯代码。</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 949 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.0k · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="一整支 4K 音乐视频。作者的玩笑：是「一次一个镜头」，181 个镜头、六次剪辑、一个月。"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">一整支 4K 音乐视频。作者的玩笑：是「一次一个镜头」，181 个镜头、六次剪辑、一个月。</a></b><br>
-<sub><a href="https://x.com/banteg">@banteg</a> · ♥ 894 · <a href="https://x.com/banteg/status/2131497583852061153">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/banteg">@banteg</a> · ♥ 926 · <a href="https://x.com/banteg/status/2131497583852061153">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -111,79 +131,59 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="一句提示词：做一支高级感强且唯美的杭州城市宣传片。"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">一句提示词：做一支高级感强且唯美的杭州城市宣传片。</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 782 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 887 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="从一张插画做出循环动画：拆分部件、网格变形和物理、头发摆动、眨眼和呼吸，12 秒 60 帧无缝循环；没用 Live2D，用 Python 和 C++ 自己实现。"></a><br>
 <b><a href="https://x.com/makeryinc/status/2131618364045074517">从一张插画做出循环动画：拆分部件、网格变形和物理、头发摆动、眨眼和呼吸，12 秒 60 帧无缝循环；没用 Live2D，用 Python 和 C++ 自己实现。</a></b><br>
-<sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 725 · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 874 · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。"></a><br>
-<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">用它开发的 Live2D 风格工作室，这次用来让插画动起来：原创插画的部件拆分做得很好，还顺手做了打关键帧的工具。</a></b><br>
-<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 723 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 视频</a></sub><br>
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 769 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。"></a><br>
-<b><a href="https://x.com/798145343h/status/2131589568692732381">一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 715 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。</a></b><br>
-<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 535 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 577 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。</a></b><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 527 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 556 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 512 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 503 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 480 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 495 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="给它接上 YMM4 的 MCP，让它做了一段自我介绍视频。"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">给它接上 YMM4 的 MCP，让它做了一段自我介绍视频。</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 434 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 420 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 400 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。"></a><br>
-<b><a href="https://x.com/viticci/status/2131481874816278683">给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 390 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="作者更新过的「鹈鹕骑自行车」测试，纯代码生成。"></a><br>
-<b><a href="https://x.com/chetaslua/status/2131480885203710069">作者更新过的「鹈鹕骑自行车」测试，纯代码生成。</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 454 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -191,27 +191,39 @@
 <td width="33%" valign="top">
 <a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。"></a><br>
 <b><a href="https://x.com/zaramentic/status/2131673268151300293">用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 366 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 453 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。"></a><br>
-<b><a href="https://x.com/kieranklaassen/status/2131499602310472147">它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 364 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 视频</a></sub><br>
+<a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。"></a><br>
+<b><a href="https://x.com/viticci/status/2131481874816278683">给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。</a></b><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 395 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="ultra 模式一次做出的产品引导流程。"></a><br>
-<b><a href="https://x.com/turingou/status/2131619679534010583">ultra 模式一次做出的产品引导流程。</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 325 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 视频</a></sub><br>
+<a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="作者更新过的「鹈鹕骑自行车」测试，纯代码生成。"></a><br>
+<b><a href="https://x.com/chetaslua/status/2131480885203710069">作者更新过的「鹈鹕骑自行车」测试，纯代码生成。</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 382 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。"></a><br>
+<b><a href="https://x.com/kieranklaassen/status/2131499602310472147">它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。</a></b><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 379 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="把一首用 Suno 做的歌交给它，让它做一支风格相符的 MV，一次成片。"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">把一首用 Suno 做的歌交给它，让它做一支风格相符的 MV，一次成片。</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 319 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 347 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="ultra 模式一次做出的产品引导流程。"></a><br>
+<b><a href="https://x.com/turingou/status/2131619679534010583">ultra 模式一次做出的产品引导流程。</a></b><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 336 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 视频</a></sub><br>
 
 </td>
 </tr>

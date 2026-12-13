@@ -1,4 +1,4 @@
-# 📚 講解與科普 · 全部 14 個
+# 📚 講解與科普 · 全部 15 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · **繁體中文** · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,19 +11,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="給它一段梅西對埃及的進球影片，讓它分析埃及防線哪裡出了錯、替每個球員打分，再做成帶箭頭和旁白的解說影片，30 分鐘後交片。"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">給它一段梅西對埃及的進球影片，讓它分析埃及防線哪裡出了錯、替每個球員打分，再做成帶箭頭和旁白的解說影片，30 分鐘後交片。</a></b><br>
-<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 17.8k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 18.7k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Jimi Hendrix 1969 年皇家阿爾伯特音樂廳版《Little Wing》的逐段吉他標註。彈了 22 年吉他的作者說這是他見過最好的一課。"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">Jimi Hendrix 1969 年皇家阿爾伯特音樂廳版《Little Wing》的逐段吉他標註。彈了 22 年吉他的作者說這是他見過最好的一課。</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 10.5k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 11.9k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 5.9k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.2k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -31,39 +31,39 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="把一段《快打旋風 6》對戰影片交給它，做成了解說影片。"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">把一段《快打旋風 6》對戰影片交給它，做成了解說影片。</a></b><br>
-<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.6k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 3.9k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="讓它解說一場大相撲比賽，影片的取得和剪輯也全由它完成。"></a><br>
 <b><a href="https://x.com/ctgptlb/status/2131508442670227759">讓它解說一場大相撲比賽，影片的取得和剪輯也全由它完成。</a></b><br>
-<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.0k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ctgptlb">@ctgptlb</a> · ♥ 2.1k · <a href="https://x.com/ctgptlb/status/2131508442670227759">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。"></a><br>
-<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.5k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 影片</a></sub><br>
+<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。"></a><br>
+<b><a href="https://x.com/TacKn79/status/2131744659064172714">把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。</a></b><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 2.0k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。"></a><br>
-<b><a href="https://x.com/TacKn79/status/2131744659064172714">把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 1.2k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 影片</a></sub><br>
+<a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。"></a><br>
+<b><a href="https://x.com/DeryaTR_/status/2131507984966504682">作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。</a></b><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 1.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="講解曲速引擎物理原理的科普影片。"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">講解曲速引擎物理原理的科普影片。</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 955 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 835 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。"></a><br>
-<b><a href="https://x.com/LukeW/status/2131544195328512042">給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 603 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 895 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -71,19 +71,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 480 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 660 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="講解曲速引擎物理原理的科普影片。"></a><br>
-<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">講解曲速引擎物理原理的科普影片。</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 459 · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 影片</a></sub><br>
+<a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。"></a><br>
+<b><a href="https://x.com/LukeW/status/2131544195328512042">給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。</a></b><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 633 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="講解英語 /l/ 和 /r/ 發音部位的教學影片。"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">講解英語 /l/ 和 /r/ 發音部位的教學影片。</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 414 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 503 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -91,13 +91,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 399 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 452 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 396 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 420 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="從手部動作和筆聲讀出手寫內容"></a><br>
+<b><a href="https://x.com/saad_im5/status/2131861614479769869">從手部動作和筆聲讀出手寫內容</a></b><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 404 · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 影片</a></sub><br>
 
 </td>
 </tr>

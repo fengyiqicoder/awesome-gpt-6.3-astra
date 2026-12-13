@@ -1,4 +1,4 @@
-# 🕹 게임 플레이 영상 · 전체 17개
+# 🕹 게임 플레이 영상 · 전체 18개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · **한국어** · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -11,39 +11,39 @@
 <td width="33%" valign="top">
 <a href="https://x.com/JasonTurco/status/2131574932144521678"><img src="../assets/gifs/135.gif" width="100%" alt="Unity로 만든 포켓몬 블랙 리메이크"></a><br>
 <b><a href="https://x.com/JasonTurco/status/2131574932144521678">Unity로 만든 포켓몬 블랙 리메이크</a></b><br>
-<sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · ♥ 4.6k · <a href="https://x.com/JasonTurco/status/2131574932144521678">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/JasonTurco">@JasonTurco</a> · ♥ 5.2k · <a href="https://x.com/JasonTurco/status/2131574932144521678">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="../assets/gifs/141.gif" width="100%" alt="19분 만에 만든 Three.js 게임"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">19분 만에 만든 Three.js 게임</a></b><br>
-<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.3k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.4k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131522912675156443">프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.2k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 영상</a></sub><br>
+<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="../assets/gifs/144.gif" width="100%" alt="Unreal Engine에서 라이브로 만든 완전한 게임"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">Unreal Engine에서 라이브로 만든 완전한 게임</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.3k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="../assets/gifs/144.gif" width="100%" alt="Unreal Engine에서 라이브로 만든 완전한 게임"></a><br>
-<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">Unreal Engine에서 라이브로 만든 완전한 게임</a></b><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.1k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 영상</a></sub><br>
+<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131522912675156443">프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.3k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
-<sub><a href="https://x.com/theo">@theo</a> · ♥ 1.8k · <a href="https://x.com/theo/status/2131600272317468776">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 1.9k · <a href="https://x.com/theo/status/2131600272317468776">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="마인크래프트 클론, 원샷"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">마인크래프트 클론, 원샷</a></b><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · ♥ 1.6k · <a href="https://x.com/Angaisb_/status/2131488533055463558">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · ♥ 1.7k · <a href="https://x.com/Angaisb_/status/2131488533055463558">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -51,19 +51,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/cagyjan1/status/2131612331314688254"><img src="../assets/gifs/220.gif" width="100%" alt="Axie 풍 아늑한 농사 MMO"></a><br>
 <b><a href="https://x.com/cagyjan1/status/2131612331314688254">Axie 풍 아늑한 농사 MMO</a></b><br>
-<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.2k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.5k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="26분 만에 만든 지하철 FPS"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">26분 만에 만든 지하철 FPS</a></b><br>
-<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 916 · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.1k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="하룻밤에 만든 Forza Horizon 풍 레이싱 게임"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">하룻밤에 만든 Forza Horizon 풍 레이싱 게임</a></b><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 839 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 898 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -71,53 +71,59 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="매드맥스 풍 황무지 호송대 게임플레이"></a><br>
 <b><a href="https://x.com/kodavid/status/2131500124484653397">매드맥스 풍 황무지 호송대 게임플레이</a></b><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 711 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="40쪽짜리 로드맵이 있는 탑다운 익스트랙션 슈터"></a><br>
-<b><a href="https://x.com/AlexFinn/status/2131489665664664023">40쪽짜리 로드맵이 있는 탑다운 익스트랙션 슈터</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 602 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 692 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="50분 만에 만든 Shenmue 풍 게임"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">50분 만에 만든 Shenmue 풍 게임</a></b><br>
-<sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 565 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 625 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="캔디 스타일 레이싱 게임"></a><br>
+<b><a href="https://x.com/akokoi1/status/2131606697664000172">캔디 스타일 레이싱 게임</a></b><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 621 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="캔디 스타일 레이싱 게임"></a><br>
-<b><a href="https://x.com/akokoi1/status/2131606697664000172">캔디 스타일 레이싱 게임</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 515 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="90년대 스파이로 풍 플랫포머"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131531545668182490">90년대 스파이로 풍 플랫포머</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 506 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ 영상</a></sub><br>
+<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="40쪽짜리 로드맵이 있는 탑다운 익스트랙션 슈터"></a><br>
+<b><a href="https://x.com/AlexFinn/status/2131489665664664023">40쪽짜리 로드맵이 있는 탑다운 익스트랙션 슈터</a></b><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 605 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="2차 세계대전 저격수 게임"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">2차 세계대전 저격수 게임</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 486 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 530 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="90년대 스파이로 풍 플랫포머"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131531545668182490">90년대 스파이로 풍 플랫포머</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 520 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="iPad Pro용 「진격의 거인」 게임"></a><br>
+<b><a href="https://x.com/hakmgpt/status/2131517044461838740">iPad Pro용 「진격의 거인」 게임</a></b><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 520 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 × Unity 테스트"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 × Unity 테스트</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 400 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 497 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="Amiga 고전을 바탕으로 한 플랫포머"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">Amiga 고전을 바탕으로 한 플랫포머</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 318 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 334 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ 영상</a></sub><br>
 
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🧰 Pages web et outils · les 22
+# 🧰 Pages web et outils · les 23
 
 [← Retour à la liste](../README.fr.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · [日本語](web-and-tools.ja.md) · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · **Français** · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -9,104 +9,110 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/byrohan/Vetamore"><img src="../assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
 <b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 5.6k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">Publication</a></sub><br>
+<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 7.2k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">Publication</a></sub><br>
 <sub>Son créateur a utilisé Astra 6.3 pour localiser un navire perdu de la Première Guerre mondiale. Il a reconstitué le champ magnétique terrestre à l'époque de la disparition du SS Vedamore et l'a suivi jusqu'à une épave non identifiée, en environ 2 h 30 d'utilisation.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/"><img src="../assets/gifs/246.gif" width="100%" alt="Simulateur du métro de Tokyo"></a><br>
+<b><a href="https://tokyo-subway-sim-13r.virtualreality602693.chatgpt.site/">Simulateur du métro de Tokyo</a></b><br>
+<sub><a href="https://x.com/Nameiseuforico">@Nameiseuforico</a> · ♥ 4.5k · <a href="https://x.com/Nameiseuforico/status/2131607966805823801">▶ Vidéo</a></sub><br>
+<sub>Un simulateur du métro de Tokyo créé pour essayer le mode Persistent après la sortie d'Astra 6.3.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://luma.show/arena"><img src="../assets/gifs/096.gif" width="100%" alt="Luma Arena"></a><br>
 <b><a href="https://luma.show/arena">Luma Arena</a></b><br>
-<sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 2.3k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 2.7k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ Vidéo</a></sub><br>
 <sub>Un show lumineux dubstep à partir d'un seul prompt. Son créateur dit que GPT-6.3 Astra comprend vraiment le dubstep.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bubbbly.com/tree-qr"><img src="../assets/gifs/006.gif" width="100%" alt="Merry QR"></a><br>
-<b><a href="https://bubbbly.com/tree-qr">Merry QR</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.3k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ Vidéo</a></sub><br>
-<sub>Un site qui transforme un sapin de Noël en QR code. Aucun fichier 3D, juste three.js.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bubbbly.com/tree-qr"><img src="../assets/gifs/006.gif" width="100%" alt="Merry QR"></a><br>
+<b><a href="https://bubbbly.com/tree-qr">Merry QR</a></b><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.7k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ Vidéo</a></sub><br>
+<sub>Un site qui transforme un sapin de Noël en QR code. Aucun fichier 3D, juste three.js.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://fruup.petergostev.chatgpt.site"><img src="../assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
 <b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.0k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.5k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ Vidéo</a></sub><br>
 <sub>Un site de marque réalisé en un seul essai, dont les visuels viennent d'un moteur de rendu C++ écrit par le modèle, sans génération d'images ni SVG : une scène d'un million de triangles, un BVH, jusqu'à 12 threads CPU et des matériaux procéduraux.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://demobench.janekm.com"><img src="../assets/gifs/009.gif" width="100%" alt="DemoBench : démos de 4 Kio"></a><br>
 <b><a href="https://demobench.janekm.com">DemoBench : démos de 4 Kio</a></b><br>
-<sub><a href="https://x.com/janekm">@janekm</a> · ♥ 896 · <a href="https://x.com/janekm/status/2131509568417284606">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/janekm">@janekm</a> · ♥ 1.0k · <a href="https://x.com/janekm/status/2131509568417284606">▶ Vidéo</a></sub><br>
 <sub>Un benchmark de petites démos écrites par des agents IA. La version d'Astra 6.3 fait tenir code, modèles, musique, moteur de rendu et synthétiseur en 4 091 octets.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
-<b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 453 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ Vidéo</a></sub><br>
-<sub>Un générateur de végétation procédurale pour Three.js, construit en environ 5 h 30 : 131 espèces, arbustes et fleurs sauvages, forêts jusqu'à 100 000 plantes, textures PBR procédurales et LOD prêts pour le jeu. Gratuit et open source.</sub><br>
-<sub><a href="https://github.com/SamG-Coder/ProcThreeTree">Code source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
+<b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio</a></b><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 497 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ Vidéo</a></sub><br>
+<sub>Un générateur de végétation procédurale pour Three.js, construit en environ 5 h 30 : 131 espèces, arbustes et fleurs sauvages, forêts jusqu'à 100 000 plantes, textures PBR procédurales et LOD prêts pour le jeu. Gratuit et open source.</sub><br>
+<sub><a href="https://github.com/SamG-Coder/ProcThreeTree">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/"><img src="../assets/gifs/017.gif" width="100%" alt="Mosslight : A forest walk"></a><br>
 <b><a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/">Mosslight : A forest walk</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 238 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 240 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ Vidéo</a></sub><br>
 <sub>Un site HTML à parallaxe qui traverse une forêt, associant Astra 6.3 à des images de NanoBanana 3.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="Simulateur de mécatronique des Skills Olympics"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Simulateur de mécatronique des Skills Olympics</a></b><br>
-<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 192 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 222 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ Vidéo</a></sub><br>
 <sub>Un simulateur pour s'essayer à l'épreuve de mécatronique du concours national de métiers du Japon. Poste 1 : alimentation et transfert.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://punto-de-vista.firt.chatgpt.site"><img src="../assets/gifs/021.gif" width="100%" alt="Punto de vista"></a><br>
 <b><a href="https://punto-de-vista.firt.chatgpt.site">Punto de vista</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 178 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 196 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ Vidéo</a></sub><br>
 <sub>À qui demandait une vidéo capable de surprendre un sceptique, le modèle a aussi joint cette pièce interactive sur la sculpture et le son.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
+<b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 154 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ Vidéo</a></sub><br>
+<sub>Un outil réalisé en deux heures qui scanne votre vidéo en 3D sous forme de nuage de points, la stylise avec des graphismes de suivi de données et affiche le scan de profondeur.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
+<b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 146 · <a href="https://x.com/chunxiangai/status/2131718059291504988">Publication</a></sub><br>
+<sub>Un site personnel avec plus d'une centaine d'illustrations, aucune issue d'un modèle d'images : toutes dessinées en code par Astra 6.3.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://fka.dev"><img src="../assets/gifs/027.gif" width="100%" alt="fka.dev"></a><br>
 <b><a href="https://fka.dev">fka.dev</a></b><br>
-<sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 131 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 142 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ Vidéo</a></sub><br>
 <sub>Un site personnel refondu par Astra : le parcours de son créateur, du premier ordinateur en 1997 à aujourd'hui, le tout sur un bureau interactif.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
-<b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
-<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 127 · <a href="https://x.com/chunxiangai/status/2131718059291504988">Publication</a></sub><br>
-<sub>Un site personnel avec plus d'une centaine d'illustrations, aucune issue d'un modèle d'images : toutes dessinées en code par Astra 6.3.</sub>
+<a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
+<b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 94 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ Vidéo</a></sub><br>
+<sub>Une application macOS native en Swift et Metal : 2 millions de particules, 3D procédurale, HDR et un synthé C++, sans aucune ressource externe. L'exécutable et les shaders pèsent 271 Ko.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/astra63-showcase/"><img src="../assets/gifs/032.gif" width="100%" alt="astra63 Playground"></a><br>
 <b><a href="https://nayuengin.github.io/astra63-showcase/">astra63 Playground</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 89 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 90 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ Vidéo</a></sub><br>
 <sub>Huit sites web différents produits à la volée sans références : 3D, visualiseurs audio en shader, mouvement à base de formes et un jeu.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
-<b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 89 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ Vidéo</a></sub><br>
-<sub>Une application macOS native en Swift et Metal : 2 millions de particules, 3D procédurale, HDR et un synthé C++, sans aucune ressource externe. L'exécutable et les shaders pèsent 271 Ko.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
-<b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 76 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ Vidéo</a></sub><br>
-<sub>Un outil réalisé en deux heures qui scanne votre vidéo en 3D sous forme de nuage de points, la stylise avec des graphismes de suivi de données et affiche le scan de profondeur.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://github.com/lovisdotio/living-trees"><img src="../assets/gifs/034.gif" width="100%" alt="Living Trees"></a><br>
 <b><a href="https://github.com/lovisdotio/living-trees">Living Trees</a></b><br>
-<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 68 · <a href="https://x.com/OdinLovis/status/2131543913840459934">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 84 · <a href="https://x.com/OdinLovis/status/2131543913840459934">▶ Vidéo</a></sub><br>
 <sub>Une simulation d'arbres open source en WebGL : un érable de 42 438 feuilles. Changez le vent, masquez les feuilles et voyez quelles branches subissent le plus de contrainte.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
 <b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
@@ -116,8 +122,16 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://maru.limo/astra/"><img src="../assets/gifs/239.gif" width="100%" alt="Kotoba Railway"></a><br>
 <b><a href="https://maru.limo/astra/">Kotoba Railway</a></b><br>
-<sub><a href="https://x.com/marulimoai">@marulimoai</a> · ♥ 32 · <a href="https://x.com/marulimoai/status/2131760349129195669">Publication</a></sub><br>
+<sub><a href="https://x.com/marulimoai">@marulimoai</a> · ♥ 35 · <a href="https://x.com/marulimoai/status/2131760349129195669">Publication</a></sub><br>
 <sub>Une page réalisée en un seul essai pour que GPT 6.3 Astra montre ce dont il est capable. Essayez-la avec le texte de votre choix ; elle comprend aussi un jeu façon Densha de GO.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
+<b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 14 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ Vidéo</a></sub><br>
+<sub>Une machine à billes qui joue le thème de Pokémon.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/OpenBarcode/"><img src="../assets/gifs/227.gif" width="100%" alt="OpenBarcode"></a><br>
@@ -126,28 +140,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Conçu et mis en ligne en 2 heures 10 : scannez le stock, créez des étiquettes et imprimez des PDF dans votre navigateur. Rust et WASM, open source.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/OpenBarcode">Code source</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
-<b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
-<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 12 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ Vidéo</a></sub><br>
-<sub>Une machine à billes qui joue le thème de Pokémon.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space : 3D World Explorer"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space : 3D World Explorer</a></b><br>
-<sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 8 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 9 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ Vidéo</a></sub><br>
 <sub>Un explorateur de fond de carte 3D pour mobile qu'Astra 6.3 vient de remettre à neuf : plus rapide, plus léger et plus lumineux.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS"><img src="../assets/gifs/228.gif" width="100%" alt="Astra6.3TestLimit-OS"></a><br>
 <b><a href="https://github.com/SamG-Coder/Astra6.3TestLimit-OS">Astra6.3TestLimit-OS</a></b><br>
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 6 · <a href="https://x.com/SamGCoder/status/2131613999179702446">Publication</a></sub><br>
 <sub>Le prompt : écrire de zéro un système d'exploitation pleinement fonctionnel, de mémoire, sans recherche sur internet, en C brut ou en assembleur, performant et léger. Astra 6.3 Max Fast l'a fait en 23 minutes.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://selenaking2025.github.io/living-frame/"><img src="../assets/gifs/241.gif" width="100%" alt="Living Frame"></a><br>
 <b><a href="https://selenaking2025.github.io/living-frame/">Living Frame</a></b><br>

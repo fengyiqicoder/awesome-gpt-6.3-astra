@@ -1,4 +1,4 @@
-# 🎞 모션 그래픽과 홍보 영상 · 전체 31개
+# 🎞 모션 그래픽과 홍보 영상 · 전체 33개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · **한국어** · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -9,29 +9,49 @@
 <table>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="드로잉 타임랩스 테스트"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">드로잉 타임랩스 테스트</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 7.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="샘플로 재현한 One More Time"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">샘플로 재현한 One More Time</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 7.3k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra의 자기소개"></a><br>
 <b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra의 자기소개</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.3k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="5분 만에 끝낸 댄스 영상 편집"></a><br>
-<b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">5분 만에 끝낸 댄스 영상 편집</a></b><br>
-<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 2.7k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.4k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="5분 만에 끝낸 댄스 영상 편집"></a><br>
+<b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">5분 만에 끝낸 댄스 영상 편집</a></b><br>
+<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 3.1k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/adonis_singh/status/2131578534569152544"><img src="../assets/gifs/242.gif" width="100%" alt="두 번째 Astra가 평가한 편집"></a><br>
 <b><a href="https://x.com/adonis_singh/status/2131578534569152544">두 번째 Astra가 평가한 편집</a></b><br>
-<sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.1k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.4k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="초기 베토벤 스타일의 오리지널 피아노 소나타"></a><br>
+<b><a href="https://x.com/imjustnewatai/status/2131510792445206581">초기 베토벤 스타일의 오리지널 피아노 소나타</a></b><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.5k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="26분 만에 만든 런칭 영상"></a><br>
+<b><a href="https://x.com/baran__robin/status/2131546810984603878">26분 만에 만든 런칭 영상</a></b><br>
+<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.5k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -41,33 +61,39 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="초기 베토벤 스타일의 오리지널 피아노 소나타"></a><br>
-<b><a href="https://x.com/imjustnewatai/status/2131510792445206581">초기 베토벤 스타일의 오리지널 피아노 소나타</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.4k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 영상</a></sub><br>
+<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="MCP로 DaVinci에서 쓰는 GPT-6.3 Astra"></a><br>
+<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">MCP로 DaVinci에서 쓰는 GPT-6.3 Astra</a></b><br>
+<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.4k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="MCP로 DaVinci에서 쓰는 GPT-6.3 Astra"></a><br>
-<b><a href="https://x.com/ForwardEditor/status/2131506886113427584">MCP로 DaVinci에서 쓰는 GPT-6.3 Astra</a></b><br>
-<sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.3k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="26분 만에 만든 런칭 영상"></a><br>
-<b><a href="https://x.com/baran__robin/status/2131546810984603878">26분 만에 만든 런칭 영상</a></b><br>
-<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.3k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 영상</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131537966090866692"><img src="../assets/gifs/169.gif" width="100%" alt="물리 모델링 피아노로 만든 환상 즉흥곡 피아노 롤"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131537966090866692">물리 모델링 피아노로 만든 환상 즉흥곡 피아노 롤</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.3k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.4k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="일러스트를 움직이는 Live2D 스타일 스튜디오"></a><br>
+<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">일러스트를 움직이는 Live2D 스타일 스튜디오</a></b><br>
+<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 1.4k · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/shenfanlaogou/status/2131588515662274771"><img src="../assets/gifs/272.gif" width="100%" alt="화면 녹화 도구 홍보 영상"></a><br>
+<b><a href="https://x.com/shenfanlaogou/status/2131588515662274771">화면 녹화 도구 홍보 영상</a></b><br>
+<sub><a href="https://x.com/shenfanlaogou">@shenfanlaogou</a> · ♥ 1.4k · <a href="https://x.com/shenfanlaogou/status/2131588515662274771">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="원샷 작곡"></a><br>
+<b><a href="https://x.com/sellandhold/status/2131569361093804378">원샷 작곡</a></b><br>
+<sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.3k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="프롬프트 하나로 만든 브랜드"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">프롬프트 하나로 만든 브랜드</a></b><br>
@@ -80,30 +106,24 @@
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/sellandhold/status/2131569361093804378"><img src="../assets/gifs/165.gif" width="100%" alt="원샷 작곡"></a><br>
-<b><a href="https://x.com/sellandhold/status/2131569361093804378">원샷 작곡</a></b><br>
-<sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.1k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="../assets/gifs/168.gif" width="100%" alt="막대 인간으로 재현한 춤"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2131530719952576700">막대 인간으로 재현한 춤</a></b><br>
-<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 992 · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 1.0k · <a href="https://x.com/miyayu_jp/status/2131530719952576700">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="$4.36으로 만든 모션 디자인 영상"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">$4.36으로 만든 모션 디자인 영상</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 949 · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.0k · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="한 컷씩 만든 4K 뮤직비디오"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">한 컷씩 만든 4K 뮤직비디오</a></b><br>
-<sub><a href="https://x.com/banteg">@banteg</a> · ♥ 894 · <a href="https://x.com/banteg/status/2131497583852061153">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/banteg">@banteg</a> · ♥ 926 · <a href="https://x.com/banteg/status/2131497583852061153">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -111,79 +131,59 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="한 문장으로 만든 항저우 도시 홍보 영상"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">한 문장으로 만든 항저우 도시 홍보 영상</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 782 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 887 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="일러스트 한 장으로 만든 루프 애니메이션"></a><br>
 <b><a href="https://x.com/makeryinc/status/2131618364045074517">일러스트 한 장으로 만든 루프 애니메이션</a></b><br>
-<sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 725 · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 874 · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/de_nier_ai/status/2131746912391041045"><img src="../assets/gifs/234.gif" width="100%" alt="일러스트를 움직이는 Live2D 스타일 스튜디오"></a><br>
-<b><a href="https://x.com/de_nier_ai/status/2131746912391041045">일러스트를 움직이는 Live2D 스타일 스튜디오</a></b><br>
-<sub><a href="https://x.com/de_nier_ai">@de_nier_ai</a> · ♥ 723 · <a href="https://x.com/de_nier_ai/status/2131746912391041045">▶ 영상</a></sub><br>
+<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="6.3 승리 화면 애니메이션"></a><br>
+<b><a href="https://x.com/798145343h/status/2131589568692732381">6.3 승리 화면 애니메이션</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 769 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="6.3 승리 화면 애니메이션"></a><br>
-<b><a href="https://x.com/798145343h/status/2131589568692732381">6.3 승리 화면 애니메이션</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 715 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="기기에 있던 자료로 만든 영상"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">기기에 있던 자료로 만든 영상</a></b><br>
-<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 535 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 577 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="브랜드 아이덴티티 디자인 테스트"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">브랜드 아이덴티티 디자인 테스트</a></b><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 527 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 556 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="D단조 푸가"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">D단조 푸가</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 512 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="카우보이 비밥의 Rush를 드럼 앤 베이스로 재해석"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">카우보이 비밥의 Rush를 드럼 앤 베이스로 재해석</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 503 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="출시 첫날 반응 영상"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">출시 첫날 반응 영상</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 480 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 495 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="YMM4 MCP로 만든 자기소개 영상"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">YMM4 MCP로 만든 자기소개 영상</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 434 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="카우보이 비밥의 Rush를 드럼 앤 베이스로 재해석"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131577159823294553">카우보이 비밥의 Rush를 드럼 앤 베이스로 재해석</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 420 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 영상</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="D단조 푸가"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">D단조 푸가</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 400 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="8분 만에 만든 앱 홍보 영상"></a><br>
-<b><a href="https://x.com/viticci/status/2131481874816278683">8분 만에 만든 앱 홍보 영상</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 390 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="순수 코드로 그린 자전거 타는 펠리컨"></a><br>
-<b><a href="https://x.com/chetaslua/status/2131480885203710069">순수 코드로 그린 자전거 타는 펠리컨</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 381 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 454 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -191,27 +191,39 @@
 <td width="33%" valign="top">
 <a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Astra 6.3으로 AI 생성 애니메이션 고치기"></a><br>
 <b><a href="https://x.com/zaramentic/status/2131673268151300293">Astra 6.3으로 AI 생성 애니메이션 고치기</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 366 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 453 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="피아노 즉흥 연주를 현악으로"></a><br>
-<b><a href="https://x.com/kieranklaassen/status/2131499602310472147">피아노 즉흥 연주를 현악으로</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 364 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 영상</a></sub><br>
+<a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="8분 만에 만든 앱 홍보 영상"></a><br>
+<b><a href="https://x.com/viticci/status/2131481874816278683">8분 만에 만든 앱 홍보 영상</a></b><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 395 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="온보딩 플로우, 원샷"></a><br>
-<b><a href="https://x.com/turingou/status/2131619679534010583">온보딩 플로우, 원샷</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 325 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 영상</a></sub><br>
+<a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="순수 코드로 그린 자전거 타는 펠리컨"></a><br>
+<b><a href="https://x.com/chetaslua/status/2131480885203710069">순수 코드로 그린 자전거 타는 펠리컨</a></b><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 382 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="피아노 즉흥 연주를 현악으로"></a><br>
+<b><a href="https://x.com/kieranklaassen/status/2131499602310472147">피아노 즉흥 연주를 현악으로</a></b><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 379 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="Suno 노래를 위한 뮤직비디오"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">Suno 노래를 위한 뮤직비디오</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 319 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 347 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="온보딩 플로우, 원샷"></a><br>
+<b><a href="https://x.com/turingou/status/2131619679534010583">온보딩 플로우, 원샷</a></b><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 336 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 영상</a></sub><br>
 
 </td>
 </tr>
