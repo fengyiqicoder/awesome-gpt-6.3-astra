@@ -1,4 +1,4 @@
-# 📚 Explicativos y educación · los 19
+# 📚 Explicativos y educación · los 22
 
 [← Volver a la lista](../README.es.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · **Español** · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,13 +11,27 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="Análisis de un gol de Messi con flechas y narración"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">Análisis de un gol de Messi con flechas y narración</a></b><br>
-<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 18.9k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 19.0k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing, anotada para guitarra"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing, anotada para guitarra</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.6k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.7k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="Bohemian Rhapsody recreada a partir de un solo pitido"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2132153524020502844">Bohemian Rhapsody recreada a partir de un solo pitido</a></b><br>
+<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 11.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="Leer, escribir y dibujar a partir del movimiento de la mano y el lápiz"></a><br>
+<b><a href="https://x.com/skalskip92/status/2132156440534270400">Leer, escribir y dibujar a partir del movimiento de la mano y el lápiz</a></b><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -26,44 +40,30 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.2k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="Un desglose de una canción favorita a la primera"></a><br>
 <b><a href="https://x.com/Nostroah/status/2131796004521603208">Un desglose de una canción favorita a la primera</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 5.9k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.1k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="Leer, escribir y dibujar a partir del movimiento de la mano y el lápiz"></a><br>
-<b><a href="https://x.com/skalskip92/status/2132156440534270400">Leer, escribir y dibujar a partir del movimiento de la mano y el lápiz</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.7k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Video</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="Un combate de Street Fighter 6 convertido en vídeo con comentarios"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">Un combate de Street Fighter 6 convertido en vídeo con comentarios</a></b><br>
 <sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 4.1k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="Bohemian Rhapsody recreada a partir de un solo pitido"></a><br>
-<b><a href="https://x.com/ethanplusai/status/2132153524020502844">Bohemian Rhapsody recreada a partir de un solo pitido</a></b><br>
-<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 3.9k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Video</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="Tablatura de guitarra a partir de un vídeo de interpretación"></a><br>
 <b><a href="https://x.com/TacKn79/status/2131744659064172714">Tablatura de guitarra a partir de un vídeo de interpretación</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.2k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.3k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Simulador de señalización de células inmunitarias"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Simulador de señalización de células inmunitarias</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.6k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -75,35 +75,55 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="Detectar lo que pasa en casa con señales WiFi"></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">Detectar lo que pasa en casa con señales WiFi</a></b><br>
+<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.1k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Leer lo escrito a mano por el movimiento de la mano y el sonido del bolígrafo"></a><br>
 <b><a href="https://x.com/saad_im5/status/2131861614479769869">Leer lo escrito a mano por el movimiento de la mano y el sonido del bolígrafo</a></b><br>
 <sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.6k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dav_AriC/status/2131760690121588854"><img src="../assets/gifs/324.gif" width="100%" alt="El Madrid no construido de Antonio Palacios en 3D"></a><br>
 <b><a href="https://x.com/Dav_AriC/status/2131760690121588854">El Madrid no construido de Antonio Palacios en 3D</a></b><br>
-<sub><a href="https://x.com/Dav_AriC">@Dav_AriC</a> · ♥ 1.5k · <a href="https://x.com/Dav_AriC/status/2131760690121588854">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dav_AriC">@Dav_AriC</a> · ♥ 1.6k · <a href="https://x.com/Dav_AriC/status/2131760690121588854">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="La física de un motor de curvatura"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">La física de un motor de curvatura</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.5k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hideki_climax/status/2131576003990614360"><img src="../assets/gifs/403.gif" width="100%" alt="Un short que desarma una BGM y la vuelve a armar"></a><br>
+<b><a href="https://x.com/hideki_climax/status/2131576003990614360">Un short que desarma una BGM y la vuelve a armar</a></b><br>
+<sub>🆕 · <a href="https://x.com/hideki_climax">@hideki_climax</a> · ♥ 1.4k · <a href="https://x.com/hideki_climax/status/2131576003990614360">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="La física de un motor de curvatura"></a><br>
-<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">La física de un motor de curvatura</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.4k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Video</a></sub><br>
+<a href="https://x.com/zubububu/status/2132004146098385295"><img src="../assets/gifs/405.gif" width="100%" alt="Comparar el chart de un juego de ritmo con las entradas reales"></a><br>
+<b><a href="https://x.com/zubububu/status/2132004146098385295">Comparar el chart de un juego de ritmo con las entradas reales</a></b><br>
+<sub>🆕 · <a href="https://x.com/zubububu">@zubububu</a> · ♥ 1.1k · <a href="https://x.com/zubububu/status/2132004146098385295">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Una célula inmunitaria engullendo una bacteria"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">Una célula inmunitaria engullendo una bacteria</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 939 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Video</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 942 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Explicación del Gran Premio de Abu Dabi"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Explicación del Gran Premio de Abu Dabi</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 851 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 854 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -111,19 +131,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Un vídeo de clase de guitarra convertido en tablatura nota a nota"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">Un vídeo de clase de guitarra convertido en tablatura nota a nota</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 677 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 682 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Cómo se articulan /l/ y /r/ en inglés"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">Cómo se articulan /l/ y /r/ en inglés</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 546 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Video</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 549 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra explica cómo hacer vídeos en C++ con Astra"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra explica cómo hacer vídeos en C++ con Astra</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 499 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Video</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 500 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -131,7 +151,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Breve historia del Templo Dorado"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Breve historia del Templo Dorado</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 491 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Video</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 495 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Video</a></sub><br>
 
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🎬 Анимация и фильмы · все 14
+# 🎬 Анимация и фильмы · все 15
 
 [← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
 
@@ -15,14 +15,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.2k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.3k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ Видео</a></sub><br>
 <sub>40-секундный аэрофильм в 4K60 с исходным кодом. Другая работа того же автора, Lacuna Cistern, заняла меньше 45 минут вместе с рендерингом.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.3k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.1k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Видео</a></sub><br>
 <sub>1,000 анимированных GLSL-фрагментных шейдеров, написанных с GPT-6.3 Astra за 24 часа; каждый кадр видео — это код. Выложено в открытый доступ вместе с Shader Skills для кодинг-агентов.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
@@ -31,19 +31,19 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 697 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 700 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Видео</a></sub><br>
 <sub>Рекламный ролик Apple «1984», переснятый GPT 6.3 Astra MAX за 20 минут. Поскольку люди сомневались, автор попросил модель написать этот технический разбор: собственный растеризатор на C++ и рендерер на Metal, реконструкция лица из 322 тысяч полигонов и другое.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 627 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 628 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Видео</a></sub><br>
 <sub>Демонстрация 3D-моделирования и видеомонтажа Astra: одно плавное непрерывное движение камеры, которое начинается на уровне кварков и отъезжает к чему-то гораздо большему.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: прогулка по картинам"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: прогулка по картинам</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 520 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Видео</a></sub><br>
 <sub>Реконструкция Старого Летнего дворца до его разрушения. Astra изучил альбом «Сорок видов» и исторические источники, сделал модели в Blender и анимацию на Three.js — получилась 7-минутная прогулка. Видео и исходники лежат в репозитории.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
@@ -52,44 +52,50 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 369 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 383 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
 <sub>Сайт с галереей всех моделей, загрузкой файлов Blender и таймлайном итераций. Каждую модель корабля создала GPT-6.3 Astra в Blender, затем собрала в полную сцену и отрендерила в видео. Для планеты использованы преобразованные спутниковые данные.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — полёт сквозь Колизей"></a><br>
+<b><a href="https://github.com/Leonxlnx/roma">Roma — полёт сквозь Колизей</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 285 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Видео</a></sub><br>
+<sub>GPT-Astra 6.3 воссоздал Колизей в Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 243 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 244 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Видео</a></sub><br>
 <sub>Целый научно-фантастический фильм, написанный кодом за 51 минуту на чистом JavaScript, Three.js и WebGL2: собственный конвейер рендеринга, процедурно сгенерированные планеты и корабли (7 833 детали на главном корабле), 24 565 осколков льда, музыка и звуки, синтезированные кодом. HTML-плеер позволяет поставить на паузу и осмотреть сцену в 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 209 · <a href="https://x.com/mweinbach/status/2131467878016700430">Пост</a></sub><br>
 <sub>Короткометражка в 3D, сделанная в облачной среде Codex в постоянном режиме, с GPU Google Colab для рендера и Gemini API для голосов. Без генерации видео.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 155 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 159 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Видео</a></sub><br>
 <sub>По словам автора, с ним можно делать хорошие моушн-ролики меньше чем за час. В репозитории шесть независимых этюдов по моушн-дизайну.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 129 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Видео</a></sub><br>
 <sub>Автор попросил GPT Astra 6.3 провести обратную разработку жизни, и это его попытка написать код жизни. Всё в видео — чистый код.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
-<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 41 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
-<sub>Фильм, который Astra 6.3 написал на ассемблере. 3½ часа правок; одна программа в 116.5 KiB генерирует каждый кадр и каждый бит.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
+<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 51 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
+<sub>Фильм, который Astra 6.3 написал на ассемблере. 3½ часа правок; одна программа в 116.5 KiB генерирует каждый кадр и каждый бит.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>

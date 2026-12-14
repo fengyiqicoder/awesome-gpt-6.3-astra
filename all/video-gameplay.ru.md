@@ -1,4 +1,4 @@
-# 🕹 Геймплей · все 23
+# 🕹 Геймплей · все 24
 
 [← Назад к списку](../README.ru.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · **Русский**
 
@@ -17,7 +17,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="../assets/gifs/326.gif" width="100%" alt="Экшен про роботов, сделанный за один день"></a><br>
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">Экшен про роботов, сделанный за один день</a></b><br>
-<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · ♥ 2.6k · <a href="https://x.com/AieAiillust/status/2131983240953229429">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · ♥ 2.9k · <a href="https://x.com/AieAiillust/status/2131983240953229429">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -35,15 +35,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="Игра в духе GTA из одного промпта и одной доработки"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131522912675156443">Игра в духе GTA из одного промпта и одной доработки</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.3k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ Видео</a></sub><br>
+<a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="../assets/gifs/323.gif" width="100%" alt="Открытый мир в стиле аниме на three.js"></a><br>
+<b><a href="https://x.com/EternalLink3D/status/2131878045426548948">Открытый мир в стиле аниме на three.js</a></b><br>
+<sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="../assets/gifs/323.gif" width="100%" alt="Открытый мир в стиле аниме на three.js"></a><br>
-<b><a href="https://x.com/EternalLink3D/status/2131878045426548948">Открытый мир в стиле аниме на three.js</a></b><br>
-<sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.3k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ Видео</a></sub><br>
+<a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="Игра в духе GTA из одного промпта и одной доработки"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131522912675156443">Игра в духе GTA из одного промпта и одной доработки</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.3k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -51,7 +51,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2131809418475966744"><img src="../assets/gifs/322.gif" width="100%" alt="Игра по Log Horizon в Unreal Engine"></a><br>
 <b><a href="https://x.com/Arm4x/status/2131809418475966744">Игра по Log Horizon в Unreal Engine</a></b><br>
-<sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.2k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.3k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -61,17 +61,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="Клон Minecraft с одного захода"></a><br>
-<b><a href="https://x.com/Angaisb_/status/2131488533055463558">Клон Minecraft с одного захода</a></b><br>
-<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · ♥ 1.7k · <a href="https://x.com/Angaisb_/status/2131488533055463558">▶ Видео</a></sub><br>
+<a href="https://x.com/JoshDaws/status/2131888120065069135"><img src="../assets/gifs/328.gif" width="100%" alt="Tree Toppers — игра, сделанная 12-летним мальчиком"></a><br>
+<b><a href="https://x.com/JoshDaws/status/2131888120065069135">Tree Toppers — игра, сделанная 12-летним мальчиком</a></b><br>
+<sub><a href="https://x.com/JoshDaws">@JoshDaws</a> · ♥ 1.8k · <a href="https://x.com/JoshDaws/status/2131888120065069135">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/JoshDaws/status/2131888120065069135"><img src="../assets/gifs/328.gif" width="100%" alt="Tree Toppers — игра, сделанная 12-летним мальчиком"></a><br>
-<b><a href="https://x.com/JoshDaws/status/2131888120065069135">Tree Toppers — игра, сделанная 12-летним мальчиком</a></b><br>
-<sub><a href="https://x.com/JoshDaws">@JoshDaws</a> · ♥ 1.7k · <a href="https://x.com/JoshDaws/status/2131888120065069135">▶ Видео</a></sub><br>
+<a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="Клон Minecraft с одного захода"></a><br>
+<b><a href="https://x.com/Angaisb_/status/2131488533055463558">Клон Minecraft с одного захода</a></b><br>
+<sub><a href="https://x.com/Angaisb_">@Angaisb_</a> · ♥ 1.7k · <a href="https://x.com/Angaisb_/status/2131488533055463558">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -91,59 +91,59 @@
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="Гонка в духе Forza Horizon, собранная за ночь"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">Гонка в духе Forza Horizon, собранная за ночь</a></b><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 906 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 908 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="Игра про сноуборд в Монреале"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">Игра про сноуборд в Монреале</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 851 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 862 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="Симулятор для обучения сборщиков заказов Instacart"></a><br>
+<b><a href="https://x.com/venturetwins/status/2132205251981877555">Симулятор для обучения сборщиков заказов Instacart</a></b><br>
+<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 798 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="Геймплей с колонной в пустоши в стиле «Безумного Макса»"></a><br>
 <b><a href="https://x.com/kodavid/status/2131500124484653397">Геймплей с колонной в пустоши в стиле «Безумного Макса»</a></b><br>
 <sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 692 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Гоночная игра в стиле конфет"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">Гоночная игра в стиле конфет</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 670 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 672 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="Игра по мотивам Shenmue за 50 минут"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">Игра по мотивам Shenmue за 50 минут</a></b><br>
-<sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 638 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц"></a><br>
-<b><a href="https://x.com/AlexFinn/status/2131489665664664023">Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 640 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц"></a><br>
+<b><a href="https://x.com/AlexFinn/status/2131489665664664023">Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц</a></b><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Тест Astra 6.3 × Unity"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Тест Astra 6.3 × Unity</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 582 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 583 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="Игра про снайпера Второй мировой"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">Игра про снайпера Второй мировой</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 532 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="Платформер в духе Spyro из 90-х"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131531545668182490">Платформер в духе Spyro из 90-х</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 528 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 533 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -151,7 +151,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="Игра по «Атаке титанов» для iPad Pro"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">Игра по «Атаке титанов» для iPad Pro</a></b><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 527 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="Платформер в духе Spyro из 90-х"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131531545668182490">Платформер в духе Spyro из 90-х</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 528 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

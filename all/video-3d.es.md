@@ -1,4 +1,4 @@
-# 🧊 3D y simulaciones · los 38
+# 🧊 3D y simulaciones · los 41
 
 [← Volver a la lista](../README.es.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · **Español** · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -11,19 +11,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="../assets/gifs/120.gif" width="100%" alt="Algo termina. Algo empieza."></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Algo termina. Algo empieza.</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 42.0k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.0k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="../assets/gifs/122.gif" width="100%" alt="Los Sutro Baths originales, recreados en Blender"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">Los Sutro Baths originales, recreados en Blender</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.0k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Video</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.1k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/0x00B1/status/2131492760255369600"><img src="../assets/gifs/125.gif" width="100%" alt="Demo de 64KiB en ensamblador ARM"></a><br>
 <b><a href="https://x.com/0x00B1/status/2131492760255369600">Demo de 64KiB en ensamblador ARM</a></b><br>
-<sub><a href="https://x.com/0x00B1">@0x00B1</a> · ♥ 8.8k · <a href="https://x.com/0x00B1/status/2131492760255369600">▶ Video</a></sub><br>
+<sub><a href="https://x.com/0x00B1">@0x00B1</a> · ♥ 8.9k · <a href="https://x.com/0x00B1/status/2131492760255369600">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131468152685121921"><img src="../assets/gifs/126.gif" width="100%" alt="El Crystal Palace, reconstruido en Blender"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131468152685121921">El Crystal Palace, reconstruido en Blender</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.0k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.1k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -51,7 +51,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="../assets/gifs/139.gif" width="100%" alt="Una escena de Spider-Man: No Way Home, recreada en código"></a><br>
 <b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">Una escena de Spider-Man: No Way Home, recreada en código</a></b><br>
-<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.5k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -61,13 +61,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="Un baile hecho en MikuMikuDance, con 18 años de antigüedad"></a><br>
+<b><a href="https://x.com/kabumaru555/status/2131780222253236361">Un baile hecho en MikuMikuDance, con 18 años de antigüedad</a></b><br>
+<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.6k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="Una escena entera a partir de una sola función matemática"></a><br>
 <b><a href="https://x.com/gokayfem/status/2131692150463271202">Una escena entera a partir de una sola función matemática</a></b><br>
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="Fotos convertidas en modelos 3D low-poly"></a><br>
 <b><a href="https://x.com/ghosttyped/status/2131543893795639654">Fotos convertidas en modelos 3D low-poly</a></b><br>
@@ -75,19 +81,19 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="Un baile hecho en MikuMikuDance, con 18 años de antigüedad"></a><br>
-<b><a href="https://x.com/kabumaru555/status/2131780222253236361">Un baile hecho en MikuMikuDance, con 18 años de antigüedad</a></b><br>
-<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.6k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ Video</a></sub><br>
+<a href="https://x.com/goodside/status/2132004419512549836"><img src="../assets/gifs/376.gif" width="100%" alt="Una demo de 16 KiB escrita byte a byte en código máquina"></a><br>
+<b><a href="https://x.com/goodside/status/2132004419512549836">Una demo de 16 KiB escrita byte a byte en código máquina</a></b><br>
+<sub>🆕 · <a href="https://x.com/goodside">@goodside</a> · ♥ 2.6k · <a href="https://x.com/goodside/status/2132004419512549836">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/max7dev/status/2131820088084906209"><img src="../assets/gifs/375.gif" width="100%" alt="Un motor propio sobre Three.js"></a><br>
 <b><a href="https://x.com/max7dev/status/2131820088084906209">Un motor propio sobre Three.js</a></b><br>
 <sub>🆕 · <a href="https://x.com/max7dev">@max7dev</a> · ♥ 2.5k · <a href="https://x.com/max7dev/status/2131820088084906209">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Khazix0918/status/2131536108823662964"><img src="../assets/gifs/132.gif" width="100%" alt="El ascensor espacial de La Tierra errante 2"></a><br>
 <b><a href="https://x.com/Khazix0918/status/2131536108823662964">El ascensor espacial de La Tierra errante 2</a></b><br>
@@ -95,29 +101,23 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="Vídeo de recorrido por una casa a partir de un enlace de Zillow"></a><br>
+<b><a href="https://x.com/venturetwins/status/2131605814012154240">Vídeo de recorrido por una casa a partir de un enlace de Zillow</a></b><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 2.4k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="Un recorrido en primera persona por una fábrica de TSMC"></a><br>
 <b><a href="https://x.com/0interestrates/status/2131570192144908325">Un recorrido en primera persona por una fábrica de TSMC</a></b><br>
 <sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.3k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="Vídeo de recorrido por una casa a partir de un enlace de Zillow"></a><br>
-<b><a href="https://x.com/venturetwins/status/2131605814012154240">Vídeo de recorrido por una casa a partir de un enlace de Zillow</a></b><br>
-<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 2.3k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ Video</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/goodside/status/2132004419512549836"><img src="../assets/gifs/376.gif" width="100%" alt="Una demo de 16 KiB escrita byte a byte en código máquina"></a><br>
-<b><a href="https://x.com/goodside/status/2132004419512549836">Una demo de 16 KiB escrita byte a byte en código máquina</a></b><br>
-<sub>🆕 · <a href="https://x.com/goodside">@goodside</a> · ♥ 2.3k · <a href="https://x.com/goodside/status/2132004419512549836">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="El apartamento de Deckard reconstruido en Unreal Engine"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">El apartamento de Deckard reconstruido en Unreal Engine</a></b><br>
-<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.0k · <a href="https://x.com/echtzeittokyo/status/2131845061910372816">▶ Video</a></sub><br>
+<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2131845061910372816">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -137,7 +137,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="WALL·E construido desde cero en Blender"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">WALL·E construido desde cero en Blender</a></b><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.5k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.6k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -177,43 +177,57 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="La Gota de El problema de los tres cuerpos"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">La Gota de El problema de los tres cuerpos</a></b><br>
-<sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 1.2k · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ Video</a></sub><br>
+<sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 1.3k · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="Una escena de Blender hecha en 30 minutos de trabajo"></a><br>
-<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">Una escena de Blender hecha en 30 minutos de trabajo</a></b><br>
-<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 949 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ Video</a></sub><br>
+<a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="Una demo técnica cinematográfica hecha en 1 día"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">Una demo técnica cinematográfica hecha en 1 día</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.1k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="Una escena de Blender hecha en 30 minutos de trabajo"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">Una escena de Blender hecha en 30 minutos de trabajo</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 989 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Un cortometraje del rollo Qingming en Blender"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">Un cortometraje del rollo Qingming en Blender</a></b><br>
-<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 925 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ Video</a></sub><br>
+<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 929 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131528006225084892"><img src="../assets/gifs/179.gif" width="100%" alt="Escenas cotidianas exploradas con una cámara de cine simulada"></a><br>
 <b><a href="https://x.com/skirano/status/2131528006225084892">Escenas cotidianas exploradas con una cámara de cine simulada</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 865 · <a href="https://x.com/skirano/status/2131528006225084892">▶ Video</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 868 · <a href="https://x.com/skirano/status/2131528006225084892">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="La escena en que Iron Man se pone la armadura, modelada en 3D"></a><br>
+<b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">La escena en que Iron Man se pone la armadura, modelada en 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 819 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="El benchmark del castillo"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">El benchmark del castillo</a></b><br>
-<sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 783 · <a href="https://x.com/nemumusitocha/status/2131504258235445485">▶ Video</a></sub><br>
+<sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 788 · <a href="https://x.com/nemumusitocha/status/2131504258235445485">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130941699446734966"><img src="../assets/gifs/185.gif" width="100%" alt="Hecho íntegramente en Three.js en una hora"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130941699446734966">Hecho íntegramente en Three.js en una hora</a></b><br>
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 751 · <a href="https://x.com/Octoberry/status/2130941699446734966">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="Una escena etérea de Three.js por $9.74"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">Una escena etérea de Three.js por $9.74</a></b><br>
@@ -223,27 +237,33 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/jaredpalmer/status/2131558535834345569"><img src="../assets/gifs/243.gif" width="100%" alt="Hecho de un solo intento por GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/jaredpalmer/status/2131558535834345569">Hecho de un solo intento por GPT-6.3 Astra</a></b><br>
-<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · ♥ 669 · <a href="https://x.com/jaredpalmer/status/2131558535834345569">▶ Video</a></sub><br>
+<sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · ♥ 668 · <a href="https://x.com/jaredpalmer/status/2131558535834345569">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/notjazii/status/2131508389771460956"><img src="../assets/gifs/172.gif" width="100%" alt="Recorrido por una estación espacial"></a><br>
+<b><a href="https://x.com/notjazii/status/2131508389771460956">Recorrido por una estación espacial</a></b><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 593 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/notjazii/status/2131508389771460956"><img src="../assets/gifs/172.gif" width="100%" alt="Recorrido por una estación espacial"></a><br>
-<b><a href="https://x.com/notjazii/status/2131508389771460956">Recorrido por una estación espacial</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 591 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ Video</a></sub><br>
+<a href="https://x.com/Dr_Singularity/status/2131869270233522260"><img src="../assets/gifs/409.gif" width="100%" alt="Dentro de un cilindro de O'Neill"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131869270233522260">Dentro de un cilindro de O'Neill</a></b><br>
+<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 582 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="El Cenotafio de Newton reconstruido en Blender"></a><br>
 <b><a href="https://x.com/emollick/status/2131837838727467199">El Cenotafio de Newton reconstruido en Blender</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 568 · <a href="https://x.com/emollick/status/2131837838727467199">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 575 · <a href="https://x.com/emollick/status/2131837838727467199">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="Demo de una casa en Blender Cycles en 4K nativo"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">Demo de una casa en Blender Cycles en 4K nativo</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 496 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 499 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -251,7 +271,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="Un recorrido de dron de 30 segundos en Blender"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131588853458755916">Un recorrido de dron de 30 segundos en Blender</a></b><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 420 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ Video</a></sub><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 430 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

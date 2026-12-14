@@ -1,4 +1,4 @@
-# 📚 解説と教育 · 全 19 件
+# 📚 解説と教育 · 全 22 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · **日本語** · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,13 +11,27 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TheMoustafa_/status/2131471102853722370"><img src="../assets/gifs/121.gif" width="100%" alt="矢印とナレーション付きのメッシ ゴール解説"></a><br>
 <b><a href="https://x.com/TheMoustafa_/status/2131471102853722370">矢印とナレーション付きのメッシ ゴール解説</a></b><br>
-<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 18.9k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 19.0k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="ギター用に注釈をつけた Little Wing"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">ギター用に注釈をつけた Little Wing</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.6k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.7k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="たった1つのビープ音から Bohemian Rhapsody を再現"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2132153524020502844">たった1つのビープ音から Bohemian Rhapsody を再現</a></b><br>
+<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 11.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="手とペンの動きから読み書きと描画を読み取る"></a><br>
+<b><a href="https://x.com/skalskip92/status/2132156440534270400">手とペンの動きから読み書きと描画を読み取る</a></b><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -26,44 +40,30 @@
 <sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.2k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="好きな曲を一発で解説"></a><br>
 <b><a href="https://x.com/Nostroah/status/2131796004521603208">好きな曲を一発で解説</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 5.9k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.1k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="手とペンの動きから読み書きと描画を読み取る"></a><br>
-<b><a href="https://x.com/skalskip92/status/2132156440534270400">手とペンの動きから読み書きと描画を読み取る</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.7k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 動画</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="ストリートファイター6の対戦を実況動画に"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">ストリートファイター6の対戦を実況動画に</a></b><br>
 <sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 4.1k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="たった1つのビープ音から Bohemian Rhapsody を再現"></a><br>
-<b><a href="https://x.com/ethanplusai/status/2132153524020502844">たった1つのビープ音から Bohemian Rhapsody を再現</a></b><br>
-<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 3.9k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 動画</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="演奏動画から起こしたギタータブ譜"></a><br>
 <b><a href="https://x.com/TacKn79/status/2131744659064172714">演奏動画から起こしたギタータブ譜</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.2k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.3k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="免疫細胞シグナル伝達シミュレーター"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">免疫細胞シグナル伝達シミュレーター</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.6k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -75,35 +75,55 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="WiFi の電波で家の中を感知する"></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">WiFi の電波で家の中を感知する</a></b><br>
+<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.1k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="手の動きとペンの音から手書きを読み取る"></a><br>
 <b><a href="https://x.com/saad_im5/status/2131861614479769869">手の動きとペンの音から手書きを読み取る</a></b><br>
 <sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.6k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dav_AriC/status/2131760690121588854"><img src="../assets/gifs/324.gif" width="100%" alt="Antonio Palacios が設計した未完のマドリードを 3D で"></a><br>
 <b><a href="https://x.com/Dav_AriC/status/2131760690121588854">Antonio Palacios が設計した未完のマドリードを 3D で</a></b><br>
-<sub><a href="https://x.com/Dav_AriC">@Dav_AriC</a> · ♥ 1.5k · <a href="https://x.com/Dav_AriC/status/2131760690121588854">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dav_AriC">@Dav_AriC</a> · ♥ 1.6k · <a href="https://x.com/Dav_AriC/status/2131760690121588854">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="ワープドライブの物理学"></a><br>
+<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">ワープドライブの物理学</a></b><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.5k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/hideki_climax/status/2131576003990614360"><img src="../assets/gifs/403.gif" width="100%" alt="BGM をバラして組み立て直すショート動画"></a><br>
+<b><a href="https://x.com/hideki_climax/status/2131576003990614360">BGM をバラして組み立て直すショート動画</a></b><br>
+<sub>🆕 · <a href="https://x.com/hideki_climax">@hideki_climax</a> · ♥ 1.4k · <a href="https://x.com/hideki_climax/status/2131576003990614360">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="ワープドライブの物理学"></a><br>
-<b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">ワープドライブの物理学</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.4k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 動画</a></sub><br>
+<a href="https://x.com/zubububu/status/2132004146098385295"><img src="../assets/gifs/405.gif" width="100%" alt="音ゲーの譜面と実際の入力を比べる"></a><br>
+<b><a href="https://x.com/zubububu/status/2132004146098385295">音ゲーの譜面と実際の入力を比べる</a></b><br>
+<sub>🆕 · <a href="https://x.com/zubububu">@zubububu</a> · ♥ 1.1k · <a href="https://x.com/zubububu/status/2132004146098385295">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="細菌を飲み込む免疫細胞"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">細菌を飲み込む免疫細胞</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 939 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 942 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="アブダビグランプリの解説"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">アブダビグランプリの解説</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 851 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 854 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -111,19 +131,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="ギターレッスン動画を音符ごとのタブ譜にした"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">ギターレッスン動画を音符ごとのタブ譜にした</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 677 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 682 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="英語の /l/ と /r/ の発音の仕組み"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">英語の /l/ と /r/ の発音の仕組み</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 546 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 549 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra が Astra で C++ 動画を作る方法を解説"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra が Astra で C++ 動画を作る方法を解説</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 499 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 500 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -131,7 +151,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="黄金寺院の簡単な歴史"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">黄金寺院の簡単な歴史</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 491 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 495 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 動画</a></sub><br>
 
 </td>
 </tr>
