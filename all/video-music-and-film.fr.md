@@ -17,17 +17,23 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131468244158726622"><img src="../assets/gifs/127.gif" width="100%" alt="Un prompt, 24 heures en mode persistance"></a><br>
 <b><a href="https://x.com/skirano/status/2131468244158726622">Un prompt, 24 heures en mode persistance</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.6k · <a href="https://x.com/skirano/status/2131468244158726622">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 6.7k · <a href="https://x.com/skirano/status/2131468244158726622">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="../assets/gifs/270.gif" width="100%" alt="Un homme lugubre qui danse, en C++ et GLSL"></a><br>
 <b><a href="https://x.com/Kezzardrix/status/2131645116062515416">Un homme lugubre qui danse, en C++ et GLSL</a></b><br>
-<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 3.1k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 3.2k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="Une scène de Witch Hat Atelier recréée en code et dans Blender"></a><br>
+<b><a href="https://x.com/filicroval/status/2131738485178486833">Une scène de Witch Hat Atelier recréée en code et dans Blender</a></b><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 2.8k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="Une vidéo qu'il a faite quand on lui a dit de faire ce qu'il voulait"></a><br>
 <b><a href="https://x.com/3DVR3/status/2131646734388642148">Une vidéo qu'il a faite quand on lui a dit de faire ce qu'il voulait</a></b><br>
@@ -35,15 +41,9 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="Une scène de Witch Hat Atelier recréée en code et dans Blender"></a><br>
-<b><a href="https://x.com/filicroval/status/2131738485178486833">Une scène de Witch Hat Atelier recréée en code et dans Blender</a></b><br>
-<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 2.5k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="Un anime à un milliard de yens, comme demandé"></a><br>
 <b><a href="https://x.com/shiromamono/status/2131581060828086774">Un anime à un milliard de yens, comme demandé</a></b><br>
-<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 2.1k · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 2.4k · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -75,55 +75,55 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="Le siège de Carthage"></a><br>
+<b><a href="https://x.com/cbot_build/status/2131515350026260753">Le siège de Carthage</a></b><br>
+<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 1.1k · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/danielfradin/status/2131474793073692736"><img src="../assets/gifs/163.gif" width="100%" alt="Un film entier réalisé avec GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/danielfradin/status/2131474793073692736">Un film entier réalisé avec GPT-6.3 Astra</a></b><br>
 <sub><a href="https://x.com/danielfradin">@danielfradin</a> · ♥ 1.1k · <a href="https://x.com/danielfradin/status/2131474793073692736">▶ Vidéo</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="Une chanson sur l'humanité, avec son clip"></a><br>
-<b><a href="https://x.com/nayuengin/status/2131495293971832968">Une chanson sur l'humanité, avec son clip</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.0k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Vidéo</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="Le siège de Carthage"></a><br>
-<b><a href="https://x.com/cbot_build/status/2131515350026260753">Le siège de Carthage</a></b><br>
-<sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 992 · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ Vidéo</a></sub><br>
+<a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="Une chanson sur l'humanité, avec son clip"></a><br>
+<b><a href="https://x.com/nayuengin/status/2131495293971832968">Une chanson sur l'humanité, avec son clip</a></b><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.1k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="Une chanson composée, mixée et masterisée en code"></a><br>
+<b><a href="https://x.com/maxescu/status/2131840036022665419">Une chanson composée, mixée et masterisée en code</a></b><br>
+<sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 1.0k · <a href="https://x.com/maxescu/status/2131840036022665419">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Une entreprise à 10 M$ démontrée sur un produit qui n'existe pas"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">Une entreprise à 10 M$ démontrée sur un produit qui n'existe pas</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 906 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Le Zhuangzi : Promenade libre et sans contrainte"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">Le Zhuangzi : Promenade libre et sans contrainte</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 893 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 931 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="Une chanson composée, mixée et masterisée en code"></a><br>
-<b><a href="https://x.com/maxescu/status/2131840036022665419">Une chanson composée, mixée et masterisée en code</a></b><br>
-<sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 871 · <a href="https://x.com/maxescu/status/2131840036022665419">▶ Vidéo</a></sub><br>
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Le Zhuangzi : Promenade libre et sans contrainte"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">Le Zhuangzi : Promenade libre et sans contrainte</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 911 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Rien de cette vidéo n'a été filmé"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">Rien de cette vidéo n'a été filmé</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 850 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 851 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Un court métrage d'animation 3D"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">Un court métrage d'animation 3D</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 574 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 581 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -131,19 +131,19 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Peindre une rue de Londres dans MS Paint"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">Peindre une rue de Londres dans MS Paint</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 555 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="Séquence d'ouverture d'un manga original"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">Séquence d'ouverture d'un manga original</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 454 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 458 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="La Mer d'à côté, un court métrage de science-fiction"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">La Mer d'à côté, un court métrage de science-fiction</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 421 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 428 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -157,7 +157,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="Un morceau de piano façon jeu de rythme avec ses propres visuels"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">Un morceau de piano façon jeu de rythme avec ses propres visuels</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 382 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 388 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>

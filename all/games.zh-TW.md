@@ -1,4 +1,4 @@
-# 🎮 遊戲 · 全部 101 個
+# 🎮 遊戲 · 全部 116 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](games.md) · [简体中文](games.zh-CN.md) · **繁體中文** · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,19 +9,19 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="../assets/gifs/001.gif" width="100%" alt="Aftershock 破壞遊戲"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock 破壞遊戲</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 16.5k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 16.9k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ 影片</a></sub><br>
 <sub>作者說是 GPT-6.3 Astra 一次做出來的破壞遊戲；隔天又加了一張郵輪地圖 Capsize。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="../assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia 騎行開放世界"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia 騎行開放世界</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 9.6k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 影片</a></sub><br>
 <sub>1 小時 11 分鐘做出的整個 3D 世界，直接跑在瀏覽器裡；單一 HTML 檔不到 15 MB，沒用外部素材。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="../assets/gifs/042.gif" width="100%" alt="Slopwater"></a><br>
 <b><a href="https://games.tslop.org/slopwater/">Slopwater</a></b><br>
-<sub><a href="https://x.com/theo">@theo</a> · ♥ 9.0k · <a href="https://x.com/theo/status/2131472985521607127">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/theo">@theo</a> · ♥ 9.1k · <a href="https://x.com/theo/status/2131472985521607127">▶ 影片</a></sub><br>
 <sub>作者覺得上一個遊戲 Fishslop 對 GPT-6.3 Astra 來說太簡單，於是再進一步做了 Slopwater，自己玩了好幾個小時。瀏覽器裡直接玩。</sub>
 </td>
 </tr>
@@ -29,8 +29,14 @@
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="../assets/gifs/092.gif" width="100%" alt="BLACK RAIN 暴雨中的殭屍城"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">BLACK RAIN 暴雨中的殭屍城</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.4k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.5k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
 <sub>50 分鐘做完，用了 $200 Pro 方案 2% 的額度：暴風雨中的歐洲戰損城市、燃燒的車輛、體積霧、即時反射和成群殭屍。它寫 Python 腳本在 Blender 裡生成了 80 個原創模型（759,212 個三角面），雷聲是即時合成的，整個遊戲 9.86 MB。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="../assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
+<b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.7k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 影片</a></sub><br>
+<sub>兩個提示詞、1 小時 2 分鐘：先做出受 Forza Horizon 啟發的開放世界賽車遊戲，再把世界變成科技與自然共存的賽博龐克大都會。零外部素材，Three.js 和 WebGPU 寫在單一 HTML 檔裡，只用掉 $200 Pro 方案額度的 3.6%。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="../assets/gifs/093.gif" width="100%" alt="Vespers of the Drowned 黑暗奇幻 RPG"></a><br>
@@ -38,20 +44,28 @@
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.6k · <a href="https://x.com/TokenGremlin/status/2131539183445446770">▶ 影片</a></sub><br>
 <sub>Three.js 做的黑暗奇幻 RPG：宏偉的哥德式大教堂、被淹沒的庭院、巨型雕像，還有盔甲可動、披風會飄的騎士。不到一小時，沒用任何外部素材；角色有 56 根骨骼和 10 套動畫，整個遊戲是一個 9.3 MB 的 HTML。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://25d.earthtojake.com"><img src="../assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
-<b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
-<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 4.1k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 影片</a></sub><br>
-<sub>作者小時候很愛蜘蛛人遊戲，也喜歡《蜘蛛人：新宇宙》系列的 2.5D 手繪風格，於是請 Astra 6.3 用這種風格做了一款盪蛛絲的遊戲。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://25d.earthtojake.com"><img src="../assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
+<b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
+<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.1k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 影片</a></sub><br>
+<sub>作者小時候很愛蜘蛛人遊戲，也喜歡《蜘蛛人：新宇宙》系列的 2.5D 手繪風格，於是請 Astra 6.3 用這種風格做了一款盪蛛絲的遊戲。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://blacktide.ododo1981.chatgpt.site"><img src="../assets/gifs/003.gif" width="100%" alt="BLACKTIDE 黑帆決鬥"></a><br>
 <b><a href="https://blacktide.ododo1981.chatgpt.site">BLACKTIDE 黑帆決鬥</a></b><br>
-<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 3.0k · <a href="https://x.com/akakuma0219/status/2131561938668945746">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 3.1k · <a href="https://x.com/akakuma0219/status/2131561938668945746">▶ 影片</a></sub><br>
 <sub>讓它做一個海盜船互相開砲的遊戲，20 分鐘做完；沒用 Blender，只有 Three.js 程式碼。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://formula.mindblown.ai/"><img src="../assets/gifs/280.gif" width="100%" alt="Formula Racer"></a><br>
+<b><a href="https://formula.mindblown.ai/">Formula Racer</a></b><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 2.3k · <a href="https://x.com/mindblown_ai/status/2131832153688113499">▶ 影片</a></sub><br>
+<sub>GPT 6.3 Astra 用 three.js 一次完成的方程式賽車遊戲。沒有用 Unreal，也沒有用 Blender Cycles 算圖，全部在瀏覽器中執行。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://duskward-3js.vercel.app/"><img src="../assets/gifs/097.gif" width="100%" alt="Duskward: Cinder Warden Boss 戰"></a><br>
 <b><a href="https://duskward-3js.vercel.app/">Duskward: Cinder Warden Boss 戰</a></b><br>
@@ -59,10 +73,16 @@
 <sub>讓它把作者之前的 three.js Boss 戰再提升一個檔次：同一個 Boss、同一個假人，戰鬥、特效、鏡頭和音樂全部重做。電腦和手機瀏覽器都能玩。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://formula.mindblown.ai/"><img src="../assets/gifs/280.gif" width="100%" alt="Formula Racer"></a><br>
-<b><a href="https://formula.mindblown.ai/">Formula Racer</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 1.9k · <a href="https://x.com/mindblown_ai/status/2131832153688113499">▶ 影片</a></sub><br>
-<sub>GPT 6.3 Astra 用 three.js 一次完成的方程式賽車遊戲。沒有用 Unreal，也沒有用 Blender Cycles 算圖，全部在瀏覽器中執行。</sub>
+<a href="https://fortsembly.a-miro.com/"><img src="../assets/gifs/333.gif" width="100%" alt="Fortsembly · Drift Isle"></a><br>
+<b><a href="https://fortsembly.a-miro.com/">Fortsembly · Drift Isle</a></b><br>
+<sub>🆕 · <a href="https://x.com/Amirobtw">@Amirobtw</a> · ♥ 1.5k · <a href="https://x.com/Amirobtw/status/2132180111092769076">▶ 影片</a></sub><br>
+<sub>創作者說 GPT-6.3 Astra 用組合語言和 C++ 在 3 小時內重現了 Fortnite，而且跑起來比正版快 5 倍。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="../assets/gifs/004.gif" width="100%" alt="Paris Métro 巴黎地鐵模擬器"></a><br>
+<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro 巴黎地鐵模擬器</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 影片</a></sub><br>
+<sub>1:1 的巴黎地鐵模擬，接了即時資料，可以當乘客，也可以自己開車；用 persistent 模式幾乎一次做成。</sub>
 </td>
 </tr>
 <tr>
@@ -73,10 +93,11 @@
 <sub>提示詞是「做一個 FPS，一切都要超寫實，再做一支漂亮的預告片 mp4」，18 分鐘做完。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="../assets/gifs/004.gif" width="100%" alt="Paris Métro 巴黎地鐵模擬器"></a><br>
-<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro 巴黎地鐵模擬器</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.4k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 影片</a></sub><br>
-<sub>1:1 的巴黎地鐵模擬，接了即時資料，可以當乘客，也可以自己開車；用 persistent 模式幾乎一次做成。</sub>
+<a href="https://starknightt.github.io/storm-run"><img src="../assets/gifs/238.gif" width="100%" alt="Storm Run 夜間風暴中的漁船"></a><br>
+<b><a href="https://starknightt.github.io/storm-run">Storm Run 夜間風暴中的漁船</a></b><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.4k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 影片</a></sub><br>
+<sub>只給它一個目標：讓一艘漁船穿過夜間風暴駛進港口。40 分鐘後在 20 美元的 Plus 方案上做出了這個；Three.js，沒用 3D 模型，由 Opus 5.5 編排。</sub><br>
+<sub><a href="https://github.com/StarKnightt/storm-run">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://viktorkav.com.br/apoio/uno-com-escada/astra-6-3/"><img src="../assets/gifs/101.gif" width="100%" alt="Serra do Sol 車頂綁梯子的 Uno Mille"></a><br>
@@ -87,92 +108,105 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://starknightt.github.io/storm-run"><img src="../assets/gifs/238.gif" width="100%" alt="Storm Run 夜間風暴中的漁船"></a><br>
-<b><a href="https://starknightt.github.io/storm-run">Storm Run 夜間風暴中的漁船</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.2k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 影片</a></sub><br>
-<sub>只給它一個目標：讓一艘漁船穿過夜間風暴駛進港口。40 分鐘後在 20 美元的 Plus 方案上做出了這個；Three.js，沒用 3D 模型，由 Opus 5.5 編排。</sub><br>
-<sub><a href="https://github.com/StarKnightt/storm-run">原始碼</a></sub>
+<a href="https://www.spawn.co/@grummz/metro-mayhem"><img src="../assets/gifs/337.gif" width="100%" alt="Metro Mayhem"></a><br>
+<b><a href="https://www.spawn.co/@grummz/metro-mayhem">Metro Mayhem</a></b><br>
+<sub>🆕 · <a href="https://x.com/Grummz">@Grummz</a> · ♥ 1.3k · <a href="https://x.com/Grummz/status/2132241246118871444">▶ 影片</a></sub><br>
+<sub>為了查證 Matt Shumer 的遊戲是否「造假」，創作者用 Astra 6.3 在 Spawn 上做了自己的版本。不是一次成功：在一個早上反覆調整 4.5 小時，做出多人連線、完整破壞效果、行駛的電車和巨大的飛艇，用掉他 16% 的額度。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="../assets/gifs/250.gif" width="100%" alt="BREAK"></a><br>
 <b><a href="https://action-3d.cheekygleam4096.chatgpt.site/">BREAK</a></b><br>
-<sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.0k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.2k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ 影片</a></sub><br>
 <sub>作者說 Astra 6.3 很容易理解需求，做得也快。遊戲跑起來很流暢。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bike.daracloud.uk"><img src="../assets/gifs/102.gif" width="100%" alt="Citadel Downhill WebGPU 自行車速降"></a><br>
-<b><a href="https://bike.daracloud.uk">Citadel Downhill WebGPU 自行車速降</a></b><br>
-<sub><a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 986 · <a href="https://x.com/daradoescode/status/2131632836381962518">▶ 影片</a></sub><br>
-<sub>作者讓它重做了自己 WebGPU 自行車遊戲的畫面，結果讓他大吃一驚。</sub>
+<a href="https://sites.uravation.com/shibuya-afterglow/"><img src="../assets/gifs/283.gif" width="100%" alt="Shibuya AFTERGLOW"></a><br>
+<b><a href="https://sites.uravation.com/shibuya-afterglow/">Shibuya AFTERGLOW</a></b><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 1.1k · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ 影片</a></sub><br>
+<sub>以澀谷為舞台的 GTA 風格遊戲，在持續模式下只下一次提示詞、放著跑約 6 小時完成。雨後的夜晚，約 13 公里道路、200 多輛車、約 1,800 名行人。車輛會撞凹、可以換車，還有追逐任務。建築、車輛與人物是用 Blender 製作的約 500 個 3D 模型。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bike.daracloud.uk"><img src="../assets/gifs/102.gif" width="100%" alt="Citadel Downhill WebGPU 自行車速降"></a><br>
+<b><a href="https://bike.daracloud.uk">Citadel Downhill WebGPU 自行車速降</a></b><br>
+<sub><a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 1.0k · <a href="https://x.com/daradoescode/status/2131632836381962518">▶ 影片</a></sub><br>
+<sub>作者讓它重做了自己 WebGPU 自行車遊戲的畫面，結果讓他大吃一驚。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="../assets/gifs/010.gif" width="100%" alt="The Wandering House 會走路的房子"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house">The Wandering House 會走路的房子</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 884 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 917 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ 影片</a></sub><br>
 <sub>靈感來自《霍爾的移動城堡》，作者說是一次做成，開源可玩。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="../assets/gifs/014.gif" width="100%" alt="Sunflower Drive 梵谷風格的開車遊戲"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive 梵谷風格的開車遊戲</a></b><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 840 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 845 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 影片</a></sub><br>
 <sub>20 分鐘做出的遊戲，靈感來自梵谷的畫。所有東西都是它自己做的，沒用任何圖片介面。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity 兩輪對話做出的卡牌遊戲"></a><br>
-<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity 兩輪對話做出的卡牌遊戲</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 838 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 影片</a></sub><br>
-<sub>和 6.3 Astra 對話兩輪做出來的小遊戲：玩法模仿《殺戮尖塔 2》，第二輪把美術改成《女神異聞錄 5》的風格；素材是它自己呼叫生圖做的，一輪就調整到位。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://sites.uravation.com/shibuya-afterglow/"><img src="../assets/gifs/283.gif" width="100%" alt="Shibuya AFTERGLOW"></a><br>
-<b><a href="https://sites.uravation.com/shibuya-afterglow/">Shibuya AFTERGLOW</a></b><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 790 · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ 影片</a></sub><br>
-<sub>以澀谷為舞台的 GTA 風格遊戲，在持續模式下只下一次提示詞、放著跑約 6 小時完成。雨後的夜晚，約 13 公里道路、200 多輛車、約 1,800 名行人。車輛會撞凹、可以換車，還有追逐任務。建築、車輛與人物是用 Blender 製作的約 500 個 3D 模型。</sub>
+<a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity 兩輪對話做出的卡牌遊戲"></a><br>
+<b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity 兩輪對話做出的卡牌遊戲</a></b><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 845 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 影片</a></sub><br>
+<sub>和 6.3 Astra 對話兩輪做出來的小遊戲：玩法模仿《殺戮尖塔 2》，第二輪把美術改成《女神異聞錄 5》的風格；素材是它自己呼叫生圖做的，一輪就調整到位。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="../assets/gifs/298.gif" width="100%" alt="Changfeng · 雲海飛行"></a><br>
+<b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · 雲海飛行</a></b><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 748 · <a href="https://x.com/op7418/status/2132077646934888751">▶ 影片</a></sub><br>
+<sub>GPT-6.3 Astra 以持續模式運行 6 小時做出的機甲飛行遊戲。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sudestada.firt.chatgpt.site/"><img src="../assets/gifs/106.gif" width="100%" alt="SUDESTADA 布宜諾斯艾利斯 FPS"></a><br>
 <b><a href="https://sudestada.firt.chatgpt.site/">SUDESTADA 布宜諾斯艾利斯 FPS</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 661 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 669 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ 影片</a></sub><br>
 <sub>只說要一個以布宜諾斯艾利斯為背景的超寫實 FPS，1 小時 12 分鐘做出了遊戲和一支 4K 預告片。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="../assets/gifs/011.gif" width="100%" alt="Emberfall: The Hollow Below 2D 像素動作 RPG"></a><br>
-<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/">Emberfall: The Hollow Below 2D 像素動作 RPG</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 646 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ 影片</a></sub><br>
-<sub>自寫引擎的 2D 像素動作 RPG。沒用任何生圖，畫面全是程式碼畫的，用了把 3D 直接渲染成像素畫的老辦法。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="../assets/gifs/011.gif" width="100%" alt="Emberfall: The Hollow Below 2D 像素動作 RPG"></a><br>
+<b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/">Emberfall: The Hollow Below 2D 像素動作 RPG</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 649 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ 影片</a></sub><br>
+<sub>自寫引擎的 2D 像素動作 RPG。沒用任何生圖，畫面全是程式碼畫的，用了把 3D 直接渲染成像素畫的老辦法。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://truco-argentino-pampa-arcade.firt.chatgpt.site"><img src="../assets/gifs/012.gif" width="100%" alt="Truco Argentino: Pampa Arcade 80 年代街機風紙牌"></a><br>
 <b><a href="https://truco-argentino-pampa-arcade.firt.chatgpt.site">Truco Argentino: Pampa Arcade 80 年代街機風紙牌</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 634 · <a href="https://x.com/maxifirtman/status/2131502071002063281">原文</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 635 · <a href="https://x.com/maxifirtman/status/2131502071002063281">原文</a></sub><br>
 <sub>一句提示詞、persistent 模式做的阿根廷 Truco 紙牌遊戲。12 分鐘做完，其中還自己打了 1200 局來測試；手機、平板、電腦都能玩。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="../assets/gifs/018.gif" width="100%" alt="Corvin ’56 1956 年匈牙利革命"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56 1956 年匈牙利革命</a></b><br>
-<sub><a href="https://x.com/bella_artur">@bella_artur</a> · ♥ 485 · <a href="https://x.com/bella_artur/status/2131719671632306414">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/bella_artur">@bella_artur</a> · ♥ 533 · <a href="https://x.com/bella_artur/status/2131719671632306414">▶ 影片</a></sub><br>
 <sub>讓它做一個關於 1956 年匈牙利革命的遊戲，一次做成。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/keyboard-skies/"><img src="../assets/gifs/016.gif" width="100%" alt="Keyboard Skies 鍵盤上的逃亡"></a><br>
-<b><a href="https://kevintngo.github.io/keyboard-skies/">Keyboard Skies 鍵盤上的逃亡</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 465 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 影片</a></sub><br>
-<sub>用 fal 和 Astra 6.3 做的鍵盤逃亡遊戲，跑得越久速度越快，開源。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/keyboard-skies/"><img src="../assets/gifs/016.gif" width="100%" alt="Keyboard Skies 鍵盤上的逃亡"></a><br>
+<b><a href="https://kevintngo.github.io/keyboard-skies/">Keyboard Skies 鍵盤上的逃亡</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 473 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 影片</a></sub><br>
+<sub>用 fal 和 Astra 6.3 做的鍵盤逃亡遊戲，跑得越久速度越快，開源。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="../assets/gifs/022.gif" width="100%" alt="Jeep Pass 雪山埡口越野"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass 雪山埡口越野</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 439 · <a href="https://x.com/prasenx/status/2131745326801498354">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 443 · <a href="https://x.com/prasenx/status/2131745326801498354">▶ 影片</a></sub><br>
 <sub>three.js 做的可駕駛雪山埡口，沒用 3D 模型。在 $20 的 ChatGPT 方案上跑了 44 分鐘，用光了 5 小時額度。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://parallax.dannylimanseta.com/"><img src="../assets/gifs/339.gif" width="100%" alt="Parallax — Rooftop extraction"></a><br>
+<b><a href="https://parallax.dannylimanseta.com/">Parallax — Rooftop extraction</a></b><br>
+<sub>🆕 · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 392 · <a href="https://x.com/DannyLimanseta/status/2132134233363873956">▶ 影片</a></sub><br>
+<sub>用 ThreeJS 做的第一人稱跑酷展示。創作者說 FPS 的手腳動作還不完美，但已是他目前看過最好的。花了 3-4 小時，在 Ultra 模式下用掉他每週 Codex Pro 額度的 35% 以上。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="../assets/gifs/099.gif" width="100%" alt="Blockworld HDR 19 分鐘做的 Minecraft"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr">Blockworld HDR 19 分鐘做的 Minecraft</a></b><br>
@@ -180,33 +214,45 @@
 <sub>19 分鐘做出的 Minecraft，用 xhigh 加 fast 跑，作者的用量幾乎沒動。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini 海邊便利商店"></a><br>
-<b><a href="https://bubbbly.com/games/konbini.html">Konbini 海邊便利商店</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 275 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ 影片</a></sub><br>
-<sub>第一次讓它搭配 Blender 做的小遊戲，整個場景和角色都是它自己設計的。</sub>
+<a href="https://slop.cc/smoov"><img src="../assets/gifs/340.gif" width="100%" alt="Smoove Hollow"></a><br>
+<b><a href="https://slop.cc/smoov">Smoove Hollow</a></b><br>
+<sub>🆕 · <a href="https://x.com/boneGPT">@boneGPT</a> · ♥ 376 · <a href="https://x.com/boneGPT/status/2132173400059564392">▶ 影片</a></sub><br>
+<sub>創作者讓 Astra 6.3 通宵運作，醒來就得到一款完整可玩的遊戲：5 個區域、40 個電車站、10 位有友誼與個人任務的鄰居、日夜與天氣循環、採煤經濟、釣魚、耕種、領養寵物，還有保齡球、迷你高爾夫、彈珠台等許多小遊戲。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://thin-ice-snowclub.love.chatgpt.site/"><img src="../assets/gifs/289.gif" width="100%" alt="THIN ICE"></a><br>
+<b><a href="https://thin-ice-snowclub.love.chatgpt.site/">THIN ICE</a></b><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 328 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ 影片</a></sub><br>
+<sub>GPT 6.3 用 Codex 花了 7 個半小時做成，還在同一個對話串裡算圖了一支電影感預告片。你要在四層冰面上對抗最多 49 個機器人，每走一步地面都會裂開。成為最後的倖存者。16 套服裝、4 個場地，電腦和手機都能免費玩。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini 海邊便利商店"></a><br>
+<b><a href="https://bubbbly.com/games/konbini.html">Konbini 海邊便利商店</a></b><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 289 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ 影片</a></sub><br>
+<sub>第一次讓它搭配 Blender 做的小遊戲，整個場景和角色都是它自己設計的。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://pocketatlas.vercel.app/play"><img src="../assets/gifs/287.gif" width="100%" alt="Pocket Atlas — 300 張地圖上的撞球"></a><br>
 <b><a href="https://pocketatlas.vercel.app/play">Pocket Atlas — 300 張地圖上的撞球</a></b><br>
-<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · ♥ 258 · <a href="https://x.com/yorkeccak/status/2131731409853370508">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · ♥ 263 · <a href="https://x.com/yorkeccak/status/2131731409853370508">▶ 影片</a></sub><br>
 <sub>作者請 GPT-6.3 Astra「做一個能讓我在 X 上爆紅的瀏覽器遊戲」。它把各個國家變成了撞球桌。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="../assets/gifs/080.gif" width="100%" alt="Pocket QB 每日橄欖球挑戰"></a><br>
 <b><a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/">Pocket QB 每日橄欖球挑戰</a></b><br>
-<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 243 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 261 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ 影片</a></sub><br>
 <sub>落後 3 分、剩 1 分 48 秒、兩次暫停、70 碼要推進：每天一個新挑戰的四分衛小遊戲。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kowloon-afterimage.vercel.app/"><img src="../assets/gifs/224.gif" width="100%" alt="九龍夜攝 Kowloon Afterimage"></a><br>
-<b><a href="https://kowloon-afterimage.vercel.app/">九龍夜攝 Kowloon Afterimage</a></b><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 240 · <a href="https://x.com/0xTanlang/status/2131690583085527332">▶ 影片</a></sub><br>
-<sub>只用 18 分鐘做出來的遊戲，大小只有 604 KB。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://kowloon-afterimage.vercel.app/"><img src="../assets/gifs/224.gif" width="100%" alt="九龍夜攝 Kowloon Afterimage"></a><br>
+<b><a href="https://kowloon-afterimage.vercel.app/">九龍夜攝 Kowloon Afterimage</a></b><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 243 · <a href="https://x.com/0xTanlang/status/2131690583085527332">▶ 影片</a></sub><br>
+<sub>只用 18 分鐘做出來的遊戲，大小只有 604 KB。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="../assets/gifs/112.gif" width="100%" alt="Whisker Bay 開放世界貓咪模擬器"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay">Whisker Bay 開放世界貓咪模擬器</a></b><br>
@@ -214,45 +260,53 @@
 <sub>一小時一次做成的開放世界貓咪模擬遊戲，示範影片也是它自己錄的。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://thin-ice-snowclub.love.chatgpt.site/"><img src="../assets/gifs/289.gif" width="100%" alt="THIN ICE"></a><br>
-<b><a href="https://thin-ice-snowclub.love.chatgpt.site/">THIN ICE</a></b><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 204 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ 影片</a></sub><br>
-<sub>GPT 6.3 用 Codex 花了 7 個半小時做成，還在同一個對話串裡算圖了一支電影感預告片。你要在四層冰面上對抗最多 49 個機器人，每走一步地面都會裂開。成為最後的倖存者。16 套服裝、4 個場地，電腦和手機都能免費玩。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley 滑雪場大亨"></a><br>
-<b><a href="https://summit-valley.vercel.app/">Summit Valley 滑雪場大亨</a></b><br>
-<sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 203 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ 影片</a></sub><br>
-<sub>睡前讓它做個經營遊戲，醒來得到滑雪場大亨：設計雪道和纜車、第一人稱滑自己的雪道、管財務，每個滑雪者都有自己的需求。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://spawn.co/@robot/wake-up"><img src="../assets/gifs/025.gif" width="100%" alt="Wake Up"></a><br>
-<b><a href="https://spawn.co/@robot/wake-up">Wake Up</a></b><br>
-<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 199 · <a href="https://x.com/alightinastorm/status/2131667152197583020">▶ 影片</a></sub><br>
-<sub>問它 2027 年人類的創造力會是什麼樣子，它交回來一個遊戲。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://startupkid.space.fast/"><img src="../assets/gifs/038.gif" width="100%" alt="Startup Kid 街區小生意經營遊戲"></a><br>
-<b><a href="https://startupkid.space.fast/">Startup Kid 街區小生意經營遊戲</a></b><br>
-<sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 197 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ 影片</a></sub><br>
-<sub>類似《星露谷物語》、但主題是街區小生意的兒童遊戲；作者讓它通宵做到額度用完。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://windupbay.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Windup Bay"></a><br>
 <b><a href="https://windupbay.vercel.app/">Windup Bay</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 195 · <a href="https://x.com/DeryaTR_/status/2131878174145528269">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 215 · <a href="https://x.com/DeryaTR_/status/2131878174145528269">▶ 影片</a></sub><br>
 <sub>GPT-6.3 Astra 打造的賽車遊戲，車子本身就是 RPG 角色。可以收集車輛、升級、自訂性能並解鎖永久進化。每場比賽都可能獲得新能力。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley 滑雪場大亨"></a><br>
+<b><a href="https://summit-valley.vercel.app/">Summit Valley 滑雪場大亨</a></b><br>
+<sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 207 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ 影片</a></sub><br>
+<sub>睡前讓它做個經營遊戲，醒來得到滑雪場大亨：設計雪道和纜車、第一人稱滑自己的雪道、管財務，每個滑雪者都有自己的需求。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://spawn.co/@robot/wake-up"><img src="../assets/gifs/025.gif" width="100%" alt="Wake Up"></a><br>
+<b><a href="https://spawn.co/@robot/wake-up">Wake Up</a></b><br>
+<sub><a href="https://x.com/alightinastorm">@alightinastorm</a> · ♥ 206 · <a href="https://x.com/alightinastorm/status/2131667152197583020">▶ 影片</a></sub><br>
+<sub>問它 2027 年人類的創造力會是什麼樣子，它交回來一個遊戲。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://startupkid.space.fast/"><img src="../assets/gifs/038.gif" width="100%" alt="Startup Kid 街區小生意經營遊戲"></a><br>
+<b><a href="https://startupkid.space.fast/">Startup Kid 街區小生意經營遊戲</a></b><br>
+<sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 203 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ 影片</a></sub><br>
+<sub>類似《星露谷物語》、但主題是街區小生意的兒童遊戲；作者讓它通宵做到額度用完。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://millzach.github.io/skybreak/"><img src="../assets/gifs/349.gif" width="100%" alt="Skybreak"></a><br>
+<b><a href="https://millzach.github.io/skybreak/">Skybreak</a></b><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 189 · <a href="https://x.com/ZryMiller/status/2131918853018144772">▶ 影片</a></sub><br>
+<sub>由 Astra 6.3 打造的完整龍珠 Z 風格格鬥遊戲，創作者說玩起來很精緻。不到 8 小時完成，用掉他 $500 方案約 5% 的額度，完全在瀏覽器中以 three.js 執行。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/keijiro/astra-cryptbound"><img src="../assets/gifs/290.gif" width="100%" alt="Cryptbound"></a><br>
+<b><a href="https://github.com/keijiro/astra-cryptbound">Cryptbound</a></b><br>
+<sub><a href="https://x.com/_kzr">@_kzr</a> · ♥ 186 · <a href="https://x.com/_kzr/status/2132026125111230725">▶ 影片</a></sub><br>
+<sub>用和之前相同的提示詞測試 GPT-6.3 Astra，素材來自 Unity CLI Generator。作者覺得它很擅長場景搭建與畫面開發，是他做過的一次成型原型中最好看的，不過遊戲玩法相當普通。提示詞和素材都在儲存庫裡。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/"><img src="../assets/gifs/024.gif" width="100%" alt="星のプロンプト 星靈召喚"></a><br>
 <b><a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/">星のプロンプト 星靈召喚</a></b><br>
-<sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · ♥ 180 · <a href="https://x.com/gigabit_million/status/2131601732006486331">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · ♥ 181 · <a href="https://x.com/gigabit_million/status/2131601732006486331">▶ 影片</a></sub><br>
 <sub>隨口一句「做個抽卡演出」做出來的星靈召喚遊戲，以 ChatGPT 各個模型為主題。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://stillwater-aquarium.vercel.app/"><img src="../assets/gifs/113.gif" width="100%" alt="Stillwater 3D 水族箱模擬"></a><br>
 <b><a href="https://stillwater-aquarium.vercel.app/">Stillwater 3D 水族箱模擬</a></b><br>
@@ -262,92 +316,84 @@
 <td width="33%" valign="top">
 <a href="https://astraboy-sky-circuit.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
 <b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 168 · <a href="https://x.com/fal/status/2131547952401309803">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/fal">@fal</a> · ♥ 176 · <a href="https://x.com/fal/status/2131547952401309803">▶ 影片</a></sub><br>
 <sub>Codex 接上 fal 的 MCP：先生成概念圖，再在 Blender 裡替遊戲角色建模、綁骨骼、做動畫。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://foundry-shift.vraserx.chatgpt.site/"><img src="../assets/gifs/023.gif" width="100%" alt="FOUNDRY SHIFT 6v6 機器人射擊"></a><br>
 <b><a href="https://foundry-shift.vraserx.chatgpt.site/">FOUNDRY SHIFT 6v6 機器人射擊</a></b><br>
 <sub><a href="https://x.com/VraserX">@VraserX</a> · ♥ 165 · <a href="https://x.com/VraserX/status/2131466276329455851">▶ 影片</a></sub><br>
 <sub>提前測試者做的 6v6 機器人射擊遊戲，想做出《絕地要塞 2》那種感覺。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="../assets/gifs/298.gif" width="100%" alt="Changfeng · 雲海飛行"></a><br>
-<b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · 雲海飛行</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 162 · <a href="https://x.com/op7418/status/2132077646934888751">▶ 影片</a></sub><br>
-<sub>GPT-6.3 Astra 以持續模式運行 6 小時做出的機甲飛行遊戲。</sub>
+<a href="https://sora.fayazahmed.com/"><img src="../assets/gifs/258.gif" width="100%" alt="Sora · Dream Flight"></a><br>
+<b><a href="https://sora.fayazahmed.com/">Sora · Dream Flight</a></b><br>
+<sub><a href="https://x.com/fayazara">@fayazara</a> · ♥ 153 · <a href="https://x.com/fayazara/status/2131825089796825113">▶ 影片</a></sub><br>
+<sub>作者的手機桌布用了好幾年，他請 Astra 6.3 把它變成一款遊戲。他說這個模型很擅長 3D。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/stay-tuned/"><img src="../assets/gifs/030.gif" width="100%" alt="Stay Tuned 後室卡通恐怖遊戲"></a><br>
 <b><a href="https://kevintngo.github.io/stay-tuned/">Stay Tuned 後室卡通恐怖遊戲</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 145 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 149 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ 影片</a></sub><br>
 <sub>用 fal 和 Astra 6.3 花 30 分鐘做的後室卡通恐怖遊戲，開源。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://lambent-frangollo-b5122a.netlify.app"><img src="../assets/gifs/253.gif" width="100%" alt="Windloom Ridge"></a><br>
+<b><a href="https://lambent-frangollo-b5122a.netlify.app">Windloom Ridge</a></b><br>
+<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · ♥ 131 · <a href="https://x.com/YFeng2022/status/2131673569138479267">▶ 影片</a></sub><br>
+<sub>2 小時 40 分鐘做出的完整 3D 遊戲。可以自由新增關卡，沒有使用任何外部素材。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://lambent-frangollo-b5122a.netlify.app"><img src="../assets/gifs/253.gif" width="100%" alt="Windloom Ridge"></a><br>
-<b><a href="https://lambent-frangollo-b5122a.netlify.app">Windloom Ridge</a></b><br>
-<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · ♥ 128 · <a href="https://x.com/YFeng2022/status/2131673569138479267">▶ 影片</a></sub><br>
-<sub>2 小時 40 分鐘做出的完整 3D 遊戲。可以自由新增關卡，沒有使用任何外部素材。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/keijiro/astra-cryptbound"><img src="../assets/gifs/290.gif" width="100%" alt="Cryptbound"></a><br>
-<b><a href="https://github.com/keijiro/astra-cryptbound">Cryptbound</a></b><br>
-<sub><a href="https://x.com/_kzr">@_kzr</a> · ♥ 127 · <a href="https://x.com/_kzr/status/2132026125111230725">▶ 影片</a></sub><br>
-<sub>用和之前相同的提示詞測試 GPT-6.3 Astra，素材來自 Unity CLI Generator。作者覺得它很擅長場景搭建與畫面開發，是他做過的一次成型原型中最好看的，不過遊戲玩法相當普通。提示詞和素材都在儲存庫裡。</sub>
+<a href="https://sepehr071.github.io/interstellar-tars/"><img src="../assets/gifs/292.gif" width="100%" alt="Hard Dock • Endurance"></a><br>
+<b><a href="https://sepehr071.github.io/interstellar-tars/">Hard Dock • Endurance</a></b><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 127 · <a href="https://x.com/looper_in_time/status/2132028190524621077">▶ 影片</a></sub><br>
+<sub>完全用 GPT-6.3 Astra 把《星際效應》的對接場景做成可遊玩的 3D 遊戲。沒有使用外部 API，全部在瀏覽器中執行。每分鐘 68 轉、數字與電影一致，並採用全手動飛行操控。</sub><br>
+<sub><a href="https://github.com/sepehr071/interstellar-tars">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="../assets/gifs/045.gif" width="100%" alt="LAST LIGHT: MANHATTAN 紐約打殭屍"></a><br>
 <b><a href="https://play-last-light.kumodeckreview.chatgpt.site/">LAST LIGHT: MANHATTAN 紐約打殭屍</a></b><br>
-<sub><a href="https://x.com/notf">@notf</a> · ♥ 113 · <a href="https://x.com/notf/status/2131515537612214365">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/notf">@notf</a> · ♥ 114 · <a href="https://x.com/notf/status/2131515537612214365">▶ 影片</a></sub><br>
 <sub>在紐約街頭打殭屍的遊戲，用 Rust 寫，沒用 UE 也沒用 Three.js；街道和角色的 3D 建模、骨骼綁定和動作都是它自己做的，約 20 分鐘。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skyrift.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/048.gif" width="100%" alt="SKYRIFT 3D 飛行計時賽"></a><br>
 <b><a href="https://skyrift.lucian-sw-kim.chatgpt.site">SKYRIFT 3D 飛行計時賽</a></b><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 111 · <a href="https://x.com/lucian__03/status/2131674140650426604">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 113 · <a href="https://x.com/lucian__03/status/2131674140650426604">▶ 影片</a></sub><br>
 <sub>只給一句提示詞「用 Three.js 做一個你最有把握的遊戲，單一 HTML，使出全部本事」，24 分鐘一次做成：沒用圖片和外部模型，機體、水面倒影、瀑布和天上的行星全是程式碼。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sora.fayazahmed.com/"><img src="../assets/gifs/258.gif" width="100%" alt="Sora · Dream Flight"></a><br>
-<b><a href="https://sora.fayazahmed.com/">Sora · Dream Flight</a></b><br>
-<sub><a href="https://x.com/fayazara">@fayazara</a> · ♥ 103 · <a href="https://x.com/fayazara/status/2131825089796825113">▶ 影片</a></sub><br>
-<sub>作者的手機桌布用了好幾年，他請 Astra 6.3 把它變成一款遊戲。他說這個模型很擅長 3D。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sepehr071.github.io/interstellar-tars/"><img src="../assets/gifs/292.gif" width="100%" alt="Hard Dock • Endurance"></a><br>
-<b><a href="https://sepehr071.github.io/interstellar-tars/">Hard Dock • Endurance</a></b><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 92 · <a href="https://x.com/looper_in_time/status/2132028190524621077">▶ 影片</a></sub><br>
-<sub>完全用 GPT-6.3 Astra 把《星際效應》的對接場景做成可遊玩的 3D 遊戲。沒有使用外部 API，全部在瀏覽器中執行。每分鐘 68 轉、數字與電影一致，並採用全手動飛行操控。</sub><br>
-<sub><a href="https://github.com/sepehr071/interstellar-tars">原始碼</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://typegpu-kit-slipstream.vercel.app/"><img src="../assets/gifs/035.gif" width="100%" alt="Slipstream 手機當搖桿的飛行遊戲"></a><br>
 <b><a href="https://typegpu-kit-slipstream.vercel.app/">Slipstream 手機當搖桿的飛行遊戲</a></b><br>
-<sub><a href="https://x.com/reczko_konrad">@reczko_konrad</a> · ♥ 91 · <a href="https://x.com/reczko_konrad/status/2131610510432842090">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/reczko_konrad">@reczko_konrad</a> · ♥ 93 · <a href="https://x.com/reczko_konrad/status/2131610510432842090">▶ 影片</a></sub><br>
 <sub>用 TypeGPU Kit 做的飛行遊戲：手機當飛行搖桿，遊戲和手把都跑在瀏覽器裡，透過 WebRTC 直連。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@aianddesign/godspeed"><img src="../assets/gifs/367.gif" width="100%" alt="GODSPEED"></a><br>
+<b><a href="https://www.spawn.co/@aianddesign/godspeed">GODSPEED</a></b><br>
+<sub>🆕 · <a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 92 · <a href="https://x.com/AIandDesign/status/2132262707709751618">▶ 影片</a></sub><br>
+<sub>創作者第一款從零開始做的 Spawn 7 遊戲，透過 Astra 6.3 在 Blender 裡做了大量建模。想像 Jet Set Radio Future 遇上 Subway Surfers，再加一點節奏遊戲。不是一次生成，也沒有燒掉數十億 token，只用了 $100 的 OpenAI 方案。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vertical-tower-rpn.rpn24.chatgpt.site"><img src="../assets/gifs/046.gif" width="100%" alt="VERTICAL 3D 版模擬大樓"></a><br>
 <b><a href="https://vertical-tower-rpn.rpn24.chatgpt.site">VERTICAL 3D 版模擬大樓</a></b><br>
-<sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 86 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 87 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ 影片</a></sub><br>
 <sub>登機前讓它做個 3D 版《模擬大樓》在飛機上玩，15 分鐘後做好：蓋 30 層樓、收租、管電梯、讓租戶滿意，還能放大跟著某個人看他的一天。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://gali-gali-market.vercel.app"><img src="../assets/gifs/295.gif" width="100%" alt="Gali Gali"></a><br>
-<b><a href="https://gali-gali-market.vercel.app">Gali Gali</a></b><br>
-<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 72 · <a href="https://x.com/k2sbhai/status/2131781882895618251">▶ 影片</a></sub><br>
-<sub>用 GPT 6.3 Astra 做的遊戲。發文者說這是週末最值得一試的好笑遊戲。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://gali-gali-market.vercel.app"><img src="../assets/gifs/295.gif" width="100%" alt="Gali Gali"></a><br>
+<b><a href="https://gali-gali-market.vercel.app">Gali Gali</a></b><br>
+<sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 75 · <a href="https://x.com/k2sbhai/status/2131781882895618251">▶ 影片</a></sub><br>
+<sub>用 GPT 6.3 Astra 做的遊戲。發文者說這是週末最值得一試的好笑遊戲。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/"><img src="../assets/gifs/047.gif" width="100%" alt="みつばち日和 蜜蜂小遊戲"></a><br>
 <b><a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/">みつばち日和 蜜蜂小遊戲</a></b><br>
@@ -360,19 +406,40 @@
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 68 · <a href="https://x.com/notf/status/2131562506388955328">▶ 影片</a></sub><br>
 <sub>不用遊戲引擎和物理庫：拳打大樓、撿起瓦礫再扔出去，瓦礫還會繼續碎。破壞物理是用 Rust 自己寫的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://eternity-mart-night-shift.openai.chatgpt.site"><img src="../assets/gifs/296.gif" width="100%" alt="Eternity Mart"></a><br>
 <b><a href="https://eternity-mart-night-shift.openai.chatgpt.site">Eternity Mart</a></b><br>
-<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · ♥ 53 · <a href="https://x.com/angelbrodin/status/2131849794754908369">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · ♥ 57 · <a href="https://x.com/angelbrodin/status/2131849794754908369">▶ 影片</a></sub><br>
 <sub>作者喜歡《To the Moon》這類獨立遊戲，便用 GPT 6.3 Astra 的持續推理模式一次做出自己的獨立遊戲，甚至還做了預告片。全程在手機的 ChatGPT App 上完成。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://four-gates-valley-v15.vercel.app/"><img src="../assets/gifs/352.gif" width="100%" alt="GPT Valley"></a><br>
+<b><a href="https://four-gates-valley-v15.vercel.app/">GPT Valley</a></b><br>
+<sub>🆕 · <a href="https://x.com/yohakujpn">@yohakujpn</a> · ♥ 54 · <a href="https://x.com/yohakujpn/status/2132145376765321617">▶ 影片</a></sub><br>
+<sub>一款以 OpenAI 為主題的多人農場風遊戲：你收成新舊 AI 模型，主角是 OpenAI 團隊成員，還能和朋友一起玩。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://k2s1.github.io/paper-snow/"><img src="../assets/gifs/351.gif" width="100%" alt="Paper Snow"></a><br>
+<b><a href="https://k2s1.github.io/paper-snow/">Paper Snow</a></b><br>
+<sub>🆕 · <a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 52 · <a href="https://x.com/k2sbhai/status/2131773419624796487">▶ 影片</a></sub><br>
+<sub>一次生成的遊戲：1 小時 38 分鐘、$25，沒有下載任何素材，全部由程式碼產生。創作者承認成果沒有他預期的好。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://riftfall-pi.vercel.app/"><img src="../assets/gifs/050.gif" width="100%" alt="RIFTFALL: The Last Beacon 外星入侵"></a><br>
 <b><a href="https://riftfall-pi.vercel.app/">RIFTFALL: The Last Beacon 外星入侵</a></b><br>
-<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · ♥ 46 · <a href="https://x.com/Lummox_eth/status/2131767529282376074">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · ♥ 47 · <a href="https://x.com/Lummox_eth/status/2131767529282376074">▶ 影片</a></sub><br>
 <sub>瀏覽器分頁裡的外星入侵：四波敵人、一個黑洞、一個最終 Boss，連配樂都有第二階段。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ancient-siege-playtest.petergostev.chatgpt.site/"><img src="../assets/gifs/260.gif" width="100%" alt="Ancient Siege"></a><br>
+<b><a href="https://ancient-siege-playtest.petergostev.chatgpt.site/">Ancient Siege</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 45 · <a href="https://x.com/petergostev/status/2131849657462456730">▶ 影片</a></sub><br>
+<sub>「沒時間玩遊戲？現在可以一次玩兩款」：Dota 遇上 Counter-Strike 的 5v5 瀏覽器射擊遊戲。開源。</sub><br>
+<sub><a href="https://github.com/petergpt/ancient-siege">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ygg.lanshuagent.com"><img src="../assets/gifs/039.gif" width="100%" alt="雲冠谷 雙坐騎版"></a><br>
@@ -380,6 +447,8 @@
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 44 · <a href="https://x.com/lanshu/status/2131520819851592024">▶ 影片</a></sub><br>
 <sub>一句話、32 分鐘做出來的遊戲。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/og-warfare"><img src="../assets/gifs/114.gif" width="100%" alt="OG Warfare"></a><br>
 <b><a href="https://opengame.io/@fate/og-warfare">OG Warfare</a></b><br>
@@ -387,27 +456,38 @@
 <sub>一夜之間把 OG Snipes 改編成兩個新遊戲：OG Warfare 和 OG Shotties，新增 24 張地圖和 114 種武器。</sub><br>
 <sub><a href="https://opengame.io/@fate/og-shotties">OG Shotties</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://ancient-siege-playtest.petergostev.chatgpt.site/"><img src="../assets/gifs/260.gif" width="100%" alt="Ancient Siege"></a><br>
-<b><a href="https://ancient-siege-playtest.petergostev.chatgpt.site/">Ancient Siege</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 41 · <a href="https://x.com/petergostev/status/2131849657462456730">▶ 影片</a></sub><br>
-<sub>「沒時間玩遊戲？現在可以一次玩兩款」：Dota 遇上 Counter-Strike 的 5v5 瀏覽器射擊遊戲。開源。</sub><br>
-<sub><a href="https://github.com/petergpt/ancient-siege">原始碼</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN 鵜鶘大逃亡"></a><br>
-<b><a href="https://pelicanrun.pages.dev">PELICAN RUN 鵜鶘大逃亡</a></b><br>
-<sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 34 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ 影片</a></sub><br>
-<sub>鵜鶘替 AI 騎了這麼多年腳踏車，作者決定還牠自由：一個騎車逃離 AI 實驗室的 3D 逃亡遊戲，而且是無盡模式。</sub>
+<a href="https://bonbon-rally.vercel.app/"><img src="../assets/gifs/299.gif" width="100%" alt="Bonbon Rally · 暮雨"></a><br>
+<b><a href="https://bonbon-rally.vercel.app/">Bonbon Rally · 暮雨</a></b><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 41 · <a href="https://x.com/0xTanlang/status/2131949235105128635">▶ 影片</a></sub><br>
+<sub>用 GPT 6.3 Astra 做的糖果風賽車遊戲，有動態雨霧、濕滑路面反射、飄移粒子，連兔耳朵都會彈跳。整個遊戲只有 9 MB。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://astralinks.foxygnat6.chatgpt.site/"><img src="../assets/gifs/262.gif" width="100%" alt="AstraLinks"></a><br>
 <b><a href="https://astralinks.foxygnat6.chatgpt.site/">AstraLinks</a></b><br>
-<sub><a href="https://x.com/johnfurr538500">@johnfurr538500</a> · ♥ 33 · <a href="https://x.com/johnfurr538500/status/2131847914754601235">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/johnfurr538500">@johnfurr538500</a> · ♥ 39 · <a href="https://x.com/johnfurr538500/status/2131847914754601235">▶ 影片</a></sub><br>
 <sub>用 Astra 6.3 做的高爾夫遊戲。想玩區域網路模式可以自行架設；歡迎提交 PR 和新球場。</sub><br>
 <sub><a href="https://github.com/gnulnx/AstraLinks">原始碼</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://heisei-game-castle.pages.dev"><img src="../assets/gifs/304.gif" width="100%" alt="HEISEI Game Castle"></a><br>
+<b><a href="https://heisei-game-castle.pages.dev">HEISEI Game Castle</a></b><br>
+<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · ♥ 37 · <a href="https://x.com/jigyodebug/status/2131909098488975433">▶ 影片</a></sub><br>
+<sub>重製平成世代都玩過的瀏覽器小遊戲，用 GPT-6.3 Astra 在約一小時內（含調整）完成。有平成原版與令和重製版，共 6 種，附排行榜。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN 鵜鶘大逃亡"></a><br>
+<b><a href="https://pelicanrun.pages.dev">PELICAN RUN 鵜鶘大逃亡</a></b><br>
+<sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 35 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ 影片</a></sub><br>
+<sub>鵜鶘替 AI 騎了這麼多年腳踏車，作者決定還牠自由：一個騎車逃離 AI 實驗室的 3D 逃亡遊戲，而且是無盡模式。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vesperborn.vercel.app/"><img src="../assets/gifs/312.gif" width="100%" alt="Vesperborn • 沉沒的合唱團"></a><br>
+<b><a href="https://vesperborn.vercel.app/">Vesperborn • 沉沒的合唱團</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 33 · <a href="https://x.com/Av1dlive/status/2132106300284878972">▶ 影片</a></sub><br>
+<sub>GPT-6.3 Astra 工作了 4 小時 46 分鐘，使用 Unreal、Blender 和 GPT-Image 2.6。作者沒有遊戲設計經驗，只給了它 5 小時和一個提示詞。</sub>
 </td>
 </tr>
 <tr>
@@ -418,25 +498,40 @@
 <sub>作者等不及一款遊戲上市，就用 Astra 6.3 自己重做了一個，幾乎一次完成。目前支援本機多人。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bonbon-rally.vercel.app/"><img src="../assets/gifs/299.gif" width="100%" alt="Bonbon Rally · 暮雨"></a><br>
-<b><a href="https://bonbon-rally.vercel.app/">Bonbon Rally · 暮雨</a></b><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 32 · <a href="https://x.com/0xTanlang/status/2131949235105128635">▶ 影片</a></sub><br>
-<sub>用 GPT 6.3 Astra 做的糖果風賽車遊戲，有動態雨霧、濕滑路面反射、飄移粒子，連兔耳朵都會彈跳。整個遊戲只有 9 MB。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://afterburn-racing.vercel.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Afterburn · 火箭賽車"></a><br>
 <b><a href="https://afterburn-racing.vercel.app/">Afterburn · 火箭賽車</a></b><br>
-<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 31 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 32 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ 影片</a></sub><br>
 <sub>Astra 6.3 在 Codex 裡用 31 分鐘做出的完整賽車遊戲。5 張地圖、火箭加速與空中翻轉，在瀏覽器中執行。每週用量從 100% 降到 88%。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@25th/back-door/play"><img src="../assets/gifs/052.gif" width="100%" alt="Back Door 殭屍競技場"></a><br>
 <b><a href="https://www.spawn.co/@25th/back-door/play">Back Door 殭屍競技場</a></b><br>
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · ♥ 30 · <a href="https://x.com/25THPRMR/status/2131526072986460421">▶ 影片</a></sub><br>
 <sub>作者說是一次做成的殭屍競技場遊戲，發在 Spawn 上。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://wy51ai.github.io/w-grid-rush/"><img src="../assets/gifs/356.gif" width="100%" alt="Grid Rush"></a><br>
+<b><a href="https://wy51ai.github.io/w-grid-rush/">Grid Rush</a></b><br>
+<sub>🆕 · <a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 29 · <a href="https://x.com/akokoi1/status/2132000989678825722">▶ 影片</a></sub><br>
+<sub>3 小時、反覆 8 輪完成的賽車遊戲，已開源。做法：先在 ChatGPT 生成 3D 建模參考圖，再讓 Astra 在 Codex 裡照著建模，然後把截圖傳回去請它修正，如此反覆。</sub><br>
+<sub><a href="https://github.com/wy51ai/w-grid-rush">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://web-app-100-site.pages.dev/apps/902/"><img src="../assets/gifs/355.gif" width="100%" alt="DARK BULLETS"></a><br>
+<b><a href="https://web-app-100-site.pages.dev/apps/902/">DARK BULLETS</a></b><br>
+<sub>🆕 · <a href="https://x.com/apurishimono">@apurishimono</a> · ♥ 28 · <a href="https://x.com/apurishimono/status/2132045379659264412">▶ 影片</a></sub><br>
+<sub>創作者說，多虧 GPT-6.3 Astra，一個童年的點子成真了：這是他做過、或說請人幫他做過的第一款遊戲。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nikolays.github.io/PGSimCity-NightShift/"><img src="../assets/gifs/358.gif" width="100%" alt="PGSimCity: Night Shift"></a><br>
+<b><a href="https://nikolays.github.io/PGSimCity-NightShift/">PGSimCity: Night Shift</a></b><br>
+<sub>🆕 · <a href="https://x.com/samokhvalov">@samokhvalov</a> · ♥ 28 · <a href="https://x.com/samokhvalov/status/2132127555016880192">▶ 影片</a></sub><br>
+<sub>Astra 6.3 為了學習 Postgres 19 新功能而做的第一人稱遊戲。解 DBA 任務時，可以直接在瀏覽器（WASM）裡對真正的 Postgres 19 執行 SQL。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village 日式小村莊"></a><br>
 <b><a href="https://koharu-village.pages.dev/">Koharu Village 日式小村莊</a></b><br>
@@ -449,6 +544,12 @@
 <sub><a href="https://x.com/cats_juice">@cats_juice</a> · ♥ 27 · <a href="https://x.com/cats_juice/status/2131682750428275027">▶ 影片</a></sub><br>
 <sub>趁《沙堡》發售前花 20 分鐘做的同類小遊戲，作者說細節比不上原作但整體效果驚艷；發佈影片也是它花 10 分鐘做的。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://bend-it-final-kick.paji-a.chatgpt.site/"><img src="../assets/gifs/347.gif" width="100%" alt="BEND IT!"></a><br>
+<b><a href="https://bend-it-final-kick.paji-a.chatgpt.site/">BEND IT!</a></b><br>
+<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 26 · <a href="https://x.com/paji_a/status/2132100514242572469">▶ 影片</a></sub><br>
+<sub>一個滑動射門的罰球點子，創作者請它做成 3D 展示影片，結果連可玩的遊戲也一併完成了。</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
@@ -458,16 +559,16 @@
 <sub>讓它升級作者自己的音樂射擊遊戲 Pulse Breach（靈感來自《Rez》），一兩個小時、幾輪迭代後的結果。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://utns3d.pages.dev/"><img src="../assets/gifs/240.gif" width="100%" alt="星月夜の下で 3D 夜跑小遊戲"></a><br>
+<b><a href="https://utns3d.pages.dev/">星月夜の下で 3D 夜跑小遊戲</a></b><br>
+<sub><a href="https://x.com/mito_dev">@mito_dev</a> · ♥ 25 · <a href="https://x.com/mito_dev/status/2131622937224749249">▶ 影片</a></sub><br>
+<sub>用它做的一個簡單 3D 瀏覽器遊戲，作者當作模型基準，歡迎試玩。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://rs.devsecai.sh"><img src="../assets/gifs/057.gif" width="100%" alt="Rogue Signal Omarchy 主題 FPS"></a><br>
 <b><a href="https://rs.devsecai.sh">Rogue Signal Omarchy 主題 FPS</a></b><br>
 <sub><a href="https://x.com/devsec_ai">@devsec_ai</a> · ♥ 24 · <a href="https://x.com/devsec_ai/status/2131572938478616877">▶ 影片</a></sub><br>
 <sub>不接任何 MCP 和外部 API，extra high 檔跑了 2 小時、4 輪迭代，做出一個 Omarchy 主題的第一人稱射擊遊戲。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://utns3d.pages.dev/"><img src="../assets/gifs/240.gif" width="100%" alt="星月夜の下で 3D 夜跑小遊戲"></a><br>
-<b><a href="https://utns3d.pages.dev/">星月夜の下で 3D 夜跑小遊戲</a></b><br>
-<sub><a href="https://x.com/mito_dev">@mito_dev</a> · ♥ 24 · <a href="https://x.com/mito_dev/status/2131622937224749249">▶ 影片</a></sub><br>
-<sub>用它做的一個簡單 3D 瀏覽器遊戲，作者當作模型基準，歡迎試玩。</sub>
 </td>
 </tr>
 <tr>
@@ -478,16 +579,16 @@
 <sub>作者在等參議院投票時，第一次用 Astra 6.3 做的實驗。他說很厲害，不過需要多給一點提示才能持續迭代。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://heisei-game-castle.pages.dev"><img src="../assets/gifs/304.gif" width="100%" alt="HEISEI Game Castle"></a><br>
-<b><a href="https://heisei-game-castle.pages.dev">HEISEI Game Castle</a></b><br>
-<sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · ♥ 23 · <a href="https://x.com/jigyodebug/status/2131909098488975433">▶ 影片</a></sub><br>
-<sub>重製平成世代都玩過的瀏覽器小遊戲，用 GPT-6.3 Astra 在約一小時內（含調整）完成。有平成原版與令和重製版，共 6 種，附排行榜。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://racklab.eriktaveras.com/"><img src="../assets/gifs/073.gif" width="100%" alt="Racklab Tycoon 家庭機房大亨"></a><br>
 <b><a href="https://racklab.eriktaveras.com/">Racklab Tycoon 家庭機房大亨</a></b><br>
 <sub><a href="https://x.com/ErikTaveras">@ErikTaveras</a> · ♥ 22 · <a href="https://x.com/ErikTaveras/status/2131756709790031966">原文</a></sub><br>
 <sub>作者把自家機房的影片給它，看它能不能把設備做成 3D，結果好到直接做成了經營遊戲：3D 模型、遊戲邏輯、線纜物理和網路都是它做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kids.zseven.cn/choir/"><img src="../assets/gifs/359.gif" width="100%" alt="Monster Choir"></a><br>
+<b><a href="https://kids.zseven.cn/choir/">Monster Choir</a></b><br>
+<sub>🆕 · <a href="https://x.com/kayshen_xu">@kayshen_xu</a> · ♥ 22 · <a href="https://x.com/kayshen_xu/status/2131942690866745535">▶ 影片</a></sub><br>
+<sub>用 6.3 Astra 做的兒童音樂遊戲：過關收集 12 隻小怪獸，每隻都有自己的聲音，點螢幕就能編出屬於自己的歌。</sub>
 </td>
 </tr>
 <tr>
@@ -526,23 +627,23 @@
 <sub>作者習慣用「做瀏覽器遊戲」來測新模型，這是 astra-6.3 一次做出的 Set 紙牌遊戲。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://neko-22222.netlify.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Find 3 Cats! 找出三隻貓"></a><br>
+<b><a href="https://neko-22222.netlify.app/">Find 3 Cats! 找出三隻貓</a></b><br>
+<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 18 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ 影片</a></sub><br>
+<sub>它做的貓，手機上可以轉著看，裡面藏了三隻「貓」。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://riftfall.x402card.chatgpt.site"><img src="../assets/gifs/064.gif" width="100%" alt="萬界戰場 WARVERSE 類 Dota 5v5"></a><br>
 <b><a href="https://riftfall.x402card.chatgpt.site">萬界戰場 WARVERSE 類 Dota 5v5</a></b><br>
 <sub><a href="https://x.com/sciencedegens">@sciencedegens</a> · ♥ 17 · <a href="https://x.com/sciencedegens/status/2131693030810001428">▶ 影片</a></sub><br>
 <sub>問了一句「Dota 你能做嗎」，18 分鐘後得到網頁版 3D 類 Dota：5 個英雄、20 個技能、三路兵線、野怪、防禦塔、裝備商店、戰爭迷霧，連反補都有；做完它還自己模擬了 50 局測平衡。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://neko-22222.netlify.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Find 3 Cats! 找出三隻貓"></a><br>
-<b><a href="https://neko-22222.netlify.app/">Find 3 Cats! 找出三隻貓</a></b><br>
-<sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 17 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ 影片</a></sub><br>
-<sub>它做的貓，手機上可以轉著看，裡面藏了三隻「貓」。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://tidal-post-voyage.yiq74773.chatgpt.site"><img src="../assets/gifs/068.gif" width="100%" alt="借潮 Tidal Post"></a><br>
 <b><a href="https://tidal-post-voyage.yiq74773.chatgpt.site">借潮 Tidal Post</a></b><br>
-<sub><a href="https://x.com/Litx4i">@Litx4i</a> · ♥ 15 · <a href="https://x.com/Litx4i/status/2131742486477607030">原文</a></sub><br>
+<sub><a href="https://x.com/Litx4i">@Litx4i</a> · ♥ 16 · <a href="https://x.com/Litx4i/status/2131742486477607030">原文</a></sub><br>
 <sub>作者說你也沒辦法完美通過第二關。</sub>
 </td>
 <td width="33%" valign="top">
@@ -566,19 +667,13 @@
 <sub>瀏覽器中的點擊式夾娃娃機遊戲，附排行榜。作者這次用 GPT-6.3 Astra 第一次嘗試 Rust。3D 吊臂以及獎品傾斜掉落的動作都是從零做起。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vesperborn.vercel.app/"><img src="../assets/gifs/312.gif" width="100%" alt="Vesperborn • 沉沒的合唱團"></a><br>
-<b><a href="https://vesperborn.vercel.app/">Vesperborn • 沉沒的合唱團</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 13 · <a href="https://x.com/Av1dlive/status/2132106300284878972">▶ 影片</a></sub><br>
-<sub>GPT-6.3 Astra 工作了 4 小時 46 分鐘，使用 Unreal、Blender 和 GPT-Image 2.6。作者沒有遊戲設計經驗，只給了它 5 小時和一個提示詞。</sub>
+<a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site"><img src="../assets/gifs/309.gif" width="100%" alt="Rock Bottom • 一個人的採石場"></a><br>
+<b><a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site">Rock Bottom • 一個人的採石場</a></b><br>
+<sub><a href="https://x.com/PokeBenchTV">@PokeBenchTV</a> · ♥ 13 · <a href="https://x.com/PokeBenchTV/status/2131880235645964698">▶ 影片</a></sub><br>
+<sub>GPT 6.3 Astra 只用 40 分鐘做出的瀏覽器放置遊戲。發表影片只花了 11 分鐘。</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site"><img src="../assets/gifs/309.gif" width="100%" alt="Rock Bottom • 一個人的採石場"></a><br>
-<b><a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site">Rock Bottom • 一個人的採石場</a></b><br>
-<sub><a href="https://x.com/PokeBenchTV">@PokeBenchTV</a> · ♥ 11 · <a href="https://x.com/PokeBenchTV/status/2131880235645964698">▶ 影片</a></sub><br>
-<sub>GPT 6.3 Astra 只用 40 分鐘做出的瀏覽器放置遊戲。發表影片只花了 11 分鐘。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://greenland.imunclecow.com/"><img src="../assets/gifs/116.gif" width="100%" alt="綠洲 · 風息原野"></a><br>
 <b><a href="https://greenland.imunclecow.com/">綠洲 · 風息原野</a></b><br>
@@ -591,14 +686,14 @@
 <sub><a href="https://x.com/_muskan_verse">@_muskan_verse</a> · ♥ 9 · <a href="https://x.com/_muskan_verse/status/2131677914819334306">▶ 影片</a></sub><br>
 <sub>用 ASTRA 6.3 只花 5 分鐘做成的遊戲，只用掉 1% 的 token 額度。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="../assets/gifs/119.gif" width="100%" alt="撿星星"></a><br>
 <b><a href="https://pick-stars.shiningbanjo2.chatgpt.site/">撿星星</a></b><br>
 <sub><a href="https://x.com/pickstars123">@pickstars123</a> · ♥ 8 · <a href="https://x.com/pickstars123/status/2131751687966831060">原文</a></sub><br>
 <sub>半個小時把作者置頂推文裡的小故事做成了小遊戲。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-skate-bay.toastydish.chatgpt.site"><img src="../assets/gifs/083.gif" width="100%" alt="Sunbreak Skate 3D 滑板"></a><br>
 <b><a href="https://sunbreak-skate-bay.toastydish.chatgpt.site">Sunbreak Skate 3D 滑板</a></b><br>
@@ -611,13 +706,19 @@
 <sub><a href="https://x.com/M_MasoodArain">@M_MasoodArain</a> · ♥ 7 · <a href="https://x.com/M_MasoodArain/status/2131762455236018307">▶ 影片</a></sub><br>
 <sub>會動的 3D 玩具世界：4 個能坐的遊樂設施、噴射背包和小道具、24 顆藏起來的星星，整個遊戲不到 1 MB。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dead-crossing.swhan0329.chatgpt.site/?lang=en"><img src="../assets/gifs/085.gif" width="100%" alt="DEAD CROSSING 殭屍版手遊廣告遊戲"></a><br>
 <b><a href="https://dead-crossing.swhan0329.chatgpt.site/?lang=en">DEAD CROSSING 殭屍版手遊廣告遊戲</a></b><br>
 <sub><a href="https://x.com/swhan0329">@swhan0329</a> · ♥ 7 · <a href="https://x.com/swhan0329/status/2131703986080399698">▶ 影片</a></sub><br>
 <sub>把手遊廣告裡常見的那種遊戲做出來，再換成殭屍末日：8 種殭屍、4 個廢墟街區、12 波。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://riviera-drive.mesutai.chatgpt.site"><img src="../assets/gifs/266.gif" width="100%" alt="Riviera Drive"></a><br>
+<b><a href="https://riviera-drive.mesutai.chatgpt.site">Riviera Drive</a></b><br>
+<sub><a href="https://x.com/AlmarionAI">@AlmarionAI</a> · ♥ 7 · <a href="https://x.com/AlmarionAI/status/2131854825424097417">▶ 影片</a></sub><br>
+<sub>作者先用 GPT-6.3 Astra Persistent 一次做出 Cybercab 的動畫短片，再把它改成可以玩的賽車遊戲。用 WASD 開摩納哥賽道，不用登入、不用下載。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://yinyang-du.vercel.app/"><img src="../assets/gifs/300.gif" width="100%" alt="The Night Ferry"></a><br>
@@ -634,16 +735,16 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://last-stand.cc"><img src="../assets/gifs/365.gif" width="100%" alt="Last Stand"></a><br>
+<b><a href="https://last-stand.cc">Last Stand</a></b><br>
+<sub>🆕 · <a href="https://x.com/victor_vibing">@victor_vibing</a> · ♥ 7 · <a href="https://x.com/victor_vibing/status/2132214046002987034">▶ 影片</a></sub><br>
+<sub>在瀏覽器中執行的 3D 波次生存動作 RPG 競技場。創作者整篇貼文只有：Astra 6.3。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://pelican-ride-3d-7rd.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="鵜鶘騎行記 Pelican Ride"></a><br>
 <b><a href="https://pelican-ride-3d-7rd.pages.dev">鵜鶘騎行記 Pelican Ride</a></b><br>
 <sub><a href="https://x.com/yangtingxiao">@yangtingxiao</a> · ♥ 6 · <a href="https://x.com/yangtingxiao/status/2131608054420701636">原文</a></sub><br>
 <sub>鵜鶘騎腳踏車的闖關遊戲。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://riviera-drive.mesutai.chatgpt.site"><img src="../assets/gifs/266.gif" width="100%" alt="Riviera Drive"></a><br>
-<b><a href="https://riviera-drive.mesutai.chatgpt.site">Riviera Drive</a></b><br>
-<sub><a href="https://x.com/AlmarionAI">@AlmarionAI</a> · ♥ 6 · <a href="https://x.com/AlmarionAI/status/2131854825424097417">▶ 影片</a></sub><br>
-<sub>作者先用 GPT-6.3 Astra Persistent 一次做出 Cybercab 的動畫短片，再把它改成可以玩的賽車遊戲。用 WASD 開摩納哥賽道，不用登入、不用下載。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://neko-rush.nuon9951.chatgpt.site"><img src="../assets/gifs/314.gif" width="100%" alt="NEKO RUSH"></a><br>
