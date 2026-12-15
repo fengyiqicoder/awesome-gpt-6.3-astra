@@ -1,4 +1,4 @@
-# 🌍 3D 世界與場景 · 全部 70 個
+# 🌍 3D 世界與場景 · 全部 83 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · **繁體中文** · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · [Español](3d-worlds.es.md) · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://catskills-cabin-in-3d.marvin471512.chatgpt.site/"><img src="../assets/gifs/331.gif" width="100%" alt="3D 版卡茨基爾小木屋"></a><br>
 <b><a href="https://catskills-cabin-in-3d.marvin471512.chatgpt.site/">3D 版卡茨基爾小木屋</a></b><br>
-<sub>🆕 · <a href="https://x.com/MSchwaibold">@MSchwaibold</a> · ♥ 3.8k · <a href="https://x.com/MSchwaibold/status/2131883492782776766">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MSchwaibold">@MSchwaibold</a> · ♥ 4.5k · <a href="https://x.com/MSchwaibold/status/2131883492782776766">▶ 影片</a></sub><br>
 <sub>創作者住在 Airbnb 小木屋時，想用更能互動的方式探索這個地方，就把房源照片餵給 Astra 6.3，得到了這個 3D 版本。</sub>
 </td>
 </tr>
@@ -30,7 +30,7 @@
 <td width="33%" valign="top">
 <a href="https://bustan-al-naseem.n200n.chatgpt.site"><img src="../assets/gifs/332.gif" width="100%" alt="Bustan Al-Naseem · The Grand Conservatory"></a><br>
 <b><a href="https://bustan-al-naseem.n200n.chatgpt.site">Bustan Al-Naseem · The Grand Conservatory</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.4k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.6k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ 影片</a></sub><br>
 <sub>和 GPT-6.3 Astra 合作約 4 小時，打造出融合希臘建築與阿拉伯風情的空間：自然光映在大理石與水面上，還有細緻的樹木與噴泉、環境音效。手機上也能跑。</sub>
 </td>
 <td width="33%" valign="top">
@@ -50,9 +50,16 @@
 <td width="33%" valign="top">
 <a href="https://cloud-lab-lovis.vercel.app/"><img src="../assets/gifs/248.gif" width="100%" alt="Cloud Lab"></a><br>
 <b><a href="https://cloud-lab-lovis.vercel.app/">Cloud Lab</a></b><br>
-<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 1.9k · <a href="https://x.com/OdinLovis/status/2131825651758125216">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 2.0k · <a href="https://x.com/OdinLovis/status/2131825651758125216">▶ 影片</a></sub><br>
 <sub>GPT-6.3 Astra 把研究雲如何散射光線的論文做成一個 WebGL 函式庫。你可以把雲切開、移動太陽，即時從縫隙中飛過去。開源。</sub><br>
 <sub><a href="https://github.com/lovisdotio/cloud-lab">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gokayfem.github.io/winter-mail/"><img src="../assets/gifs/391.gif" width="100%" alt="Winter Mail"></a><br>
+<b><a href="https://gokayfem.github.io/winter-mail/">Winter Mail</a></b><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.8k · <a href="https://x.com/gokayfem/status/2132389074631823773">▶ 影片</a></sub><br>
+<sub>整段影片就是一個數學函數。GPT-6.3 Astra 用 fragment shader 在 20 分鐘內完成，程式碼總共 50KB，在瀏覽器裡即時執行。</sub><br>
+<sub><a href="https://github.com/gokayfem/winter-mail">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://lazyluigi.github.io/BaroviAstra/"><img src="../assets/gifs/282.gif" width="100%" alt="Barovia — 穿越迷霧"></a><br>
@@ -61,14 +68,14 @@
 <sub>作者把《Curse of Strahd》書中一張地圖的照片交給 GPT-6.3 Astra，不到 5 小時，超過 140 平方公里的 Barovia 就能在瀏覽器中執行。</sub><br>
 <sub><a href="https://github.com/LazyLuigi/BaroviAstra">原始碼</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://guizang-isle.op7418.chatgpt.site"><img src="../assets/gifs/005.gif" width="100%" alt="浮生一隅 中式夢核場景"></a><br>
 <b><a href="https://guizang-isle.op7418.chatgpt.site">浮生一隅 中式夢核場景</a></b><br>
 <sub><a href="https://x.com/op7418">@op7418</a> · ♥ 1.4k · <a href="https://x.com/op7418/status/2131590027503436112">▶ 影片</a></sub><br>
 <sub>純程式碼生成的 3D 中式唯美夢核場景，每個元素都能互動。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jimliu.github.io/taohuayuan/"><img src="../assets/gifs/256.gif" width="100%" alt="Peach Blossom Spring"></a><br>
 <b><a href="https://jimliu.github.io/taohuayuan/">Peach Blossom Spring</a></b><br>
@@ -82,30 +89,44 @@
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 1.0k · <a href="https://x.com/emollick/status/2131471744556802165">▶ 影片</a></sub><br>
 <sub>程序化生成、會自己演化的奇幻城市，有經濟、居民、任務和人際關係。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="../assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 933 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 948 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 影片</a></sub><br>
 <sub>從台灣日月潭回程途中用 gpt-6.3 astra 做的。透過 WebGPU 在瀏覽器中即時執行。可以開聲音、讓天下雨、待到日落。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="../assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
+<b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
+<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 915 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 影片</a></sub><br>
+<sub>作者說 Astra 6.3 單獨用就不錯，搭配 Nano Banana 更是驚人：請看玫瑰田的差別。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="../assets/gifs/103.gif" width="100%" alt="風暴海裡的新哥德塔城 shader"></a><br>
+<b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">風暴海裡的新哥德塔城 shader</a></b><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 898 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 影片</a></sub><br>
+<sub>整整一年後用同樣兩句提示詞再跑一次：「做一個能在 twigl 裡執行的 shader，無限延伸、半淹在風暴大海裡的新哥德式塔樓之城」，然後「再做好一點」。Persistent 模式。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="../assets/gifs/103.gif" width="100%" alt="風暴海裡的新哥德塔城 shader"></a><br>
-<b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">風暴海裡的新哥德塔城 shader</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 896 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 影片</a></sub><br>
-<sub>整整一年後用同樣兩句提示詞再跑一次：「做一個能在 twigl 裡執行的 shader，無限延伸、半淹在風暴大海裡的新哥德式塔樓之城」，然後「再做好一點」。Persistent 模式。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://gamefx.ai/raa/blue/"><img src="../assets/gifs/043.gif" width="100%" alt="Blue: Courtyard 用程式碼復刻的動畫名場面"></a><br>
 <b><a href="https://gamefx.ai/raa/blue/">Blue: Courtyard 用程式碼復刻的動畫名場面</a></b><br>
-<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 879 · <a href="https://x.com/GamefxAI/status/2131575678143221822">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/GamefxAI">@GamefxAI</a> · ♥ 883 · <a href="https://x.com/GamefxAI/status/2131575678143221822">▶ 影片</a></sub><br>
 <sub>給它一段動畫裡的招式鏡頭，它用程式碼把整段特效和場景復刻出來；角色模型用 Tripo 生成，動作用開源的 Reverse Animate Anything 對齊參考動畫。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://alive2007.pedrofranceschi.com"><img src="../assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
+<b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
+<sub>🆕 · <a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 837 · <a href="https://x.com/pedroh96/status/2132226446513012737">原文</a></sub><br>
+<sub>請 GPT 6.3 Astra 重現 Daft Punk 的 Alive 2007 演唱會。它在 Persistent 模式下花了 12 小時研究巡演影片，用 Three.js 重建整場燈光秀。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/aerie-flight/"><img src="../assets/gifs/013.gif" width="100%" alt="Aerie 樹冠間飛行"></a><br>
 <b><a href="https://gokayfem.github.io/aerie-flight/">Aerie 樹冠間飛行</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 798 · <a href="https://x.com/gokayfem/status/2131547838370754610">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 797 · <a href="https://x.com/gokayfem/status/2131547838370754610">▶ 影片</a></sub><br>
 <sub>在瀏覽器裡飛越樹冠的飛行體驗。</sub>
 </td>
 </tr>
@@ -113,51 +134,66 @@
 <td width="33%" valign="top">
 <a href="https://github.com/nanameru-dev/ocean-waves-cpp"><img src="../assets/gifs/261.gif" width="100%" alt="Ocean Waves"></a><br>
 <b><a href="https://github.com/nanameru-dev/ocean-waves-cpp">Ocean Waves</a></b><br>
-<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 711 · <a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 712 · <a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">▶ 影片</a></sub><br>
 <sub>GPT 6.3 Astra 在 Mac 上用 C++ 和 Metal 做出的海浪，以允許商用的開源方式釋出。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rms-titanic-1912.alextew.chatgpt.site/"><img src="../assets/gifs/361.gif" width="100%" alt="RMS Titanic • 1912"></a><br>
 <b><a href="https://rms-titanic-1912.alextew.chatgpt.site/">RMS Titanic • 1912</a></b><br>
-<sub>🆕 · <a href="https://x.com/tewy">@tewy</a> · ♥ 690 · <a href="https://x.com/tewy/status/2131845379331153961">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tewy">@tewy</a> · ♥ 693 · <a href="https://x.com/tewy/status/2131845379331153961">▶ 影片</a></sub><br>
 <sub>創作者請 GPT-6.3 Astra 重建鐵達尼號。你可以在船上走動、探索客艙、參觀鍋爐室，全都在瀏覽器裡。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://gokayfem.github.io/winter-mail/"><img src="../assets/gifs/391.gif" width="100%" alt="Winter Mail"></a><br>
-<b><a href="https://gokayfem.github.io/winter-mail/">Winter Mail</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 624 · <a href="https://x.com/gokayfem/status/2132389074631823773">▶ 影片</a></sub><br>
-<sub>整段影片就是一個數學函數。GPT-6.3 Astra 用 fragment shader 在 20 分鐘內完成，程式碼總共 50KB，在瀏覽器裡即時執行。</sub><br>
-<sub><a href="https://github.com/gokayfem/winter-mail">原始碼</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/OpenShanshui/examples/web/"><img src="../assets/gifs/107.gif" width="100%" alt="Open山水 飛進水墨山水"></a><br>
 <b><a href="https://flowith-ai.github.io/OpenShanshui/examples/web/">Open山水 飛進水墨山水</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 607 · <a href="https://x.com/DerekNee/status/2131346725185175783">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 609 · <a href="https://x.com/DerekNee/status/2131346725185175783">▶ 影片</a></sub><br>
 <sub>沒用任何影片模型：Nano Banana 3 畫了 17 座山，程式碼把它們擴成 570 座真正的 3D 山峰，Blender 路徑追蹤出 10 公里的飛行。它既是一支短片，也是能在網頁裡自己飛的遊戲；由 Codex 的 GPT-6.3 Astra 和 Claude Code 的 Opus 5.5 一起完成，已開源。</sub><br>
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">原始碼</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://alive2007.pedrofranceschi.com"><img src="../assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
-<b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub>🆕 · <a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 604 · <a href="https://x.com/pedroh96/status/2132226446513012737">原文</a></sub><br>
-<sub>請 GPT 6.3 Astra 重現 Daft Punk 的 Alive 2007 演唱會。它在 Persistent 模式下花了 12 小時研究巡演影片，用 Three.js 重建整場燈光秀。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vivarium-12.vercel.app/"><img src="../assets/gifs/338.gif" width="100%" alt="Cloud Forest · Vivarium"></a><br>
 <b><a href="https://vivarium-12.vercel.app/">Cloud Forest · Vivarium</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 587 · <a href="https://x.com/RobinDenmark/status/2131846968884306429">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 600 · <a href="https://x.com/RobinDenmark/status/2131846968884306429">▶ 影片</a></sub><br>
 <sub>GPT 6.3 Astra、Blender 和 Three.js。一個提示詞，大約 8 小時。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3 光の海"></a><br>
+<b><a href="https://astra-63.pages.dev/">ASTRA 6.3 光の海</a></b><br>
+<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 565 · <a href="https://x.com/ganma_cat/status/2131628581004681263">原文</a></sub><br>
+<sub>作者睡覺時讓它用持續模式做的「很厲害的東西」。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gokayfem.github.io/portrait-matter/"><img src="../assets/gifs/414.gif" width="100%" alt="Portrait Matter — 用單一 GLSL shader 寫成的 DiCaprio"></a><br>
+<b><a href="https://gokayfem.github.io/portrait-matter/">Portrait Matter — 用單一 GLSL shader 寫成的 DiCaprio</a></b><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 497 · <a href="https://x.com/gokayfem/status/2132541014644576368">▶ 影片</a></sub><br>
+<sub>「用程式碼寫成的 DiCaprio」：GPT-6.3 Astra 把他寫成了一個 GLSL shader。</sub><br>
+<sub><a href="https://github.com/gokayfem/portrait-matter">原始碼</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3 光の海"></a><br>
-<b><a href="https://astra-63.pages.dev/">ASTRA 6.3 光の海</a></b><br>
-<sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 564 · <a href="https://x.com/ganma_cat/status/2131628581004681263">原文</a></sub><br>
-<sub>作者睡覺時讓它用持續模式做的「很厲害的東西」。</sub>
+<a href="https://bibleprove.com/ark-tour/?lang=en&v=5"><img src="../assets/gifs/419.gif" width="100%" alt="Noah's Ark"></a><br>
+<b><a href="https://bibleprove.com/ark-tour/?lang=en&v=5">Noah's Ark</a></b><br>
+<sub>🆕 · <a href="https://x.com/XRXLukePark">@XRXLukePark</a> · ♥ 436 · <a href="https://x.com/XRXLukePark/status/2131824549230784640">▶ 影片</a></sub><br>
+<sub>用 GPT-6.3 Astra 做的諾亞方舟，從開始到第一個可運作版本約 40 分鐘。以《創世記》的記載為起點，試著傳達置身大洪水中的感受：下不完的雨、怒吼的巨浪、雷聲與方舟的龐大。掀開屋頂，自己進去逛逛。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://shuya-tamaru.github.io/volmetric_cloud/"><img src="../assets/gifs/418.gif" width="100%" alt="Volumetric Cloud — 雲朵模擬器"></a><br>
+<b><a href="https://shuya-tamaru.github.io/volmetric_cloud/">Volumetric Cloud — 雲朵模擬器</a></b><br>
+<sub>🆕 · <a href="https://x.com/tama20013">@tama20013</a> · ♥ 408 · <a href="https://x.com/tama20013/status/2132152405378941241">▶ 影片</a></sub><br>
+<sub>一年前因為怎麼做都不夠真實而放棄的體積雲，這次用 gpt-astra 6.3 xhigh 和 three.js 做出來了。</sub><br>
+<sub><a href="https://github.com/shuya-tamaru/volmetric_cloud">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ticks.alexmichael.net"><img src="../assets/gifs/341.gif" width="100%" alt="Between Ticks"></a><br>
+<b><a href="https://ticks.alexmichael.net">Between Ticks</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 396 · <a href="https://x.com/alexmichael/status/2131938011114062304">原文</a></sub><br>
+<sub>一部在瀏覽器裡播放的短片，講的是人工智慧與時間：一位父親揮手道別，在車站時鐘的兩次滴答之間，一台機器度過了整個未來。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="紐倫堡聖誕市集"></a><br>
 <b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">紐倫堡聖誕市集</a></b><br>
@@ -167,17 +203,17 @@
 <td width="33%" valign="top">
 <a href="https://imax-seat-view-jp.spicyadage9.chatgpt.site/"><img src="../assets/gifs/286.gif" width="100%" alt="Seat View — IMAX 座位模擬器"></a><br>
 <b><a href="https://imax-seat-view-jp.spicyadage9.chatgpt.site/">Seat View — IMAX 座位模擬器</a></b><br>
-<sub><a href="https://x.com/IMAX_cinema">@IMAX_cinema</a> · ♥ 392 · <a href="https://x.com/IMAX_cinema/status/2131909783947280497">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/IMAX_cinema">@IMAX_cinema</a> · ♥ 393 · <a href="https://x.com/IMAX_cinema/status/2131909783947280497">▶ 影片</a></sub><br>
 <sub>用 GPT-6.3 Astra 做的網站，可以探索 IMAX 影廳內部。在瀏覽器中執行，手機也能用。可選擇 Expo 或池袋影廳。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://training-by-jav.vercel.app/"><img src="../assets/gifs/399.gif" width="100%" alt="Training"></a><br>
+<b><a href="https://training-by-jav.vercel.app/">Training</a></b><br>
+<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 386 · <a href="https://x.com/javpixel_art/status/2132270443876778172">▶ 影片</a></sub><br>
+<sub>用 gpt-astra 6.3 和 three.js 做的超寫實足球場景，在瀏覽器裡執行。球員從零打造，沒用現成的 3D 模型；Astra 負責技術指導、工作流程編排和系統整合，另外搭配 Unreal Engine 5.8 與 MetaHuman、卡內基美隆大學的動作捕捉資料和 ElevenLabs 音效。</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://ticks.alexmichael.net"><img src="../assets/gifs/341.gif" width="100%" alt="Between Ticks"></a><br>
-<b><a href="https://ticks.alexmichael.net">Between Ticks</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 387 · <a href="https://x.com/alexmichael/status/2131938011114062304">原文</a></sub><br>
-<sub>一部在瀏覽器裡播放的短片，講的是人工智慧與時間：一位父親揮手道別，在車站時鐘的兩次滴答之間，一台機器度過了整個未來。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site"><img src="../assets/gifs/382.gif" width="100%" alt="Carnelian Crest · 3D 版太浩湖"></a><br>
 <b><a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site">Carnelian Crest · 3D 版太浩湖</a></b><br>
@@ -190,25 +226,31 @@
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 306 · <a href="https://x.com/KanaWorks_AI/status/2131642861619917060">▶ 影片</a></sub><br>
 <sub>吃一頓午飯的工夫，用 Three.js 做出的整座港口小城：汽車、魚市、港口的椰子樹全由程式碼生成，沒有載入任何 3D 模型；雨後的夜路、路面上的霓虹倒影都有。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://training-by-jav.vercel.app/"><img src="../assets/gifs/399.gif" width="100%" alt="Training"></a><br>
-<b><a href="https://training-by-jav.vercel.app/">Training</a></b><br>
-<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 289 · <a href="https://x.com/javpixel_art/status/2132270443876778172">▶ 影片</a></sub><br>
-<sub>用 gpt-astra 6.3 和 three.js 做的超寫實足球場景，在瀏覽器裡執行。球員從零打造，沒用現成的 3D 模型；Astra 負責技術指導、工作流程編排和系統整合，另外搭配 Unreal Engine 5.8 與 MetaHuman、卡內基美隆大學的動作捕捉資料和 ElevenLabs 音效。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://play.vibeland.org/mosaic/city"><img src="../assets/gifs/110.gif" width="100%" alt="Vibeland MOSAIC 街區"></a><br>
 <b><a href="https://play.vibeland.org/mosaic/city">Vibeland MOSAIC 街區</a></b><br>
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 256 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ 影片</a></sub><br>
 <sub>它剛做出來的一整片街區，可以進去走一圈。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft"><img src="../assets/gifs/424.gif" width="100%" alt="Gate 12 — Updraft"></a><br>
+<b><a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft">Gate 12 — Updraft</a></b><br>
+<sub>🆕 · <a href="https://x.com/dhruvalgolakiya">@dhruvalgolakiya</a> · ♥ 181 · <a href="https://x.com/dhruvalgolakiya/status/2132549453617988001">▶ 影片</a></sub><br>
+<sub>不用 Blender，也不用 Unreal Engine，整個世界都在瀏覽器裡跑。用 Astra 6.3 與 three.js 製作，以 4K 60fps 渲染，你也可以自己接手去探索。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://jongno-walk.kimtammi.chatgpt.site/"><img src="../assets/gifs/344.gif" width="100%" alt="Jongno Walk"></a><br>
 <b><a href="https://jongno-walk.kimtammi.chatgpt.site/">Jongno Walk</a></b><br>
-<sub>🆕 · <a href="https://x.com/tammixxxxx">@tammixxxxx</a> · ♥ 129 · <a href="https://x.com/tammixxxxx/status/2132064577164853659">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tammixxxxx">@tammixxxxx</a> · ♥ 132 · <a href="https://x.com/tammixxxxx/status/2132064577164853659">▶ 影片</a></sub><br>
 <sub>創作者花了一個多月做一款以首爾鐘路為背景的遊戲，並用那些素材搭配 Astra 6.3 重建了鐘路地圖。沒有用 Blender，只用 C++ 和 Rust。目前只能到處走走看看。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://iris-well.sigkitten.chatgpt.site/"><img src="../assets/gifs/350.gif" width="100%" alt="The Iris Well"></a><br>
+<b><a href="https://iris-well.sigkitten.chatgpt.site/">The Iris Well</a></b><br>
+<sub>🆕 · <a href="https://x.com/SIGKITTEN">@SIGKITTEN</a> · ♥ 123 · <a href="https://x.com/SIGKITTEN/status/2132277176489980166">▶ 影片</a></sub><br>
+<sub>用 6.3 Astra 的持續模式在 Codex 上跑 20 分鐘、只下一個提示詞：讀完一篇詳述如何打造擬真引擎的文章，再用它做出雙曲 5D、類 DMT 的世界模擬，從它自己挑選的小場景開始。</sub>
 </td>
 </tr>
 <tr>
@@ -219,36 +261,36 @@
 <sub>作者說 GPT-6.3 Astra 的水體模擬是他見過模型做得最好的。開源。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://iris-well.sigkitten.chatgpt.site/"><img src="../assets/gifs/350.gif" width="100%" alt="The Iris Well"></a><br>
-<b><a href="https://iris-well.sigkitten.chatgpt.site/">The Iris Well</a></b><br>
-<sub>🆕 · <a href="https://x.com/SIGKITTEN">@SIGKITTEN</a> · ♥ 117 · <a href="https://x.com/SIGKITTEN/status/2132277176489980166">▶ 影片</a></sub><br>
-<sub>用 6.3 Astra 的持續模式在 Codex 上跑 20 分鐘、只下一個提示詞：讀完一篇詳述如何打造擬真引擎的文章，再用它做出雙曲 5D、類 DMT 的世界模擬，從它自己挑選的小場景開始。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://toys.jamesomalley.co.uk/conwayhall3d/"><img src="../assets/gifs/031.gif" width="100%" alt="Conway Hall 倫敦康威廳"></a><br>
 <b><a href="https://toys.jamesomalley.co.uk/conwayhall3d/">Conway Hall 倫敦康威廳</a></b><br>
 <sub><a href="https://x.com/Psythor">@Psythor</a> · ♥ 97 · <a href="https://x.com/Psythor/status/2131533997901517224">▶ 影片</a></sub><br>
 <sub>給它一小時（extra high 模式）還原倫敦市中心的康威廳，可以點著在裡面逛。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/"><img src="../assets/gifs/386.gif" width="100%" alt="Meridian · 軌道棲息地"></a><br>
+<b><a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/">Meridian · 軌道棲息地</a></b><br>
+<sub>🆕 · <a href="https://x.com/nicdunz">@nicdunz</a> · ♥ 97 · <a href="https://x.com/nicdunz/status/2132276205303050267">▶ 影片</a></sub><br>
+<sub>6.3 Astra 的 Persistent 模式連續不中斷跑 24 小時能做出什麼？一個受《星際效應》啟發、可以探索的世界。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://hand-lyart.vercel.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Hand Study 可操作的手部模型"></a><br>
 <b><a href="https://hand-lyart.vercel.app/">Hand Study 可操作的手部模型</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 87 · <a href="https://x.com/korodesign/status/2131712937610154175">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 89 · <a href="https://x.com/korodesign/status/2131712937610154175">▶ 影片</a></sub><br>
 <sub>只用程式碼建模、Three.js 渲染的手。因為沒人相信是程式碼做的，作者做了這個可以自己操作的網頁。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ur.cris.fast"><img src="../assets/gifs/343.gif" width="100%" alt="El Claustro · Universidad del Rosario"></a><br>
 <b><a href="https://ur.cris.fast">El Claustro · Universidad del Rosario</a></b><br>
-<sub>🆕 · <a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 87 · <a href="https://x.com/camilocbarrera/status/2132150576100278386">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 89 · <a href="https://x.com/camilocbarrera/status/2132150576100278386">▶ 影片</a></sub><br>
 <sub>在 GovTech Hackathon 上用 Astra 6.3 花一個週末做成：3D 重現波哥大最具代表性的歷史建築之一，羅薩里奧大學的 El Claustro。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/"><img src="../assets/gifs/386.gif" width="100%" alt="Meridian · 軌道棲息地"></a><br>
-<b><a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/">Meridian · 軌道棲息地</a></b><br>
-<sub>🆕 · <a href="https://x.com/nicdunz">@nicdunz</a> · ♥ 87 · <a href="https://x.com/nicdunz/status/2132276205303050267">▶ 影片</a></sub><br>
-<sub>6.3 Astra 的 Persistent 模式連續不中斷跑 24 小時能做出什麼？一個受《星際效應》啟發、可以探索的世界。</sub>
+<a href="https://git-cathedral.vercel.app"><img src="../assets/gifs/390.gif" width="100%" alt="Three.js Git Cathedral"></a><br>
+<b><a href="https://git-cathedral.vercel.app">Three.js Git Cathedral</a></b><br>
+<sub>🆕 · <a href="https://x.com/makio64">@makio64</a> · ♥ 84 · <a href="https://x.com/makio64/status/2132328002755178798">▶ 影片</a></sub><br>
+<sub>牆壁是用真實的 Three.js 程式碼砌成的（r187 → r188dev）：48 位貢獻者的 224 次 commit，即時寫出來。用 Astra6.3 和 UltraText 製作。</sub>
 </td>
 </tr>
 <tr>
@@ -273,10 +315,37 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://git-cathedral.vercel.app"><img src="../assets/gifs/390.gif" width="100%" alt="Three.js Git Cathedral"></a><br>
-<b><a href="https://git-cathedral.vercel.app">Three.js Git Cathedral</a></b><br>
-<sub>🆕 · <a href="https://x.com/makio64">@makio64</a> · ♥ 69 · <a href="https://x.com/makio64/status/2132328002755178798">▶ 影片</a></sub><br>
-<sub>牆壁是用真實的 Three.js 程式碼砌成的（r187 → r188dev）：48 位貢獻者的 224 次 commit，即時寫出來。用 Astra6.3 和 UltraText 製作。</sub>
+<a href="https://tideline-shore-3d-f81ab.gruberbuilds.chatgpt.site/"><img src="../assets/gifs/433.gif" width="100%" alt="Tideline — 海洋模擬器"></a><br>
+<b><a href="https://tideline-shore-3d-f81ab.gruberbuilds.chatgpt.site/">Tideline — 海洋模擬器</a></b><br>
+<sub>🆕 · <a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 72 · <a href="https://x.com/gruberbuilds/status/2132587621213786334">▶ 影片</a></sub><br>
+<sub>作者讓 Astra 6.3 改進他的岸邊海浪，來回改了 73 個版本。在瀏覽器中即時運行，海浪聲由程式生成。用 three.js 和 ChatGPT 製作，船來自 Tripo。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://atlas-by-talkaboutdesign.designhunt.chatgpt.site"><img src="../assets/gifs/360.gif" width="100%" alt="Atlas · World Explorer"></a><br>
+<b><a href="https://atlas-by-talkaboutdesign.designhunt.chatgpt.site">Atlas · World Explorer</a></b><br>
+<sub>🆕 · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · ♥ 56 · <a href="https://x.com/talkaboutdesign/status/2132218523053350975">▶ 影片</a></sub><br>
+<sub>飛行、駕駛或步行到地球上任何地方，從紐約到埃及金字塔，甚至你長大的那條街。用 GPT-6.3 Astra 花約 48 小時做成：168 個地標飛越、野生動物、空間音效，以及與你當地時間相符的光線。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://threadline-7re.pages.dev/"><img src="../assets/gifs/430.gif" width="100%" alt="Threadline — 牆與牆之間的世界"></a><br>
+<b><a href="https://threadline-7re.pages.dev/">Threadline — 牆與牆之間的世界</a></b><br>
+<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 55 · <a href="https://x.com/zavrenn/status/2131843124456521898">▶ 影片</a></sub><br>
+<sub>作者第一次試用 GPT-6.3 Astra，用純 three.js 做了這座小城。迭代了很多輪，但他終於覺得模型完全明白他腦中所想。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://mira.daracloud.uk"><img src="../assets/gifs/392.gif" width="100%" alt="Mira Vale"></a><br>
+<b><a href="https://mira.daracloud.uk">Mira Vale</a></b><br>
+<sub>🆕 · <a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 54 · <a href="https://x.com/daradoescode/status/2132327933465239772">▶ 影片</a></sub><br>
+<sub>GPT 6.3 Astra 在瀏覽器裡做出這個人物模型，全部用 WebGPU。它在 Persistent 模式下跑了 2 天，閱讀研究論文，也從影片裡找視覺參考。</sub><br>
+<sub><a href="https://github.com/SunkenInTime/mira">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://stochastic-parrot.cloneofsimo.chatgpt.site/"><img src="../assets/gifs/394.gif" width="100%" alt="The Stochastic Parrot · The Drowned Vale"></a><br>
+<b><a href="https://stochastic-parrot.cloneofsimo.chatgpt.site/">The Stochastic Parrot · The Drowned Vale</a></b><br>
+<sub>🆕 · <a href="https://x.com/cloneofsimo">@cloneofsimo</a> · ♥ 53 · <a href="https://x.com/cloneofsimo/status/2132363426928451637">▶ 影片</a></sub><br>
+<sub>給 Astra 6.3 的 prompt：用 three.js 做一場遊戲風格的對決，一邊是騎腳踏車的鵜鶘，一邊是用有限時間爆破解和 zeta 函數零點攻擊的隨機鸚鵡。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://event-horizon.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/049.gif" width="100%" alt="The Event Horizon 飛進黑洞"></a><br>
@@ -284,40 +353,33 @@
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 49 · <a href="https://x.com/lucian__03/status/2131695712278819034">▶ 影片</a></sub><br>
 <sub>環形飛船旋轉著靠近黑洞、進入事件視界的 3D 網頁動畫，20 分鐘生成；飛船、推進器火焰、吸積盤和重力透鏡全是程式碼渲染。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://mira.daracloud.uk"><img src="../assets/gifs/392.gif" width="100%" alt="Mira Vale"></a><br>
-<b><a href="https://mira.daracloud.uk">Mira Vale</a></b><br>
-<sub>🆕 · <a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 47 · <a href="https://x.com/daradoescode/status/2132327933465239772">▶ 影片</a></sub><br>
-<sub>GPT 6.3 Astra 在瀏覽器裡做出這個人物模型，全部用 WebGPU。它在 Persistent 模式下跑了 2 天，閱讀研究論文，也從影片裡找視覺參考。</sub><br>
-<sub><a href="https://github.com/SunkenInTime/mira">原始碼</a></sub>
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://ink-valley.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/432.gif" width="100%" alt="Ink Valley — 機械變色龍"></a><br>
+<b><a href="https://ink-valley.thebuggeddev.chatgpt.site/">Ink Valley — 機械變色龍</a></b><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 48 · <a href="https://x.com/thebuggeddev/status/2131791788654682219">▶ 影片</a></sub><br>
+<sub>GPT 6.3 Astra 設計、構造並開發了這隻細節驚人、具備真實物理的機械變色龍。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://tribunatripera.com/estadio"><img src="../assets/gifs/436.gif" width="100%" alt="Gimnasia y Esgrima La Plata 球場 3D 版"></a><br>
+<b><a href="https://tribunatripera.com/estadio">Gimnasia y Esgrima La Plata 球場 3D 版</a></b><br>
+<sub>🆕 · <a href="https://x.com/sebastia_me">@sebastia_me</a> · ♥ 48 · <a href="https://x.com/sebastia_me/status/2132586889399996751">▶ 影片</a></sub><br>
+<sub>作者用 GPT-6.3 Astra 和 three.js 打造了 Gimnasia y Esgrima La Plata 的球場。你可以走遍所有看台和球場草皮，還能調整時間，看它在夜裡亮燈的樣子。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/"><img src="../assets/gifs/040.gif" width="100%" alt="黒潮の大水槽 線上水族館"></a><br>
 <b><a href="https://kuroshio-aquarium.midori-tatsuta.workers.dev/">黒潮の大水槽 線上水族館</a></b><br>
 <sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 44 · <a href="https://x.com/midori_tatsuta/status/2131536175278305510">▶ 影片</a></sub><br>
 <sub>搭配 Blender 做的水族館，可以湊近看，也可以餵食。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://atlas-by-talkaboutdesign.designhunt.chatgpt.site"><img src="../assets/gifs/360.gif" width="100%" alt="Atlas · World Explorer"></a><br>
-<b><a href="https://atlas-by-talkaboutdesign.designhunt.chatgpt.site">Atlas · World Explorer</a></b><br>
-<sub>🆕 · <a href="https://x.com/talkaboutdesign">@talkaboutdesign</a> · ♥ 43 · <a href="https://x.com/talkaboutdesign/status/2132218523053350975">▶ 影片</a></sub><br>
-<sub>飛行、駕駛或步行到地球上任何地方，從紐約到埃及金字塔，甚至你長大的那條街。用 GPT-6.3 Astra 花約 48 小時做成：168 個地標飛越、野生動物、空間音效，以及與你當地時間相符的光線。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/"><img src="../assets/gifs/051.gif" width="100%" alt="Astra 6.3 超寫實 3D 世界（6 個空間）"></a><br>
-<b><a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Astra 6.3 超寫實 3D 世界（6 個空間）</a></b><br>
-<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 39 · <a href="https://x.com/midori_tatsuta/status/2131616322828288062">▶ 影片</a></sub><br>
-<sub>作者睡覺時它用 Blender 做出來的遊戲底座測試，共 6 個空間，可以走進去看。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://stochastic-parrot.cloneofsimo.chatgpt.site/"><img src="../assets/gifs/394.gif" width="100%" alt="The Stochastic Parrot · The Drowned Vale"></a><br>
-<b><a href="https://stochastic-parrot.cloneofsimo.chatgpt.site/">The Stochastic Parrot · The Drowned Vale</a></b><br>
-<sub>🆕 · <a href="https://x.com/cloneofsimo">@cloneofsimo</a> · ♥ 38 · <a href="https://x.com/cloneofsimo/status/2132363426928451637">▶ 影片</a></sub><br>
-<sub>給 Astra 6.3 的 prompt：用 three.js 做一場遊戲風格的對決，一邊是騎腳踏車的鵜鶘，一邊是用有限時間爆破解和 zeta 函數零點攻擊的隨機鸚鵡。</sub>
+<a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/"><img src="../assets/gifs/051.gif" width="100%" alt="Astra 6.3 超寫實 3D 世界（6 個空間）"></a><br>
+<b><a href="https://astra63-3d-worlds.midori-tatsuta.workers.dev/">Astra 6.3 超寫實 3D 世界（6 個空間）</a></b><br>
+<sub><a href="https://x.com/midori_tatsuta">@midori_tatsuta</a> · ♥ 40 · <a href="https://x.com/midori_tatsuta/status/2131616322828288062">▶ 影片</a></sub><br>
+<sub>作者睡覺時它用 Blender 做出來的遊戲底座測試，共 6 個空間，可以走進去看。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://every-window.mrmaymay.chatgpt.site"><img src="../assets/gifs/301.gif" width="100%" alt="Every Window · The Marlowe"></a><br>
@@ -328,11 +390,17 @@
 <td width="33%" valign="top">
 <a href="https://nishibi-500kv.paji-a.chatgpt.site/"><img src="../assets/gifs/348.gif" width="100%" alt="Nishibi to Tetto · 500 kV"></a><br>
 <b><a href="https://nishibi-500kv.paji-a.chatgpt.site/">Nishibi to Tetto · 500 kV</a></b><br>
-<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 31 · <a href="https://x.com/paji_a/status/2132120491498635749">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 32 · <a href="https://x.com/paji_a/status/2132120491498635749">▶ 影片</a></sub><br>
 <sub>傍晚夕陽下的高壓電塔場景。創作者只說了一句：有了 Astra 6.3，世界要壞掉了。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://gnejjvcq-python-half-box.apps-2.websson.cloud/app/"><img src="../assets/gifs/437.gif" width="100%" alt="純程式碼建模的角色"></a><br>
+<b><a href="https://gnejjvcq-python-half-box.apps-2.websson.cloud/app/">純程式碼建模的角色</a></b><br>
+<sub>🆕 · <a href="https://x.com/half_of_snow">@half_of_snow</a> · ♥ 32 · <a href="https://x.com/half_of_snow/status/2131692091889811761">▶ 影片</a></sub><br>
+<sub>角色「哈基米娘」由 gpt 6.3 Astra 純用程式碼建模，可在網頁上互動查看。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://afterhours-lights-7c4e.vercel.app/"><img src="../assets/gifs/362.gif" width="100%" alt="AFTER HOURS"></a><br>
 <b><a href="https://afterhours-lights-7c4e.vercel.app/">AFTER HOURS</a></b><br>
@@ -345,20 +413,28 @@
 <sub>🆕 · <a href="https://x.com/hqmank">@hqmank</a> · ♥ 26 · <a href="https://x.com/hqmank/status/2131735194445230196">▶ 影片</a></sub><br>
 <sub>GPT-6.3 Astra 只用一個提示詞，就蓋出了創作者夢想中的別墅。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths 可以走動的泳池"></a><br>
+<b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths 可以走動的泳池</a></b><br>
+<sub><a href="https://x.com/VibeMediaStudio">@VibeMediaStudio</a> · ♥ 25 · <a href="https://x.com/VibeMediaStudio/status/2131561906997506226">▶ 影片</a></sub><br>
+<sub>瀏覽器裡能走來走去的整座泳池。作者最在意的是一個細節：戴紅泳帽的人指尖始終沒有劃破水面，那水花聲該什麼時候響。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://zurich-3d-limmat-explorer.flowygear128.chatgpt.site"><img src="../assets/gifs/058.gif" width="100%" alt="Zürich 3D 蘇黎世城市瀏覽"></a><br>
 <b><a href="https://zurich-3d-limmat-explorer.flowygear128.chatgpt.site">Zürich 3D 蘇黎世城市瀏覽</a></b><br>
 <sub><a href="https://x.com/Unaamattiiinaa">@Unaamattiiinaa</a> · ♥ 25 · <a href="https://x.com/Unaamattiiinaa/status/2131714974854853001">▶ 影片</a></sub><br>
 <sub>用蘇黎世官方開放地理資料做的可互動 3D 城市瀏覽器，第一次嘗試就成了。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://orbital-city-flight.paji-a.chatgpt.site/"><img src="../assets/gifs/440.gif" width="100%" alt="ORBITAL CITY — 3D 無人機飛行"></a><br>
+<b><a href="https://orbital-city-flight.paji-a.chatgpt.site/">ORBITAL CITY — 3D 無人機飛行</a></b><br>
+<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 25 · <a href="https://x.com/paji_a/status/2132314409762754641">▶ 影片</a></sub><br>
+<sub>作者的感想只有一句：Astra6.3 到底還有什麼做不到的……</sub>
+</td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths 可以走動的泳池"></a><br>
-<b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths 可以走動的泳池</a></b><br>
-<sub><a href="https://x.com/VibeMediaStudio">@VibeMediaStudio</a> · ♥ 24 · <a href="https://x.com/VibeMediaStudio/status/2131561906997506226">▶ 影片</a></sub><br>
-<sub>瀏覽器裡能走來走去的整座泳池。作者最在意的是一個細節：戴紅泳帽的人指尖始終沒有劃破水面，那水花聲該什麼時候響。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://luce-optical-bench.mrmaymay.chatgpt.site"><img src="../assets/gifs/263.gif" width="100%" alt="Luce"></a><br>
 <b><a href="https://luce-optical-bench.mrmaymay.chatgpt.site">Luce</a></b><br>
@@ -371,13 +447,20 @@
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 22 · <a href="https://x.com/tkm_hmng8/status/2131700242240442589">▶ 影片</a></sub><br>
 <sub>一句「做個蒲公英絨毛煙花」做出來的網頁。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jovian-depths.vercel.app/"><img src="../assets/gifs/055.gif" width="100%" alt="Jovian Depths 木星大氣飛行"></a><br>
 <b><a href="https://jovian-depths.vercel.app/">Jovian Depths 木星大氣飛行</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 20 · <a href="https://x.com/AIandDesign/status/2131589796099469565">▶ 影片</a></sub><br>
 <sub>「如果木星的雲層裡充滿生命」主題的 three.js 飛行體驗，靈感來自卡爾·薩根的《宇宙》；這一版是讓 Astra 6.3 徹底重做的。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://post.tiezhu.dev/autumn/"><img src="../assets/gifs/363.gif" width="100%" alt="秋日森林"></a><br>
+<b><a href="https://post.tiezhu.dev/autumn/">秋日森林</a></b><br>
+<sub>🆕 · <a href="https://x.com/cgnot996">@cgnot996</a> · ♥ 20 · <a href="https://x.com/cgnot996/status/2132267575501611180">原文</a></sub><br>
+<sub>用程式碼做成的童話微縮世界：搭小火車穿過紅楓林、讓紙船順著溪流漂、點亮水燈、聆聽風雨聲，並收集藏起來的秋天音符。工作流程已以開源 skill Miniature Atlas 釋出。</sub><br>
+<sub><a href="https://github.com/RongleCat/miniature-atlas">Miniature Atlas</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kawaguchiko-village.pages.dev"><img src="../assets/gifs/065.gif" width="100%" alt="Kawaguchiko Village 富士山下的湖畔村"></a><br>
@@ -386,21 +469,14 @@
 <sub>一次做成的富士山下湖畔村莊，整個都是 3D。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://post.tiezhu.dev/autumn/"><img src="../assets/gifs/363.gif" width="100%" alt="秋日森林"></a><br>
-<b><a href="https://post.tiezhu.dev/autumn/">秋日森林</a></b><br>
-<sub>🆕 · <a href="https://x.com/cgnot996">@cgnot996</a> · ♥ 19 · <a href="https://x.com/cgnot996/status/2132267575501611180">原文</a></sub><br>
-<sub>用程式碼做成的童話微縮世界：搭小火車穿過紅楓林、讓紙船順著溪流漂、點亮水燈、聆聽風雨聲，並收集藏起來的秋天音符。工作流程已以開源 skill Miniature Atlas 釋出。</sub><br>
-<sub><a href="https://github.com/RongleCat/miniature-atlas">Miniature Atlas</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../assets/gifs/060.gif" width="100%" alt="夜之城漫遊 NIGHT CITY 2077"></a><br>
 <b><a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn">夜之城漫遊 NIGHT CITY 2077</a></b><br>
 <sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 18 · <a href="https://x.com/riba2534/status/2131520232036741592">原文</a></sub><br>
 <sub>《電馭叛客 2077》風格的城市漫遊：原創建築模型、動態車流、飛行汽車、雨夜反射和電子配樂。同帖還有 21 分鐘做出的 3D 槍戰遊戲《破潮行動》等。</sub><br>
 <sub><a href="https://gpt-astra-6-3-tidebreak.riba2534.cn/">TIDEBREAK</a> · <a href="https://gpt-astra-6-3-sundrift.riba2534.cn/">SUNDRIFT</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beigaofeng.jamesx.pro/"><img src="../assets/gifs/078.gif" width="100%" alt="賽博北高峰 線上財神廟"></a><br>
 <b><a href="https://beigaofeng.jamesx.pro/">賽博北高峰 線上財神廟</a></b><br>
@@ -414,14 +490,14 @@
 <sub>純程式碼生成的 3D 蘇州園林場景，可以互動。同一位作者還有 11 分鐘做出的 3D 網頁射擊遊戲《極晝行動》。</sub><br>
 <sub><a href="https://skynet2000.github.io/polar-shift/">POLAR SHIFT</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vasconcelos.cris.fast"><img src="../assets/gifs/069.gif" width="100%" alt="Biblioteca Vasconcelos 墨西哥城懸浮圖書館"></a><br>
 <b><a href="https://vasconcelos.cris.fast">Biblioteca Vasconcelos 墨西哥城懸浮圖書館</a></b><br>
 <sub><a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 15 · <a href="https://x.com/camilocbarrera/status/2131764168717975633">▶ 影片</a></sub><br>
 <sub>3D 復原的巴斯孔塞洛斯圖書館：在懸空的書架間穿行，貼著鯨魚骨架飛，從白天看到夜晚。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://elloratemples.pages.dev"><img src="../assets/gifs/071.gif" width="100%" alt="Ellora Caves 埃洛拉凱拉薩神廟"></a><br>
 <b><a href="https://elloratemples.pages.dev">Ellora Caves 埃洛拉凱拉薩神廟</a></b><br>
@@ -435,13 +511,25 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 13 · <a href="https://x.com/ishuagra02/status/2131529464366710897">▶ 影片</a></sub><br>
 <sub>把《蜘蛛人：新宇宙》的畫風做成了能進去玩的 3D 世界，只花了 $10，已開源。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hoothi-bone-cathedral.dwudatabase.chatgpt.site/"><img src="../assets/gifs/076.gif" width="100%" alt="Hoothi: The Bone Cathedral 白骨大教堂"></a><br>
 <b><a href="https://hoothi-bone-cathedral.dwudatabase.chatgpt.site/">Hoothi: The Bone Cathedral 白骨大教堂</a></b><br>
 <sub><a href="https://x.com/DWUDatabase">@DWUDatabase</a> · ♥ 12 · <a href="https://x.com/DWUDatabase/status/2131744144347537717">原文</a></sub><br>
 <sub>作者先用 Nano Banana 3 跑了自己的標準圖像測試，再讓 Astra 6.3 在它的基礎上改進成這個場景（《超時空奇俠》主題）。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://atlas.finiyang.com/works/nantianmen-carrier/"><img src="../assets/gifs/445.gif" width="100%" alt="Nantianmen · Luanniao 空天母艦"></a><br>
+<b><a href="https://atlas.finiyang.com/works/nantianmen-carrier/">Nantianmen · Luanniao 空天母艦</a></b><br>
+<sub>🆕 · <a href="https://x.com/FiniYang">@FiniYang</a> · ♥ 12 · <a href="https://x.com/FiniYang/status/2132378551211139416">▶ 影片</a></sub><br>
+<sub>作者拿同一道題「Nantianmen · Luanniao」空天母艦，分別在 12 月 7 日的內測版和 GPT-6.3 Astra 正式版上跑，並把兩個結果都展示出來。純程式碼的即時 3D，有機庫彈射、裝甲拆解與極光護盾；正式版可以 360° 拖曳檢視，按空白鍵會彈射戰機。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://jewel-rain-vortex.karmi-nguyen.chatgpt.site/"><img src="../assets/gifs/448.gif" width="100%" alt="Rain Vortex · Jewel Changi Airport"></a><br>
+<b><a href="https://jewel-rain-vortex.karmi-nguyen.chatgpt.site/">Rain Vortex · Jewel Changi Airport</a></b><br>
+<sub>🆕 · <a href="https://x.com/karmiphuc">@karmiphuc</a> · ♥ 12 · <a href="https://x.com/karmiphuc/status/2132361067233939550">▶ 影片</a></sub><br>
+<sub>Astra 6.3 在 Persistent 模式下重現了星耀樟宜的 Rain Vortex：2 小時寫出 C++/WASM 光照求解器與體積 shader，接著又花 8 小時，在沒人要求的情況下做出了全部 7 層可步行的樓層。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://santa-barbara-coastal-light.arrows-9741.chatgpt.site"><img src="../assets/gifs/265.gif" width="100%" alt="Santa Barbara · Coastal Light"></a><br>
@@ -449,14 +537,14 @@
 <sub><a href="https://x.com/danielzarick">@danielzarick</a> · ♥ 10 · <a href="https://x.com/danielzarick/status/2131634934431535567">▶ 影片</a></sub><br>
 <sub>只用 4 到 5 條提示詞做出的 Santa Barbara 可互動 3D 飛越地圖，完全依據 USGS 地圖等資料建成。作者說準確得驚人。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://glance3d.pages.dev/"><img src="../assets/gifs/117.gif" width="100%" alt="Distracted Boyfriend 立體版"></a><br>
 <b><a href="https://glance3d.pages.dev/">Distracted Boyfriend 立體版</a></b><br>
 <sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 9 · <a href="https://x.com/taiyo_ai_gakuse/status/2131688454618853837">▶ 影片</a></sub><br>
 <sub>「分心男友」那張迷因圖，做成了 3D。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://iron-armor-studio-37x.praiseworthywave.chatgpt.site"><img src="../assets/gifs/118.gif" width="100%" alt="鋼鐵人 MARK III 裝甲展廳"></a><br>
 <b><a href="https://iron-armor-studio-37x.praiseworthywave.chatgpt.site">鋼鐵人 MARK III 裝甲展廳</a></b><br>
@@ -469,14 +557,14 @@
 <sub>🆕 · <a href="https://x.com/stevenqian">@stevenqian</a> · ♥ 6 · <a href="https://x.com/stevenqian/status/2132075778347339933">▶ 影片</a></sub><br>
 <sub>一個 Astra 實驗，從三張中國巡洋艦致遠號的參考照片出發，現在有一部 2 分鐘的 4K 影片和一個可互動的 3D 世界。創作者說，AI 省下的時間都花在翻查英國和日本的檔案，以及和它爭論 1894 年的店招上。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="漫遊保定府 清光緒二十年"></a><br>
 <b><a href="https://jiegex.com/baoding/">漫遊保定府 清光緒二十年</a></b><br>
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 5 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ 影片</a></sub><br>
 <sub>39 分鐘重建 132 年前的保定城：2.43 平方公里的 3D 古城、6904 棟房屋、16284 棵樹、30 個可遊覽地點，裝進一個不到 5 MB 的 HTML 檔。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://play-glasswork-home.notf0208.chatgpt.site/"><img src="../assets/gifs/090.gif" width="100%" alt="Glasswork: Saturday House 家裡丟球的物理演示"></a><br>
 <b><a href="https://play-glasswork-home.notf0208.chatgpt.site/">Glasswork: Saturday House 家裡丟球的物理演示</a></b><br>

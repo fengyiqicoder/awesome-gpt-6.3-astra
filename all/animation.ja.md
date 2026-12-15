@@ -1,4 +1,4 @@
-# 🎬 アニメーションと映像 · 全 15 件
+# 🎬 アニメーションと映像 · 全 16 件
 
 [← メインリストに戻る](../README.ja.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · **日本語** · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.1k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.3k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra と24時間で書いた1,000本のアニメーション GLSL フラグメントシェーダー。動画の全カットがコードです。コーディング Agent 向けの Shader Skills と一緒にオープンソース化。</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
@@ -37,7 +37,7 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 628 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 631 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
 <sub>Astra の3Dモデリングと動画編集のデモ。クォークのレベルから始まり、より大きな世界へと引いていく、途切れのない滑らかなカメラワーク。</sub>
 </td>
 <td width="33%" valign="top">
@@ -52,19 +52,19 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 383 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 387 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
 <sub>すべてのモデルのギャラリー、Blender ファイルのダウンロード、イテレーションのタイムラインがあるサイト。どの船のモデルも GPT-6.3 Astra が Blender で作り、完全なシーンに組み上げて動画にレンダリングしました。惑星には加工した衛星データを使っています。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — コロッセオを飛び抜ける"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — コロッセオを飛び抜ける</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 285 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 301 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
 <sub>GPT-Astra 6.3 が Blender でコロッセオを再建。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 244 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 動画</a></sub><br>
 <sub>SF映画まるごとを、純粋な JavaScript、Three.js、WebGL2 で51分でコーディング。独自のレンダリングパイプライン、手続き的に生成された惑星と宇宙船(メイン船は7,833パーツ)、24,565個の氷の破片、コードから合成された音楽と効果音。HTMLプレーヤーで一時停止して、シーンを3Dで探索できる。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 159 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 158 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 動画</a></sub><br>
 <sub>制作者いわく、これを使えば 1 時間足らずで良いモーション動画が作れる。リポジトリには独立した 6 本のモーションデザイン習作が入っている。</sub>
 </td>
 <td width="33%" valign="top">
@@ -97,11 +97,19 @@
 <sub>Astra 6.3 がアセンブリで書いた映画。編集に3時間半。116.5 KiB の1つのプログラムがすべてのフレームとすべてのビートを生成します。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989 年の九龍城砦 — Blender ウォークスルー"></a><br>
+<b><a href="https://github.com/shubhu121/kowloon-walled-city">1989 年の九龍城砦 — Blender ウォークスルー</a></b><br>
+<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ 動画</a></sub><br>
+<sub>1989 年の香港・九龍城砦を歩くとはどんな感覚だろうか。作者は Blender でルートを再現した。屋上の洗濯物から 48 段の階段を下りて市場の屋台を抜け、中庭へ出る。4K レンダリングには 15 時間以上かかった。Capy で 6.3 Astra を使って制作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 動画</a></sub><br>
 <sub>3分間のアニメ対決。Astra が戦闘全体を振り付け、動きを音楽に同期させた。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

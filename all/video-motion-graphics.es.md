@@ -1,4 +1,4 @@
-# 🎞 Motion graphics y promos · los 40
+# 🎞 Motion graphics y promos · los 41
 
 [← Volver a la lista](../README.es.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · **Español** · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -9,15 +9,15 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="El botón de modo oscuro más mágico"></a><br>
-<b><a href="https://x.com/matteodotsui/status/2131776178218561556">El botón de modo oscuro más mágico</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="Prueba de timelapse de dibujo"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">Prueba de timelapse de dibujo</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 12.8k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="Prueba de timelapse de dibujo"></a><br>
-<b><a href="https://x.com/toyxyz3/status/2131669576094249384">Prueba de timelapse de dibujo</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 12.4k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="El botón de modo oscuro más mágico"></a><br>
+<b><a href="https://x.com/matteodotsui/status/2131776178218561556">El botón de modo oscuro más mágico</a></b><br>
+<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -41,17 +41,17 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra se presenta"></a><br>
-<b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra se presenta</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.5k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ Video</a></sub><br>
+<a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="Goku SSJ3 con todo el proceso de dibujo"></a><br>
+<b><a href="https://x.com/teKa088/status/2131741919051137442">Goku SSJ3 con todo el proceso de dibujo</a></b><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.5k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="Goku SSJ3 con todo el proceso de dibujo"></a><br>
-<b><a href="https://x.com/teKa088/status/2131741919051137442">Goku SSJ3 con todo el proceso de dibujo</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.5k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
+<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra se presenta"></a><br>
+<b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra se presenta</a></b><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.5k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -63,7 +63,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/just_nikhil01/status/2132100460861628887"><img src="../assets/gifs/377.gif" width="100%" alt="Un vídeo de lanzamiento de Opus 5.6 hecho con Astra 6.3"></a><br>
 <b><a href="https://x.com/just_nikhil01/status/2132100460861628887">Un vídeo de lanzamiento de Opus 5.6 hecho con Astra 6.3</a></b><br>
-<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.0k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -183,11 +183,17 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="Un vídeo promocional de Hangzhou a partir de una sola frase"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">Un vídeo promocional de Hangzhou a partir de una sola frase</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 994 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 996 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="Un anuncio generado de una sola vez en unos 10 minutos"></a><br>
+<b><a href="https://x.com/Henrik_wes/status/2132239322615030190">Un anuncio generado de una sola vez en unos 10 minutos</a></b><br>
+<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 909 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="Una animación de pantalla de victoria de 6.3"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">Una animación de pantalla de victoria de 6.3</a></b><br>
@@ -197,81 +203,81 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="Fuga en re menor"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131501359803642098">Fuga en re menor</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 661 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Video</a></sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 667 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="Un vídeo hecho con lo que había en el equipo"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">Un vídeo hecho con lo que había en el equipo</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="Prueba de diseño de identidad de marca"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">Prueba de diseño de identidad de marca</a></b><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 569 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ Video</a></sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 572 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="Rush de Cowboy Bebop, reinterpretada como drum & bass"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">Rush de Cowboy Bebop, reinterpretada como drum & bass</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 561 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Arreglando anime generado por IA con Astra 6.3"></a><br>
-<b><a href="https://x.com/zaramentic/status/2131673268151300293">Arreglando anime generado por IA con Astra 6.3</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 554 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ Video</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 570 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Arreglando anime generado por IA con Astra 6.3"></a><br>
+<b><a href="https://x.com/zaramentic/status/2131673268151300293">Arreglando anime generado por IA con Astra 6.3</a></b><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 561 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="Vídeo de reacciones del primer día"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">Vídeo de reacciones del primer día</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 506 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Video</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 507 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="Vídeo de presentación con el MCP de YMM4"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">Vídeo de presentación con el MCP de YMM4</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 470 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ Video</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 471 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="Vídeo promocional de una app en 8 minutos"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">Vídeo promocional de una app en 8 minutos</a></b><br>
 <sub><a href="https://x.com/viticci">@viticci</a> · ♥ 398 · <a href="https://x.com/viticci/status/2131481874816278683">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="Un garabato de piano convertido en cuerdas"></a><br>
 <b><a href="https://x.com/kieranklaassen/status/2131499602310472147">Un garabato de piano convertido en cuerdas</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 396 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ Video</a></sub><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 397 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="Pelícano en bicicleta, en puro código"></a><br>
 <b><a href="https://x.com/chetaslua/status/2131480885203710069">Pelícano en bicicleta, en puro código</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 385 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="Flujo de onboarding, de una sola vez"></a><br>
 <b><a href="https://x.com/turingou/status/2131619679534010583">Flujo de onboarding, de una sola vez</a></b><br>
 <sub><a href="https://x.com/turingou">@turingou</a> · ♥ 374 · <a href="https://x.com/turingou/status/2131619679534010583">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="Un videoclip para una canción de Suno"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">Un videoclip para una canción de Suno</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 357 · <a href="https://x.com/turingou/status/2131568180229456097">▶ Video</a></sub><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 358 · <a href="https://x.com/turingou/status/2131568180229456097">▶ Video</a></sub><br>
 
 </td>
 </tr>

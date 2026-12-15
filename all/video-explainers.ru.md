@@ -1,4 +1,4 @@
-# 📚 Объяснения и обучение · все 22
+# 📚 Объяснения и обучение · все 23
 
 [← Назад к списку](../README.ru.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · **Русский**
 
@@ -15,15 +15,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing с разметкой для гитары"></a><br>
-<b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing с разметкой для гитары</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.7k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Видео</a></sub><br>
+<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="Bohemian Rhapsody, воссозданная из одного бипа"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2132153524020502844">Bohemian Rhapsody, воссозданная из одного бипа</a></b><br>
+<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 15.9k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="Bohemian Rhapsody, воссозданная из одного бипа"></a><br>
-<b><a href="https://x.com/ethanplusai/status/2132153524020502844">Bohemian Rhapsody, воссозданная из одного бипа</a></b><br>
-<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 11.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Видео</a></sub><br>
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Little Wing с разметкой для гитары"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">Little Wing с разметкой для гитары</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.8k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -31,19 +31,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="Чтение, письмо и рисование по движениям руки и ручки"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">Чтение, письмо и рисование по движениям руки и ручки</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 10.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="Разбор гола Мбаппе меньше чем за 10 минут"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">Разбор гола Мбаппе меньше чем за 10 минут</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.2k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.3k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="Разбор любимой песни с первого раза"></a><br>
 <b><a href="https://x.com/Nostroah/status/2131796004521603208">Разбор любимой песни с первого раза</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.1k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.2k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="Восприятие дома через сигналы WiFi"></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">Восприятие дома через сигналы WiFi</a></b><br>
+<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.9k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="Симулятор сигналов иммунных клеток"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">Симулятор сигналов иммунных клеток</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="Комментарий к схватке сумо"></a><br>
 <b><a href="https://x.com/ctgptlb/status/2131508442670227759">Комментарий к схватке сумо</a></b><br>
@@ -75,15 +81,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="Восприятие дома через сигналы WiFi"></a><br>
-<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">Восприятие дома через сигналы WiFi</a></b><br>
-<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.1k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Чтение рукописного текста по движению руки и звуку ручки"></a><br>
 <b><a href="https://x.com/saad_im5/status/2131861614479769869">Чтение рукописного текста по движению руки и звуку ручки</a></b><br>
-<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.6k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.7k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.5k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.6k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -117,7 +117,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="Иммунная клетка поглощает бактерию"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">Иммунная клетка поглощает бактерию</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 942 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 941 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -131,7 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Видеоурок по гитаре, превращённый в табулатуру нота за нотой"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">Видеоурок по гитаре, превращённый в табулатуру нота за нотой</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 682 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 684 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="../assets/gifs/460.gif" width="100%" alt="Видеоурок по гитаре, расшифрованный на слух с кавера"></a><br>
+<b><a href="https://x.com/Numbcoder/status/2132043007767781648">Видеоурок по гитаре, расшифрованный на слух с кавера</a></b><br>
+<sub>🆕 · <a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 684 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,18 +146,18 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 549 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra объясняет, как делать видео на C++ с помощью Astra"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra объясняет, как делать видео на C++ с помощью Astra</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 500 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 495 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 496 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
 
 </td>
 </tr>

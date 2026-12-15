@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 15 個
+# 🎬 動畫與短片 · 全部 16 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.1k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.3k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 影片</a></sub><br>
 <sub>用 GPT-6.3 Astra 在 24 小時內寫出 1,000 個動態 GLSL 片段著色器，影片中的每個畫面都是程式碼。與給 coding agent 用的 Shader Skills 一同開源。</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
@@ -37,7 +37,7 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata 從原子到資料中心"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata 從原子到資料中心</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 628 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 631 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
 <sub>展示它 3D 建模和影片剪輯能力的演示：鏡頭平滑連續地從夸克尺度一路拉到更大的東西。</sub>
 </td>
 <td width="33%" valign="top">
@@ -52,19 +52,19 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 383 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 387 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
 <sub>一個網站，內含所有模型的圖庫、Blender 檔案下載與迭代時間軸。每艘飛船模型都是 GPT-6.3 Astra 在 Blender 中製作，再組裝成完整場景並算圖成影片。行星使用了經過轉換的衛星資料。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — 飛越羅馬競技場"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 飛越羅馬競技場</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 285 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 301 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 影片</a></sub><br>
 <sub>GPT-Astra 6.3 在 Blender 裡重建了羅馬競技場。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall 51 分鐘寫出的科幻短片"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall 51 分鐘寫出的科幻短片</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 244 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
 <sub>純 JavaScript、Three.js 和 WebGL2 寫出的整部科幻短片：自寫渲染管線、程序化生成的行星和飛船（主艦有 7,833 個零件）、24,565 塊冰屑，音樂和音效由程式碼合成。還附了一個 HTML 播放器，可以暫停後在 3D 裡查看場景。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 159 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 158 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
 <sub>作者說用它不到一小時就能做出不錯的動態影片。儲存庫裡有六支各自獨立的動態設計習作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -97,11 +97,19 @@
 <sub>一部由 Astra 6.3 用組合語言寫成的電影。剪輯 3½ 小時；一支 116.5 KiB 的程式生成每一個畫面和每一個節拍。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989 年的九龍城寨 — Blender 漫遊"></a><br>
+<b><a href="https://github.com/shubhu121/kowloon-walled-city">1989 年的九龍城寨 — Blender 漫遊</a></b><br>
+<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ 影片</a></sub><br>
+<sub>1989 年走在香港九龍城寨會是什麼感覺？作者在 Blender 裡重建了一條路線：從屋頂晾衣處走下 48 級階梯，到市集攤位，再走進天井；4K 渲染花了 15 個多小時。用 6.3 Astra 在 Capy 裡製作。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice 程式化動畫對決"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice 程式化動畫對決</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 影片</a></sub><br>
 <sub>一支 3 分鐘的動畫打鬥：整場打鬥都是它編排的，動作和音樂同步。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

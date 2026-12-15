@@ -1,4 +1,4 @@
-# 🎬 Animation et films · les 15
+# 🎬 Animation et films · les 16
 
 [← Retour à la liste](../README.fr.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · **Français** · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -22,7 +22,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.1k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.3k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Vidéo</a></sub><br>
 <sub>1,000 fragment shaders GLSL animés écrits avec GPT-6.3 Astra en 24 heures ; chaque plan de la vidéo est du code. Publié en open source avec Shader Skills pour les agents de code.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
@@ -37,7 +37,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata : From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata : From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 628 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 631 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Vidéo</a></sub><br>
 <sub>Une démonstration de la modélisation 3D et du montage vidéo d'Astra : un seul mouvement de caméra fluide et continu qui part du niveau des quarks et s'éloigne vers quelque chose de bien plus grand.</sub>
 </td>
 <td width="33%" valign="top">
@@ -52,19 +52,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 383 · <a href="https://x.com/davis7/status/2132046338934374482">Publication</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 387 · <a href="https://x.com/davis7/status/2132046338934374482">Publication</a></sub><br>
 <sub>Un site avec une galerie de tous les modèles, des téléchargements des fichiers Blender et une chronologie des itérations. Chaque modèle de vaisseau a été créé par GPT-6.3 Astra dans Blender, puis assemblé en une scène complète qu'il a rendue dans la vidéo. La planète utilise des données satellite transformées.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — un vol à travers le Colisée"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — un vol à travers le Colisée</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 285 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 301 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Vidéo</a></sub><br>
 <sub>GPT-Astra 6.3 a reconstruit le Colisée dans Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 244 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Vidéo</a></sub><br>
 <sub>Un film de science-fiction entier codé en 51 minutes en JavaScript pur, Three.js et WebGL2 : un pipeline de rendu sur mesure, des planètes et des vaisseaux générés procéduralement (7 833 pièces sur le vaisseau principal), 24 565 fragments de glace, et musique et sons synthétisés par le code. Un lecteur HTML permet de mettre en pause et d'explorer la scène en 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -79,7 +79,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 159 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 158 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Vidéo</a></sub><br>
 <sub>Le créateur dit qu'on peut faire de bonnes vidéos de motion en moins d'une heure avec lui. Le dépôt contient six études indépendantes de motion design.</sub>
 </td>
 <td width="33%" valign="top">
@@ -97,11 +97,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un film qu'Astra 6.3 a codé en assembleur. 3½ heures de montage ; un seul programme de 116.5 KiB génère chaque image et chaque temps.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — une visite dans Blender"></a><br>
+<b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — une visite dans Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Vidéo</a></sub><br>
+<sub>Qu'est-ce que cela ferait de traverser la Citadelle de Kowloon, à Hong Kong, en 1989 ? Le créateur a reconstitué un parcours dans Blender, du linge étendu sur le toit jusqu'aux étals du marché en descendant 48 marches, puis jusqu'à une cour ; le rendu en 4K a pris plus de 15 heures. Réalisé avec 6.3 Astra dans Capy.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Vidéo</a></sub><br>
 <sub>Un duel animé de 3 minutes. Astra a chorégraphié tout le combat et synchronisé le mouvement avec la musique.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

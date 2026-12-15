@@ -1,4 +1,4 @@
-# 🧰 Web ページとツール · 全 44 件
+# 🧰 Web ページとツール · 全 51 件
 
 [← メインリストに戻る](../README.ja.md) · [English](web-and-tools.md) · [简体中文](web-and-tools.zh-CN.md) · [繁體中文](web-and-tools.zh-TW.md) · **日本語** · [한국어](web-and-tools.ko.md) · [Español](web-and-tools.es.md) · [Português](web-and-tools.pt-BR.md) · [Français](web-and-tools.fr.md) · [Deutsch](web-and-tools.de.md) · [Русский](web-and-tools.ru.md)
 
@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://natamai.com/guitar"><img src="../assets/gifs/278.gif" width="100%" alt="Beat It Simulated"></a><br>
 <b><a href="https://natamai.com/guitar">Beat It Simulated</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.3k · <a href="https://x.com/_mnat_/status/2131961432640258138">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.5k · <a href="https://x.com/_mnat_/status/2131961432640258138">▶ 動画</a></sub><br>
 <sub>Michael Jackson「Beat It」のギターソロをブラウザ上でリアルタイムに物理シミュレーションしたもの。Astra がギターの音色を逆解析し、スタジオ録音の指の動きを、ピッキングハーモニクス、ベンド、トレモロまで含めて近似しています。</sub>
 </td>
 </tr>
@@ -55,13 +55,13 @@
 <td width="33%" valign="top">
 <a href="https://industrial-atlas.netlify.app/"><img src="../assets/gifs/336.gif" width="100%" alt="次の産業革命"></a><br>
 <b><a href="https://industrial-atlas.netlify.app/">次の産業革命</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 1.6k · <a href="https://x.com/emollick/status/2132220571727618099">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 1.8k · <a href="https://x.com/emollick/status/2132220571727618099">投稿</a></sub><br>
 <sub>作者が GPT-6.3 Astra に NAICS の1,012業種を順に見させ、AI でどう変わりうるかを考えさせました。すべてが良いわけではありませんが、ヒントにはなります。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sashasaw.github.io/qwen-atlas/"><img src="../assets/gifs/334.gif" width="100%" alt="Neural Atlas · 3D で見る Qwen4"></a><br>
 <b><a href="https://sashasaw.github.io/qwen-atlas/">Neural Atlas · 3D で見る Qwen4</a></b><br>
-<sub>🆕 · <a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.5k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ 動画</a></sub><br>
 <sub>three.js で可視化した Qwen4-35B-A3B のアーキテクチャ。1つのトークンを追いながら、LLM のニューラルネットワーク全体を巡ります。</sub>
 </td>
 </tr>
@@ -75,9 +75,17 @@
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="../assets/gifs/285.gif" width="100%" alt="Star Guitar · 窓際の席"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 窓際の席</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 603 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 608 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 動画</a></sub><br>
 <sub>Astra 6.3 が、The Chemical Brothers「Star Guitar」の Michel Gondry によるミュージックビデオを再構築しました。電車の窓から見ているように、音楽に反応して風景が現れます。このバージョンは生成型で、マイクから好きな音楽を流したり、口笛や手拍子でも反応します。すべてブラウザ上でリアルタイムに動作します。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://uravation.com/ai-flight/"><img src="../assets/gifs/380.gif" width="100%" alt="Uravation — 青い蝶に導かれる 9 シーンの企業サイト"></a><br>
+<b><a href="https://uravation.com/ai-flight/">Uravation — 青い蝶に導かれる 9 シーンの企業サイト</a></b><br>
+<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 606 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 動画</a></sub><br>
+<sub>GPT-6.3 Astra の Codex に自社サイトを作らせた。ざっくりしたフィードバックはたった 7 回、開始から完成まで約 1 時間 20 分。草原、森、海辺の電車、夕暮れと景色が移り変わり、20 枚の絵は Codex が自分で描き、音楽もコードで演奏している。</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
 <b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio</a></b><br>
@@ -85,34 +93,41 @@
 <sub>約5.5時間で作られた Three.js 向けの手続き型植生ジェネレーター。131種、低木や野花、最大10万本の森、手続き的PBRテクスチャ、ゲーム向けLODを備える。無料でオープンソース。</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">ソースコード</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://mengto.com"><img src="../assets/gifs/415.gif" width="100%" alt="Room 07 — レトロフューチャーな 3D ルーム"></a><br>
+<b><a href="https://mengto.com">Room 07 — レトロフューチャーな 3D ルーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 493 · <a href="https://x.com/MengTo/status/2131663119051350087">▶ 動画</a></sub><br>
+<sub>Astra 6.3 で作ったレトロフューチャーな 3D ルーム。本を開くと作者のスキルや子供の頃のゲームカートリッジが見られ、ノートパソコンの前に座るとプロジェクトが見られる。部屋の手がかりをたどって謎も解ける。背後にある 5 つの three.js スキルはオープンソース。</sub><br>
+<sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
+<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
+<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 346 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 動画</a></sub><br>
+<sub>Michel Gondry 監督による Daft Punk の「Around the World」のビデオを、Astra 6.3 が現実に。マイクで話しかけたり、歌ったり、音楽を聴かせたりできます。ブラウザで動きます。</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://uravation.com/ai-flight/"><img src="../assets/gifs/380.gif" width="100%" alt="Uravation — 青い蝶に導かれる 9 シーンの企業サイト"></a><br>
-<b><a href="https://uravation.com/ai-flight/">Uravation — 青い蝶に導かれる 9 シーンの企業サイト</a></b><br>
-<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 498 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 動画</a></sub><br>
-<sub>GPT-6.3 Astra の Codex に自社サイトを作らせた。ざっくりしたフィードバックはたった 7 回、開始から完成まで約 1 時間 20 分。草原、森、海辺の電車、夕暮れと景色が移り変わり、20 枚の絵は Codex が自分で描き、音楽もコードで演奏している。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 323 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 326 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ 動画</a></sub><br>
 <sub>2時間で作られたツール。動画を3Dスキャンして点群にし、データトラッキング風のグラフィックで加工して、深度スキャンを表示する。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://soundofmath.vercel.app"><img src="../assets/gifs/345.gif" width="100%" alt="数学の音"></a><br>
 <b><a href="https://soundofmath.vercel.app">数学の音</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 279 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 286 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 動画</a></sub><br>
 <sub>数学が宇宙の言語なら、それはどんな音なのか。聞こえるすべての音の楽譜と数式を、GPT-6.3 Astra が書きました。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="AI で分析した土曜日のサッカーの試合"></a><br>
+<b><a href="https://jotad.cc/partido">AI で分析した土曜日のサッカーの試合</a></b><br>
+<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 273 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 動画</a></sub><br>
+<sub>土曜のサッカーで Astra を試した人はいるかという話になり、作者は試合動画で試してみた。GPT 6.3 Astra と pitch-replay で、約 15 分でダッシュボードの土台ができた。</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
-<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 263 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 動画</a></sub><br>
-<sub>Michel Gondry 監督による Daft Punk の「Around the World」のビデオを、Astra 6.3 が現実に。マイクで話しかけたり、歌ったり、音楽を聴かせたりできます。ブラウザで動きます。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="Skills Olympics mechatronics simulator"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Skills Olympics mechatronics simulator</a></b><br>
@@ -125,8 +140,22 @@
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 239 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ 動画</a></sub><br>
 <sub>森の中を歩いていくパララックスHTMLサイト。Astra 6.3 と NanoBanana 3 の画像を組み合わせている。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/saadkamal/opensky"><img src="../assets/gifs/452.gif" width="100%" alt="Opensky — Skydive のオープンソース代替"></a><br>
+<b><a href="https://github.com/saadkamal/opensky">Opensky — Skydive のオープンソース代替</a></b><br>
+<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 216 · <a href="https://x.com/saadkamal/status/2132620847311716805">投稿</a></sub><br>
+<sub>作者は Astra 6.3 で Skydive のオープンソース版を作った。Mac、Windows、Linux で使え、既存の ChatGPT サブスクリプション、API key、OpenRouter で動く。</sub><br>
+<sub><a href="https://saadkamal.github.io/opensky/">Homepage</a></sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://threeui.com/cinder-flight"><img src="../assets/gifs/421.gif" width="100%" alt="Cinder Flight — マウスに反応する 3D モデルのランディングページ"></a><br>
+<b><a href="https://threeui.com/cinder-flight">Cinder Flight — マウスに反応する 3D モデルのランディングページ</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 211 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ 動画</a></sub><br>
+<sub>Astra 6.3 で作った three.js のシーン。リアルな 3D モデルがマウスに反応し、指がアニメーションし、まばたきをして、黒い雨が彼女と UI に降り注ぐ。作者はこれまで使った中で圧倒的に最高のモデルだと言い、背後にある 5 つのスキルを GitHub で公開した。</sub><br>
+<sub><a href="https://github.com/MengTo/Skills#cinder-flight-landing-page-skills">Skills</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://punto-de-vista.firt.chatgpt.site"><img src="../assets/gifs/021.gif" width="100%" alt="Punto de vista"></a><br>
 <b><a href="https://punto-de-vista.firt.chatgpt.site">Punto de vista</a></b><br>
@@ -136,17 +165,17 @@
 <td width="33%" valign="top">
 <a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
 <b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
-<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 184 · <a href="https://x.com/chunxiangai/status/2131718059291504988">投稿</a></sub><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 185 · <a href="https://x.com/chunxiangai/status/2131718059291504988">投稿</a></sub><br>
 <sub>100枚以上のイラストを載せた個人サイト。画像モデルは使わず、すべて Astra 6.3 がコードで描いた。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fka.dev"><img src="../assets/gifs/027.gif" width="100%" alt="fka.dev"></a><br>
 <b><a href="https://fka.dev">fka.dev</a></b><br>
 <sub><a href="https://x.com/fkadev">@fkadev</a> · ♥ 144 · <a href="https://x.com/fkadev/status/2131529917980377485">▶ 動画</a></sub><br>
 <sub>Astra が作り直した個人サイト。1997年の最初のパソコンから現在までの制作者の歩みを、ひとつのインタラクティブなデスクに収めている。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/sajjadmrx/Trace"><img src="../assets/gifs/293.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://github.com/sajjadmrx/Trace">Trace</a></b><br>
@@ -156,17 +185,17 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
 <b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 97 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 98 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 動画</a></sub><br>
 <sub>Swift と Metal によるネイティブ macOS アプリ。200万パーティクル、手続き的3D、HDR、C++ シンセを外部アセットなしで実現。実行ファイルとシェーダーで271 KB。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://midnight-kyoto.web3niels.chatgpt.site/"><img src="../assets/gifs/294.gif" width="100%" alt="Kyoto Focus Room"></a><br>
 <b><a href="https://midnight-kyoto.web3niels.chatgpt.site/">Kyoto Focus Room</a></b><br>
 <sub><a href="https://x.com/Web3Niels">@Web3Niels</a> · ♥ 97 · <a href="https://x.com/Web3Niels/status/2131924022531133711">▶ 動画</a></sub><br>
 <sub>退屈しのぎに GPT-6.3 Astra で作った、インタラクティブな lo-fi サイト。天気や曲の切り替え、集中タイマーの設定などができます。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/lovisdotio/living-trees"><img src="../assets/gifs/034.gif" width="100%" alt="Living Trees"></a><br>
 <b><a href="https://github.com/lovisdotio/living-trees">Living Trees</a></b><br>
@@ -176,8 +205,17 @@
 <td width="33%" valign="top">
 <a href="https://nayuengin.github.io/astra63-showcase/"><img src="../assets/gifs/032.gif" width="100%" alt="astra63 Playground"></a><br>
 <b><a href="https://nayuengin.github.io/astra63-showcase/">astra63 Playground</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 92 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 93 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ 動画</a></sub><br>
 <sub>参考資料なしでその場で作られた8つの異なるウェブサイト。3D、シェーダーのオーディオビジュアライザー、図形によるモーション、ゲームなど。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://gokayfem.github.io/market-street-1906/glsl.html"><img src="../assets/gifs/427.gif" width="100%" alt="Market Street, 1906 · GLSL によるリアルタイム修復"></a><br>
+<b><a href="https://gokayfem.github.io/market-street-1906/glsl.html">Market Street, 1906 · GLSL によるリアルタイム修復</a></b><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 91 · <a href="https://x.com/gokayfem/status/2132499162054766923">▶ 動画</a></sub><br>
+<sub>1906 年のサンフランシスコ大地震の 4 日前。作者は GPT-6.3 Astra を使い、Market Street を走るケーブルカーの映像 3,592 フレームを 1 つの GLSL ファイルで修復した。26 のシェーダーパスが、ブラウザ上であなたの GPU でリアルタイムに動く。</sub><br>
+<sub><a href="https://github.com/gokayfem/market-street-1906">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/aRySt0cat/elf-mn1-mac-sdk"><img src="../assets/gifs/388.gif" width="100%" alt="Sony ELF-MN1 用 macOS SDK"></a><br>
@@ -185,12 +223,18 @@
 <sub>🆕 · <a href="https://x.com/eta1ia">@eta1ia</a> · ♥ 75 · <a href="https://x.com/eta1ia/status/2131648736870998517">▶ 動画</a></sub><br>
 <sub>Sony の ELF-MN1 を買ったら Mac 非対応だったので、作者が macOS SDK を作って公開。全部 GPT-6.3 Astra がやった。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://bubbbly.com/winter-days"><img src="../assets/gifs/395.gif" width="100%" alt="Winter Days"></a><br>
+<b><a href="https://bubbbly.com/winter-days">Winter Days</a></b><br>
+<sub>🆕 · <a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 73 · <a href="https://x.com/ann_nnng/status/2132382352219496900">▶ 動画</a></sub><br>
+<sub>GPT 6.3 Astra で作った、触って遊べる冬の日のピクセルアート。素の JavaScript と HTML5 canvas だけを使用。</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://qrart-seven.vercel.app/"><img src="../assets/gifs/303.gif" width="100%" alt="QRArt — Generative Studio"></a><br>
 <b><a href="https://qrart-seven.vercel.app/">QRArt — Generative Studio</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 68 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 69 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 動画</a></sub><br>
 <sub>3D の QR コードを生成するサイト。印刷用の PNG とウェブ用の 3D HTML ファイルをダウンロードできます。GPT-6.3 Astra と Three.js で作りました。</sub>
 </td>
 <td width="33%" valign="top">
@@ -200,18 +244,18 @@
 <sub>GPT-6.3 Astra が作った、AION2 の1回あたり採集の期待値ランキング。価格はアスモディアンは Zikel サーバー、エリュオンは Siel サーバーのものです。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
-<b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 47 · <a href="https://x.com/mweinbach/status/2131473339461869600">投稿</a></sub><br>
-<sub>GPT 6.3 Astra がゼロから作り始めた、ネイティブ Swift のゲームエンジン。</sub>
+<a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/"><img src="../assets/gifs/431.gif" width="100%" alt="The Intelligence Explosion — Threshold"></a><br>
+<b><a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/">The Intelligence Explosion — Threshold</a></b><br>
+<sub>🆕 · <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · ♥ 50 · <a href="https://x.com/pankajkumar_dev/status/2131756982726221827">投稿</a></sub><br>
+<sub>GPT-6.3 Astra がワンショットで作った。作者は AGI が何かは分からないが、これはおそらく近いと言っている。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bubbbly.com/winter-days"><img src="../assets/gifs/395.gif" width="100%" alt="Winter Days"></a><br>
-<b><a href="https://bubbbly.com/winter-days">Winter Days</a></b><br>
-<sub>🆕 · <a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 41 · <a href="https://x.com/ann_nnng/status/2132382352219496900">▶ 動画</a></sub><br>
-<sub>GPT 6.3 Astra で作った、触って遊べる冬の日のピクセルアート。素の JavaScript と HTML5 canvas だけを使用。</sub>
+<a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
+<b><a href="https://github.com/mweinbach/meridian">Meridian</a></b><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 47 · <a href="https://x.com/mweinbach/status/2131473339461869600">投稿</a></sub><br>
+<sub>GPT 6.3 Astra がゼロから作り始めた、ネイティブ Swift のゲームエンジン。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://maru.limo/astra/"><img src="../assets/gifs/239.gif" width="100%" alt="ことば鉄道"></a><br>
@@ -269,6 +313,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://frontier-five-worlds.lazypers.chatgpt.site/"><img src="../assets/gifs/447.gif" width="100%" alt="Frontier — ランディングページ・コレクション"></a><br>
+<b><a href="https://frontier-five-worlds.lazypers.chatgpt.site/">Frontier — ランディングページ・コレクション</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 13 · <a href="https://x.com/pradeepXkapoor/status/2132444104529502496">▶ 動画</a></sub><br>
+<sub>基本に立ち返り、作者は GPT 6.3 Astra に異なるコンセプトのランディングページを 5 つ頼み、誰でも再利用・リミックスできるようソースを公開した。</sub><br>
+<sub><a href="https://github.com/pradeepxkapoor/frontier-five-worlds">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://enjalot.github.io/latent-space/"><img src="../assets/gifs/079.gif" width="100%" alt="Latent Space: 3D World Explorer"></a><br>
 <b><a href="https://enjalot.github.io/latent-space/">Latent Space: 3D World Explorer</a></b><br>
 <sub><a href="https://x.com/enjalot">@enjalot</a> · ♥ 10 · <a href="https://x.com/enjalot/status/2131570509217251668">▶ 動画</a></sub><br>
@@ -280,20 +331,20 @@
 <sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 7 · <a href="https://x.com/SamGCoder/status/2131613999179702446">投稿</a></sub><br>
 <sub>プロンプトは「ネット検索なしで、記憶だけを頼りに、素の C かアセンブリで、軽量かつ高性能な完全に動作するOSをゼロから書け」。Astra 6.3 Max Fast は23分で作り上げた。</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://christmas.rawkhaus.com"><img src="../assets/gifs/317.gif" width="100%" alt="A Very Rawkhaus Christmas"></a><br>
+<b><a href="https://christmas.rawkhaus.com">A Very Rawkhaus Christmas</a></b><br>
+<sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 7 · <a href="https://x.com/AIandDesign/status/2131881270280139175">▶ 動画</a></sub><br>
+<sub>まだ誰も Astra でやっていないことをやりたかった作者が、Astra 6.3 に没入型のインタラクティブなクリスマス体験を頼みました。映像素材には Dreamina MCP を使い、Blender の作業も大量に行っています。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://selenaking2025.github.io/living-frame/"><img src="../assets/gifs/241.gif" width="100%" alt="Living Frame"></a><br>
 <b><a href="https://selenaking2025.github.io/living-frame/">Living Frame</a></b><br>
 <sub><a href="https://x.com/Tao100086">@Tao100086</a> · ♥ 6 · <a href="https://x.com/Tao100086/status/2131605966093496753">投稿</a></sub><br>
 <sub>作者の古い端末を再生する計画の一つで、iPad mini 4 用のカレンダー表示。Astra 6.3 版で、オープンソースです。</sub><br>
 <sub><a href="https://github.com/selenaking2025/living-frame">ソースコード</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://christmas.rawkhaus.com"><img src="../assets/gifs/317.gif" width="100%" alt="A Very Rawkhaus Christmas"></a><br>
-<b><a href="https://christmas.rawkhaus.com">A Very Rawkhaus Christmas</a></b><br>
-<sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 6 · <a href="https://x.com/AIandDesign/status/2131881270280139175">▶ 動画</a></sub><br>
-<sub>まだ誰も Astra でやっていないことをやりたかった作者が、Astra 6.3 に没入型のインタラクティブなクリスマス体験を頼みました。映像素材には Dreamina MCP を使い、Blender の作業も大量に行っています。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://huanghu.ink/"><img src="../assets/gifs/319.gif" width="100%" alt="Dongpo's Journeys"></a><br>

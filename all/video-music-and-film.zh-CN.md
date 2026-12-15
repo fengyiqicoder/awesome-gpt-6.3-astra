@@ -21,9 +21,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="../assets/gifs/270.gif" width="100%" alt="当作基准测试：让它随便写首曲子，再用 C++ 和 GLSL 做一段阴郁大叔跳舞的影像，还要能实时操作。这是它交出来的结果。"></a><br>
-<b><a href="https://x.com/Kezzardrix/status/2131645116062515416">当作基准测试：让它随便写首曲子，再用 C++ 和 GLSL 做一段阴郁大叔跳舞的影像，还要能实时操作。这是它交出来的结果。</a></b><br>
-<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 3.3k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ 视频</a></sub><br>
+<a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。"></a><br>
+<b><a href="https://x.com/teKa088/status/2132298548297204207">把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。</a></b><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.3k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="用代码和 Blender 从零重现《魔法帽的工作室》里的一场戏，大约迭代了 4 次。"></a><br>
 <b><a href="https://x.com/filicroval/status/2131738485178486833">用代码和 Blender 从零重现《魔法帽的工作室》里的一场戏，大约迭代了 4 次。</a></b><br>
-<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.1k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.4k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Kezzardrix/status/2131645116062515416"><img src="../assets/gifs/270.gif" width="100%" alt="当作基准测试：让它随便写首曲子，再用 C++ 和 GLSL 做一段阴郁大叔跳舞的影像，还要能实时操作。这是它交出来的结果。"></a><br>
+<b><a href="https://x.com/Kezzardrix/status/2131645116062515416">当作基准测试：让它随便写首曲子，再用 C++ 和 GLSL 做一段阴郁大叔跳舞的影像，还要能实时操作。这是它交出来的结果。</a></b><br>
+<sub><a href="https://x.com/Kezzardrix">@Kezzardrix</a> · ♥ 3.3k · <a href="https://x.com/Kezzardrix/status/2131645116062515416">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -40,14 +46,14 @@
 <sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.6k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/3DVR3/status/2131646734388642148"><img src="../assets/gifs/146.gif" width="100%" alt="让它随便做个视频，结果做出了意想不到的东西。"></a><br>
 <b><a href="https://x.com/3DVR3/status/2131646734388642148">让它随便做个视频，结果做出了意想不到的东西。</a></b><br>
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 2.6k · <a href="https://x.com/3DVR3/status/2131646734388642148">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shiromamono/status/2131581060828086774"><img src="../assets/gifs/176.gif" width="100%" alt="让它做一部角色又唱又跳又打、制作费十亿的感人动画，这是结果。"></a><br>
 <b><a href="https://x.com/shiromamono/status/2131581060828086774">让它做一部角色又唱又跳又打、制作费十亿的感人动画，这是结果。</a></b><br>
@@ -55,15 +61,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。"></a><br>
-<b><a href="https://x.com/teKa088/status/2132298548297204207">把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 2.2k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="../assets/gifs/147.gif" width="100%" alt="作者最喜欢的一支 C++ 短片，整个故事讲得很完整。"></a><br>
 <b><a href="https://x.com/petergostev/status/2131526550495588660">作者最喜欢的一支 C++ 短片，整个故事讲得很完整。</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 1.9k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.0k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -117,13 +117,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="让它想一个年收入千万美元的生意，并用一个不存在的产品演示：它画了汽水罐、设计包装、搭了商店，还做了三种语言的 108 条广告。"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">让它想一个年收入千万美元的生意，并用一个不存在的产品演示：它画了汽水罐、设计包装、搭了商店，还做了三种语言的 108 条广告。</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 945 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 958 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 923 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 930 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -131,13 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="这段视频没有一帧是拍的：它配合 GPT Image 从零做出来。"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">这段视频没有一帧是拍的：它配合 GPT Image 从零做出来。</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 853 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 854 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 584 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 585 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,19 +151,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="30 分钟左右一次做出的原创漫画片头。"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">30 分钟左右一次做出的原创漫画片头。</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 460 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 461 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="让它写了个科幻剧本《隔壁有海》，再按剧本用纯代码制作，两小时成片。"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">让它写了个科幻剧本《隔壁有海》，再按剧本用纯代码制作，两小时成片。</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 437 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 441 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="让它展示它眼中的世界，全部从零生成，没用 Blender 和任何音效库。"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">让它展示它眼中的世界，全部从零生成，没用 Blender 和任何音效库。</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -171,7 +171,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 394 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 395 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
 
 </td>
 </tr>

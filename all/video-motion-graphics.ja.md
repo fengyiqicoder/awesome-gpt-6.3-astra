@@ -1,4 +1,4 @@
-# 🎞 モーショングラフィックスと PV · 全 40 件
+# 🎞 モーショングラフィックスと PV · 全 41 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · **日本語** · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -9,15 +9,15 @@
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="最も魔法のようなダークモード切り替え"></a><br>
-<b><a href="https://x.com/matteodotsui/status/2131776178218561556">最も魔法のようなダークモード切り替え</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 動画</a></sub><br>
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="お絵描きタイムラプスのテスト"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">お絵描きタイムラプスのテスト</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 12.8k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="お絵描きタイムラプスのテスト"></a><br>
-<b><a href="https://x.com/toyxyz3/status/2131669576094249384">お絵描きタイムラプスのテスト</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 12.4k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 動画</a></sub><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="最も魔法のようなダークモード切り替え"></a><br>
+<b><a href="https://x.com/matteodotsui/status/2131776178218561556">最も魔法のようなダークモード切り替え</a></b><br>
+<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -41,17 +41,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra の自己紹介"></a><br>
-<b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra の自己紹介</a></b><br>
-<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.5k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 動画</a></sub><br>
+<a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="悟空 超サイヤ人3、作画の全過程つき"></a><br>
+<b><a href="https://x.com/teKa088/status/2131741919051137442">悟空 超サイヤ人3、作画の全過程つき</a></b><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.5k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="悟空 超サイヤ人3、作画の全過程つき"></a><br>
-<b><a href="https://x.com/teKa088/status/2131741919051137442">悟空 超サイヤ人3、作画の全過程つき</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.5k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ 動画</a></sub><br>
+<a href="https://x.com/rohit3a/status/2131487814206493130"><img src="../assets/gifs/134.gif" width="100%" alt="GPT-6.3 Astra の自己紹介"></a><br>
+<b><a href="https://x.com/rohit3a/status/2131487814206493130">GPT-6.3 Astra の自己紹介</a></b><br>
+<sub><a href="https://x.com/rohit3a">@rohit3a</a> · ♥ 4.5k · <a href="https://x.com/rohit3a/status/2131487814206493130">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -63,7 +63,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/just_nikhil01/status/2132100460861628887"><img src="../assets/gifs/377.gif" width="100%" alt="Astra 6.3 で作った Opus 5.6 のローンチ動画"></a><br>
 <b><a href="https://x.com/just_nikhil01/status/2132100460861628887">Astra 6.3 で作った Opus 5.6 のローンチ動画</a></b><br>
-<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.0k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -183,11 +183,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="一文から作った杭州の都市プロモーション"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">一文から作った杭州の都市プロモーション</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 994 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 996 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="約 10 分でワンショット生成した広告"></a><br>
+<b><a href="https://x.com/Henrik_wes/status/2132239322615030190">約 10 分でワンショット生成した広告</a></b><br>
+<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 909 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="6.3 の勝利画面アニメーション"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">6.3 の勝利画面アニメーション</a></b><br>
@@ -197,81 +203,81 @@
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="ニ短調のフーガ"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131501359803642098">ニ短調のフーガ</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 661 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 667 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="マシンにあった素材だけで作った動画"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">マシンにあった素材だけで作った動画</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="ブランドアイデンティティのデザインテスト"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">ブランドアイデンティティのデザインテスト</a></b><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 569 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 572 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="カウボーイビバップの Rush をドラムンベースで再解釈"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">カウボーイビバップの Rush をドラムンベースで再解釈</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 561 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Astra 6.3 で AI 生成アニメを修正"></a><br>
-<b><a href="https://x.com/zaramentic/status/2131673268151300293">Astra 6.3 で AI 生成アニメを修正</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 554 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 570 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Astra 6.3 で AI 生成アニメを修正"></a><br>
+<b><a href="https://x.com/zaramentic/status/2131673268151300293">Astra 6.3 で AI 生成アニメを修正</a></b><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 561 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="発売初日のリアクション動画"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">発売初日のリアクション動画</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 506 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 507 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="YMM4 MCP で作った自己紹介動画"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">YMM4 MCP で作った自己紹介動画</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 470 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 471 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="8分で作ったアプリのプロモーション動画"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">8分で作ったアプリのプロモーション動画</a></b><br>
 <sub><a href="https://x.com/viticci">@viticci</a> · ♥ 398 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="ピアノの即興をストリングスに"></a><br>
 <b><a href="https://x.com/kieranklaassen/status/2131499602310472147">ピアノの即興をストリングスに</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 396 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 397 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="自転車に乗るペリカン、純粋なコードで"></a><br>
 <b><a href="https://x.com/chetaslua/status/2131480885203710069">自転車に乗るペリカン、純粋なコードで</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 385 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="ワンショットで作ったオンボーディングフロー"></a><br>
 <b><a href="https://x.com/turingou/status/2131619679534010583">ワンショットで作ったオンボーディングフロー</a></b><br>
 <sub><a href="https://x.com/turingou">@turingou</a> · ♥ 374 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="Suno の曲につけたミュージックビデオ"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">Suno の曲につけたミュージックビデオ</a></b><br>
-<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 357 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/turingou">@turingou</a> · ♥ 358 · <a href="https://x.com/turingou/status/2131568180229456097">▶ 動画</a></sub><br>
 
 </td>
 </tr>

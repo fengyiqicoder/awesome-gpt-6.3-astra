@@ -1,4 +1,4 @@
-# 📚 讲解与科普 · 全部 22 个
+# 📚 讲解与科普 · 全部 23 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-explainers.md) · **简体中文** · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -15,15 +15,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Jimi Hendrix 1969 年皇家阿尔伯特音乐厅版《Little Wing》的逐段吉他标注。弹了 22 年吉他的作者说这是他见过最好的一课。"></a><br>
-<b><a href="https://x.com/gakonst/status/2131513729556815971">Jimi Hendrix 1969 年皇家阿尔伯特音乐厅版《Little Wing》的逐段吉他标注。弹了 22 年吉他的作者说这是他见过最好的一课。</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.7k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 视频</a></sub><br>
+<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="让 GPT 6.3 Astra 从一声「哔」开始重现《波希米亚狂想曲》。"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2132153524020502844">让 GPT 6.3 Astra 从一声「哔」开始重现《波希米亚狂想曲》。</a></b><br>
+<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 15.9k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="让 GPT 6.3 Astra 从一声「哔」开始重现《波希米亚狂想曲》。"></a><br>
-<b><a href="https://x.com/ethanplusai/status/2132153524020502844">让 GPT 6.3 Astra 从一声「哔」开始重现《波希米亚狂想曲》。</a></b><br>
-<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 11.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 视频</a></sub><br>
+<a href="https://x.com/gakonst/status/2131513729556815971"><img src="../assets/gifs/123.gif" width="100%" alt="Jimi Hendrix 1969 年皇家阿尔伯特音乐厅版《Little Wing》的逐段吉他标注。弹了 22 年吉他的作者说这是他见过最好的一课。"></a><br>
+<b><a href="https://x.com/gakonst/status/2131513729556815971">Jimi Hendrix 1969 年皇家阿尔伯特音乐厅版《Little Wing》的逐段吉他标注。弹了 22 年吉他的作者说这是他见过最好的一课。</a></b><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.8k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -31,19 +31,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="作者见过的最夸张的视觉语言模型能力：GPT-6.3 Astra 只看他的手和笔怎么动，就认出了他在写什么、画什么。"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">作者见过的最夸张的视觉语言模型能力：GPT-6.3 Astra 只看他的手和笔怎么动，就认出了他在写什么、画什么。</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 10.8k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="照梅西那条的做法分析姆巴佩的进球：图形、旁白、球员评分，不到 10 分钟全部做完。"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">照梅西那条的做法分析姆巴佩的进球：图形、旁白、球员评分，不到 10 分钟全部做完。</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.2k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.3k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="GPT-6.3 Astra 一次就生成了作者最喜欢的一首歌的拆解讲解。"></a><br>
 <b><a href="https://x.com/Nostroah/status/2131796004521603208">GPT-6.3 Astra 一次就生成了作者最喜欢的一首歌的拆解讲解。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.1k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.2k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -61,13 +61,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="家里没有传感器，就问 Astra6.3 能不能用 WiFi 信号来做，结果真做出了一个可以互动的版本。"></a><br>
+<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">家里没有传感器，就问 Astra6.3 能不能用 WiFi 信号来做，结果真做出了一个可以互动的版本。</a></b><br>
+<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.9k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="作者认为是迄今最复杂的免疫细胞信号模拟器，也是他第一个达到研究级的模拟。"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">作者认为是迄今最复杂的免疫细胞信号模拟器，也是他第一个达到研究级的模拟。</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ctgptlb/status/2131508442670227759"><img src="../assets/gifs/145.gif" width="100%" alt="让它解说一场大相扑比赛，视频的获取和剪辑也全由它完成。"></a><br>
 <b><a href="https://x.com/ctgptlb/status/2131508442670227759">让它解说一场大相扑比赛，视频的获取和剪辑也全由它完成。</a></b><br>
@@ -75,15 +81,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="家里没有传感器，就问 Astra6.3 能不能用 WiFi 信号来做，结果真做出了一个可以互动的版本。"></a><br>
-<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">家里没有传感器，就问 Astra6.3 能不能用 WiFi 信号来做，结果真做出了一个可以互动的版本。</a></b><br>
-<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 2.1k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="给它一段自己写字的视频，纸、笔尖和字都没入镜；它只靠手的动作和笔划过纸的声音，还原出了写的内容。"></a><br>
 <b><a href="https://x.com/saad_im5/status/2131861614479769869">给它一段自己写字的视频，纸、笔尖和字都没入镜；它只靠手的动作和笔划过纸的声音，还原出了写的内容。</a></b><br>
-<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.6k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.7k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="讲解曲速引擎物理原理的科普视频。"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">讲解曲速引擎物理原理的科普视频。</a></b><br>
-<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.5k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.6k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -117,7 +117,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="一句话要一段 15 秒的免疫细胞吞噬细菌的写实动画，连音乐和音效都是纯代码生成：1080p、60 帧、900 帧，渲染 7 分 22 秒。"></a><br>
 <b><a href="https://x.com/UniverseIce/status/2131562578136662109">一句话要一段 15 秒的免疫细胞吞噬细菌的写实动画，连音乐和音效都是纯代码生成：1080p、60 帧、900 帧，渲染 7 分 22 秒。</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 942 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 941 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -131,7 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="给它一段自己的吉他课视频，它扒出了 TAB 谱，还做了一段逐个音符高亮的视频。"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">给它一段自己的吉他课视频，它扒出了 TAB 谱，还做了一段逐个音符高亮的视频。</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 682 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 684 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="../assets/gifs/460.gif" width="100%" alt="让 GPT-6.3 Astra 给一首改编加速的翻弹曲子扒谱，做成吉他教学视频。作者观察到它先把音频转成频谱图来分析，音符密集处还会逐帧看视频里手指按弦的位置。"></a><br>
+<b><a href="https://x.com/Numbcoder/status/2132043007767781648">让 GPT-6.3 Astra 给一首改编加速的翻弹曲子扒谱，做成吉他教学视频。作者观察到它先把音频转成频谱图来分析，音符密集处还会逐帧看视频里手指按弦的位置。</a></b><br>
+<sub>🆕 · <a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 684 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,18 +146,18 @@
 <sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 549 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="让 Astra 自己讲解：怎么用 Astra 做 C++ 视频。"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">让 Astra 自己讲解：怎么用 Astra 做 C++ 视频。</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 500 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="作者让妈妈出题：讲讲金庙的简史和价值，这是它做的讲解视频。"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">作者让妈妈出题：讲讲金庙的简史和价值，这是它做的讲解视频。</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 495 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 496 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ 视频</a></sub><br>
 
 </td>
 </tr>
