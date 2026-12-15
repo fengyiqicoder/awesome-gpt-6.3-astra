@@ -1,4 +1,4 @@
-# 🧊 3D 与模拟 · 全部 47 个
+# 🧊 3D 与模拟 · 全部 49 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-3d.md) · **简体中文** · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="../assets/gifs/120.gif" width="100%" alt="Unreal、fal 和 Blender 配合，12 小时做出来的作品早期预览。"></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Unreal、fal 和 Blender 配合，12 小时做出来的作品早期预览。</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.2k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.5k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="../assets/gifs/122.gif" width="100%" alt="在 Blender 里复原 1966 年毁于大火的 Sutro Baths：几乎没有影像留存，它找来历史建筑图纸和几百张老照片来还原。"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">在 Blender 里复原 1966 年毁于大火的 Sutro Baths：几乎没有影像留存，它找来历史建筑图纸和几百张老照片来还原。</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.2k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.3k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -61,23 +61,23 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="把 2008 年发布的 MikuMikuDance 交给 Astra 6.3，指示是「用最凌厉的舞蹈发挥出 MMD 的最大性能」。"></a><br>
-<b><a href="https://x.com/kabumaru555/status/2131780222253236361">把 2008 年发布的 MikuMikuDance 交给 Astra 6.3，指示是「用最凌厉的舞蹈发挥出 MMD 的最大性能」。</a></b><br>
-<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ 视频</a></sub><br>
+<a href="https://x.com/azakhary/status/2132220626429424111"><img src="../assets/gifs/454.gif" width="100%" alt="用 GPT-6.3 Astra 和半个 500 美元套餐的 token，做出了在浏览器里运行、类似 MetaHuman 的 three.js 人物编辑器；作者说之后会放到 GitHub。"></a><br>
+<b><a href="https://x.com/azakhary/status/2132220626429424111">用 GPT-6.3 Astra 和半个 500 美元套餐的 token，做出了在浏览器里运行、类似 MetaHuman 的 three.js 人物编辑器；作者说之后会放到 GitHub。</a></b><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 2.9k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="整个场景只是一个数学函数。"></a><br>
-<b><a href="https://x.com/gokayfem/status/2131692150463271202">整个场景只是一个数学函数。</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 视频</a></sub><br>
+<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="把 2008 年发布的 MikuMikuDance 交给 Astra 6.3，指示是「用最凌厉的舞蹈发挥出 MMD 的最大性能」。"></a><br>
+<b><a href="https://x.com/kabumaru555/status/2131780222253236361">把 2008 年发布的 MikuMikuDance 交给 Astra 6.3，指示是「用最凌厉的舞蹈发挥出 MMD 的最大性能」。</a></b><br>
+<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="一个好玩的用法：随手拍一张照片，让它做成低多边形 3D 模型。"></a><br>
-<b><a href="https://x.com/ghosttyped/status/2131543893795639654">一个好玩的用法：随手拍一张照片，让它做成低多边形 3D 模型。</a></b><br>
-<sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · ♥ 2.6k · <a href="https://x.com/ghosttyped/status/2131543893795639654">▶ 视频</a></sub><br>
+<a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="整个场景只是一个数学函数。"></a><br>
+<b><a href="https://x.com/gokayfem/status/2131692150463271202">整个场景只是一个数学函数。</a></b><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -88,6 +88,12 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="一个好玩的用法：随手拍一张照片，让它做成低多边形 3D 模型。"></a><br>
+<b><a href="https://x.com/ghosttyped/status/2131543893795639654">一个好玩的用法：随手拍一张照片，让它做成低多边形 3D 模型。</a></b><br>
+<sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · ♥ 2.6k · <a href="https://x.com/ghosttyped/status/2131543893795639654">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/max7dev/status/2131820088084906209"><img src="../assets/gifs/375.gif" width="100%" alt="用 Devin + Astra 6.3 在 Three.js 上搭了自己的引擎，M5 Pro 的 Chrome 里 1080p 高画质能跑 60 帧；场景是一座车站。"></a><br>
 <b><a href="https://x.com/max7dev/status/2131820088084906209">用 Devin + Astra 6.3 在 Three.js 上搭了自己的引擎，M5 Pro 的 Chrome 里 1080p 高画质能跑 60 帧；场景是一座车站。</a></b><br>
@@ -100,20 +106,28 @@
 <sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 2.4k · <a href="https://x.com/Khazix0918/status/2131536108823662964">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="给它一个 Zillow 房源链接，要一段带旁白的看房视频：它能把 2D 户型图正确摆成空间，旁白和画面对得上，还会自己回看、发现错误再改 3D 渲染。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">给它一个 Zillow 房源链接，要一段带旁白的看房视频：它能把 2D 户型图正确摆成空间，旁白和画面对得上，还会自己回看、发现错误再改 3D 渲染。</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 2.4k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="作者想了解芯片是怎么造的，就让它把自己放进台积电的晶圆厂：用 Blender 做了一段第一人称漫游，工程师操作一台 2 亿美元的 ASML 机器生产 2nm 芯片。"></a><br>
 <b><a href="https://x.com/0interestrates/status/2131570192144908325">作者想了解芯片是怎么造的，就让它把自己放进台积电的晶圆厂：用 Blender 做了一段第一人称漫游，工程师操作一台 2 亿美元的 ASML 机器生产 2nm 芯片。</a></b><br>
-<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.3k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.4k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/ambertanuki/status/2132579171742429257"><img src="../assets/gifs/497.gif" width="100%" alt="周末用 Astra 6.3 做的实验，这个场景完全是在 Blender 里做出来的。"></a><br>
+<b><a href="https://x.com/ambertanuki/status/2132579171742429257">周末用 Astra 6.3 做的实验，这个场景完全是在 Blender 里做出来的。</a></b><br>
+<sub>🆕 · <a href="https://x.com/ambertanuki">@ambertanuki</a> · ♥ 2.2k · <a href="https://x.com/ambertanuki/status/2132579171742429257">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="在 Unreal Engine 5.9 里重建《银翼杀手》里 Deckard 的公寓：它通过 MCP 用 Blender 建模，也用了 Tripo，在 RTX 4090 上实时运行。"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">在 Unreal Engine 5.9 里重建《银翼杀手》里 Deckard 的公寓：它通过 MCP 用 Blender 建模，也用了 Tripo，在 RTX 4090 上实时运行。</a></b><br>
@@ -121,23 +135,23 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/azakhary/status/2132220626429424111"><img src="../assets/gifs/454.gif" width="100%" alt="用 GPT-6.3 Astra 和半个 500 美元套餐的 token，做出了在浏览器里运行、类似 MetaHuman 的 three.js 人物编辑器；作者说之后会放到 GitHub。"></a><br>
-<b><a href="https://x.com/azakhary/status/2132220626429424111">用 GPT-6.3 Astra 和半个 500 美元套餐的 token，做出了在浏览器里运行、类似 MetaHuman 的 three.js 人物编辑器；作者说之后会放到 GitHub。</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 2.0k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ 视频</a></sub><br>
+<a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="GPT 6.3 Astra + Unreal + Blender + fal，1 天做成的电影感技术演示，用的是真实的游戏素材。"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">GPT 6.3 Astra + Unreal + Blender + fal，1 天做成的电影感技术演示，用的是真实的游戏素材。</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.0k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="让它做一座废墟都市，返工三次、超高档，也没碰到 5 小时用量上限。"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">让它做一座废墟都市，返工三次、超高档，也没碰到 5 小时用量上限。</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.9k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="GPT 6.3 Astra + Unreal + Blender + fal，1 天做成的电影感技术演示，用的是真实的游戏素材。"></a><br>
-<b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">GPT 6.3 Astra + Unreal + Blender + fal，1 天做成的电影感技术演示，用的是真实的游戏素材。</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.8k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ 视频</a></sub><br>
+<a href="https://x.com/norio/status/2132485780388073814"><img src="../assets/gifs/459.gif" width="100%" alt="GPT-6.3 Astra (max) 用 38 分钟，照参考照片用 three.js 做出镰仓高校前站道口的写实实时 3D 场景，作者附上了完整提示词。"></a><br>
+<b><a href="https://x.com/norio/status/2132485780388073814">GPT-6.3 Astra (max) 用 38 分钟，照参考照片用 three.js 做出镰仓高校前站道口的写实实时 3D 场景，作者附上了完整提示词。</a></b><br>
+<sub>🆕 · <a href="https://x.com/norio">@norio</a> · ♥ 1.8k · <a href="https://x.com/norio/status/2132485780388073814">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -146,12 +160,18 @@
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.6k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="在 Blender 里从零做的 WALL·E：84 节履带、能动的压缩机构、24 片活动光圈叶片，原生 4K 渲染。"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">在 Blender 里从零做的 WALL·E：84 节履带、能动的压缩机构、24 片活动光圈叶片，原生 4K 渲染。</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.6k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bnj/status/2132532471740924199"><img src="../assets/gifs/499.gif" width="100%" alt="作者一直想去《三体》里的地下掩体世界看看，用 Astra 6.3 一个晚上做了出来。"></a><br>
+<b><a href="https://x.com/bnj/status/2132532471740924199">作者一直想去《三体》里的地下掩体世界看看，用 Astra 6.3 一个晚上做了出来。</a></b><br>
+<sub>🆕 · <a href="https://x.com/bnj">@bnj</a> · ♥ 1.6k · <a href="https://x.com/bnj/status/2132532471740924199">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -197,53 +217,53 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132368758350225447"><img src="../assets/gifs/455.gif" width="100%" alt="Astra 6.3 在持续模式下用 Blender 跑了 30 小时：作者要一座《艾尔登法环》主题乐园，它做出了所有角色和 3D 场景，还用 Tripo3D 给角色绑了骨骼。"></a><br>
 <b><a href="https://x.com/MengTo/status/2132368758350225447">Astra 6.3 在持续模式下用 Blender 跑了 30 小时：作者要一座《艾尔登法环》主题乐园，它做出了所有角色和 3D 场景，还用 Tripo3D 给角色绑了骨骼。</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.2k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JuanCereigido/status/2132250486514581953"><img src="../assets/gifs/456.gif" width="100%" alt="6.3 Astra + three.js 做的实时产品渲染。"></a><br>
 <b><a href="https://x.com/JuanCereigido/status/2132250486514581953">6.3 Astra + three.js 做的实时产品渲染。</a></b><br>
-<sub>🆕 · <a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 991 · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 1.0k · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。"></a><br>
-<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。</a></b><br>
-<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 990 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。"></a><br>
-<b><a href="https://x.com/CuiMao/status/2131624880613577041">花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。</a></b><br>
-<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 929 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2132203912140562936"><img src="../assets/gifs/458.gif" width="100%" alt="GPT 6.3 Astra 做的 3D 高斯泼溅场景，作者把完整做法放在了回复里。"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2132203912140562936">GPT 6.3 Astra 做的 3D 高斯泼溅场景，作者把完整做法放在了回复里。</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 889 · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 1.0k · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="一位实拍导演用 GPT-6.3 Astra 为下一部短片搭了一整座 3D 的得州小镇，任意角度、任意镜头、任意时间都能取景。"></a><br>
+<b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">一位实拍导演用 GPT-6.3 Astra 为下一部短片搭了一整座 3D 的得州小镇，任意角度、任意镜头、任意时间都能取景。</a></b><br>
+<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 998 · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">让它干了 30 分钟左右做出的 Blender 场景，没给任何具体指示。</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 992 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。"></a><br>
+<b><a href="https://x.com/CuiMao/status/2131624880613577041">花 4 小时用 Blender 建模渲染的《清明上河图》故事短片：9840 个物体、约 1.5 平方公里的场景。</a></b><br>
+<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 931 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131528006225084892"><img src="../assets/gifs/179.gif" width="100%" alt="细节丰富的日常场景，可以用模拟的胶片相机在里面走动、手动调参数拍照，每个元素都是代码做的。"></a><br>
 <b><a href="https://x.com/skirano/status/2131528006225084892">细节丰富的日常场景，可以用模拟的胶片相机在里面走动、手动调参数拍照，每个元素都是代码做的。</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 869 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 874 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="作者每出一个新模型就让它给钢铁侠变身场面做 3D 建模，说 6.3 Astra 明显越过了一条线。"></a><br>
 <b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">作者每出一个新模型就让它给钢铁侠变身场面做 3D 建模，说 6.3 Astra 明显越过了一条线。</a></b><br>
-<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 830 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/norio/status/2132485780388073814"><img src="../assets/gifs/459.gif" width="100%" alt="GPT-6.3 Astra (max) 用 38 分钟，照参考照片用 three.js 做出镰仓高校前站道口的写实实时 3D 场景，作者附上了完整提示词。"></a><br>
-<b><a href="https://x.com/norio/status/2132485780388073814">GPT-6.3 Astra (max) 用 38 分钟，照参考照片用 three.js 做出镰仓高校前站道口的写实实时 3D 场景，作者附上了完整提示词。</a></b><br>
-<sub>🆕 · <a href="https://x.com/norio">@norio</a> · ♥ 817 · <a href="https://x.com/norio/status/2132485780388073814">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 839 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -263,7 +283,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="一次生成的 three.js 场景，用时 1 小时 23 分钟，花费约 $9.74。"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">一次生成的 three.js 场景，用时 1 小时 23 分钟，花费约 $9.74。</a></b><br>
-<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 724 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 728 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -277,13 +297,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131508389771460956"><img src="../assets/gifs/172.gif" width="100%" alt="一小时做出的 three.js 空间站穿行，没用任何外部素材或图片。"></a><br>
 <b><a href="https://x.com/notjazii/status/2131508389771460956">一小时做出的 three.js 空间站穿行，没用任何外部素材或图片。</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 593 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 594 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131869270233522260"><img src="../assets/gifs/409.gif" width="100%" alt="奥尼尔圆筒的内部。作者过去几个月试过很多次，说别的模型都差得远，Astra 6.3 一次做成。"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131869270233522260">奥尼尔圆筒的内部。作者过去几个月试过很多次，说别的模型都差得远，Astra 6.3 一次做成。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 588 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 589 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -291,29 +311,23 @@
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="和几个月前给 GPT-6 的同一个任务：只用 Blender，按同样的图纸重建 1784 年没建成的牛顿纪念堂。进步非常大。"></a><br>
 <b><a href="https://x.com/emollick/status/2131837838727467199">和几个月前给 GPT-6 的同一个任务：只用 Blender，按同样的图纸重建 1784 年没建成的牛顿纪念堂。进步非常大。</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 576 · <a href="https://x.com/emollick/status/2131837838727467199">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 575 · <a href="https://x.com/emollick/status/2131837838727467199">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="又一个房屋演示：没有镜头特效，原生 4K 的 Blender Cycles 帧拼成的影片。"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">又一个房屋演示：没有镜头特效，原生 4K 的 Blender Cycles 帧拼成的影片。</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 501 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 502 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="一位实拍导演用 GPT-6.3 Astra 为下一部短片搭了一整座 3D 的得州小镇，任意角度、任意镜头、任意时间都能取景。"></a><br>
-<b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">一位实拍导演用 GPT-6.3 Astra 为下一部短片搭了一整座 3D 的得州小镇，任意角度、任意镜头、任意时间都能取景。</a></b><br>
-<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 472 · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ 视频</a></sub><br>
+<a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="给几张参考图和一句提示词，让它用无头模式调 Blender 写代码，20 分钟做出 30 秒的 3D 无人机穿越视频。"></a><br>
+<b><a href="https://x.com/cfenghub/status/2131588853458755916">给几张参考图和一句提示词，让它用无头模式调 Blender 写代码，20 分钟做出 30 秒的 3D 无人机穿越视频。</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 438 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="给几张参考图和一句提示词，让它用无头模式调 Blender 写代码，20 分钟做出 30 秒的 3D 无人机穿越视频。"></a><br>
-<b><a href="https://x.com/cfenghub/status/2131588853458755916">给几张参考图和一句提示词，让它用无头模式调 Blender 写代码，20 分钟做出 30 秒的 3D 无人机穿越视频。</a></b><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 433 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="../assets/gifs/214.gif" width="100%" alt="提示词只有「不用生图，用 3D 和动画震撼我」，没提任何主题，这是它交的作品，还带音效。"></a><br>
 <b><a href="https://x.com/kdnbmb/status/2131493724316213388">提示词只有「不用生图，用 3D 和动画震撼我」，没提任何主题，这是它交的作品，还带音效。</a></b><br>

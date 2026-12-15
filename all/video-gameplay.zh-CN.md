@@ -1,4 +1,4 @@
-# 🕹 游戏实机 · 全部 26 个
+# 🕹 游戏实机 · 全部 27 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-gameplay.md) · **简体中文** · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -17,7 +17,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="../assets/gifs/453.gif" width="100%" alt="作者花了几个小时试 gpt astra 6.3 能做到什么，游戏引擎也是它从零写的。"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">作者花了几个小时试 gpt astra 6.3 能做到什么，游戏引擎也是它从零写的。</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.3k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.8k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -89,6 +89,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.5k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="拿一张参考图，用 Blender 和 Godot 花 26 分钟做出的地铁 FPS。"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">拿一张参考图，用 Blender 和 Godot 花 26 分钟做出的地铁 FPS。</a></b><br>
 <sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.2k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ 视频</a></sub><br>
@@ -100,18 +106,18 @@
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 910 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。"></a><br>
-<b><a href="https://x.com/KrisLachance/status/2131879754135408709">以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 873 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ 视频</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。"></a><br>
+<b><a href="https://x.com/KrisLachance/status/2131879754135408709">以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。</a></b><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 878 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 842 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 847 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 692 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 673 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 675 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="让它做一个《莎木》风格、Dreamcast 时代画面的游戏，50 分钟做完，美术风格相当忠实。"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">让它做一个《莎木》风格、Dreamcast 时代画面的游戏，50 分钟做完，美术风格相当忠实。</a></b><br>
@@ -137,41 +143,41 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="一句提示词做出的 3D 俯视角撤离射击游戏，另附一份 40 页的 3A 级开发路线图。"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">一句提示词做出的 3D 俯视角撤离射击游戏，另附一份 40 页的 3A 级开发路线图。</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 588 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 593 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="不到一小时做出的二战狙击游戏。"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">不到一小时做出的二战狙击游戏。</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 532 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 531 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="让它做一个能在 iPad Pro 上玩的《进击的巨人》游戏，用了不到一小时。"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">让它做一个能在 iPad Pro 上玩的《进击的巨人》游戏，用了不到一小时。</a></b><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="用 Blender 和 Three.js 做的 90 年代《Spyro》风格平台跳跃游戏，作者亲自试玩。"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131531545668182490">用 Blender 和 Three.js 做的 90 年代《Spyro》风格平台跳跃游戏，作者亲自试玩。</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 527 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 529 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="用 Blender 和 Three.js 做的 90 年代《Spyro》风格平台跳跃游戏，作者亲自试玩。"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131531545668182490">用 Blender 和 Three.js 做的 90 年代《Spyro》风格平台跳跃游戏，作者亲自试玩。</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 528 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="做了 5 年 Unity VR 的开发者，让 ASTRA 6.3 在他自己的 WebXR 引擎里自由发挥，做了一个 Quest 3 手势追踪的作品。"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">做了 5 年 Unity VR 的开发者，让 ASTRA 6.3 在他自己的 WebXR 引擎里自由发挥，做了一个 Quest 3 手势追踪的作品。</a></b><br>
-<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 450 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

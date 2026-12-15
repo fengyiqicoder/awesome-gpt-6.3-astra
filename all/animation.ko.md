@@ -22,7 +22,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.3k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.4k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra와 24시간 동안 작성한 애니메이션 GLSL 프래그먼트 셰이더 1,000개. 영상의 모든 장면이 코드입니다. 코딩 Agent용 Shader Skills와 함께 오픈소스로 공개했습니다.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
@@ -31,19 +31,19 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 700 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 705 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
 <sub>Apple의 1984 광고를 GPT 6.3 Astra MAX가 20분 만에 다시 만들었습니다. 사람들이 믿지 않자 제작자가 모델에게 이 기술 해설을 쓰게 했습니다: 맞춤 C++ 래스터라이저와 Metal 렌더러, 32만 2천 폴리곤 얼굴 복원 등.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 631 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 632 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
 <sub>Astra의 3D 모델링과 영상 편집을 보여 주는 데모: 쿼크 수준에서 시작해 훨씬 더 큰 무언가로 물러나는, 끊김 없이 이어지는 하나의 카메라 이동.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 그림 속을 걷다"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 그림 속을 걷다</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 530 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
 <sub>파괴되기 전 원명원의 복원. Astra가 『원명원 사십경도』와 사료를 조사하고 Blender로 모델링, Three.js로 애니메이션을 만들어 7분짜리 투어를 완성했다. 영상과 소스는 저장소에 있다.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
@@ -52,13 +52,13 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 387 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 390 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
 <sub>모든 모델의 갤러리, Blender 파일 다운로드, 반복 개선 타임라인이 있는 사이트입니다. 모든 함선 모델은 GPT-6.3 Astra가 Blender에서 만들었고, 이를 완전한 장면으로 조립해 영상으로 렌더링했습니다. 행성에는 가공한 위성 데이터를 썼습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — 콜로세움을 가로지르는 비행"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 콜로세움을 가로지르는 비행</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 301 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
 <sub>GPT-Astra 6.3이 Blender로 콜로세움을 재건했다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -73,19 +73,19 @@
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
-<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 209 · <a href="https://x.com/mweinbach/status/2131467878016700430">게시물</a></sub><br>
+<sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">게시물</a></sub><br>
 <sub>Codex 클라우드 환경의 지속 모드에서 만든 3D 렌더링 단편. 렌더링은 Google Colab GPU, 음성은 Gemini API를 썼고 영상 생성은 쓰지 않았습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 158 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 160 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
 <sub>제작자는 이것으로 한 시간도 안 되어 괜찮은 모션 영상을 만들 수 있다고 말한다. 저장소에는 서로 독립된 모션 디자인 습작 6편이 있다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 131 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 영상</a></sub><br>
 <sub>제작자가 GPT Astra 6.3에게 생명을 리버스 엔지니어링해 달라고 하자 내놓은, 생명의 코드에 대한 시도. 영상에 보이는 모든 것이 순수한 코드다.</sub>
 </td>
 </tr>
@@ -93,7 +93,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 51 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 영상</a></sub><br>
 <sub>Astra 6.3가 어셈블리로 코딩한 영화. 편집에 3시간 반. 116.5 KiB짜리 프로그램 하나가 모든 프레임과 모든 비트를 생성합니다.</sub>
 </td>
 <td width="33%" valign="top">

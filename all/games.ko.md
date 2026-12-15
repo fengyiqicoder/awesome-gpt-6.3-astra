@@ -1,4 +1,4 @@
-# 🎮 게임 · 전체 142개
+# 🎮 게임 · 전체 158개
 
 [← 메인 목록으로](../README.ko.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · **한국어** · [Español](games.es.md) · [Português](games.pt-BR.md) · [Français](games.fr.md) · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,8 +9,14 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="../assets/gifs/001.gif" width="100%" alt="Aftershock"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.4k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.5k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ 영상</a></sub><br>
 <sub>제작자가 GPT-6.3 Astra가 한 번에 만들어 냈다고 말하는 파괴 게임. 다음 날 크루즈선 맵 Capsize가 추가되었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="../assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.4k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
+<sub>1시간 11분 만에 만든 3D 세계 전체로, 15 MB 미만의 HTML 파일 하나로 브라우저에서 바로 실행됩니다. 외부 에셋은 없습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="../assets/gifs/042.gif" width="100%" alt="Slopwater"></a><br>
@@ -18,11 +24,45 @@
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 9.2k · <a href="https://x.com/theo/status/2131472985521607127">▶ 영상</a></sub><br>
 <sub>제작자는 전작 Fishslop이 GPT-6.3 Astra에게 너무 쉽다고 느껴 한 단계 더 나아갔습니다. 몇 시간이나 플레이했다고 합니다. 브라우저에서 실행됩니다.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="../assets/gifs/092.gif" width="100%" alt="BLACK RAIN: Requiem"></a><br>
+<b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">BLACK RAIN: Requiem</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.7k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 영상</a></sub><br>
+<sub>$200 Pro 한도의 2%로 50분 만에 만들었습니다: 폭풍우 속 전쟁으로 폐허가 된 유럽 도시, 불타는 차량, 볼류메트릭 안개, 실시간 반사, 좀비 떼. Astra가 Python 스크립트로 Blender에서 오리지널 메시 80개(삼각형 759,212개)를 생성했고, 천둥소리는 실시간으로 합성하며, 게임 전체가 9.86 MB입니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="../assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
+<b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 7.8k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 영상</a></sub><br>
+<sub>프롬프트 두 개, 1시간 2분: 먼저 Forza Horizon에서 영감을 받은 오픈월드 레이싱 게임을 만들고, 그 세계를 기술과 자연이 공존하는 사이버펑크 대도시로 바꿨습니다. 외부 에셋은 0개, Three.js와 WebGPU로 만든 단일 HTML 파일이며, $200 Pro 요금제 한도의 3.6%만 사용했습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="../assets/gifs/093.gif" width="100%" alt="Vespers of the Drowned"></a><br>
+<b><a href="https://vespers-requiem.tokengremlin.chatgpt.site/">Vespers of the Drowned</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.7k · <a href="https://x.com/TokenGremlin/status/2131539183445446770">▶ 영상</a></sub><br>
+<sub>Three.js로 만든 다크 판타지 RPG: 웅장한 고딕 대성당, 물에 잠긴 안뜰, 거대한 조각상, 관절이 있는 갑옷과 역동적인 망토를 걸친 기사. 외부 에셋 없이 한 시간 미만에 만들었고, 캐릭터는 56본 스켈레톤과 애니메이션 10개를 갖추었으며, 모두 9.3 MB짜리 HTML 파일 하나에 들어 있습니다.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://25d.earthtojake.com"><img src="../assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
 <b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
 <sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.5k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 영상</a></sub><br>
 <sub>어릴 때 스파이더맨 게임을 좋아했고 스파이더버스 영화의 2.5D 회화풍도 좋아하는 제작자가 Astra 6.3에게 그 스타일의 웹 스윙 게임을 부탁했다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://playduskward.com"><img src="../assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
+<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
+<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 4.5k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
+<sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kevintngo.github.io/starglade-astra/"><img src="../assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
+<b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.1k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra, three.js, fal로 만든 배틀 아레나 게임. 데스크톱과 모바일 브라우저에서 바로 플레이할 수 있다.</sub>
 </td>
 </tr>
 <tr>
@@ -33,16 +73,16 @@
 <sub>한 번의 요청으로 20분 만에 만든 해적선 대포 대결. Blender 없이 Three.js 코드만 썼습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://formula.mindblown.ai/"><img src="../assets/gifs/280.gif" width="100%" alt="Formula Racer"></a><br>
-<b><a href="https://formula.mindblown.ai/">Formula Racer</a></b><br>
-<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 2.4k · <a href="https://x.com/mindblown_ai/status/2131832153688113499">▶ 영상</a></sub><br>
-<sub>GPT 6.3 Astra가 three.js로 한 번에 만든 포뮬러 레이싱 게임입니다. Unreal도 Blender Cycles 렌더링도 쓰지 않았고, 전부 브라우저에서 실행됩니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@grummz/metro-mayhem"><img src="../assets/gifs/337.gif" width="100%" alt="Metro Mayhem"></a><br>
 <b><a href="https://www.spawn.co/@grummz/metro-mayhem">Metro Mayhem</a></b><br>
 <sub>🆕 · <a href="https://x.com/Grummz">@Grummz</a> · ♥ 2.4k · <a href="https://x.com/Grummz/status/2132241246118871444">▶ 영상</a></sub><br>
 <sub>Matt Shumer의 게임이 「조작」인지 확인하려고, 제작자가 Astra 6.3로 Spawn에서 직접 만들었습니다. 한 번에 끝낸 게 아니라 어느 날 아침 4.5시간 동안 반복 작업해서 멀티플레이, 완전한 파괴, 달리는 트램, 거대한 비행선을 구현했고, 사용량의 16%를 썼습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://formula.mindblown.ai/"><img src="../assets/gifs/280.gif" width="100%" alt="Formula Racer"></a><br>
+<b><a href="https://formula.mindblown.ai/">Formula Racer</a></b><br>
+<sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 2.4k · <a href="https://x.com/mindblown_ai/status/2131832153688113499">▶ 영상</a></sub><br>
+<sub>GPT 6.3 Astra가 three.js로 한 번에 만든 포뮬러 레이싱 게임입니다. Unreal도 Blender Cycles 렌더링도 쓰지 않았고, 전부 브라우저에서 실행됩니다.</sub>
 </td>
 </tr>
 <tr>
@@ -61,7 +101,7 @@
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/storm-run"><img src="../assets/gifs/238.gif" width="100%" alt="Storm Run"></a><br>
 <b><a href="https://starknightt.github.io/storm-run">Storm Run</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.7k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.8k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 영상</a></sub><br>
 <sub>목표는 단 하나, 밤 폭풍 속에서 어선을 항구까지 무사히 보내는 것. 월 20달러 Plus 플랜으로 40분 뒤 완성된 결과물입니다. Three.js 기반에 3D 모델은 쓰지 않았고, Opus 5.5가 오케스트레이션했습니다.</sub><br>
 <sub><a href="https://github.com/StarKnightt/storm-run">소스 코드</a></sub>
 </td>
@@ -100,13 +140,19 @@
 <sub>시부야를 배경으로 한 GTA 스타일 게임으로, Persistent 모드에서 프롬프트 하나를 약 6시간 동안 돌려 만들었습니다. 비 온 뒤의 밤, 약 13km의 도로, 200대 넘는 차량, 약 1,800명의 보행자가 있습니다. 차는 찌그러지고, 차량을 바꿔 탈 수 있으며, 추격 미션도 있습니다. 건물, 차, 사람은 Blender로 만든 약 500개의 3D 모델입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="../assets/gifs/298.gif" width="100%" alt="Changfeng · 구름바다 위를 날다"></a><br>
-<b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · 구름바다 위를 날다</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 1.1k · <a href="https://x.com/op7418/status/2132077646934888751">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra가 Persistent 모드로 6시간 동안 만든 메카 비행 게임입니다.</sub>
+<a href="https://github.com/felixpy/tailfin"><img src="../assets/gifs/411.gif" width="100%" alt="Tailfin — 브라우저용 오픈소스 비행 시뮬레이터"></a><br>
+<b><a href="https://github.com/felixpy/tailfin">Tailfin — 브라우저용 오픈소스 비행 시뮬레이터</a></b><br>
+<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 1.2k · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra가 three.js WebGPU와 TSL로 만든 오픈소스 비행 시뮬레이터. 위성 지도, 지형, 3D 도시, 야간 조명이 담긴 실제 지구를 실시간으로 스트리밍하고, 322개 목적지와 검색으로 어디든 날아갈 수 있다. 실제 조종석을 갖춘 Cirrus SR22T G7과 Airbus A350-1000, 볼류메트릭 구름, 낮밤 조명, 폭풍, 7개의 카메라와 포토 모드까지 갖췄다.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="../assets/gifs/298.gif" width="100%" alt="Changfeng · 구름바다 위를 날다"></a><br>
+<b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · 구름바다 위를 날다</a></b><br>
+<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 1.2k · <a href="https://x.com/op7418/status/2132077646934888751">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra가 Persistent 모드로 6시간 동안 만든 메카 비행 게임입니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://bike.daracloud.uk"><img src="../assets/gifs/102.gif" width="100%" alt="Citadel Downhill"></a><br>
 <b><a href="https://bike.daracloud.uk">Citadel Downhill</a></b><br>
@@ -116,55 +162,49 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/the-wandering-house"><img src="../assets/gifs/010.gif" width="100%" alt="The Wandering House"></a><br>
 <b><a href="https://patch.gg/blendi/the-wandering-house">The Wandering House</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 936 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 943 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ 영상</a></sub><br>
 <sub>하울의 움직이는 성에서 영감을 받았습니다. 제작자는 원샷이라고 하며, 오픈 소스이고 플레이할 수 있습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="../assets/gifs/378.gif" width="100%" alt="STRADA — Passo Sera"></a><br>
-<b><a href="https://strada-passo-sera.lexn8.chatgpt.site/">STRADA — Passo Sera</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 905 · <a href="https://x.com/LexnLin/status/2132279413462974506">▶ 영상</a></sub><br>
-<sub>GPT-Astra 6.3을 Persistent 모드로 48시간 돌린 결과. 제작자는 브라우저에서 돌아가는 드라이빙 게임 중 아마 지금껏 본 것 중 최고라고 말한다.</sub><br>
-<sub><a href="https://github.com/Leonxlnx/Strada">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://playduskward.com"><img src="../assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
-<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 884 · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
-<sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
+<a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="../assets/gifs/378.gif" width="100%" alt="STRADA — Passo Sera"></a><br>
+<b><a href="https://strada-passo-sera.lexn8.chatgpt.site/">STRADA — Passo Sera</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 911 · <a href="https://x.com/LexnLin/status/2132279413462974506">▶ 영상</a></sub><br>
+<sub>GPT-Astra 6.3을 Persistent 모드로 48시간 돌린 결과. 제작자는 브라우저에서 돌아가는 드라이빙 게임 중 아마 지금껏 본 것 중 최고라고 말한다.</sub><br>
+<sub><a href="https://github.com/Leonxlnx/Strada">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
 <b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 851 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 852 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ 영상</a></sub><br>
 <sub>6.3 Astra와 두 번 대화해서 만든 작은 게임. 게임플레이는 Slay the Spire 2를 따랐고, 두 번째 대화에서 아트를 Persona 5 스타일로 바꿨다. Astra가 아트 에셋을 직접 생성했고 한 번에 제대로 나왔다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="../assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
 <b><a href="https://sepehr071.github.io/sunflower-drive">Sunflower Drive</a></b><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 841 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 844 · <a href="https://x.com/looper_in_time/status/2131687745214914763">▶ 영상</a></sub><br>
 <sub>반 고흐의 그림에서 영감을 받은 드라이빙 게임으로 20분 만에 만들었습니다. 이미지 API 없이 모델이 모든 것을 직접 만들었습니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site"><img src="../assets/gifs/416.gif" width="100%" alt="Ganondorf · Great Demon King"></a><br>
+<b><a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site">Ganondorf · Great Demon King</a></b><br>
+<sub>🆕 · <a href="https://x.com/AlexReibman">@AlexReibman</a> · ♥ 736 · <a href="https://x.com/AlexReibman/status/2132548908463329621">▶ 영상</a></sub><br>
+<sub>제작자는 젤다의 전설 시간의 오카리나 리메이크를 하고 싶었지만 Switch 2가 없어서, 짧은 영상을 GPT 6.3 Astra에 올리고 다시 만들게 했다. 아이템까지 포함해 게임플레이 재현도가 거의 1:1이며 브라우저에서 돌아간다고 한다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sudestada.firt.chatgpt.site/"><img src="../assets/gifs/106.gif" width="100%" alt="SUDESTADA: Buenos Aires"></a><br>
 <b><a href="https://sudestada.firt.chatgpt.site/">SUDESTADA: Buenos Aires</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 671 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 670 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ 영상</a></sub><br>
 <sub>부에노스아이레스를 배경으로 한 초현실적 FPS라는 간단한 요청만으로, 모델이 1시간 12분 만에 게임과 4K 트레일러를 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="../assets/gifs/011.gif" width="100%" alt="Emberfall: The Hollow Below"></a><br>
 <b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/">Emberfall: The Hollow Below</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 650 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 651 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ 영상</a></sub><br>
 <sub>자체 엔진으로 만든 2D 픽셀 아트 액션 RPG. 이미지 생성 없이 모두 코드로 그렸고, 3D를 곧바로 픽셀 아트로 렌더링하는 오래된 기법을 썼습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kevintngo.github.io/starglade-astra/"><img src="../assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
-<b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 645 · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra, three.js, fal로 만든 배틀 아레나 게임. 데스크톱과 모바일 브라우저에서 바로 플레이할 수 있다.</sub>
 </td>
 </tr>
 <tr>
@@ -177,17 +217,23 @@
 <td width="33%" valign="top">
 <a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0"><img src="../assets/gifs/381.gif" width="100%" alt="Asgard — Sunwing"></a><br>
 <b><a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0">Asgard — Sunwing</a></b><br>
-<sub>🆕 · <a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 616 · <a href="https://x.com/aniketjart/status/2132272999688737101">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 623 · <a href="https://x.com/aniketjart/status/2132272999688737101">▶ 영상</a></sub><br>
 <sub>6.3 Astra, three.js, Crayon으로 4시간 만에 만든 아스가르드 비행 시뮬레이션.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/felixpy/tailfin"><img src="../assets/gifs/411.gif" width="100%" alt="Tailfin — 브라우저용 오픈소스 비행 시뮬레이터"></a><br>
-<b><a href="https://github.com/felixpy/tailfin">Tailfin — 브라우저용 오픈소스 비행 시뮬레이터</a></b><br>
-<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 578 · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra가 three.js WebGPU와 TSL로 만든 오픈소스 비행 시뮬레이터. 위성 지도, 지형, 3D 도시, 야간 조명이 담긴 실제 지구를 실시간으로 스트리밍하고, 322개 목적지와 검색으로 어디든 날아갈 수 있다. 실제 조종석을 갖춘 Cirrus SR22T G7과 Airbus A350-1000, 볼류메트릭 구름, 낮밤 조명, 폭풍, 7개의 카메라와 포토 모드까지 갖췄다.</sub>
+<a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom"><img src="../assets/gifs/470.gif" width="100%" alt="Above the Forgotten Kingdom"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom">Above the Forgotten Kingdom</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 620 · <a href="https://x.com/pradeepXkapoor/status/2132774197252464838">▶ 영상</a></sub><br>
+<sub>그래픽을 어디까지 끌어올릴 수 있는지 보려고 만든 Windows용 데모 게임. C#과 Direct3D 셰이더로 만든 드래곤 라이딩 게임으로, 1080p에서 약 54 fps. Windows 전용.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://parallax.dannylimanseta.com/"><img src="../assets/gifs/339.gif" width="100%" alt="Parallax — Rooftop extraction"></a><br>
+<b><a href="https://parallax.dannylimanseta.com/">Parallax — Rooftop extraction</a></b><br>
+<sub>🆕 · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 565 · <a href="https://x.com/DannyLimanseta/status/2132134233363873956">▶ 영상</a></sub><br>
+<sub>ThreeJS로 만든 1인칭 파쿠르 데모. 제작자는 FPS의 손발 움직임이 완벽하진 않지만 지금까지 본 것 중 최고라고 말합니다. 3~4시간이 걸렸고 Ultra 모드에서 주간 Codex Pro 사용량의 35% 이상을 썼습니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="../assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
@@ -195,51 +241,39 @@
 <sub>1956년 헝가리 혁명을 다룬 게임으로, 원샷으로 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://parallax.dannylimanseta.com/"><img src="../assets/gifs/339.gif" width="100%" alt="Parallax — Rooftop extraction"></a><br>
-<b><a href="https://parallax.dannylimanseta.com/">Parallax — Rooftop extraction</a></b><br>
-<sub>🆕 · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 552 · <a href="https://x.com/DannyLimanseta/status/2132134233363873956">▶ 영상</a></sub><br>
-<sub>ThreeJS로 만든 1인칭 파쿠르 데모. 제작자는 FPS의 손발 움직임이 완벽하진 않지만 지금까지 본 것 중 최고라고 말합니다. 3~4시간이 걸렸고 Ultra 모드에서 주간 Codex Pro 사용량의 35% 이상을 썼습니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://storm-passage.pages.dev"><img src="../assets/gifs/384.gif" width="100%" alt="Storm Passage"></a><br>
 <b><a href="https://storm-passage.pages.dev">Storm Passage</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · ♥ 527 · <a href="https://x.com/0xGoldTooth/status/2132183321002029304">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · ♥ 529 · <a href="https://x.com/0xGoldTooth/status/2132183321002029304">▶ 영상</a></sub><br>
 <sub>Astra 6.3의 Persistent 모드로 한 번에 만들었고, 완전히 플레이할 수 있다.</sub><br>
 <sub><a href="https://github.com/0xGoldTooth/storm-passage">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site"><img src="../assets/gifs/416.gif" width="100%" alt="Ganondorf · Great Demon King"></a><br>
-<b><a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site">Ganondorf · Great Demon King</a></b><br>
-<sub>🆕 · <a href="https://x.com/AlexReibman">@AlexReibman</a> · ♥ 490 · <a href="https://x.com/AlexReibman/status/2132548908463329621">▶ 영상</a></sub><br>
-<sub>제작자는 젤다의 전설 시간의 오카리나 리메이크를 하고 싶었지만 Switch 2가 없어서, 짧은 영상을 GPT 6.3 Astra에 올리고 다시 만들게 했다. 아이템까지 포함해 게임플레이 재현도가 거의 1:1이며 브라우저에서 돌아간다고 한다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/keyboard-skies/"><img src="../assets/gifs/016.gif" width="100%" alt="Keyboard Skies"></a><br>
 <b><a href="https://kevintngo.github.io/keyboard-skies/">Keyboard Skies</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 477 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ 영상</a></sub><br>
 <sub>fal과 Astra 6.3으로 만든 키보드 탈출 게임. 오래 달릴수록 더 빨라집니다. 오픈 소스입니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://lazyluigi.github.io/Rubcraft/"><img src="../assets/gifs/417.gif" width="100%" alt="Rubcraft"></a><br>
 <b><a href="https://lazyluigi.github.io/Rubcraft/">Rubcraft</a></b><br>
-<sub>🆕 · <a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · ♥ 463 · <a href="https://x.com/theLazyLuigi/status/2132220618103992455">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · ♥ 472 · <a href="https://x.com/theLazyLuigi/status/2132220618103992455">▶ 영상</a></sub><br>
 <sub>Barovia 영상을 본 아들이 "아빠, Minecraft를… 더 예쁘게 만들어 줄 수 있어?"라고 물었다. GPT-6.3 Astra와 몇 시간 작업한 끝에 아들의 폰에 설치됐다. 설치 가능한 PWA로 오프라인에서도 플레이할 수 있다.</sub><br>
 <sub><a href="https://github.com/LazyLuigi/Rubcraft">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://slop.cc/smoov"><img src="../assets/gifs/340.gif" width="100%" alt="Smoove Hollow"></a><br>
+<b><a href="https://slop.cc/smoov">Smoove Hollow</a></b><br>
+<sub>🆕 · <a href="https://x.com/boneGPT">@boneGPT</a> · ♥ 462 · <a href="https://x.com/boneGPT/status/2132173400059564392">▶ 영상</a></sub><br>
+<sub>제작자가 Astra 6.3에게 밤새 맡겼더니 아침에 완전히 플레이 가능한 게임이 나와 있었습니다. 5개 지구, 40개 기차역, 우정과 개인 퀘스트가 있는 이웃 10명, 낮밤과 날씨 변화, 석탄 채굴 경제, 낚시, 농사, 반려동물 입양, 그리고 볼링, 미니 골프, 핀볼 등 수많은 미니게임.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://slop.cc/smoov"><img src="../assets/gifs/340.gif" width="100%" alt="Smoove Hollow"></a><br>
-<b><a href="https://slop.cc/smoov">Smoove Hollow</a></b><br>
-<sub>🆕 · <a href="https://x.com/boneGPT">@boneGPT</a> · ♥ 461 · <a href="https://x.com/boneGPT/status/2132173400059564392">▶ 영상</a></sub><br>
-<sub>제작자가 Astra 6.3에게 밤새 맡겼더니 아침에 완전히 플레이 가능한 게임이 나와 있었습니다. 5개 지구, 40개 기차역, 우정과 개인 퀘스트가 있는 이웃 10명, 낮밤과 날씨 변화, 석탄 채굴 경제, 낚시, 농사, 반려동물 입양, 그리고 볼링, 미니 골프, 핀볼 등 수많은 미니게임.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="../assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
-<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 448 · <a href="https://x.com/prasenx/status/2131745326801498354">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 452 · <a href="https://x.com/prasenx/status/2131745326801498354">▶ 영상</a></sub><br>
 <sub>3D 모델 없이 three.js로 만든, 직접 운전할 수 있는 눈 덮인 산길. 월 $20 ChatGPT 요금제로 44분이 걸렸고 5시간 한도를 모두 썼습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -248,38 +282,59 @@
 <sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 385 · <a href="https://x.com/RezAIT00/status/2131483644208496761">▶ 영상</a></sub><br>
 <sub>xhigh와 fast로 19분 만에 만든 마인크래프트. 제작자의 사용량은 거의 줄지 않았습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://thin-ice-snowclub.love.chatgpt.site/"><img src="../assets/gifs/289.gif" width="100%" alt="THIN ICE"></a><br>
 <b><a href="https://thin-ice-snowclub.love.chatgpt.site/">THIN ICE</a></b><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 353 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 366 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ 영상</a></sub><br>
 <sub>GPT 6.3이 Codex로 7시간 반 동안 만들었고, 같은 스레드에서 시네마틱 트레일러도 렌더링했습니다. 네 겹의 얼음 위에서 최대 49개의 봇과 맞서며, 한 걸음마다 바닥이 갈라집니다. 마지막까지 살아남으세요. 의상 16종, 아레나 4개, PC와 휴대폰에서 무료입니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="http://yanliu.life-benchmark.com"><img src="../assets/gifs/422.gif" width="100%" alt="Yanliu — 용을 소환하는 선협 게임"></a><br>
+<b><a href="http://yanliu.life-benchmark.com">Yanliu — 용을 소환하는 선협 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/elidlicom">@elidlicom</a> · ♥ 352 · <a href="https://x.com/elidlicom/status/2132486090645000647">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra로 만든, 브라우저에서 즐기는 3D 선협 게임. 아침 시장에서 비검을 타고 날아올라 돌다리 위를 스치고, 폭포를 따라 산꼭대기의 종까지 간다. 종을 울려 황금 용을 불러내고 그 위에 올라 산을 넘는다. 돌아올 때쯤이면 밤이 되어 강에서 천등이 떠오른다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://racing.sideprojects.fun"><img src="../assets/gifs/383.gif" width="100%" alt="Race My City"></a><br>
 <b><a href="https://racing.sideprojects.fun">Race My City</a></b><br>
-<sub>🆕 · <a href="https://x.com/abhagsain">@abhagsain</a> · ♥ 347 · <a href="https://x.com/abhagsain/status/2131659049246581024">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/abhagsain">@abhagsain</a> · ♥ 348 · <a href="https://x.com/abhagsain/status/2131659049246581024">▶ 영상</a></sub><br>
 <sub>제작자는 GPT 6.3에게 두바이 도로를 달리는 오픈월드 레이싱 게임을 만들라고 하고 자리를 떴다. 6시간 만에 TypeScript, three.js, WebGL로 완성: OpenStreetMap 데이터, Blender로 만든 497개 지역의 건물과 차, 레이스 이벤트, 드리프트 모드, 온라인 멀티플레이까지. 폰과 웹 모두에서 돌아간다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.spawn.co/@aianddesign/godspeed"><img src="../assets/gifs/367.gif" width="100%" alt="GODSPEED"></a><br>
-<b><a href="https://www.spawn.co/@aianddesign/godspeed">GODSPEED</a></b><br>
-<sub>🆕 · <a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 316 · <a href="https://x.com/AIandDesign/status/2132262707709751618">▶ 영상</a></sub><br>
-<sub>제작자가 처음부터 직접 만든 첫 Spawn 7 게임으로, Astra 6.3를 통해 Blender에서 대규모 모델링을 했습니다. Jet Set Radio Future와 Subway Surfers에 리듬 게임을 살짝 얹은 느낌. 한 번에 끝낸 것도, 수십억 토큰을 태운 것도 아니고 $100 OpenAI 요금제만 썼습니다.</sub>
+<a href="https://hellrally-by-jav.vercel.app/"><img src="../assets/gifs/423.gif" width="100%" alt="HELLRALLY • Combat Racing"></a><br>
+<b><a href="https://hellrally-by-jav.vercel.app/">HELLRALLY • Combat Racing</a></b><br>
+<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 336 · <a href="https://x.com/javpixel_art/status/2132507591414554981">▶ 영상</a></sub><br>
+<sub>Hot Wheels와 헤비메탈의 만남: 헤비메탈과 90년대 감성을 바탕으로 한 빠른 템포의 레이싱 게임. Astra 6.3와 three.js로 만들었고, 곡은 Suno, 효과음은 ElevenLabs로 만들었다. 브라우저에서 부드럽게 돌아간다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://low-sun-five.vercel.app/"><img src="../assets/gifs/463.gif" width="100%" alt="Low Sun 3.0"></a><br>
+<b><a href="https://low-sun-five.vercel.app/">Low Sun 3.0</a></b><br>
+<sub>🆕 · <a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 327 · <a href="https://x.com/OdinLovis/status/2132738320530919862">▶ 영상</a></sub><br>
+<sub>《Burnout》에서 영감을 받은 레이싱 게임. 제작자가 직접 만든 엔진 위에 GLSL을 잔뜩 써서 만들었고, 휴대폰 브라우저에서도 돌아간다. fal과 Astra 6.3으로 제작, 코드 공개.</sub><br>
+<sub><a href="https://github.com/lovisdotio/low-sun">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://www.spawn.co/@aianddesign/godspeed"><img src="../assets/gifs/367.gif" width="100%" alt="GODSPEED"></a><br>
+<b><a href="https://www.spawn.co/@aianddesign/godspeed">GODSPEED</a></b><br>
+<sub>🆕 · <a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 322 · <a href="https://x.com/AIandDesign/status/2132262707709751618">▶ 영상</a></sub><br>
+<sub>제작자가 처음부터 직접 만든 첫 Spawn 7 게임으로, Astra 6.3를 통해 Blender에서 대규모 모델링을 했습니다. Jet Set Radio Future와 Subway Surfers에 리듬 게임을 살짝 얹은 느낌. 한 번에 끝낸 것도, 수십억 토큰을 태운 것도 아니고 $100 OpenAI 요금제만 썼습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini: A seaside 7-Eleven"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html">Konbini: A seaside 7-Eleven</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 299 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 307 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ 영상</a></sub><br>
 <sub>Astra 6.3으로 처음 Blender를 써 보며 만든 작은 게임. 장면 전체와 캐릭터를 모델이 직접 설계했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="../assets/gifs/080.gif" width="100%" alt="Pocket QB"></a><br>
 <b><a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/">Pocket QB</a></b><br>
-<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 266 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 270 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ 영상</a></sub><br>
 <sub>3점 뒤진 채 남은 시간 1:48, 타임아웃 두 번, 남은 거리 70야드. 매일 새로운 도전이 나오는 쿼터백 미니 게임.</sub>
 </td>
 <td width="33%" valign="top">
@@ -287,6 +342,12 @@
 <b><a href="https://pocketatlas.vercel.app/play">Pocket Atlas — 300개 지도 위의 포켓볼</a></b><br>
 <sub><a href="https://x.com/yorkeccak">@yorkeccak</a> · ♥ 264 · <a href="https://x.com/yorkeccak/status/2131731409853370508">▶ 영상</a></sub><br>
 <sub>작성자가 GPT-6.3 Astra에게 “X에서 유행할 브라우저 게임을 만들어 줘”라고 요청했더니, 나라들을 당구대로 바꿔 놓았습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://overslop.nathanschroeder.dev"><img src="../assets/gifs/425.gif" width="100%" alt="OVERSLOP — Endless Arena"></a><br>
+<b><a href="https://overslop.nathanschroeder.dev">OVERSLOP — Endless Arena</a></b><br>
+<sub>🆕 · <a href="https://x.com/nater02">@nater02</a> · ♥ 247 · <a href="https://x.com/nater02/status/2132513214852456497">▶ 영상</a></sub><br>
+<sub>GPT Astra 6.3로 만든 주말 소규모 프로젝트가 놀랄 만큼 중독성 있는 로그라이크 FPS가 되었다. 30라운드 이상까지 가 보길 바란다.</sub>
 </td>
 </tr>
 <tr>
@@ -299,22 +360,42 @@
 <td width="33%" valign="top">
 <a href="https://windupbay.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Windup Bay"></a><br>
 <b><a href="https://windupbay.vercel.app/">Windup Bay</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 223 · <a href="https://x.com/DeryaTR_/status/2131878174145528269">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 225 · <a href="https://x.com/DeryaTR_/status/2131878174145528269">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 만든 레이싱 게임으로, 자동차 자체가 RPG 캐릭터입니다. 차를 모으고 레벨업하고, 성능을 커스터마이즈하고, 영구 진화를 해금할 수 있습니다. 레이스마다 새로운 능력을 얻을 수 있습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://cloverwind-farm.dzambrini.chatgpt.site"><img src="../assets/gifs/471.gif" width="100%" alt="Cloverwind Farm"></a><br>
+<b><a href="https://cloverwind-farm.dzambrini.chatgpt.site">Cloverwind Farm</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 223 · <a href="https://x.com/DanielZambrini/status/2132628939176620431">▶ 영상</a></sub><br>
+<sub>《스타듀 밸리》와 《파밍 시뮬레이터》의 만남. Astra 6.3이 persistent 모드에서 프롬프트 몇 개로 3시간도 안 걸려 만들었다. 영상을 포함한 모든 에셋은 모델이 생성했고, 사운드는 ElevenLabs.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="../assets/gifs/112.gif" width="100%" alt="Whisker Bay"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay">Whisker Bay</a></b><br>
 <sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 218 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ 영상</a></sub><br>
 <sub>한 시간 만에 원샷으로 만든 오픈 월드 고양이 시뮬레이터. 모델이 게임플레이 영상도 직접 녹화했습니다.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://github.com/keijiro/astra-cryptbound"><img src="../assets/gifs/290.gif" width="100%" alt="Cryptbound"></a><br>
+<b><a href="https://github.com/keijiro/astra-cryptbound">Cryptbound</a></b><br>
+<sub><a href="https://x.com/_kzr">@_kzr</a> · ♥ 216 · <a href="https://x.com/_kzr/status/2132026125111230725">▶ 영상</a></sub><br>
+<sub>이전과 같은 프롬프트로 GPT-6.3 Astra를 테스트했고, 에셋은 Unity CLI Generator에서 가져왔습니다. 작성자는 장면 구성과 룩 디벨롭먼트에 강하고, 자신이 만든 원샷 프로토타입 중 가장 보기 좋다고 평가하지만 게임플레이는 다소 평범하다고 합니다. 프롬프트와 자료는 저장소에 있습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://imminence-game.netlify.app/"><img src="../assets/gifs/475.gif" width="100%" alt="Imminence"></a><br>
+<b><a href="https://imminence-game.netlify.app/">Imminence</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 215 · <a href="https://x.com/emollick/status/2132702949541618061">▶ 영상</a></sub><br>
+<sub>프롬프트: "Imminence에 관한 게임을 만들어 줘. 아주 크고 아주 이상한 일이 벌어지고 있어...." 한 번에 생성. 제작자는 6.3의 강점(3D, 코딩, 콘셉트)과 특이한 버릇(종소리와 메아리를 좋아하고, 글과 플롯은 약함)이 잘 드러난다고 한다.</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="http://yanliu.life-benchmark.com"><img src="../assets/gifs/422.gif" width="100%" alt="Yanliu — 용을 소환하는 선협 게임"></a><br>
-<b><a href="http://yanliu.life-benchmark.com">Yanliu — 용을 소환하는 선협 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/elidlicom">@elidlicom</a> · ♥ 214 · <a href="https://x.com/elidlicom/status/2132486090645000647">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra로 만든, 브라우저에서 즐기는 3D 선협 게임. 아침 시장에서 비검을 타고 날아올라 돌다리 위를 스치고, 폭포를 따라 산꼭대기의 종까지 간다. 종을 울려 황금 용을 불러내고 그 위에 올라 산을 넘는다. 돌아올 때쯤이면 밤이 되어 강에서 천등이 떠오른다.</sub>
+<a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley: Ski Resort Tycoon"></a><br>
+<b><a href="https://summit-valley.vercel.app/">Summit Valley: Ski Resort Tycoon</a></b><br>
+<sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 210 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ 영상</a></sub><br>
+<sub>하룻밤에 만든 게임: 슬로프와 리프트를 설계하고, 내가 만든 슬로프를 1인칭으로 타고, 재무와 목표를 관리합니다. 스키어마다 저마다의 욕구가 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://spawn.co/@robot/wake-up"><img src="../assets/gifs/025.gif" width="100%" alt="Wake Up"></a><br>
@@ -323,37 +404,23 @@
 <sub>2027년의 인간 창의성은 어떤 모습일지 묻자, 모델이 게임으로 답했습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://summit-valley.vercel.app/"><img src="../assets/gifs/026.gif" width="100%" alt="Summit Valley: Ski Resort Tycoon"></a><br>
-<b><a href="https://summit-valley.vercel.app/">Summit Valley: Ski Resort Tycoon</a></b><br>
-<sub><a href="https://x.com/nateliason">@nateliason</a> · ♥ 209 · <a href="https://x.com/nateliason/status/2131740942574973122">▶ 영상</a></sub><br>
-<sub>하룻밤에 만든 게임: 슬로프와 리프트를 설계하고, 내가 만든 슬로프를 1인칭으로 타고, 재무와 목표를 관리합니다. 스키어마다 저마다의 욕구가 있습니다.</sub>
+<a href="https://startupkid.space.fast/"><img src="../assets/gifs/038.gif" width="100%" alt="Startup Kid: Maple Lane"></a><br>
+<b><a href="https://startupkid.space.fast/">Startup Kid: Maple Lane</a></b><br>
+<sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 207 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ 영상</a></sub><br>
+<sub>동네 가게를 다루는 아이들용 스타듀 밸리 풍 게임. 제작자는 토큰이 바닥날 때까지 밤새 만들게 두었습니다.</sub>
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://github.com/keijiro/astra-cryptbound"><img src="../assets/gifs/290.gif" width="100%" alt="Cryptbound"></a><br>
-<b><a href="https://github.com/keijiro/astra-cryptbound">Cryptbound</a></b><br>
-<sub><a href="https://x.com/_kzr">@_kzr</a> · ♥ 209 · <a href="https://x.com/_kzr/status/2132026125111230725">▶ 영상</a></sub><br>
-<sub>이전과 같은 프롬프트로 GPT-6.3 Astra를 테스트했고, 에셋은 Unity CLI Generator에서 가져왔습니다. 작성자는 장면 구성과 룩 디벨롭먼트에 강하고, 자신이 만든 원샷 프로토타입 중 가장 보기 좋다고 평가하지만 게임플레이는 다소 평범하다고 합니다. 프롬프트와 자료는 저장소에 있습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://startupkid.space.fast/"><img src="../assets/gifs/038.gif" width="100%" alt="Startup Kid: Maple Lane"></a><br>
-<b><a href="https://startupkid.space.fast/">Startup Kid: Maple Lane</a></b><br>
-<sub><a href="https://x.com/itsdavemartin">@itsdavemartin</a> · ♥ 206 · <a href="https://x.com/itsdavemartin/status/2131731302869336080">▶ 영상</a></sub><br>
-<sub>동네 가게를 다루는 아이들용 스타듀 밸리 풍 게임. 제작자는 토큰이 바닥날 때까지 밤새 만들게 두었습니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://astraboy-sky-circuit.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Astra Boy: Sky Circuit"></a><br>
 <b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy: Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 194 · <a href="https://x.com/fal/status/2131547952401309803">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/fal">@fal</a> · ♥ 196 · <a href="https://x.com/fal/status/2131547952401309803">▶ 영상</a></sub><br>
 <sub>fal MCP를 쓴 Codex가 콘셉트 아트를 생성한 뒤, Blender에서 게임 캐릭터를 모델링, 리깅, 애니메이션했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/skybreak/"><img src="../assets/gifs/349.gif" width="100%" alt="Skybreak"></a><br>
 <b><a href="https://millzach.github.io/skybreak/">Skybreak</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 192 · <a href="https://x.com/ZryMiller/status/2131918853018144772">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 193 · <a href="https://x.com/ZryMiller/status/2131918853018144772">▶ 영상</a></sub><br>
 <sub>Astra 6.3가 만든 드래곤볼 Z 풍의 본격 격투 게임. 제작자는 플레이감이 잘 다듬어졌다고 말합니다. 8시간이 조금 안 걸렸고 $500 요금제 사용량의 약 5%를 썼으며, three.js로 브라우저에서 완전히 실행됩니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -361,12 +428,6 @@
 <b><a href="https://gigabitgamelab.com/arcade/play/stellar-prompt/">Stellar Prompt</a></b><br>
 <sub><a href="https://x.com/gigabit_million">@gigabit_million</a> · ♥ 183 · <a href="https://x.com/gigabit_million/status/2131601732006486331">▶ 영상</a></sub><br>
 <sub>가챠 뽑기 애니메이션을 가볍게 요청했다가 나온, ChatGPT 모델을 테마로 한 별의 정령 소환 게임.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://hellrally-by-jav.vercel.app/"><img src="../assets/gifs/423.gif" width="100%" alt="HELLRALLY • Combat Racing"></a><br>
-<b><a href="https://hellrally-by-jav.vercel.app/">HELLRALLY • Combat Racing</a></b><br>
-<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 182 · <a href="https://x.com/javpixel_art/status/2132507591414554981">▶ 영상</a></sub><br>
-<sub>Hot Wheels와 헤비메탈의 만남: 헤비메탈과 90년대 감성을 바탕으로 한 빠른 템포의 레이싱 게임. Astra 6.3와 three.js로 만들었고, 곡은 Suno, 효과음은 ElevenLabs로 만들었다. 브라우저에서 부드럽게 돌아간다.</sub>
 </td>
 </tr>
 <tr>
@@ -383,39 +444,39 @@
 <sub>Team Fortress 2의 손맛을 원한 얼리 테스터가 만든 6대6 로봇 슈터.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://kevintngo.github.io/stay-tuned/"><img src="../assets/gifs/030.gif" width="100%" alt="Stay Tuned"></a><br>
+<b><a href="https://kevintngo.github.io/stay-tuned/">Stay Tuned</a></b><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 157 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ 영상</a></sub><br>
+<sub>fal과 Astra 6.3으로 30분 만에 만든 백룸 카툰 호러 게임. 오픈 소스입니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://sora.fayazahmed.com/"><img src="../assets/gifs/258.gif" width="100%" alt="Sora · Dream Flight"></a><br>
 <b><a href="https://sora.fayazahmed.com/">Sora · Dream Flight</a></b><br>
 <sub><a href="https://x.com/fayazara">@fayazara</a> · ♥ 157 · <a href="https://x.com/fayazara/status/2131825089796825113">▶ 영상</a></sub><br>
 <sub>제작자가 몇 년째 쓰던 휴대폰 배경화면을 Astra 6.3에게 게임으로 만들어 달라고 했다. 그는 이 모델이 3D를 정말 잘한다고 말한다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://kevintngo.github.io/stay-tuned/"><img src="../assets/gifs/030.gif" width="100%" alt="Stay Tuned"></a><br>
-<b><a href="https://kevintngo.github.io/stay-tuned/">Stay Tuned</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 156 · <a href="https://x.com/kevin_t_ngo/status/2131618841864343621">▶ 영상</a></sub><br>
-<sub>fal과 Astra 6.3으로 30분 만에 만든 백룸 카툰 호러 게임. 오픈 소스입니다.</sub>
+<a href="http://tractor.gimeno.dev"><img src="../assets/gifs/426.gif" width="100%" alt="Caballón Orbital"></a><br>
+<b><a href="http://tractor.gimeno.dev">Caballón Orbital</a></b><br>
+<sub>🆕 · <a href="https://x.com/SergioGMN">@SergioGMN</a> · ♥ 147 · <a href="https://x.com/SergioGMN/status/2132551155377144056">게시물</a></sub><br>
+<sub>제작자는 게임이라기보다 데모에 가깝고, 토큰의 절반은 최종 보스에 썼다고 말한다(도달까지 약 10분). 모두 GPT 6.3 Astra로 48시간도 안 되어 개발했다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sepehr071.github.io/interstellar-tars/"><img src="../assets/gifs/292.gif" width="100%" alt="Hard Dock • Endurance"></a><br>
 <b><a href="https://sepehr071.github.io/interstellar-tars/">Hard Dock • Endurance</a></b><br>
-<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 144 · <a href="https://x.com/looper_in_time/status/2132028190524621077">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/looper_in_time">@looper_in_time</a> · ♥ 145 · <a href="https://x.com/looper_in_time/status/2132028190524621077">▶ 영상</a></sub><br>
 <sub>《인터스텔라》의 도킹 장면을 전적으로 GPT-6.3 Astra만으로 플레이 가능한 3D 게임으로 만들었습니다. 외부 API 없이 전부 브라우저에서 실행됩니다. 68RPM 회전, 영화와 같은 정확한 수치, 완전 수동 비행 조작을 갖췄습니다.</sub><br>
 <sub><a href="https://github.com/sepehr071/interstellar-tars">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://lambent-frangollo-b5122a.netlify.app"><img src="../assets/gifs/253.gif" width="100%" alt="Windloom Ridge"></a><br>
-<b><a href="https://lambent-frangollo-b5122a.netlify.app">Windloom Ridge</a></b><br>
-<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · ♥ 137 · <a href="https://x.com/YFeng2022/status/2131673569138479267">▶ 영상</a></sub><br>
-<sub>2시간 40분 만에 만든 완성형 3D 게임. 레벨을 자유롭게 추가할 수 있고 외부 에셋은 전혀 쓰지 않았다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://overslop.nathanschroeder.dev"><img src="../assets/gifs/425.gif" width="100%" alt="OVERSLOP — Endless Arena"></a><br>
-<b><a href="https://overslop.nathanschroeder.dev">OVERSLOP — Endless Arena</a></b><br>
-<sub>🆕 · <a href="https://x.com/nater02">@nater02</a> · ♥ 137 · <a href="https://x.com/nater02/status/2132513214852456497">▶ 영상</a></sub><br>
-<sub>GPT Astra 6.3로 만든 주말 소규모 프로젝트가 놀랄 만큼 중독성 있는 로그라이크 FPS가 되었다. 30라운드 이상까지 가 보길 바란다.</sub>
+<a href="https://lambent-frangollo-b5122a.netlify.app"><img src="../assets/gifs/253.gif" width="100%" alt="Windloom Ridge"></a><br>
+<b><a href="https://lambent-frangollo-b5122a.netlify.app">Windloom Ridge</a></b><br>
+<sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · ♥ 138 · <a href="https://x.com/YFeng2022/status/2131673569138479267">▶ 영상</a></sub><br>
+<sub>2시간 40분 만에 만든 완성형 3D 게임. 레벨을 자유롭게 추가할 수 있고 외부 에셋은 전혀 쓰지 않았다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="../assets/gifs/045.gif" width="100%" alt="LAST LIGHT: MANHATTAN"></a><br>
@@ -426,21 +487,21 @@
 <td width="33%" valign="top">
 <a href="https://skyrift.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/048.gif" width="100%" alt="SKYRIFT"></a><br>
 <b><a href="https://skyrift.lucian-sw-kim.chatgpt.site">SKYRIFT</a></b><br>
-<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 113 · <a href="https://x.com/lucian__03/status/2131674140650426604">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 114 · <a href="https://x.com/lucian__03/status/2131674140650426604">▶ 영상</a></sub><br>
 <sub>프롬프트 한 줄(가장 자신 있는 Three.js 게임을 단일 HTML 파일로 만들어라)로 24분 만에 완성한 3D 비행 타임어택. 이미지도 외부 모델도 없습니다. 기체, 수면 반사, 폭포, 행성이 모두 코드입니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="http://tractor.gimeno.dev"><img src="../assets/gifs/426.gif" width="100%" alt="Caballón Orbital"></a><br>
-<b><a href="http://tractor.gimeno.dev">Caballón Orbital</a></b><br>
-<sub>🆕 · <a href="https://x.com/SergioGMN">@SergioGMN</a> · ♥ 100 · <a href="https://x.com/SergioGMN/status/2132551155377144056">게시물</a></sub><br>
-<sub>제작자는 게임이라기보다 데모에 가깝고, 토큰의 절반은 최종 보스에 썼다고 말한다(도달까지 약 10분). 모두 GPT 6.3 Astra로 48시간도 안 되어 개발했다.</sub>
+<a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros"><img src="../assets/gifs/442.gif" width="100%" alt="Parkour With Guns"></a><br>
+<b><a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros">Parkour With Guns</a></b><br>
+<sub>🆕 · <a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 106 · <a href="https://x.com/Andrew_Blumson/status/2132526936601551122">▶ 영상</a></sub><br>
+<sub>제작자는 Subway Surfers처럼 스와이프 제스처로 즐기는 온레일 모바일 게임을, 베끼지 않고 만들고 싶었다. Astra 6.3를 쓴 Codex가 Spawn에서 15시간 동안 돌아 완성했다. 최고 점수와 최단 클리어 리더보드가 있고, 노미스 스테이지에는 별도 리더보드와 보너스 장비가 있다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://typegpu-kit-slipstream.vercel.app/"><img src="../assets/gifs/035.gif" width="100%" alt="Slipstream"></a><br>
 <b><a href="https://typegpu-kit-slipstream.vercel.app/">Slipstream</a></b><br>
-<sub><a href="https://x.com/reczko_konrad">@reczko_konrad</a> · ♥ 99 · <a href="https://x.com/reczko_konrad/status/2131610510432842090">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/reczko_konrad">@reczko_konrad</a> · ♥ 100 · <a href="https://x.com/reczko_konrad/status/2131610510432842090">▶ 영상</a></sub><br>
 <sub>TypeGPU Kit로 만든 비행 게임. 휴대폰이 조종간이고, 게임과 컨트롤러가 모두 브라우저에서 돌며 WebRTC로 통신합니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -464,18 +525,39 @@
 <sub>GPT 6.3 Astra로 만든 게임입니다. 게시자는 주말에 해 보기 가장 웃긴 게임이라고 말합니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://georgevibing.github.io/somewhere-in-the-clouds/"><img src="../assets/gifs/446.gif" width="100%" alt="Somewhere in the Clouds"></a><br>
+<b><a href="https://georgevibing.github.io/somewhere-in-the-clouds/">Somewhere in the Clouds</a></b><br>
+<sub>🆕 · <a href="https://x.com/georgevibing">@georgevibing</a> · ♥ 74 · <a href="https://x.com/georgevibing/status/2132538490071994711">▶ 영상</a></sub><br>
+<sub>Astra 6.3의 3D 능력을 시험하며 만든 작은 비행 시뮬레이터 데모. 브라우저에서 실행된다. Three.js, WebGPU, TypeScript, 출력 토큰 약 150만, MIT 라이선스.</sub><br>
+<sub><a href="https://github.com/georgevibing/somewhere-in-the-clouds">소스 코드</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/"><img src="../assets/gifs/047.gif" width="100%" alt="Mitsubachi Biyori"></a><br>
 <b><a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/">Mitsubachi Biyori</a></b><br>
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 69 · <a href="https://x.com/studio_yebisu/status/2131575108435378494">▶ 영상</a></sub><br>
 <sub>휴대폰에서도 플레이되는 작은 원샷 게임. 제작자가 답글에 프롬프트를 공유했습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://iron-harbor-city.notf0208.chatgpt.site/"><img src="../assets/gifs/036.gif" width="100%" alt="Iron Harbor City: Destruction Lab"></a><br>
 <b><a href="https://iron-harbor-city.notf0208.chatgpt.site/">Iron Harbor City: Destruction Lab</a></b><br>
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 68 · <a href="https://x.com/notf/status/2131562506388955328">▶ 영상</a></sub><br>
 <sub>게임 엔진도 물리 라이브러리도 없습니다. 건물을 때려 부수고 잔해를 집어 던지면 더 잘게 부서집니다. 파괴 물리는 Rust로 직접 작성했습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gta.finiyang.com"><img src="../assets/gifs/429.gif" width="100%" alt="Ocean Drive · Tide FM 87.6"></a><br>
+<b><a href="https://gta.finiyang.com">Ocean Drive · Tide FM 87.6</a></b><br>
+<sub>🆕 · <a href="https://x.com/FiniYang">@FiniYang</a> · ♥ 65 · <a href="https://x.com/FiniYang/status/2132442683826426055">▶ 영상</a></sub><br>
+<sub>제작자는 6.3 Astra에게 마이애미 Ocean Drive 장면을 세 가지 모드로 확장하게 했다. 운전하며 자유롭게 돌아다니고, 커피를 사고 엽서 사진을 찍는 모드, 마스터 테이프를 배달하는 60초 타임어택, 그리고 노란 스포츠카와의 1v1 레이스다. 거리의 60개 이상 3D 에셋은 Tripo 3D로 생성하고 Blender에서 다듬었으며, 전체 용량은 약 79MB로 브라우저에서 실행된다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://vesperborn.vercel.app/"><img src="../assets/gifs/312.gif" width="100%" alt="Vesperborn • 가라앉은 성가대"></a><br>
+<b><a href="https://vesperborn.vercel.app/">Vesperborn • 가라앉은 성가대</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 59 · <a href="https://x.com/Av1dlive/status/2132106300284878972">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra가 4시간 46분 동안 작업했고, Unreal, Blender, GPT-Image 2.6을 사용했습니다. 작성자는 게임 디자인 경험이 없고, 5시간과 프롬프트 하나만 주었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://four-gates-valley-v15.vercel.app/"><img src="../assets/gifs/352.gif" width="100%" alt="GPT Valley"></a><br>
@@ -492,36 +574,31 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://vesperborn.vercel.app/"><img src="../assets/gifs/312.gif" width="100%" alt="Vesperborn • 가라앉은 성가대"></a><br>
-<b><a href="https://vesperborn.vercel.app/">Vesperborn • 가라앉은 성가대</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 58 · <a href="https://x.com/Av1dlive/status/2132106300284878972">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra가 4시간 46분 동안 작업했고, Unreal, Blender, GPT-Image 2.6을 사용했습니다. 작성자는 게임 디자인 경험이 없고, 5시간과 프롬프트 하나만 주었습니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://rokumongames.com/play/apex-coast"><img src="../assets/gifs/428.gif" width="100%" alt="Rokumon Racing"></a><br>
 <b><a href="https://rokumongames.com/play/apex-coast">Rokumon Racing</a></b><br>
-<sub>🆕 · <a href="https://x.com/Sarut0biSasuke">@Sarut0biSasuke</a> · ♥ 57 · <a href="https://x.com/Sarut0biSasuke/status/2132138999632343248">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Sarut0biSasuke">@Sarut0biSasuke</a> · ♥ 58 · <a href="https://x.com/Sarut0biSasuke/status/2132138999632343248">▶ 영상</a></sub><br>
 <sub>제작자는 ChatGPT-6.3 Astra에 주황색 스포츠카 사진을 주고 레이싱 게임에 쓸 수 있는 Blender 모델을 요청했다. 첫 번째 차가 완성된 지 몇 시간 뒤, 그 차는 브라우저에서 2.8km 해안 서킷을 달리고 있었다. 지금은 각자 핸들링이 다른 6대의 차, 2개의 서킷, 5명의 AI 드라이버가 있으며 모두 three.js로 돌아간다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://gta.finiyang.com"><img src="../assets/gifs/429.gif" width="100%" alt="Ocean Drive · Tide FM 87.6"></a><br>
-<b><a href="https://gta.finiyang.com">Ocean Drive · Tide FM 87.6</a></b><br>
-<sub>🆕 · <a href="https://x.com/FiniYang">@FiniYang</a> · ♥ 57 · <a href="https://x.com/FiniYang/status/2132442683826426055">▶ 영상</a></sub><br>
-<sub>제작자는 6.3 Astra에게 마이애미 Ocean Drive 장면을 세 가지 모드로 확장하게 했다. 운전하며 자유롭게 돌아다니고, 커피를 사고 엽서 사진을 찍는 모드, 마스터 테이프를 배달하는 60초 타임어택, 그리고 노란 스포츠카와의 1v1 레이스다. 거리의 60개 이상 3D 에셋은 Tripo 3D로 생성하고 Blender에서 다듬었으며, 전체 용량은 약 79MB로 브라우저에서 실행된다.</sub>
+<a href="https://starknightt.github.io/volcano-run"><img src="../assets/gifs/438.gif" width="100%" alt="Volcano Run"></a><br>
+<b><a href="https://starknightt.github.io/volcano-run">Volcano Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 58 · <a href="https://x.com/prasenx/status/2132503976205852929">▶ 영상</a></sub><br>
+<sub>gpt 6.3 astra가 월 20달러 Plus 요금제로 32분 만에, 분화 중인 화산을 구조 헬리콥터로 통과하는 게임을 만들었다. 게임이 너무 쉽다고 하자 난이도를 더 높였다. three.js, 3D 모델 없음.</sub><br>
+<sub><a href="https://github.com/StarKnightt/volcano-run">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://remix.gg/g/city-havoc"><img src="../assets/gifs/393.gif" width="100%" alt="City Havoc"></a><br>
+<b><a href="https://remix.gg/g/city-havoc">City Havoc</a></b><br>
+<sub>🆕 · <a href="https://x.com/BLACKST0CK">@BLACKST0CK</a> · ♥ 56 · <a href="https://x.com/BLACKST0CK/status/2132272226779140312">▶ 영상</a></sub><br>
+<sub>Astra 6.3을 몇 시간 더 돌려 이펙트와 그래픽을 보강했다. 게임 전체 합계: 프롬프트 31개, 9.8 Agent 시간, 3.6억 토큰, API 기준 약 $223어치 연산.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://k2s1.github.io/paper-snow/"><img src="../assets/gifs/351.gif" width="100%" alt="Paper Snow"></a><br>
 <b><a href="https://k2s1.github.io/paper-snow/">Paper Snow</a></b><br>
-<sub>🆕 · <a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 52 · <a href="https://x.com/k2sbhai/status/2131773419624796487">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 53 · <a href="https://x.com/k2sbhai/status/2131773419624796487">▶ 영상</a></sub><br>
 <sub>한 번에 만든 게임: 1시간 38분, $25, 내려받은 에셋 없이 전부 코드로. 제작자는 결과가 기대만큼 좋지 않다고 인정합니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://remix.gg/g/city-havoc"><img src="../assets/gifs/393.gif" width="100%" alt="City Havoc"></a><br>
-<b><a href="https://remix.gg/g/city-havoc">City Havoc</a></b><br>
-<sub>🆕 · <a href="https://x.com/BLACKST0CK">@BLACKST0CK</a> · ♥ 52 · <a href="https://x.com/BLACKST0CK/status/2132272226779140312">▶ 영상</a></sub><br>
-<sub>Astra 6.3을 몇 시간 더 돌려 이펙트와 그래픽을 보강했다. 게임 전체 합계: 프롬프트 31개, 9.8 Agent 시간, 3.6억 토큰, API 기준 약 $223어치 연산.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://ancient-siege-playtest.petergostev.chatgpt.site/"><img src="../assets/gifs/260.gif" width="100%" alt="Ancient Siege"></a><br>
@@ -529,6 +606,12 @@
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 49 · <a href="https://x.com/petergostev/status/2131849657462456730">▶ 영상</a></sub><br>
 <sub>"게임할 시간이 부족하다고? 이제 두 게임을 한 번에": Dota와 Counter-Strike가 만난 5v5 브라우저 슈팅 게임. 오픈소스.</sub><br>
 <sub><a href="https://github.com/petergpt/ancient-siege">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/anstapnever/junkyard-titan"><img src="../assets/gifs/480.gif" width="100%" alt="Junkyard Titan"></a><br>
+<b><a href="https://github.com/anstapnever/junkyard-titan">Junkyard Titan</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 49 · <a href="https://x.com/anstapnever/status/2132548744600248796">▶ 영상</a></sub><br>
+<sub>Unreal, Tripo, Blender로 3.5시간 만에 만든 Unreal 게임. 로봇, 자동차, 바위 전부 Tripo로 만들었다.</sub>
 </td>
 </tr>
 <tr>
@@ -541,7 +624,7 @@
 <td width="33%" valign="top">
 <a href="https://artem-kaseka.github.io/become-the-wind/"><img src="../assets/gifs/434.gif" width="100%" alt="Become the Wind"></a><br>
 <b><a href="https://artem-kaseka.github.io/become-the-wind/">Become the Wind</a></b><br>
-<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 46 · <a href="https://x.com/sunset_evm/status/2131892092071027066">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 47 · <a href="https://x.com/sunset_evm/status/2131892092071027066">▶ 영상</a></sub><br>
 <sub>제작자가 GPT-6.3 Astra에게 바람이 되는 게임을 요청했더니, 바람에 반응하는 풀, 휘날리는 낙엽, 폭포, 볼류메트릭 구름이 있는 절차적 생성 세계 전체를 만들어냈다. 브라우저에서 실행된다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -555,8 +638,14 @@
 <td width="33%" valign="top">
 <a href="https://bonbon-rally.vercel.app/"><img src="../assets/gifs/299.gif" width="100%" alt="Bonbon Rally · 해질녘 비"></a><br>
 <b><a href="https://bonbon-rally.vercel.app/">Bonbon Rally · 해질녘 비</a></b><br>
-<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 43 · <a href="https://x.com/0xTanlang/status/2131949235105128635">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 44 · <a href="https://x.com/0xTanlang/status/2131949235105128635">▶ 영상</a></sub><br>
 <sub>GPT 6.3 Astra로 만든 캔디 스타일 레이싱 게임으로, 동적인 비와 안개, 젖은 도로 반사, 드리프트 파티클, 심지어 통통 튀는 토끼 귀까지 있습니다. 게임 전체가 9MB밖에 안 됩니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://nikolays.github.io/PGSimCity-NightShift/"><img src="../assets/gifs/358.gif" width="100%" alt="PGSimCity: Night Shift"></a><br>
+<b><a href="https://nikolays.github.io/PGSimCity-NightShift/">PGSimCity: Night Shift</a></b><br>
+<sub>🆕 · <a href="https://x.com/samokhvalov">@samokhvalov</a> · ♥ 43 · <a href="https://x.com/samokhvalov/status/2132127555016880192">▶ 영상</a></sub><br>
+<sub>Postgres 19의 새 기능을 배우도록 Astra 6.3가 만든 1인칭 게임. DBA 퀘스트를 풀면서 브라우저(WASM)에서 실제 Postgres 19에 SQL을 실행할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://heisei-game-castle.pages.dev"><img src="../assets/gifs/304.gif" width="100%" alt="HEISEI Game Castle"></a><br>
@@ -564,15 +653,15 @@
 <sub><a href="https://x.com/jigyodebug">@jigyodebug</a> · ♥ 42 · <a href="https://x.com/jigyodebug/status/2131909098488975433">▶ 영상</a></sub><br>
 <sub>헤이세이 세대라면 누구나 한 번쯤 했던 브라우저 게임을 GPT-6.3 Astra로 조정 포함 약 1시간 만에 리메이크했습니다. 헤이세이 원작과 레이와 리메이크, 총 6종이며 순위표가 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/og-warfare"><img src="../assets/gifs/114.gif" width="100%" alt="OG Warfare"></a><br>
 <b><a href="https://opengame.io/@fate/og-warfare">OG Warfare</a></b><br>
-<sub><a href="https://x.com/0xRishi">@0xRishi</a> · ♥ 41 · <a href="https://x.com/0xRishi/status/2131805386512507293">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/0xRishi">@0xRishi</a> · ♥ 40 · <a href="https://x.com/0xRishi/status/2131805386512507293">▶ 영상</a></sub><br>
 <sub>하룻밤 사이 6.3 Astra가 OG Snipes를 리믹스해 OG Warfare와 OG Shotties 두 개의 새 게임을 만들었고, 새 맵 24개와 새 무기 114개를 추가했습니다.</sub><br>
 <sub><a href="https://opengame.io/@fate/og-shotties">OG Shotties</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://astralinks.foxygnat6.chatgpt.site/"><img src="../assets/gifs/262.gif" width="100%" alt="AstraLinks"></a><br>
 <b><a href="https://astralinks.foxygnat6.chatgpt.site/">AstraLinks</a></b><br>
@@ -581,31 +670,25 @@
 <sub><a href="https://github.com/gnulnx/AstraLinks">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://nikolays.github.io/PGSimCity-NightShift/"><img src="../assets/gifs/358.gif" width="100%" alt="PGSimCity: Night Shift"></a><br>
-<b><a href="https://nikolays.github.io/PGSimCity-NightShift/">PGSimCity: Night Shift</a></b><br>
-<sub>🆕 · <a href="https://x.com/samokhvalov">@samokhvalov</a> · ♥ 38 · <a href="https://x.com/samokhvalov/status/2132127555016880192">▶ 영상</a></sub><br>
-<sub>Postgres 19의 새 기능을 배우도록 Astra 6.3가 만든 1인칭 게임. DBA 퀘스트를 풀면서 브라우저(WASM)에서 실제 Postgres 19에 SQL을 실행할 수 있습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://starknightt.github.io/volcano-run"><img src="../assets/gifs/438.gif" width="100%" alt="Volcano Run"></a><br>
-<b><a href="https://starknightt.github.io/volcano-run">Volcano Run</a></b><br>
-<sub>🆕 · <a href="https://x.com/prasenx">@prasenx</a> · ♥ 38 · <a href="https://x.com/prasenx/status/2132503976205852929">▶ 영상</a></sub><br>
-<sub>gpt 6.3 astra가 월 20달러 Plus 요금제로 32분 만에, 분화 중인 화산을 구조 헬리콥터로 통과하는 게임을 만들었다. 게임이 너무 쉽다고 하자 난이도를 더 높였다. three.js, 3D 모델 없음.</sub><br>
-<sub><a href="https://github.com/StarKnightt/volcano-run">소스 코드</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN"></a><br>
 <b><a href="https://pelicanrun.pages.dev">PELICAN RUN</a></b><br>
 <sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 36 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ 영상</a></sub><br>
 <sub>수년간 AI 벤치마크에서 자전거를 타 온 펠리컨이 마침내 자유를 얻습니다: AI 연구소에서 자전거로 탈출하는 3D 게임. 엔드리스 모드입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://afterburn-racing.vercel.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Afterburn · 로켓 레이싱"></a><br>
 <b><a href="https://afterburn-racing.vercel.app/">Afterburn · 로켓 레이싱</a></b><br>
-<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 33 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 34 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ 영상</a></sub><br>
 <sub>Astra 6.3이 Codex에서 31분 만에 만든 완성형 레이싱 게임입니다. 맵 5개, 로켓 부스트, 공중 플립이 있고 브라우저에서 실행됩니다. 주간 사용량은 100%에서 88%로 줄었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wy51ai.github.io/w-grid-rush/"><img src="../assets/gifs/356.gif" width="100%" alt="Grid Rush"></a><br>
+<b><a href="https://wy51ai.github.io/w-grid-rush/">Grid Rush</a></b><br>
+<sub>🆕 · <a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 34 · <a href="https://x.com/akokoi1/status/2132000989678825722">▶ 영상</a></sub><br>
+<sub>3시간, 8번의 반복으로 완성한 레이싱 게임. 오픈소스입니다. 방법: ChatGPT에서 3D 모델링 참고 이미지를 생성하고, Codex에서 Astra가 그걸 보고 모델을 만들게 한 뒤, 스크린샷을 다시 보내 피드백을 주고 반복합니다.</sub><br>
+<sub><a href="https://github.com/wy51ai/w-grid-rush">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bend-it-final-kick.paji-a.chatgpt.site/"><img src="../assets/gifs/347.gif" width="100%" alt="BEND IT!"></a><br>
@@ -628,19 +711,18 @@
 <sub>게임 출시를 기다리지 못한 제작자가 Astra 6.3으로 직접 다시 만들었다. 거의 한 번에 완성. 현재는 로컬 멀티플레이를 지원한다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://wy51ai.github.io/w-grid-rush/"><img src="../assets/gifs/356.gif" width="100%" alt="Grid Rush"></a><br>
-<b><a href="https://wy51ai.github.io/w-grid-rush/">Grid Rush</a></b><br>
-<sub>🆕 · <a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 32 · <a href="https://x.com/akokoi1/status/2132000989678825722">▶ 영상</a></sub><br>
-<sub>3시간, 8번의 반복으로 완성한 레이싱 게임. 오픈소스입니다. 방법: ChatGPT에서 3D 모델링 참고 이미지를 생성하고, Codex에서 Astra가 그걸 보고 모델을 만들게 한 뒤, 스크린샷을 다시 보내 피드백을 주고 반복합니다.</sub><br>
-<sub><a href="https://github.com/wy51ai/w-grid-rush">소스 코드</a></sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@25th/back-door/play"><img src="../assets/gifs/052.gif" width="100%" alt="Back Door"></a><br>
 <b><a href="https://www.spawn.co/@25th/back-door/play">Back Door</a></b><br>
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · ♥ 30 · <a href="https://x.com/25THPRMR/status/2131526072986460421">▶ 영상</a></sub><br>
 <sub>제작자가 원샷이라고 말하는, Spawn 위의 좀비 아레나 게임.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village"></a><br>
+<b><a href="https://koharu-village.pages.dev/">Koharu Village</a></b><br>
+<sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 30 · <a href="https://x.com/paarangatrai/status/2131496015996019057">▶ 영상</a></sub><br>
+<sub>프롬프트 한 줄로 만든 일본 마을 게임.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://web-app-100-site.pages.dev/apps/902/"><img src="../assets/gifs/355.gif" width="100%" alt="DARK BULLETS"></a><br>
@@ -649,17 +731,17 @@
 <sub>제작자는 GPT-6.3 Astra 덕분에 어린 시절의 아이디어가 현실이 됐다고 말합니다. 직접 만든, 혹은 만들게 한 첫 번째 게임입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village"></a><br>
-<b><a href="https://koharu-village.pages.dev/">Koharu Village</a></b><br>
-<sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 29 · <a href="https://x.com/paarangatrai/status/2131496015996019057">▶ 영상</a></sub><br>
-<sub>프롬프트 한 줄로 만든 일본 마을 게임.</sub>
+<a href="https://freefall-port-city.vercel.app/?v=15"><img src="../assets/gifs/398.gif" width="100%" alt="Freefall Protocol · Moon Tide"></a><br>
+<b><a href="https://freefall-port-city.vercel.app/?v=15">Freefall Protocol · Moon Tide</a></b><br>
+<sub>🆕 · <a href="https://x.com/RJasonHA">@RJasonHA</a> · ♥ 29 · <a href="https://x.com/RJasonHA/status/2132397276454633742">▶ 영상</a></sub><br>
+<sub>GPT 6.3 Astra로 만든 초능력자를 위한 도시: 처음부터 도시에서 가장 강한 사람으로 시작해, 초고속 이동, 소닉붐 비행, 건물을 뚫는 주먹, 슈퍼 점프, 활공, 달까지 날아가기가 가능하다. 1인칭 시점도 있다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="../assets/gifs/439.gif" width="100%" alt="Rexblade"></a><br>
 <b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site">Rexblade</a></b><br>
-<sub>🆕 · <a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · ♥ 28 · <a href="https://x.com/gadi_neelesh/status/2132376770200645834">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gadi_neelesh">@gadi_neelesh</a> · ♥ 29 · <a href="https://x.com/gadi_neelesh/status/2132376770200645834">▶ 영상</a></sub><br>
 <sub>제작자가 GPT 6.3 Astra에게 검으로 T-Rex와 싸우는 게임을 요청했더니, 첫 번째 플레이 가능한 버전이 한 번에 나왔다. 더 나아질 수 있지만 인상적이라고 한다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -669,24 +751,24 @@
 <sub>출시 예정작 Sandcastle을 20분 만에 해석한 작품. 제작자는 디테일은 원작과 다르지만 전체적인 효과는 인상적이라고 합니다. 런칭 영상은 모델이 10분 더 걸렸습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://freefall-port-city.vercel.app/?v=15"><img src="../assets/gifs/398.gif" width="100%" alt="Freefall Protocol · Moon Tide"></a><br>
-<b><a href="https://freefall-port-city.vercel.app/?v=15">Freefall Protocol · Moon Tide</a></b><br>
-<sub>🆕 · <a href="https://x.com/RJasonHA">@RJasonHA</a> · ♥ 26 · <a href="https://x.com/RJasonHA/status/2132397276454633742">▶ 영상</a></sub><br>
-<sub>GPT 6.3 Astra로 만든 초능력자를 위한 도시: 처음부터 도시에서 가장 강한 사람으로 시작해, 초고속 이동, 소닉붐 비행, 건물을 뚫는 주먹, 슈퍼 점프, 활공, 달까지 날아가기가 가능하다. 1인칭 시점도 있다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://www.spawn.co/@aianddesign/pulse-evolved"><img src="../assets/gifs/054.gif" width="100%" alt="PULSE//EVOLVED"></a><br>
 <b><a href="https://www.spawn.co/@aianddesign/pulse-evolved">PULSE//EVOLVED</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 25 · <a href="https://x.com/AIandDesign/status/2131562976297763316">▶ 영상</a></sub><br>
 <sub>제작자가 Rez에서 영감을 받은 자신의 리듬 슈터 Pulse Breach를 Astra 6.3에게 업그레이드해 달라고 했습니다. 한두 시간과 몇 차례 반복 끝에 나온 결과입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://utns3d.pages.dev/"><img src="../assets/gifs/240.gif" width="100%" alt="Under the Starry Night 3D"></a><br>
 <b><a href="https://utns3d.pages.dev/">Under the Starry Night 3D</a></b><br>
 <sub><a href="https://x.com/mito_dev">@mito_dev</a> · ♥ 25 · <a href="https://x.com/mito_dev/status/2131622937224749249">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra로 만든 간단한 3D 브라우저 게임으로, 모델의 벤치마크로 공유되었습니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://kids.zseven.cn/choir/"><img src="../assets/gifs/359.gif" width="100%" alt="Monster Choir"></a><br>
+<b><a href="https://kids.zseven.cn/choir/">Monster Choir</a></b><br>
+<sub>🆕 · <a href="https://x.com/kayshen_xu">@kayshen_xu</a> · ♥ 25 · <a href="https://x.com/kayshen_xu/status/2131942690866745535">▶ 영상</a></sub><br>
+<sub>6.3 Astra로 만든 어린이용 음악 게임: 스테이지를 클리어해 작은 몬스터 12마리를 모으세요. 저마다 목소리가 다르고, 화면을 탭해 나만의 노래를 만들 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://rs.devsecai.sh"><img src="../assets/gifs/057.gif" width="100%" alt="Rogue Signal"></a><br>
@@ -697,10 +779,10 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://kids.zseven.cn/choir/"><img src="../assets/gifs/359.gif" width="100%" alt="Monster Choir"></a><br>
-<b><a href="https://kids.zseven.cn/choir/">Monster Choir</a></b><br>
-<sub>🆕 · <a href="https://x.com/kayshen_xu">@kayshen_xu</a> · ♥ 24 · <a href="https://x.com/kayshen_xu/status/2131942690866745535">▶ 영상</a></sub><br>
-<sub>6.3 Astra로 만든 어린이용 음악 게임: 스테이지를 클리어해 작은 몬스터 12마리를 모으세요. 저마다 목소리가 다르고, 화면을 탭해 나만의 노래를 만들 수 있습니다.</sub>
+<a href="https://orbitrider.bilal.here"><img src="../assets/gifs/484.gif" width="100%" alt="Orbit Rider"></a><br>
+<b><a href="https://orbitrider.bilal.here">Orbit Rider</a></b><br>
+<sub>🆕 · <a href="https://x.com/bil0090">@bil0090</a> · ♥ 24 · <a href="https://x.com/bil0090/status/2132914924477186217">▶ 영상</a></sub><br>
+<sub>24시간 안에 전부 Astra의 Persistent로 만들었다. 처음엔 게임을 한 번에 생성했고, 이후 약 12번의 후속 요청으로 개선했다. 데모 영상까지 Astra가 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://racklab.eriktaveras.com/"><img src="../assets/gifs/073.gif" width="100%" alt="Racklab Tycoon"></a><br>
@@ -717,6 +799,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="../assets/gifs/443.gif" width="100%" alt="KOWLOON — 1인칭 호러 게임"></a><br>
+<b><a href="https://nailai-ai-dll.github.io/kowloon/">KOWLOON — 1인칭 호러 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/VIBEQUIRKLABS">@VIBEQUIRKLABS</a> · ♥ 23 · <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">▶ 영상</a></sub><br>
+<sub>1989년 구룡성채를 배경으로 한 1인칭 호러 게임. 설계와 제작을 모두 GPT-6.3 Astra가 했고, three.js로 만들었으며 지금은 오픈소스다.</sub><br>
+<sub><a href="https://github.com/Nailai-AI-DLL/kowloon">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://jiegex.com/tidefall/"><img src="../assets/gifs/063.gif" width="100%" alt="Tidefall 5v5"></a><br>
 <b><a href="https://jiegex.com/tidefall/">Tidefall 5v5</a></b><br>
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 22 · <a href="https://x.com/jev_chat/status/2131660559250862130">게시물</a></sub><br>
@@ -727,6 +816,20 @@
 <b><a href="http://agoeldi.com/alpenrush">Alpenrush • St. Gallen</a></b><br>
 <sub>🆕 · <a href="https://x.com/agoeldi">@agoeldi</a> · ♥ 22 · <a href="https://x.com/agoeldi/status/2131809366533865654">▶ 영상</a></sub><br>
 <sub>6.3 Astra가 제작자의 고향인 스위스 St. Gallen을 배경으로 한 GTA 풍 게임을 만들고, 아주 막연한 한 문장 프롬프트만으로 트레일러까지 만들었다. 그는 9살 때부터 영상을 편집해 왔지만, 이 트레일러는 스스로는 만들지 못했을 것이라고 한다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://veloce-iv.chuanhongli800.chatgpt.site"><img src="../assets/gifs/444.gif" width="100%" alt="VELOCE IV · Alpine Rain Race"></a><br>
+<b><a href="https://veloce-iv.chuanhongli800.chatgpt.site">VELOCE IV · Alpine Rain Race</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jackson77li">@Jackson77li</a> · ♥ 22 · <a href="https://x.com/Jackson77li/status/2132322185171886496">▶ 영상</a></sub><br>
+<sub>제작자가 Codex에 레이싱 게임 스크린샷을 보내자 GPT-6.3 Astra가 그것을 바탕으로 이 게임을 만들었다. 6위로 출발해 단 한 바퀴. 충돌 없이 1위를 차지할 수 있을까?</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://feiyan.chuanhongli800.chatgpt.site/"><img src="../assets/gifs/485.gif" width="100%" alt="飞檐 Feiyan — 강남 파쿠르"></a><br>
+<b><a href="https://feiyan.chuanhongli800.chatgpt.site/">飞檐 Feiyan — 강남 파쿠르</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jackson77li">@Jackson77li</a> · ♥ 22 · <a href="https://x.com/Jackson77li/status/2132736593031311857">▶ 영상</a></sub><br>
+<sub>중국판 《어쌔신 크리드》를 몇 년이나 기다리던 제작자가 GPT-6.3 Astra로 강남(장난)을 배경으로 한 3D 파쿠르 게임을 만들었다. 등반, 짚라인, 지붕 위 질주, 그리고 신념의 도약까지.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sunbreak-gt.vercel.app/"><img src="../assets/gifs/075.gif" width="100%" alt="SUNBREAK GT"></a><br>
@@ -744,38 +847,17 @@
 <sub>멀티플레이 사이버트럭 레이싱 게임: 오픈 월드 사이버펑크 도시를 탐험하고, 친구와 경주하고, 네온이 켜진 거리에서 180 mph까지 달립니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros"><img src="../assets/gifs/442.gif" width="100%" alt="Parkour With Guns"></a><br>
-<b><a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros">Parkour With Guns</a></b><br>
-<sub>🆕 · <a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 21 · <a href="https://x.com/Andrew_Blumson/status/2132526936601551122">▶ 영상</a></sub><br>
-<sub>제작자는 Subway Surfers처럼 스와이프 제스처로 즐기는 온레일 모바일 게임을, 베끼지 않고 만들고 싶었다. Astra 6.3를 쓴 Codex가 Spawn에서 15시간 동안 돌아 완성했다. 최고 점수와 최단 클리어 리더보드가 있고, 노미스 스테이지에는 별도 리더보드와 보너스 장비가 있다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://patch.gg/play/rehan/breakridge"><img src="../assets/gifs/059.gif" width="100%" alt="Breakridge"></a><br>
 <b><a href="https://patch.gg/play/rehan/breakridge">Breakridge</a></b><br>
 <sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 20 · <a href="https://x.com/rehan_shei/status/2131575007763660863">▶ 영상</a></sub><br>
 <sub>제작자의 주간 사용량 1% 미만으로 25분 만에 만들었고, 완전한 오픈 소스입니다. 같은 제작자가 원샷 작품 Starfall Vale도 올렸습니다.</sub><br>
 <sub><a href="https://patch.gg/rehan/starfall-vale">Starfall Vale</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://veloce-iv.chuanhongli800.chatgpt.site"><img src="../assets/gifs/444.gif" width="100%" alt="VELOCE IV · Alpine Rain Race"></a><br>
-<b><a href="https://veloce-iv.chuanhongli800.chatgpt.site">VELOCE IV · Alpine Rain Race</a></b><br>
-<sub>🆕 · <a href="https://x.com/Jackson77li">@Jackson77li</a> · ♥ 20 · <a href="https://x.com/Jackson77li/status/2132322185171886496">▶ 영상</a></sub><br>
-<sub>제작자가 Codex에 레이싱 게임 스크린샷을 보내자 GPT-6.3 Astra가 그것을 바탕으로 이 게임을 만들었다. 6위로 출발해 단 한 바퀴. 충돌 없이 1위를 차지할 수 있을까?</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://neko-22222.netlify.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Find 3 Cats!"></a><br>
 <b><a href="https://neko-22222.netlify.app/">Find 3 Cats!</a></b><br>
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 19 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 만든, 휴대폰에서 돌려 볼 수 있는 고양이. 그 안에 고양이 세 마리가 숨어 있습니다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://nailai-ai-dll.github.io/kowloon/"><img src="../assets/gifs/443.gif" width="100%" alt="KOWLOON — 1인칭 호러 게임"></a><br>
-<b><a href="https://nailai-ai-dll.github.io/kowloon/">KOWLOON — 1인칭 호러 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/VIBEQUIRKLABS">@VIBEQUIRKLABS</a> · ♥ 19 · <a href="https://x.com/VIBEQUIRKLABS/status/2132347918061609036">▶ 영상</a></sub><br>
-<sub>1989년 구룡성채를 배경으로 한 1인칭 호러 게임. 설계와 제작을 모두 GPT-6.3 Astra가 했고, three.js로 만들었으며 지금은 오픈소스다.</sub><br>
-<sub><a href="https://github.com/Nailai-AI-DLL/kowloon">소스 코드</a></sub>
 </td>
 </tr>
 <tr>
@@ -786,19 +868,25 @@
 <sub>제작자는 새 모델이 브라우저 게임을 만들게 해서 벤치마크합니다. 이것은 astra-6.3이 한 번에 만든 Set 버전입니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://shadow-lamp.hideki-builder.chatgpt.site"><img src="../assets/gifs/488.gif" width="100%" alt="The Magical Shadow Lamp"></a><br>
+<b><a href="https://shadow-lamp.hideki-builder.chatgpt.site">The Magical Shadow Lamp</a></b><br>
+<sub>🆕 · <a href="https://x.com/Hideki_Builder">@Hideki_Builder</a> · ♥ 18 · <a href="https://x.com/Hideki_Builder/status/2132474431754944872">▶ 영상</a></sub><br>
+<sub>Astra 6.3으로 만든 브라우저 퍼즐 게임. 도구의 위치와 각도를 바꾸고, 램프가 드리우는 그림자로 물건을 움직인다. 무료 플레이.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://riftfall.x402card.chatgpt.site"><img src="../assets/gifs/064.gif" width="100%" alt="WARVERSE"></a><br>
 <b><a href="https://riftfall.x402card.chatgpt.site">WARVERSE</a></b><br>
 <sub><a href="https://x.com/sciencedegens">@sciencedegens</a> · ♥ 17 · <a href="https://x.com/sciencedegens/status/2131693030810001428">▶ 영상</a></sub><br>
 <sub>Dota를 만들 수 있느냐고 묻자, 모델이 18분 뒤 브라우저용 3D Dota 풍 게임을 내놓았습니다: 영웅 5명, 스킬 20개, 3개 라인, 정글 캠프, 타워, 아이템 상점, 시야 안개, 디나이까지 있습니다. 이어 50경기를 시뮬레이션해 밸런스를 테스트했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tidal-post-voyage.yiq74773.chatgpt.site"><img src="../assets/gifs/068.gif" width="100%" alt="Tidal Post"></a><br>
 <b><a href="https://tidal-post-voyage.yiq74773.chatgpt.site">Tidal Post</a></b><br>
 <sub><a href="https://x.com/Litx4i">@Litx4i</a> · ♥ 16 · <a href="https://x.com/Litx4i/status/2131742486477607030">게시물</a></sub><br>
 <sub>제작자는 당신도 2단계를 완벽하게 클리어하지 못할 거라고 내기를 겁니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://remix.gg/g/drift-park-pro-1"><img src="../assets/gifs/072.gif" width="100%" alt="Drift Park Pro-1"></a><br>
 <b><a href="https://remix.gg/g/drift-park-pro-1">Drift Park Pro-1</a></b><br>
@@ -806,16 +894,9 @@
 <sub>Remix에서 만든 주차 게임: 30개 레벨, 더 똑똑해진 주차 판정, 초보자도 쉬운 드리프트 보조, 3가지 카메라 모드.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://georgevibing.github.io/somewhere-in-the-clouds/"><img src="../assets/gifs/446.gif" width="100%" alt="Somewhere in the Clouds"></a><br>
-<b><a href="https://georgevibing.github.io/somewhere-in-the-clouds/">Somewhere in the Clouds</a></b><br>
-<sub>🆕 · <a href="https://x.com/georgevibing">@georgevibing</a> · ♥ 15 · <a href="https://x.com/georgevibing/status/2132538490071994711">▶ 영상</a></sub><br>
-<sub>Astra 6.3의 3D 능력을 시험하며 만든 작은 비행 시뮬레이터 데모. 브라우저에서 실행된다. Three.js, WebGPU, TypeScript, 출력 토큰 약 150만, MIT 라이선스.</sub><br>
-<sub><a href="https://github.com/georgevibing/somewhere-in-the-clouds">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://jazz-solo.vercel.app/"><img src="../assets/gifs/264.gif" width="100%" alt="Jazz Solo"></a><br>
 <b><a href="https://jazz-solo.vercel.app/">Jazz Solo</a></b><br>
-<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 14 · <a href="https://x.com/gavinpurcell/status/2131652240817701081">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 15 · <a href="https://x.com/gavinpurcell/status/2131652240817701081">▶ 영상</a></sub><br>
 <sub>제작자가 전부터 원하던 조금 별난 재즈 음악 게임. 그가 Astra 6.3에서 놀란 점은 0에서 1까지 가는 속도다.</sub>
 </td>
 </tr>
@@ -833,10 +914,30 @@
 <sub>탭으로 즐기는 크레인 게임으로, 브라우저에서 실행되고 순위표가 있습니다. 작성자는 GPT-6.3 Astra와 함께 처음으로 Rust를 써 봤습니다. 3D 크레인과 경품이 기울어져 떨어지는 동작은 처음부터 직접 만들었습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://justinlll-rushfc.bonnylemur256.chatgpt.site/"><img src="../assets/gifs/490.gif" width="100%" alt="RUSH FC 3D"></a><br>
+<b><a href="https://justinlll-rushfc.bonnylemur256.chatgpt.site/">RUSH FC 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/Justin1219666">@Justin1219666</a> · ♥ 14 · <a href="https://x.com/Justin1219666/status/2132028361031700722">게시물</a></sub><br>
+<sub>6.3 Astra가 5시간 사용 한도를 두 번 다 써서 만든 축구 게임.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bakusou-c1.9ura00.com/"><img src="../assets/gifs/449.gif" width="100%" alt="Bakusou C1 — 시속 1,000km로 달리는 도쿄 도심 순환"></a><br>
+<b><a href="https://bakusou-c1.9ura00.com/">Bakusou C1 — 시속 1,000km로 달리는 도쿄 도심 순환</a></b><br>
+<sub>🆕 · <a href="https://x.com/9ura00">@9ura00</a> · ♥ 13 · <a href="https://x.com/9ura00/status/2132500224296042728">▶ 영상</a></sub><br>
+<sub>거칠게 달리고 싶어진 제작자는 Astra6.3에게 "Bakusou C1"을 만들게 했다. 수도고속도로 도심환상선(C1)을 그저 질주하는 게임이다. 시속 1,000km로 내선 한 바퀴를 도는 데 49초가 걸렸다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://last-stand.cc"><img src="../assets/gifs/365.gif" width="100%" alt="Last Stand"></a><br>
 <b><a href="https://last-stand.cc">Last Stand</a></b><br>
 <sub>🆕 · <a href="https://x.com/victor_vibing">@victor_vibing</a> · ♥ 11 · <a href="https://x.com/victor_vibing/status/2132214046002987034">▶ 영상</a></sub><br>
 <sub>브라우저에서 돌아가는 3D 웨이브 서바이벌 액션 RPG 아레나. 제작자의 게시글 전문: Astra 6.3.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dreadline.zavrenn.workers.dev/"><img src="../assets/gifs/473.gif" width="100%" alt="DREADLINE"></a><br>
+<b><a href="https://dreadline.zavrenn.workers.dev/">DREADLINE</a></b><br>
+<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 11 · <a href="https://x.com/zavrenn/status/2132203870604382409">▶ 영상</a></sub><br>
+<sub>제작자가 지금까지 만든 것 중 가장 재미있고 완성도 높은 게임이라고 하는데, 브라우저 탭에서 돌아간다. 순수 three.js, GPT-6.3 Astra로 제작.</sub>
 </td>
 </tr>
 <tr>
@@ -847,25 +948,31 @@
 <sub>GPT-6.3 Astra가 30분 만에 만든 Oasis라는 데모.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://bakusou-c1.9ura00.com/"><img src="../assets/gifs/449.gif" width="100%" alt="Bakusou C1 — 시속 1,000km로 달리는 도쿄 도심 순환"></a><br>
-<b><a href="https://bakusou-c1.9ura00.com/">Bakusou C1 — 시속 1,000km로 달리는 도쿄 도심 순환</a></b><br>
-<sub>🆕 · <a href="https://x.com/9ura00">@9ura00</a> · ♥ 10 · <a href="https://x.com/9ura00/status/2132500224296042728">▶ 영상</a></sub><br>
-<sub>거칠게 달리고 싶어진 제작자는 Astra6.3에게 "Bakusou C1"을 만들게 했다. 수도고속도로 도심환상선(C1)을 그저 질주하는 게임이다. 시속 1,000km로 내선 한 바퀴를 도는 데 49초가 걸렸다.</sub>
+<a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/"><img src="../assets/gifs/450.gif" width="100%" alt="ECLIPSE TOKYO — 3D 검극 액션 게임"></a><br>
+<b><a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/">ECLIPSE TOKYO — 3D 검극 액션 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/shimao0114">@shimao0114</a> · ♥ 10 · <a href="https://x.com/shimao0114/status/2132393786018038029">▶ 영상</a></sub><br>
+<sub>제작자는 Claude Fable 5.2로 만들었던 게임을 GPT-6.3 Astra로 다시 만들었고, Astra가 게임 손맛과 연출을 훨씬 더 멀리 끌어올린다고 말한다.</sub><br>
+<sub><a href="https://github.com/shim0114/eclipse-tokyo">소스 코드</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://hard-stop.vercel.app/"><img src="../assets/gifs/491.gif" width="100%" alt="Hard Stop"></a><br>
+<b><a href="https://hard-stop.vercel.app/">Hard Stop</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamlukethedev">@iamlukethedev</a> · ♥ 10 · <a href="https://x.com/iamlukethedev/status/2132665481500971059">▶ 영상</a></sub><br>
+<sub>《Smash Cops Heat》 기억나? 제작자의 Hermes 팀과 GPT-6.3 Astra가 처음부터 다시 만들었다. 지금 브라우저에서 플레이할 수 있고, App Store에도 출시될 예정.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://yinyang-du.vercel.app/"><img src="../assets/gifs/300.gif" width="100%" alt="The Night Ferry"></a><br>
 <b><a href="https://yinyang-du.vercel.app/">The Night Ferry</a></b><br>
 <sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 9 · <a href="https://x.com/0xTanlang/status/2132030757862527211">▶ 영상</a></sub><br>
 <sub>6.3 Astra로 만든 작은 브라우저 게임입니다. 작성자는 밤에 혼자 하지 말라고 경고합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/"><img src="../assets/gifs/450.gif" width="100%" alt="ECLIPSE TOKYO — 3D 검극 액션 게임"></a><br>
-<b><a href="https://eclipse-tokyo-afterglow.funnypenny1.chatgpt.site/">ECLIPSE TOKYO — 3D 검극 액션 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/shimao0114">@shimao0114</a> · ♥ 9 · <a href="https://x.com/shimao0114/status/2132393786018038029">▶ 영상</a></sub><br>
-<sub>제작자는 Claude Fable 5.2로 만들었던 게임을 GPT-6.3 Astra로 다시 만들었고, Astra가 게임 손맛과 연출을 훨씬 더 멀리 끌어올린다고 말한다.</sub><br>
-<sub><a href="https://github.com/shim0114/eclipse-tokyo">소스 코드</a></sub>
+<a href="https://ash-crown-mars.dplakon.chatgpt.site"><img src="../assets/gifs/492.gif" width="100%" alt="Ash Crown"></a><br>
+<b><a href="https://ash-crown-mars.dplakon.chatgpt.site">Ash Crown</a></b><br>
+<sub>🆕 · <a href="https://x.com/DavidPlakon">@DavidPlakon</a> · ♥ 9 · <a href="https://x.com/DavidPlakon/status/2132242700137283841">게시물</a></sub><br>
+<sub>《레드 라이징》을 바탕으로 Astra 6.3이 만든 전략 게임. 《듄: 임페리움》, 《Arcs》, 《테라포밍 마스》 등을 참고했다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="../assets/gifs/119.gif" width="100%" alt="Picking Stars"></a><br>
@@ -873,14 +980,14 @@
 <sub><a href="https://x.com/pickstars123">@pickstars123</a> · ♥ 8 · <a href="https://x.com/pickstars123/status/2131751687966831060">게시물</a></sub><br>
 <sub>제작자의 고정 게시물에 있던 짧은 이야기를 30분 만에 작은 게임으로 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://riviera-drive.mesutai.chatgpt.site"><img src="../assets/gifs/266.gif" width="100%" alt="Riviera Drive"></a><br>
 <b><a href="https://riviera-drive.mesutai.chatgpt.site">Riviera Drive</a></b><br>
 <sub><a href="https://x.com/AlmarionAI">@AlmarionAI</a> · ♥ 8 · <a href="https://x.com/AlmarionAI/status/2131854825424097417">▶ 영상</a></sub><br>
 <sub>제작자가 GPT-6.3 Astra Persistent로 Cybercab 시네마틱을 한 번에 만든 뒤, 플레이할 수 있는 레이싱 게임으로 바꿨다. WASD로 모나코를 달린다. 로그인도 다운로드도 필요 없다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bespoke-hamster-ce0e77.netlify.app/"><img src="../assets/gifs/311.gif" width="100%" alt="Mia & Pip • 파티 뒷정리"></a><br>
 <b><a href="https://bespoke-hamster-ce0e77.netlify.app/">Mia & Pip • 파티 뒷정리</a></b><br>
@@ -893,14 +1000,14 @@
 <sub><a href="https://x.com/meow2149">@meow2149</a> · ♥ 7 · <a href="https://x.com/meow2149/status/2131490628240625900">▶ 영상</a></sub><br>
 <sub>ChatGPT Sites에 배포한 3D 스케이트보드 게임. 제작자는 복잡한 요청, 긴 작업, 비주얼 디자인에서 이전 세대보다 낫다고 평가했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://animated-puppy-637df4.netlify.app"><img src="../assets/gifs/084.gif" width="100%" alt="Toyland: Star Hunt"></a><br>
 <b><a href="https://animated-puppy-637df4.netlify.app">Toyland: Star Hunt</a></b><br>
 <sub><a href="https://x.com/M_MasoodArain">@M_MasoodArain</a> · ♥ 7 · <a href="https://x.com/M_MasoodArain/status/2131762455236018307">▶ 영상</a></sub><br>
 <sub>작동하는 놀이기구 4개, 제트팩과 도구, 숨겨진 별 24개가 있는 살아 있는 3D 장난감 세계. 게임 전체가 1 MB 미만입니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://dead-crossing.swhan0329.chatgpt.site/?lang=en"><img src="../assets/gifs/085.gif" width="100%" alt="DEAD CROSSING"></a><br>
 <b><a href="https://dead-crossing.swhan0329.chatgpt.site/?lang=en">DEAD CROSSING</a></b><br>
@@ -913,14 +1020,14 @@
 <sub><a href="https://x.com/dagehahafo">@dagehahafo</a> · ♥ 7 · <a href="https://x.com/dagehahafo/status/2131946376368214027">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 만든, 고양이가 털실을 가지고 노는 작은 게임입니다. 조금 심심하다고 느낀 작성자가 물리 기반 난장판 만들기, 무작위 파워업, 갑자기 집에 돌아오는 주인, 그리고 순진한 척할 수 있는 3초를 추가하게 했습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://futsalife24-bot.github.io/echo-play/"><img src="../assets/gifs/086.gif" width="100%" alt="ECHO: Corridor of Memory"></a><br>
 <b><a href="https://futsalife24-bot.github.io/echo-play/">ECHO: Corridor of Memory</a></b><br>
 <sub><a href="https://x.com/futsalOORer">@futsalOORer</a> · ♥ 6 · <a href="https://x.com/futsalOORer/status/2131525983291478266">게시물</a></sub><br>
 <sub>과거의 나와 협력하는 퍼즐: 60초 동안의 행동을 녹화하고, 시간을 되감고, 이전의 내가 스위치를 누르고 있는 사이 문을 통과합니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pelican-ride-3d-7rd.pages.dev"><img src="../assets/gifs/089.gif" width="100%" alt="Pelican Ride"></a><br>
 <b><a href="https://pelican-ride-3d-7rd.pages.dev">Pelican Ride</a></b><br>
@@ -933,14 +1040,14 @@
 <sub><a href="https://x.com/shenghouxuyao">@shenghouxuyao</a> · ♥ 6 · <a href="https://x.com/shenghouxuyao/status/2131676496238719338">▶ 영상</a></sub><br>
 <sub>프롬프트 하나로 만든 횡스크롤 픽셀 플랫포머입니다. 스테이지 2개, 무기 3종, 고양이 궁극기, 보스, 숨겨진 이스터 에그가 있고, 픽셀 아트와 음악은 모두 오리지널입니다. 홍보 영상도 직접 만들었습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site"><img src="../assets/gifs/451.gif" width="100%" alt="Grand Budapest · Concierge Run"></a><br>
 <b><a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site">Grand Budapest · Concierge Run</a></b><br>
 <sub>🆕 · <a href="https://x.com/rameadows">@rameadows</a> · ♥ 6 · <a href="https://x.com/rameadows/status/2131799299575218539">▶ 영상</a></sub><br>
 <sub>제작자는 6.3 Astra에게 Wes Anderson의 The Grand Budapest Hotel을 바탕으로 한 본격 레트로 게임을 만들게 했다. 캐릭터 키트 25종, 전신 스프라이트 1,586장, 30개의 "시프트"로 이루어진 5개 챕터, 125개의 과제와 사이드 모험, 그리고 완전한 오리지널 음악과 효과음까지. Astra는 15개의 서브 Agent로 6시간 38분이 걸렸고 ImageGen을 161번 호출했다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://deaglepc.github.io/ares-mars-ride/"><img src="../assets/gifs/082.gif" width="100%" alt="ARES: Mars Ride"></a><br>
 <b><a href="https://deaglepc.github.io/ares-mars-ride/">ARES: Mars Ride</a></b><br>
@@ -953,14 +1060,14 @@
 <sub><a href="https://x.com/validatedev">@validatedev</a> · ♥ 5 · <a href="https://x.com/validatedev/status/2131542126462751098">▶ 영상</a></sub><br>
 <sub>한 시간도 안 걸려 만든 오리 시뮬레이터. 다른 오리에게 전화를 걸 수 있는데, 꽥꽥거리다가 끊어 버립니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://patrol-autumn-flight.pages.dev/"><img src="../assets/gifs/267.gif" width="100%" alt="Patrol — Autumn Flight"></a><br>
 <b><a href="https://patrol-autumn-flight.pages.dev/">Patrol — Autumn Flight</a></b><br>
 <sub><a href="https://x.com/dragono64v">@dragono64v</a> · ♥ 5 · <a href="https://x.com/dragono64v/status/2131658169990746173">▶ 영상</a></sub><br>
 <sub>GPT 6.3 Astra로 재현한 전투기 게임. 한 번에 생성해 수정 없이 완성했고 온라인에서 플레이할 수 있다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://iskele.brawnyrhea8193.chatgpt.site/"><img src="../assets/gifs/316.gif" width="100%" alt="İskele"></a><br>
 <b><a href="https://iskele.brawnyrhea8193.chatgpt.site/">İskele</a></b><br>

@@ -11,19 +11,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="GPT Astra 6.3 画画过程的延时测试。"></a><br>
 <b><a href="https://x.com/toyxyz3/status/2131669576094249384">GPT Astra 6.3 画画过程的延时测试。</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 12.8k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.0k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="作者说这是你今天能看到的最神奇的深色模式开关，模型是 GPT-6.3 Astra。"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">作者说这是你今天能看到的最神奇的深色模式开关，模型是 GPT-6.3 Astra。</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.6k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="让它用网上能找到的采样，做一段重现 Daft Punk《One More Time》的视频。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">让它用网上能找到的采样，做一段重现 Daft Punk《One More Time》的视频。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.1k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.4k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="../assets/gifs/372.gif" width="100%" alt="GPT 6.3 Astra 从零复刻了一段传奇的 Dialyn 动画，连一些特效都做出来了。"></a><br>
 <b><a href="https://x.com/soranoumihime/status/2132034422165942634">GPT 6.3 Astra 从零复刻了一段传奇的 Dialyn 动画，连一些特效都做出来了。</a></b><br>
-<sub>🆕 · <a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.7k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.8k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="让 GPT-6.3 Astra 画一个超级赛亚人 3 悟空并展示整个绘画过程，5 分钟做完；作者说提示词很简单，还有很大提升空间。"></a><br>
 <b><a href="https://x.com/teKa088/status/2131741919051137442">让 GPT-6.3 Astra 画一个超级赛亚人 3 悟空并展示整个绘画过程，5 分钟做完；作者说提示词很简单，还有很大提升空间。</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.5k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.6k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -97,7 +97,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/imjustnewatai/status/2131510792445206581"><img src="../assets/gifs/155.gif" width="100%" alt="让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。"></a><br>
 <b><a href="https://x.com/imjustnewatai/status/2131510792445206581">让它按严格的奏鸣曲式写一首早期贝多芬风格的原创钢琴奏鸣曲：144 小节、1726 个音符，整份乐谱都在画面上。</a></b><br>
-<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.5k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.6k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,7 +151,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="../assets/gifs/159.gif" width="100%" alt="水墨中国龙，纯代码。"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131519395314925694">水墨中国龙，纯代码。</a></b><br>
-<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.2k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.3k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -183,7 +183,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="一句提示词：做一支高级感强且唯美的杭州城市宣传片。"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">一句提示词：做一支高级感强且唯美的杭州城市宣传片。</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 996 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 998 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="GPT 6.3 Astra 用约 10 分钟一次做成的广告。"></a><br>
 <b><a href="https://x.com/Henrik_wes/status/2132239322615030190">GPT 6.3 Astra 用约 10 分钟一次做成的广告。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 909 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 933 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -203,7 +203,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 667 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 674 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -211,19 +211,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。</a></b><br>
-<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。"></a><br>
-<b><a href="https://x.com/issui_ikeda/status/2131529364982641010">设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。</a></b><br>
-<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 572 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 579 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 570 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 575 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。"></a><br>
+<b><a href="https://x.com/issui_ikeda/status/2131529364982641010">设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。</a></b><br>
+<sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 575 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -231,13 +231,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。"></a><br>
 <b><a href="https://x.com/zaramentic/status/2131673268151300293">用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 561 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 564 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 507 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 510 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,7 +251,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 398 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 399 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -263,7 +263,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="作者更新过的「鹈鹕骑自行车」测试，纯代码生成。"></a><br>
 <b><a href="https://x.com/chetaslua/status/2131480885203710069">作者更新过的「鹈鹕骑自行车」测试，纯代码生成。</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 385 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
 
 </td>
 </tr>

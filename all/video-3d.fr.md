@@ -1,4 +1,4 @@
-# 🧊 3D et simulations · les 47
+# 🧊 3D et simulations · les 49
 
 [← Retour à la liste](../README.fr.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · **Français** · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -11,13 +11,13 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="../assets/gifs/120.gif" width="100%" alt="Quelque chose se termine. Quelque chose commence."></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Quelque chose se termine. Quelque chose commence.</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.2k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.5k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="../assets/gifs/122.gif" width="100%" alt="Les Sutro Baths d'origine, recréés dans Blender"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">Les Sutro Baths d'origine, recréés dans Blender</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.2k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.3k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -61,23 +61,23 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="Une danse faite dans MikuMikuDance, vieux de 18 ans"></a><br>
-<b><a href="https://x.com/kabumaru555/status/2131780222253236361">Une danse faite dans MikuMikuDance, vieux de 18 ans</a></b><br>
-<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ Vidéo</a></sub><br>
+<a href="https://x.com/azakhary/status/2132220626429424111"><img src="../assets/gifs/454.gif" width="100%" alt="Un éditeur de personnages façon MetaHuman pour three.js dans le navigateur"></a><br>
+<b><a href="https://x.com/azakhary/status/2132220626429424111">Un éditeur de personnages façon MetaHuman pour three.js dans le navigateur</a></b><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 2.9k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="Toute une scène à partir d'une seule fonction mathématique"></a><br>
-<b><a href="https://x.com/gokayfem/status/2131692150463271202">Toute une scène à partir d'une seule fonction mathématique</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ Vidéo</a></sub><br>
+<a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="Une danse faite dans MikuMikuDance, vieux de 18 ans"></a><br>
+<b><a href="https://x.com/kabumaru555/status/2131780222253236361">Une danse faite dans MikuMikuDance, vieux de 18 ans</a></b><br>
+<sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="Des photos transformées en modèles 3D low-poly"></a><br>
-<b><a href="https://x.com/ghosttyped/status/2131543893795639654">Des photos transformées en modèles 3D low-poly</a></b><br>
-<sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · ♥ 2.6k · <a href="https://x.com/ghosttyped/status/2131543893795639654">▶ Vidéo</a></sub><br>
+<a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="Toute une scène à partir d'une seule fonction mathématique"></a><br>
+<b><a href="https://x.com/gokayfem/status/2131692150463271202">Toute une scène à partir d'une seule fonction mathématique</a></b><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -88,6 +88,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="Des photos transformées en modèles 3D low-poly"></a><br>
+<b><a href="https://x.com/ghosttyped/status/2131543893795639654">Des photos transformées en modèles 3D low-poly</a></b><br>
+<sub><a href="https://x.com/ghosttyped">@ghosttyped</a> · ♥ 2.6k · <a href="https://x.com/ghosttyped/status/2131543893795639654">▶ Vidéo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/max7dev/status/2131820088084906209"><img src="../assets/gifs/375.gif" width="100%" alt="Un moteur sur mesure construit sur Three.js"></a><br>
 <b><a href="https://x.com/max7dev/status/2131820088084906209">Un moteur sur mesure construit sur Three.js</a></b><br>
@@ -100,20 +106,28 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 2.4k · <a href="https://x.com/Khazix0918/status/2131536108823662964">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="Visite vidéo d'une maison à partir d'un lien Zillow"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">Visite vidéo d'une maison à partir d'un lien Zillow</a></b><br>
 <sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 2.4k · <a href="https://x.com/venturetwins/status/2131605814012154240">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/0interestrates/status/2131570192144908325"><img src="../assets/gifs/230.gif" width="100%" alt="Une visite à la première personne d'une usine TSMC"></a><br>
 <b><a href="https://x.com/0interestrates/status/2131570192144908325">Une visite à la première personne d'une usine TSMC</a></b><br>
-<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.3k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.4k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ Vidéo</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/ambertanuki/status/2132579171742429257"><img src="../assets/gifs/497.gif" width="100%" alt="Une scène entièrement créée dans Blender"></a><br>
+<b><a href="https://x.com/ambertanuki/status/2132579171742429257">Une scène entièrement créée dans Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/ambertanuki">@ambertanuki</a> · ♥ 2.2k · <a href="https://x.com/ambertanuki/status/2132579171742429257">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="L'appartement de Deckard reconstruit dans Unreal Engine"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">L'appartement de Deckard reconstruit dans Unreal Engine</a></b><br>
@@ -121,23 +135,23 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/azakhary/status/2132220626429424111"><img src="../assets/gifs/454.gif" width="100%" alt="Un éditeur de personnages façon MetaHuman pour three.js dans le navigateur"></a><br>
-<b><a href="https://x.com/azakhary/status/2132220626429424111">Un éditeur de personnages façon MetaHuman pour three.js dans le navigateur</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 2.0k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ Vidéo</a></sub><br>
+<a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="Une démo technique cinématographique réalisée en 1 jour"></a><br>
+<b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">Une démo technique cinématographique réalisée en 1 jour</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.0k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="Une ville en ruine"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">Une ville en ruine</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.9k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="Une démo technique cinématographique réalisée en 1 jour"></a><br>
-<b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">Une démo technique cinématographique réalisée en 1 jour</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 1.8k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ Vidéo</a></sub><br>
+<a href="https://x.com/norio/status/2132485780388073814"><img src="../assets/gifs/459.gif" width="100%" alt="Le passage à niveau de Kamakura-Kokomae en three.js, en 38 minutes"></a><br>
+<b><a href="https://x.com/norio/status/2132485780388073814">Le passage à niveau de Kamakura-Kokomae en three.js, en 38 minutes</a></b><br>
+<sub>🆕 · <a href="https://x.com/norio">@norio</a> · ♥ 1.8k · <a href="https://x.com/norio/status/2132485780388073814">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -146,12 +160,18 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.6k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="WALL·E construit de zéro dans Blender"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">WALL·E construit de zéro dans Blender</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.6k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ Vidéo</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/bnj/status/2132532471740924199"><img src="../assets/gifs/499.gif" width="100%" alt="Les mondes-bunkers du Problème à trois corps"></a><br>
+<b><a href="https://x.com/bnj/status/2132532471740924199">Les mondes-bunkers du Problème à trois corps</a></b><br>
+<sub>🆕 · <a href="https://x.com/bnj">@bnj</a> · ♥ 1.6k · <a href="https://x.com/bnj/status/2132532471740924199">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -197,53 +217,53 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132368758350225447"><img src="../assets/gifs/455.gif" width="100%" alt="Un parc d'attractions Elden Ring, 30 heures dans Blender"></a><br>
 <b><a href="https://x.com/MengTo/status/2132368758350225447">Un parc d'attractions Elden Ring, 30 heures dans Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.0k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.2k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/JuanCereigido/status/2132250486514581953"><img src="../assets/gifs/456.gif" width="100%" alt="Rendu de produit en temps réel avec three.js"></a><br>
 <b><a href="https://x.com/JuanCereigido/status/2132250486514581953">Rendu de produit en temps réel avec three.js</a></b><br>
-<sub>🆕 · <a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 991 · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 1.0k · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="Une scène Blender réalisée en 30 minutes de travail"></a><br>
-<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">Une scène Blender réalisée en 30 minutes de travail</a></b><br>
-<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 990 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Un court métrage du rouleau de Qingming dans Blender"></a><br>
-<b><a href="https://x.com/CuiMao/status/2131624880613577041">Un court métrage du rouleau de Qingming dans Blender</a></b><br>
-<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 929 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/pradeepXkapoor/status/2132203912140562936"><img src="../assets/gifs/458.gif" width="100%" alt="Des Gaussian splats 3D créés par GPT 6.3 Astra"></a><br>
 <b><a href="https://x.com/pradeepXkapoor/status/2132203912140562936">Des Gaussian splats 3D créés par GPT 6.3 Astra</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 889 · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 1.0k · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="Toute une ville du Texas en 3D pour un court métrage"></a><br>
+<b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">Toute une ville du Texas en 3D pour un court métrage</a></b><br>
+<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 998 · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="Une scène Blender réalisée en 30 minutes de travail"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2131779633070977345">Une scène Blender réalisée en 30 minutes de travail</a></b><br>
+<sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 992 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Un court métrage du rouleau de Qingming dans Blender"></a><br>
+<b><a href="https://x.com/CuiMao/status/2131624880613577041">Un court métrage du rouleau de Qingming dans Blender</a></b><br>
+<sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 931 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131528006225084892"><img src="../assets/gifs/179.gif" width="100%" alt="Des scènes banales explorées avec une caméra de cinéma simulée"></a><br>
 <b><a href="https://x.com/skirano/status/2131528006225084892">Des scènes banales explorées avec une caméra de cinéma simulée</a></b><br>
-<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 869 · <a href="https://x.com/skirano/status/2131528006225084892">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/skirano">@skirano</a> · ♥ 874 · <a href="https://x.com/skirano/status/2131528006225084892">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="La scène où Iron Man enfile son armure, modélisée en 3D"></a><br>
 <b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">La scène où Iron Man enfile son armure, modélisée en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 830 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/norio/status/2132485780388073814"><img src="../assets/gifs/459.gif" width="100%" alt="Le passage à niveau de Kamakura-Kokomae en three.js, en 38 minutes"></a><br>
-<b><a href="https://x.com/norio/status/2132485780388073814">Le passage à niveau de Kamakura-Kokomae en three.js, en 38 minutes</a></b><br>
-<sub>🆕 · <a href="https://x.com/norio">@norio</a> · ♥ 817 · <a href="https://x.com/norio/status/2132485780388073814">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 839 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -263,7 +283,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="Une scène Three.js éthérée pour 9,74 $"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">Une scène Three.js éthérée pour 9,74 $</a></b><br>
-<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 724 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 728 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -277,13 +297,13 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131508389771460956"><img src="../assets/gifs/172.gif" width="100%" alt="Survol d'une station spatiale"></a><br>
 <b><a href="https://x.com/notjazii/status/2131508389771460956">Survol d'une station spatiale</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 593 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 594 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131869270233522260"><img src="../assets/gifs/409.gif" width="100%" alt="À l'intérieur d'un cylindre O'Neill"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131869270233522260">À l'intérieur d'un cylindre O'Neill</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 588 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 589 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
@@ -291,29 +311,23 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="Le Cénotaphe de Newton reconstruit dans Blender"></a><br>
 <b><a href="https://x.com/emollick/status/2131837838727467199">Le Cénotaphe de Newton reconstruit dans Blender</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 576 · <a href="https://x.com/emollick/status/2131837838727467199">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 575 · <a href="https://x.com/emollick/status/2131837838727467199">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="Démo d'une maison en Blender Cycles en 4K natif"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">Démo d'une maison en Blender Cycles en 4K natif</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 501 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 502 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="Toute une ville du Texas en 3D pour un court métrage"></a><br>
-<b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">Toute une ville du Texas en 3D pour un court métrage</a></b><br>
-<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 472 · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ Vidéo</a></sub><br>
+<a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="Un survol de drone de 30 secondes dans Blender"></a><br>
+<b><a href="https://x.com/cfenghub/status/2131588853458755916">Un survol de drone de 30 secondes dans Blender</a></b><br>
+<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 438 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="Un survol de drone de 30 secondes dans Blender"></a><br>
-<b><a href="https://x.com/cfenghub/status/2131588853458755916">Un survol de drone de 30 secondes dans Blender</a></b><br>
-<sub><a href="https://x.com/cfenghub">@cfenghub</a> · ♥ 433 · <a href="https://x.com/cfenghub/status/2131588853458755916">▶ Vidéo</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/kdnbmb/status/2131493724316213388"><img src="../assets/gifs/214.gif" width="100%" alt="Choque-moi en 3D"></a><br>
 <b><a href="https://x.com/kdnbmb/status/2131493724316213388">Choque-moi en 3D</a></b><br>

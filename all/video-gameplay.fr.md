@@ -1,4 +1,4 @@
-# 🕹 Jeux en vidéo · les 26
+# 🕹 Jeux en vidéo · les 27
 
 [← Retour à la liste](../README.fr.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · **Français** · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -17,7 +17,7 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="../assets/gifs/453.gif" width="100%" alt="Un jeu et son moteur, construits de zéro en quelques heures"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">Un jeu et son moteur, construits de zéro en quelques heures</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.3k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.8k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -89,6 +89,12 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="Un jeu inspiré de Diablo qui mêle sprites 2D et décors 3D"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">Un jeu inspiré de Diablo qui mêle sprites 2D et décors 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.5k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="FPS dans le métro en 26 minutes"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">FPS dans le métro en 26 minutes</a></b><br>
 <sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.2k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ Vidéo</a></sub><br>
@@ -100,18 +106,18 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 910 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Vidéo</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="Un jeu de snowboard situé à Montréal"></a><br>
-<b><a href="https://x.com/KrisLachance/status/2131879754135408709">Un jeu de snowboard situé à Montréal</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 873 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Vidéo</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="Un jeu de snowboard situé à Montréal"></a><br>
+<b><a href="https://x.com/KrisLachance/status/2131879754135408709">Un jeu de snowboard situé à Montréal</a></b><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 878 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="Un simulateur pour former les shoppers d'Instacart"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">Un simulateur pour former les shoppers d'Instacart</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 842 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 847 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -120,14 +126,14 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 692 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Vidéo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Un jeu de course façon bonbons"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">Un jeu de course façon bonbons</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 673 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 675 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Vidéo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="Un jeu inspiré de Shenmue en 50 minutes"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">Un jeu inspiré de Shenmue en 50 minutes</a></b><br>
@@ -137,41 +143,41 @@ Les créateurs ont publié une vidéo mais pas de lien. Cliquez sur l'aperçu po
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Jeu de tir d'extraction en vue de dessus avec une feuille de route de 40 pages"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">Jeu de tir d'extraction en vue de dessus avec une feuille de route de 40 pages</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Test Astra 6.3 × Unity"></a><br>
-<b><a href="https://x.com/AmirMushich/status/2131664180268728370">Test Astra 6.3 × Unity</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 588 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Test Astra 6.3 × Unity"></a><br>
+<b><a href="https://x.com/AmirMushich/status/2131664180268728370">Test Astra 6.3 × Unity</a></b><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 593 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="Un jeu de sniper de la Seconde Guerre mondiale"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">Un jeu de sniper de la Seconde Guerre mondiale</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 532 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 531 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="Un jeu L'Attaque des Titans pour iPad Pro"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">Un jeu L'Attaque des Titans pour iPad Pro</a></b><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ Vidéo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="Un jeu de plateforme à la Spyro des années 90"></a><br>
-<b><a href="https://x.com/kimmonismus/status/2131531545668182490">Un jeu de plateforme à la Spyro des années 90</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 527 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 529 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ Vidéo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="Un jeu de plateforme à la Spyro des années 90"></a><br>
+<b><a href="https://x.com/kimmonismus/status/2131531545668182490">Un jeu de plateforme à la Spyro des années 90</a></b><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 528 · <a href="https://x.com/kimmonismus/status/2131531545668182490">▶ Vidéo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="Un build de suivi des mains pour Quest 3 dans un moteur WebXR maison"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">Un build de suivi des mains pour Quest 3 dans un moteur WebXR maison</a></b><br>
-<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 450 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ Vidéo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

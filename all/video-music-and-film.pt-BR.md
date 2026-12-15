@@ -1,4 +1,4 @@
-# 🎵 Música, clipes e curtas · todos os 25
+# 🎵 Música, clipes e curtas · todos os 27
 
 [← Voltar à lista](../README.pt-BR.md) · [English](video-music-and-film.md) · [简体中文](video-music-and-film.zh-CN.md) · [繁體中文](video-music-and-film.zh-TW.md) · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · **Português** · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -23,7 +23,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="A transformação de Gohan em SSJ2 recriada em 10 minutos"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">A transformação de Gohan em SSJ2 recriada em 10 minutos</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.3k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="Uma cena de Witch Hat Atelier recriada em código e Blender"></a><br>
 <b><a href="https://x.com/filicroval/status/2131738485178486833">Uma cena de Witch Hat Atelier recriada em código e Blender</a></b><br>
-<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.4k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.6k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +77,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="../assets/gifs/154.gif" width="100%" alt="Um gato empurrando um copo d'água da mesa"></a><br>
 <b><a href="https://x.com/gabrielchua/status/2131479019971555620">Um gato empurrando um copo d'água da mesa</a></b><br>
-<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.4k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.5k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -115,25 +115,39 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Um negócio de US$ 10 milhões demonstrado com um produto que não existe"></a><br>
-<b><a href="https://x.com/gregisenberg/status/2131501087408407006">Um negócio de US$ 10 milhões demonstrado com um produto que não existe</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 958 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Vídeo</a></sub><br>
+<a href="https://x.com/coolish/status/2131806258634305973"><img src="../assets/gifs/503.gif" width="100%" alt="Vingadores: Ultimato como filme visto de cima, no estilo Dota"></a><br>
+<b><a href="https://x.com/coolish/status/2131806258634305973">Vingadores: Ultimato como filme visto de cima, no estilo Dota</a></b><br>
+<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 1.1k · <a href="https://x.com/coolish/status/2131806258634305973">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="O Passeio Livre e Fácil, de Zhuangzi"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">O Passeio Livre e Fácil, de Zhuangzi</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 930 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vídeo</a></sub><br>
+<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="Um clipe de dança em 3D com GPT-6.3 Astra e Tripo"></a><br>
+<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">Um clipe de dança em 3D com GPT-6.3 Astra e Tripo</a></b><br>
+<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.0k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Nada neste vídeo foi filmado"></a><br>
-<b><a href="https://x.com/leodev/status/2131561469754192173">Nada neste vídeo foi filmado</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 854 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Vídeo</a></sub><br>
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Um negócio de US$ 10 milhões demonstrado com um produto que não existe"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">Um negócio de US$ 10 milhões demonstrado com um produto que não existe</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 957 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Vídeo</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="O Passeio Livre e Fácil, de Zhuangzi"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">O Passeio Livre e Fácil, de Zhuangzi</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 935 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Nada neste vídeo foi filmado"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">Nada neste vídeo foi filmado</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 856 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Vídeo</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Um curta animado em 3D"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">Um curta animado em 3D</a></b><br>
@@ -146,32 +160,30 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="Sequência de abertura de um mangá original"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">Sequência de abertura de um mangá original</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 461 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 464 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, um curta de ficção científica"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, um curta de ficção científica</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 441 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 442 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Como ele vê o mundo"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Como ele vê o mundo</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="Uma peça de piano estilo jogo de ritmo com visuais próprios"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">Uma peça de piano estilo jogo de ritmo com visuais próprios</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 395 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>

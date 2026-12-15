@@ -1,4 +1,4 @@
-# 🎵 音樂、MV 與短片 · 全部 25 個
+# 🎵 音樂、MV 與短片 · 全部 27 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-music-and-film.md) · [简体中文](video-music-and-film.zh-CN.md) · **繁體中文** · [日本語](video-music-and-film.ja.md) · [한국어](video-music-and-film.ko.md) · [Español](video-music-and-film.es.md) · [Português](video-music-and-film.pt-BR.md) · [Français](video-music-and-film.fr.md) · [Deutsch](video-music-and-film.de.md) · [Русский](video-music-and-film.ru.md)
 
@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="10 分鐘重現悟飯的超級賽亞人 2 變身"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">10 分鐘重現悟飯的超級賽亞人 2 變身</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.3k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="用程式碼與 Blender 重現的《魔法帽的工作室》場景"></a><br>
 <b><a href="https://x.com/filicroval/status/2131738485178486833">用程式碼與 Blender 重現的《魔法帽的工作室》場景</a></b><br>
-<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.4k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.6k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="../assets/gifs/154.gif" width="100%" alt="能原生看懂音訊和影片之後，作者讓它做了一隻把水杯推下桌的貓。"></a><br>
 <b><a href="https://x.com/gabrielchua/status/2131479019971555620">能原生看懂音訊和影片之後，作者讓它做了一隻把水杯推下桌的貓。</a></b><br>
-<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.4k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.5k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -115,25 +115,39 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。"></a><br>
-<b><a href="https://x.com/gregisenberg/status/2131501087408407006">讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 958 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
+<a href="https://x.com/coolish/status/2131806258634305973"><img src="../assets/gifs/503.gif" width="100%" alt="把《復仇者聯盟：終局之戰》拍成俯視角 Dota 風格影片"></a><br>
+<b><a href="https://x.com/coolish/status/2131806258634305973">把《復仇者聯盟：終局之戰》拍成俯視角 Dota 風格影片</a></b><br>
+<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 1.1k · <a href="https://x.com/coolish/status/2131806258634305973">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
-<b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 930 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
+<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV"></a><br>
+<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV</a></b><br>
+<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.0k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。"></a><br>
-<b><a href="https://x.com/leodev/status/2131561469754192173">這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 854 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 影片</a></sub><br>
+<a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。"></a><br>
+<b><a href="https://x.com/gregisenberg/status/2131501087408407006">讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。</a></b><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 957 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
+<b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 935 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。"></a><br>
+<b><a href="https://x.com/leodev/status/2131561469754192173">這段影片沒有一幀是拍的：它配合 GPT Image 從零做出來。</a></b><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 856 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音訊影片理解，和它一起迭代出來的 3D 動畫短片。</a></b><br>
@@ -146,32 +160,30 @@
 <sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/studiomasakaki/status/2131552933556977959"><img src="../assets/gifs/203.gif" width="100%" alt="30 分鐘左右一次做出的原創漫畫片頭。"></a><br>
 <b><a href="https://x.com/studiomasakaki/status/2131552933556977959">30 分鐘左右一次做出的原創漫畫片頭。</a></b><br>
-<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 461 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/studiomasakaki">@studiomasakaki</a> · ♥ 464 · <a href="https://x.com/studiomasakaki/status/2131552933556977959">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 441 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 442 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="自帶畫面的音樂遊戲風鋼琴曲"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">自帶畫面的音樂遊戲風鋼琴曲</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 395 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 影片</a></sub><br>
 
 </td>
 </tr>
