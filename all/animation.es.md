@@ -1,4 +1,4 @@
-# 🎬 Animación y cine · los 16
+# 🎬 Animación y cine · los 17
 
 [← Volver a la lista](../README.es.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · **Español** · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -31,7 +31,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 705 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>El anuncio 1984 de Apple rehecho por GPT 6.3 Astra MAX en 20 minutos. Como la gente dudaba, el creador hizo que el modelo escribiera este desglose técnico: un rasterizador propio en C++ y un renderizador Metal, una reconstrucción de rostro de 322k polígonos y más.</sub>
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: un paseo por las pinturas"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: un paseo por las pinturas</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 530 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
 <sub>Una reconstrucción del Antiguo Palacio de Verano antes de su destrucción. Astra estudió el álbum de las Cuarenta Escenas y fuentes históricas, modeló en Blender y animó con Three.js un recorrido de 7 minutos. El metraje y el código están en el repositorio.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
@@ -58,7 +58,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — un vuelo a través del Coliseo"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — un vuelo a través del Coliseo</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 reconstruyó el Coliseo en Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -79,13 +79,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 160 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
 <sub>El autor dice que con él se pueden hacer buenos vídeos de motion en menos de una hora. El repositorio reúne seis estudios independientes de motion design.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 131 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
 <sub>El autor le pidió a GPT Astra 6.3 que hiciera ingeniería inversa de la vida, y este es su intento del código de la vida. Todo lo que se ve en el vídeo es puro código.</sub>
 </td>
 </tr>
@@ -110,6 +110,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
+<b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
+<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ Video</a></sub><br>
+<sub>Profundidad, normales y capas de Nano Banana 3 convierten una sola imagen en un mapa 3D, y dentro se rueda un videoclip. Se renderiza en vivo en el navegador: puedes pausar, mover la cámara y hacer que llueva.</sub><br>
+<sub><a href="https://github.com/egebese/cutline">Código fuente</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

@@ -1,4 +1,4 @@
-# 🎬 Animation & Film · alle 16
+# 🎬 Animation & Film · alle 17
 
 [← Zurück zur Liste](../README.de.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · **Deutsch** · [Русский](animation.ru.md)
 
@@ -31,7 +31,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 705 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>Apples 1984-Werbespot, von GPT 6.3 Astra MAX in 20 Minuten nachgebaut. Weil Leute zweifelten, ließ der Entwickler das Modell diese technische Aufschlüsselung schreiben: ein eigener C++-Rasterizer und Metal-Renderer, eine Gesichtsrekonstruktion mit 322.000 Polygonen und mehr.</sub>
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: Ein Gang durch die Gemälde"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: Ein Gang durch die Gemälde</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 530 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
 <sub>Eine Rekonstruktion des Alten Sommerpalasts vor seiner Zerstörung. Astra studierte das Album der Vierzig Szenen und historische Quellen, modellierte in Blender und animierte mit Three.js eine 7-minütige Tour. Filmmaterial und Quellcode liegen im Repo.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
@@ -58,7 +58,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — ein Flug durch das Kolosseum"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — ein Flug durch das Kolosseum</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 hat das Kolosseum in Blender nachgebaut.</sub>
 </td>
 <td width="33%" valign="top">
@@ -79,13 +79,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 160 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
 <sub>Laut Ersteller lassen sich damit in unter einer Stunde gute Motion-Videos machen. Das Repo enthält sechs unabhängige Motion-Design-Studien.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 131 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
 <sub>Der Ersteller bat GPT Astra 6.3, das Leben per Reverse Engineering zu entschlüsseln. Das ist sein Versuch am Code des Lebens. Alles im Video ist reiner Code.</sub>
 </td>
 </tr>
@@ -110,6 +110,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
+<b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
+<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ Video</a></sub><br>
+<sub>Tiefe, Normalen und Ebenen aus Nano Banana 3 machen aus einem einzigen Bild eine 3D-Karte, in der ein Musikvideo gedreht wird. Es rendert live im Browser: anhalten, Kamera bewegen, regnen lassen.</sub><br>
+<sub><a href="https://github.com/egebese/cutline">Quellcode</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

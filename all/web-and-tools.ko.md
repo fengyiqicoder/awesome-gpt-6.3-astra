@@ -69,7 +69,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="../assets/gifs/452.gif" width="100%" alt="Opensky — Skydive의 오픈소스 대안"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky — Skydive의 오픈소스 대안</a></b><br>
-<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.3k · <a href="https://x.com/saadkamal/status/2132620847311716805">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.4k · <a href="https://x.com/saadkamal/status/2132620847311716805">게시물</a></sub><br>
 <sub>제작자는 Astra 6.3로 Skydive의 오픈소스 버전을 만들었다. Mac, Windows, Linux에서 쓸 수 있고, 기존 ChatGPT 구독, API key, OpenRouter와 함께 동작한다.</sub><br>
 <sub><a href="https://saadkamal.github.io/opensky/">Homepage</a></sub>
 </td>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="../assets/gifs/380.gif" width="100%" alt="Uravation — 파란 나비를 따라가는 9개 장면의 회사 사이트"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation — 파란 나비를 따라가는 9개 장면의 회사 사이트</a></b><br>
-<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 674 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 678 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 영상</a></sub><br>
 <sub>제작자는 GPT-6.3 Astra를 쓰는 Codex에게 자기 회사 웹사이트를 맡겼다. 대략적인 피드백은 단 7번, 시작부터 완성까지 약 1시간 20분. 초원, 숲, 바닷가 기차, 해질녘으로 풍경이 이어지고, 20장의 그림은 Codex가 직접 그렸으며 음악도 코드로 연주한다.</sub>
 </td>
 </tr>
@@ -90,8 +90,15 @@
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="../assets/gifs/285.gif" width="100%" alt="Star Guitar · 창가 좌석"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 창가 좌석</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 610 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 611 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 영상</a></sub><br>
 <sub>Astra 6.3이 The Chemical Brothers의 “Star Guitar”를 위해 Michel Gondry가 만든 뮤직비디오를 재구성했습니다. 기차 창밖을 보듯, 음악에 반응해 풍경이 나타납니다. 이 버전은 생성형입니다. 마이크로 아무 음악이나 틀거나 휘파람, 박수를 쳐도 됩니다. 모두 브라우저에서 실시간으로 동작합니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://openpiano.net"><img src="../assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
+<b><a href="https://openpiano.net">OpenPiano</a></b><br>
+<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 599 · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 영상</a></sub><br>
+<sub>사실적인 three.js MIDI 피아노 플레이어. MCP로 내 에이전트를 연결하면 대신 연주해 준다. 제작자는 Blender에서의 GPT 6.3 Astra 솜씨를 높이 샀다. 무료 오픈소스.</sub><br>
+<sub><a href="https://github.com/qiao/openpiano">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
@@ -100,6 +107,14 @@
 <sub>약 5.5시간 만에 만든 Three.js용 절차적 식생 생성기. 131종, 관목과 들꽃, 최대 10만 그루의 숲, 절차적 PBR 텍스처, 게임용 LOD를 지원합니다. 무료 오픈 소스입니다.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">소스 코드</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
+<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
+<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 514 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 영상</a></sub><br>
+<sub>Michel Gondry가 연출한 Daft Punk의 Around the World 뮤직비디오를 Astra 6.3로 현실에 옮겼습니다. 마이크로 말을 걸고, 노래하고, 음악을 들려줄 수 있습니다. 브라우저에서 실행됩니다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mengto.com"><img src="../assets/gifs/415.gif" width="100%" alt="Room 07 — 레트로 퓨처리스틱 3D 룸"></a><br>
 <b><a href="https://mengto.com">Room 07 — 레트로 퓨처리스틱 3D 룸</a></b><br>
@@ -107,28 +122,20 @@
 <sub>Astra 6.3로 만든 레트로 퓨처리스틱 3D 룸. 책을 펼치면 제작자의 기술과 어린 시절의 게임 카트리지를 볼 수 있고, 노트북 앞에 앉으면 프로젝트를 볼 수 있다. 방 곳곳의 단서를 따라 수수께끼도 풀 수 있다. 뒤에 쓰인 5개의 three.js 스킬은 오픈소스다.</sub><br>
 <sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
-<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 459 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 영상</a></sub><br>
-<sub>Michel Gondry가 연출한 Daft Punk의 Around the World 뮤직비디오를 Astra 6.3로 현실에 옮겼습니다. 마이크로 말을 걸고, 노래하고, 음악을 들려줄 수 있습니다. 브라우저에서 실행됩니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="AI로 분석한 토요일 축구 경기"></a><br>
 <b><a href="https://jotad.cc/partido">AI로 분석한 토요일 축구 경기</a></b><br>
-<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 446 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 455 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 영상</a></sub><br>
 <sub>토요일 축구 모임에서 Astra를 써 본 사람이 있느냐는 이야기가 나왔고, 제작자는 경기 영상으로 테스트했다. GPT 6.3 Astra와 pitch-replay로 약 15분 만에 대시보드의 기본 틀이 나왔다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — 우메다 지하상가 내비"></a><br>
-<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — 우메다 지하상가 내비</a></b><br>
-<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 344 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 영상</a></sub><br>
-<sub>GPT-6.3 Astra로 계속 만들어 온 오사카 우메다 지하 미로 3D 지도에 이제 길 안내 기능이 생겼다. 사이트는 공개되어 있어 누구나 무료로 쓸 수 있다.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — 우메다 지하상가 내비"></a><br>
+<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — 우메다 지하상가 내비</a></b><br>
+<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 434 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 영상</a></sub><br>
+<sub>GPT-6.3 Astra로 계속 만들어 온 오사카 우메다 지하 미로 3D 지도에 이제 길 안내 기능이 생겼다. 사이트는 공개되어 있어 누구나 무료로 쓸 수 있다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
@@ -138,27 +145,21 @@
 <td width="33%" valign="top">
 <a href="https://soundofmath.vercel.app"><img src="../assets/gifs/345.gif" width="100%" alt="수학의 소리"></a><br>
 <b><a href="https://soundofmath.vercel.app">수학의 소리</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 288 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 영상</a></sub><br>
 <sub>수학이 우주의 언어라면, 어떤 소리일까요? GPT-6.3 Astra가 들리는 모든 소리의 악보와 그 뒤의 방정식을 썼습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="Skills Olympics mechatronics simulator"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Skills Olympics mechatronics simulator</a></b><br>
 <sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 257 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 영상</a></sub><br>
 <sub>일본 전국 기능 대회의 메카트로닉스 종목을 체험하는 시뮬레이터. 스테이션 1: 공급과 이송.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/"><img src="../assets/gifs/017.gif" width="100%" alt="Mosslight: A forest walk"></a><br>
-<b><a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/">Mosslight: A forest walk</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 239 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ 영상</a></sub><br>
-<sub>숲속을 걸어가는 패럴랙스 HTML 사이트. Astra 6.3과 NanoBanana 3의 이미지를 결합했습니다.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://threeui.com/cinder-flight"><img src="../assets/gifs/421.gif" width="100%" alt="Cinder Flight — 마우스에 반응하는 3D 모델의 랜딩 페이지"></a><br>
 <b><a href="https://threeui.com/cinder-flight">Cinder Flight — 마우스에 반응하는 3D 모델의 랜딩 페이지</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 213 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 212 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ 영상</a></sub><br>
 <sub>Astra 6.3로 만든 three.js 장면. 사실적인 3D 모델이 마우스에 반응하고, 손가락이 움직이며, 눈을 깜빡이고, 검은 비가 그녀와 UI 위로 내린다. 제작자는 지금까지 써 본 모델 중 단연 최고라고 말하며, 뒤에 쓰인 5개의 스킬을 GitHub에 공유했다.</sub><br>
 <sub><a href="https://github.com/MengTo/Skills#cinder-flight-landing-page-skills">Skills</a></sub>
 </td>
@@ -171,29 +172,29 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
-<b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
-<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 185 · <a href="https://x.com/chunxiangai/status/2131718059291504988">게시물</a></sub><br>
-<sub>일러스트가 100점이 넘는 개인 사이트. 이미지 모델은 하나도 쓰지 않고 Astra 6.3이 모두 코드로 그렸습니다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://wet-ink.zavrenn.workers.dev/"><img src="../assets/gifs/472.gif" width="100%" alt="Wet Ink"></a><br>
 <b><a href="https://wet-ink.zavrenn.workers.dev/">Wet Ink</a></b><br>
-<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 185 · <a href="https://x.com/zavrenn/status/2132558668512264470">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 190 · <a href="https://x.com/zavrenn/status/2132558668512264470">▶ 영상</a></sub><br>
 <sub>그림이 젖어 있는 동안만 살아 있다면? GPT-6.3 Astra와 three.js로 제작.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.synthroom.app"><img src="../assets/gifs/476.gif" width="100%" alt="Synthroom"></a><br>
 <b><a href="https://www.synthroom.app">Synthroom</a></b><br>
-<sub>🆕 · <a href="https://x.com/serafinsanchez_">@serafinsanchez_</a> · ♥ 145 · <a href="https://x.com/serafinsanchez_/status/2132620698640376206">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/serafinsanchez_">@serafinsanchez_</a> · ♥ 190 · <a href="https://x.com/serafinsanchez_/status/2132620698640376206">▶ 영상</a></sub><br>
 <sub>가장 좋아하는 신시사이저 세 대를 위한 작은 가상 스튜디오. Minimoog, Prophet-5, JUNO-60을 브라우저에서 연주하거나 VR로 스튜디오 안에 들어갈 수 있다. Meshy 7.5, Blender용 MCP, GPT 6.3 Astra로 제작.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="chunxiang.ai"></a><br>
+<b><a href="https://chunxiang.ai">chunxiang.ai</a></b><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 185 · <a href="https://x.com/chunxiangai/status/2131718059291504988">게시물</a></sub><br>
+<sub>일러스트가 100점이 넘는 개인 사이트. 이미지 모델은 하나도 쓰지 않고 Astra 6.3이 모두 코드로 그렸습니다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/market-street-1906/glsl.html"><img src="../assets/gifs/427.gif" width="100%" alt="Market Street, 1906 · 실시간 GLSL 복원"></a><br>
 <b><a href="https://gokayfem.github.io/market-street-1906/glsl.html">Market Street, 1906 · 실시간 GLSL 복원</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 121 · <a href="https://x.com/gokayfem/status/2132499162054766923">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 120 · <a href="https://x.com/gokayfem/status/2132499162054766923">▶ 영상</a></sub><br>
 <sub>1906년 대지진 나흘 전의 샌프란시스코. 제작자는 GPT-6.3 Astra로 Market Street을 달리는 케이블카 영상 3,592프레임을 하나의 GLSL 파일로 복원했다. 26개의 셰이더 패스가 브라우저에서 사용자의 GPU로 실시간 실행된다.</sub><br>
 <sub><a href="https://github.com/gokayfem/market-street-1906">소스 코드</a></sub>
 </td>
@@ -220,7 +221,7 @@
 <td width="33%" valign="top">
 <a href="https://blackwood-caseboard.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/479.gif" width="100%" alt="Blackwood Lake · 사건 보드"></a><br>
 <b><a href="https://blackwood-caseboard.thebuggeddev.chatgpt.site/">Blackwood Lake · 사건 보드</a></b><br>
-<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 95 · <a href="https://x.com/thebuggeddev/status/2132143201675079932">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 97 · <a href="https://x.com/thebuggeddev/status/2132143201675079932">▶ 영상</a></sub><br>
 <sub>완전히 인터랙티브한 범죄 수사 보드. 질감이 살아 있는 소재, 사실적인 조명, 실제로 쓸 수 있는 도구, 중력에 반응하는 빨간 실까지. 프롬프트는 많지 않았고, 간단히 몇 번 주고받았을 뿐.</sub>
 </td>
 <td width="33%" valign="top">
@@ -231,12 +232,6 @@
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://nayuengin.github.io/astra63-showcase/"><img src="../assets/gifs/032.gif" width="100%" alt="astra63 Playground"></a><br>
-<b><a href="https://nayuengin.github.io/astra63-showcase/">astra63 Playground</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 93 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ 영상</a></sub><br>
-<sub>참고 자료 없이 즉석에서 만든 서로 다른 웹사이트 8개: 3D, 셰이더 오디오 비주얼라이저, 도형 기반 모션, 게임.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/winter-days"><img src="../assets/gifs/395.gif" width="100%" alt="Winter Days"></a><br>
 <b><a href="https://bubbbly.com/winter-days">Winter Days</a></b><br>
@@ -249,13 +244,19 @@
 <sub>🆕 · <a href="https://x.com/eta1ia">@eta1ia</a> · ♥ 75 · <a href="https://x.com/eta1ia/status/2131648736870998517">▶ 영상</a></sub><br>
 <sub>Sony ELF-MN1을 샀는데 Mac을 지원하지 않자, 제작자가 macOS SDK를 만들어 공개했다. 전부 GPT-6.3 Astra가 했다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://qrart-seven.vercel.app/"><img src="../assets/gifs/303.gif" width="100%" alt="QRArt — Generative Studio"></a><br>
 <b><a href="https://qrart-seven.vercel.app/">QRArt — Generative Studio</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 71 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 72 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 영상</a></sub><br>
 <sub>3D QR 코드를 생성하는 사이트입니다. 인쇄용 PNG와 웹용 3D HTML 파일을 내려받을 수 있습니다. GPT-6.3 Astra와 Three.js로 만들었습니다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://forma-onda-glass.anshu.chatgpt.site"><img src="../assets/gifs/482.gif" width="100%" alt="Onda — Forma"></a><br>
+<b><a href="https://forma-onda-glass.anshu.chatgpt.site">Onda — Forma</a></b><br>
+<sub>🆕 · <a href="https://x.com/anshuc">@anshuc</a> · ♥ 71 · <a href="https://x.com/anshuc/status/2132899077314822453">▶ 영상</a></sub><br>
+<sub>디자인이 덜 바이브 코딩처럼 보이게 하는 팁: Astra 6.3에게 커스텀 폰트를 디자인하게 하라. 이 페이지의 모든 글자는 Astra가 직접 만든 것.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aion2-gathering.saketya.chatgpt.site/?server=zikel"><img src="../assets/gifs/353.gif" width="100%" alt="AION2 채집 가치 순위"></a><br>
@@ -264,18 +265,18 @@
 <sub>GPT-6.3 Astra가 만든 AION2의 1회 채집당 기대값 순위. 가격은 마족은 Zikel 서버, 천족은 Siel 서버 기준입니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://forma-onda-glass.anshu.chatgpt.site"><img src="../assets/gifs/482.gif" width="100%" alt="Onda — Forma"></a><br>
-<b><a href="https://forma-onda-glass.anshu.chatgpt.site">Onda — Forma</a></b><br>
-<sub>🆕 · <a href="https://x.com/anshuc">@anshuc</a> · ♥ 55 · <a href="https://x.com/anshuc/status/2132899077314822453">▶ 영상</a></sub><br>
-<sub>디자인이 덜 바이브 코딩처럼 보이게 하는 팁: Astra 6.3에게 커스텀 폰트를 디자인하게 하라. 이 페이지의 모든 글자는 Astra가 직접 만든 것.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/"><img src="../assets/gifs/431.gif" width="100%" alt="The Intelligence Explosion — Threshold"></a><br>
 <b><a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/">The Intelligence Explosion — Threshold</a></b><br>
 <sub>🆕 · <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · ♥ 50 · <a href="https://x.com/pankajkumar_dev/status/2131756982726221827">게시물</a></sub><br>
 <sub>GPT-6.3 Astra가 한 번에 만들어냈다. 제작자는 AGI가 무엇인지는 모르겠지만, 이게 아마 가까울 거라고 말한다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tutu-studio.github.io/PopJSON/"><img src="../assets/gifs/522.gif" width="100%" alt="PopJSON 해설"></a><br>
+<b><a href="https://tutu-studio.github.io/PopJSON/">PopJSON 해설</a></b><br>
+<sub>🆕 · <a href="https://x.com/tualatrix">@tualatrix</a> · ♥ 49 · <a href="https://x.com/tualatrix/status/2132657241379750054">▶ 영상</a></sub><br>
+<sub>제작자의 Swift 네이티브 JSON 라이브러리 PopJSON이 왜 그렇게 빠른지 친구들이 물었다. GPT-6.3 Astra가 만든 이 인터랙티브 페이지는 이전까지 가장 빨랐던 swift-yyjson과의 차이를 보여준다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian"></a><br>
@@ -284,24 +285,24 @@
 <sub>GPT 6.3 Astra가 처음부터 만들기 시작한 네이티브 Swift 게임 엔진.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://blaulux.joeblau.com"><img src="../assets/gifs/495.gif" width="100%" alt="Blaulux"></a><br>
+<b><a href="https://blaulux.joeblau.com">Blaulux</a></b><br>
+<sub>🆕 · <a href="https://x.com/joeblau">@joeblau</a> · ♥ 40 · <a href="https://x.com/joeblau/status/2132876048220168220">▶ 영상</a></sub><br>
+<sub>제작자가 10년 전에 완성하지 못한 서체. Astra 6.3이 10분 만에 완성했고, 랜딩 페이지와 영상까지 만들었다.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://maru.limo/astra/"><img src="../assets/gifs/239.gif" width="100%" alt="Kotoba Railway"></a><br>
 <b><a href="https://maru.limo/astra/">Kotoba Railway</a></b><br>
 <sub><a href="https://x.com/marulimoai">@marulimoai</a> · ♥ 38 · <a href="https://x.com/marulimoai/status/2131760349129195669">게시물</a></sub><br>
 <sub>GPT 6.3 Astra의 실력을 보여 주려고 만든 원샷 페이지. 원하는 텍스트를 넣어 볼 수 있고, Densha de GO 같은 게임도 들어 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hallelujah-practice.shaunralston.chatgpt.site"><img src="../assets/gifs/397.gif" width="100%" alt="Hallelujah | 인터랙티브 연습실"></a><br>
 <b><a href="https://hallelujah-practice.shaunralston.chatgpt.site">Hallelujah | 인터랙티브 연습실</a></b><br>
-<sub>🆕 · <a href="https://x.com/shaunralston">@shaunralston</a> · ♥ 31 · <a href="https://x.com/shaunralston/status/2131856442512777513">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/shaunralston">@shaunralston</a> · ♥ 32 · <a href="https://x.com/shaunralston/status/2131856442512777513">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra가 Pentatonix의 "Hallelujah"를 분석한다. 동기화된 음정 표시와 인터랙티브 발성 연습으로 리드가 어떻게 넘어가고 화음이 어떻게 얽히는지 보여 준다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://blaulux.joeblau.com"><img src="../assets/gifs/495.gif" width="100%" alt="Blaulux"></a><br>
-<b><a href="https://blaulux.joeblau.com">Blaulux</a></b><br>
-<sub>🆕 · <a href="https://x.com/joeblau">@joeblau</a> · ♥ 30 · <a href="https://x.com/joeblau/status/2132876048220168220">▶ 영상</a></sub><br>
-<sub>제작자가 10년 전에 완성하지 못한 서체. Astra 6.3이 10분 만에 완성했고, 랜딩 페이지와 영상까지 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>

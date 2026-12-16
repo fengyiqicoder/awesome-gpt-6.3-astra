@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="Превращение Гохана в SSJ2, воссозданное за 10 минут"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">Превращение Гохана в SSJ2, воссозданное за 10 минут</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.2k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/randallsimx/status/2131852446620139771"><img src="../assets/gifs/400.gif" width="100%" alt="Катсцена из Honkai Star Rail в Blender с первой попытки"></a><br>
 <b><a href="https://x.com/randallsimx/status/2131852446620139771">Катсцена из Honkai Star Rail в Blender с первой попытки</a></b><br>
-<sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.6k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -81,13 +81,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="Танцевальный 3D-клип с GPT-6.3 Astra и Tripo"></a><br>
+<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">Танцевальный 3D-клип с GPT-6.3 Astra и Tripo</a></b><br>
+<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.4k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/EpiphanyFall/status/2131694236802416728"><img src="../assets/gifs/327.gif" width="100%" alt="Две машины F1 борются под дождём в Спа"></a><br>
 <b><a href="https://x.com/EpiphanyFall/status/2131694236802416728">Две машины F1 борются под дождём в Спа</a></b><br>
 <sub><a href="https://x.com/EpiphanyFall">@EpiphanyFall</a> · ♥ 1.3k · <a href="https://x.com/EpiphanyFall/status/2131694236802416728">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="Осада Карфагена"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">Осада Карфагена</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/danielfradin">@danielfradin</a> · ♥ 1.1k · <a href="https://x.com/danielfradin/status/2131474793073692736">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="Песня о человечестве и клип к ней"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131495293971832968">Песня о человечестве и клип к ней</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.1k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="Песня, сочинённая, сведённая и отмастеренная кодом"></a><br>
 <b><a href="https://x.com/maxescu/status/2131840036022665419">Песня, сочинённая, сведённая и отмастеренная кодом</a></b><br>
@@ -120,30 +126,24 @@
 <sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 1.1k · <a href="https://x.com/coolish/status/2131806258634305973">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="Танцевальный 3D-клип с GPT-6.3 Astra и Tripo"></a><br>
-<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">Танцевальный 3D-клип с GPT-6.3 Astra и Tripo</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.0k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Бизнес на $10M, показанный на несуществующем продукте"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">Бизнес на $10M, показанный на несуществующем продукте</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 957 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 960 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="«Беспечное скитание» Чжуан-цзы"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">«Беспечное скитание» Чжуан-цзы</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 935 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 938 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Ни один кадр этого видео не снимался"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">Ни один кадр этого видео не снимался</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 856 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 859 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -157,7 +157,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Лондонская улица, нарисованная в MS Paint"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">Лондонская улица, нарисованная в MS Paint</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 558 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -171,19 +171,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, научно-фантастическая короткометражка"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, научно-фантастическая короткометражка</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 442 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 443 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Как она видит мир"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Как она видит мир</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="Фортепианная пьеса в духе ритм-игры с собственным видеорядом"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">Фортепианная пьеса в духе ритм-игры с собственным видеорядом</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 398 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Видео</a></sub><br>
 
 </td>
 </tr>

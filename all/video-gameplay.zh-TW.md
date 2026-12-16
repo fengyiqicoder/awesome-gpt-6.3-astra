@@ -1,4 +1,4 @@
-# 🕹 遊戲實機 · 全部 27 個
+# 🕹 遊戲實機 · 全部 29 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · **繁體中文** · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -17,13 +17,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="../assets/gifs/453.gif" width="100%" alt="幾小時內從零打造的遊戲與引擎"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">幾小時內從零打造的遊戲與引擎</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.8k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.9k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="../assets/gifs/326.gif" width="100%" alt="一天做出的機器人動作遊戲"></a><br>
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">一天做出的機器人動作遊戲</a></b><br>
-<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · ♥ 2.9k · <a href="https://x.com/AieAiillust/status/2131983240953229429">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AieAiillust">@AieAiillust</a> · ♥ 3.0k · <a href="https://x.com/AieAiillust/status/2131983240953229429">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -61,19 +61,33 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="執行途中偷看一眼：第一人稱大錘遊戲"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">執行途中偷看一眼：第一人稱大錘遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.3k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="它總愛在遊戲裡加鈴鐺，作者乾脆讓它做一個關於鈴鐺的遊戲，還設了排程任務每小時發一句「再多點鈴鐺」，於是有了 Bellmore。"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">它總愛在遊戲裡加鈴鐺，作者乾脆讓它做一個關於鈴鐺的遊戲，還設了排程任務每小時發一句「再多點鈴鐺」，於是有了 Bellmore。</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.0k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/JoshDaws/status/2131888120065069135"><img src="../assets/gifs/328.gif" width="100%" alt="Tree Toppers，12 歲孩子的遊戲"></a><br>
 <b><a href="https://x.com/JoshDaws/status/2131888120065069135">Tree Toppers，12 歲孩子的遊戲</a></b><br>
 <sub><a href="https://x.com/JoshDaws">@JoshDaws</a> · ♥ 1.8k · <a href="https://x.com/JoshDaws/status/2131888120065069135">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="一次做成的 Minecraft 複製品。"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">一次做成的 Minecraft 複製品。</a></b><br>
@@ -86,28 +100,20 @@
 <sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.6k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲"></a><br>
-<b><a href="https://x.com/MengTo/status/2132739210604171482">致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.5k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 影片</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="拿一張參考圖，用 Blender 和 Godot 花 26 分鐘做出的地鐵 FPS。"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">拿一張參考圖，用 Blender 和 Godot 花 26 分鐘做出的地鐵 FPS。</a></b><br>
 <sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.2k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="在一台 10 代 i5 內顯筆電上用 Persistent 模式跑了一夜（約 7 小時），做出類似《極限競速：地平線》的賽車遊戲：3 輛車、4.5 公里海岸地圖，全部裝進一個 6.1 MB 的離線 HTML；預告片也是它自己拍的。"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">在一台 10 代 i5 內顯筆電上用 Persistent 模式跑了一夜（約 7 小時），做出類似《極限競速：地平線》的賽車遊戲：3 輛車、4.5 公里海岸地圖，全部裝進一個 6.1 MB 的離線 HTML；預告片也是它自己拍的。</a></b><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 910 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 911 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="以蒙特婁為舞台的單板滑雪遊戲"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">以蒙特婁為舞台的單板滑雪遊戲</a></b><br>
@@ -117,21 +123,21 @@
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="訓練 Instacart 代購員的模擬器"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">訓練 Instacart 代購員的模擬器</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 847 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="一次做成的《瘋狂麥斯》式荒漠車隊遊戲畫面。"></a><br>
-<b><a href="https://x.com/kodavid/status/2131500124484653397">一次做成的《瘋狂麥斯》式荒漠車隊遊戲畫面。</a></b><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 692 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="一次做成的《瘋狂麥斯》式荒漠車隊遊戲畫面。"></a><br>
+<b><a href="https://x.com/kodavid/status/2131500124484653397">一次做成的《瘋狂麥斯》式荒漠車隊遊戲畫面。</a></b><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="先生成一張糖果風格賽車遊戲的圖，再讓它照著圖做出遊戲。"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">先生成一張糖果風格賽車遊戲的圖，再讓它照著圖做出遊戲。</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 675 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 676 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,34 +146,34 @@
 <sub><a href="https://x.com/alexfredo87">@alexfredo87</a> · ♥ 641 · <a href="https://x.com/alexfredo87/status/2131530143692636231">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="一句提示詞做出的 3D 俯視角撤離射擊遊戲，另附一份 40 頁的 3A 級開發路線圖。"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">一句提示詞做出的 3D 俯視角撤離射擊遊戲，另附一份 40 頁的 3A 級開發路線圖。</a></b><br>
 <sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 搭配 Unity 的測試。作者建議想要這種品質就從 Unity 或 Unreal 開始，別全交給 Three.js。"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 搭配 Unity 的測試。作者建議想要這種品質就從 Unity 或 Unreal 開始，別全交給 Three.js。</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 593 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 594 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="不到一小時做出的二戰狙擊遊戲。"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">不到一小時做出的二戰狙擊遊戲。</a></b><br>
-<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 531 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="給 iPad Pro 玩的《進擊的巨人》遊戲"></a><br>
-<b><a href="https://x.com/hakmgpt/status/2131517044461838740">給 iPad Pro 玩的《進擊的巨人》遊戲</a></b><br>
-<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 529 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 533 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="給 iPad Pro 玩的《進擊的巨人》遊戲"></a><br>
+<b><a href="https://x.com/hakmgpt/status/2131517044461838740">給 iPad Pro 玩的《進擊的巨人》遊戲</a></b><br>
+<sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131531545668182490"><img src="../assets/gifs/143.gif" width="100%" alt="用 Blender 和 Three.js 做的 90 年代《Spyro》風格平台跳躍遊戲，作者親自試玩。"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131531545668182490">用 Blender 和 Three.js 做的 90 年代《Spyro》風格平台跳躍遊戲，作者親自試玩。</a></b><br>
@@ -178,6 +184,14 @@
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="在自製 WebXR 引擎中的 Quest 3 手部追蹤作品"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">在自製 WebXR 引擎中的 Quest 3 手部追蹤作品</a></b><br>
 <sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="用 Unreal Engine 做的《記錄的地平線》遊戲演示"></a><br>
+<b><a href="https://x.com/Arm4x/status/2132604668077576469">用 Unreal Engine 做的《記錄的地平線》遊戲演示</a></b><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 383 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

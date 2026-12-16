@@ -69,7 +69,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="../assets/gifs/452.gif" width="100%" alt="Opensky 开源的 Skydive 替代品"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky 开源的 Skydive 替代品</a></b><br>
-<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.3k · <a href="https://x.com/saadkamal/status/2132620847311716805">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.4k · <a href="https://x.com/saadkamal/status/2132620847311716805">原帖</a></sub><br>
 <sub>作者用 Astra 6.3 做了一个开源版的 Skydive，支持 Mac、Windows 和 Linux，可以用已有的 ChatGPT 订阅、API key 或 OpenRouter。</sub><br>
 <sub><a href="https://saadkamal.github.io/opensky/">主页</a></sub>
 </td>
@@ -82,7 +82,7 @@
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="../assets/gifs/380.gif" width="100%" alt="Uravation 跟着青蝶走过 9 个场景的公司网站"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation 跟着青蝶走过 9 个场景的公司网站</a></b><br>
-<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 674 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 678 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 视频</a></sub><br>
 <sub>让 GPT-6.3 Astra 的 Codex 做自家公司的网站：一共只给了 7 次感想式的指示，从开始到完成约 1 小时 20 分钟。草原、森林、海边电车、黄昏的景色依次切换，20 张画是 Codex 自己画的，音乐也是用代码奏出来的。</sub>
 </td>
 </tr>
@@ -90,8 +90,15 @@
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="../assets/gifs/285.gif" width="100%" alt="Star Guitar 车窗音乐可视化"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar 车窗音乐可视化</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 610 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 611 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 视频</a></sub><br>
 <sub>让 Astra 6.3 重建 Michel Gondry 给 The Chemical Brothers《Star Guitar》拍的 MV：像从火车车窗看出去，景物跟着音乐出现。这个版本是生成式的，对着麦克风放任何音乐、吹口哨、拍手都行，全部在浏览器里实时运行。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://openpiano.net"><img src="../assets/gifs/509.gif" width="100%" alt="OpenPiano 3D 钢琴 MIDI 播放器"></a><br>
+<b><a href="https://openpiano.net">OpenPiano 3D 钢琴 MIDI 播放器</a></b><br>
+<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 599 · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 视频</a></sub><br>
+<sub>用 three.js 做的写实 WebGL MIDI 钢琴播放器，能通过 MCP 接上你的 Agent，看它替你弹。作者特别夸了 GPT 6.3 Astra 用 Blender 的能力。免费开源。</sub><br>
+<sub><a href="https://github.com/qiao/openpiano">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="../assets/gifs/015.gif" width="100%" alt="TreeGen Studio 程序化植被生成器"></a><br>
@@ -100,6 +107,14 @@
 <sub>前后约 5.5 小时做出的 Three.js 程序化植被生成器：131 个树种、灌木花草、最多 10 万株的森林、程序化 PBR 贴图和可用于游戏的 LOD，免费开源。</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">源码</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World 二十位舞者的五个声部"></a><br>
+<b><a href="https://genmon.github.io/around-the-world/">Around the World 二十位舞者的五个声部</a></b><br>
+<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 514 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 视频</a></sub><br>
+<sub>把 Michel Gondry 执导的 Daft Punk《Around the World》MV 做成了能玩的东西：打开麦克风，对它说话、唱歌、放音乐都行，在浏览器里就能试。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mengto.com"><img src="../assets/gifs/415.gif" width="100%" alt="Room 07 复古未来风的 3D 房间个人站"></a><br>
 <b><a href="https://mengto.com">Room 07 复古未来风的 3D 房间个人站</a></b><br>
@@ -107,28 +122,20 @@
 <sub>用 Astra 6.3 做的复古未来风 3D 房间：翻开书能看作者的技能和陪他长大的游戏卡带，坐到笔记本前能看他的项目，房间里还藏着线索，解开谜题有惊喜。做这个房间用的 5 个 three.js skill 也开源了。</sub><br>
 <sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World 二十位舞者的五个声部"></a><br>
-<b><a href="https://genmon.github.io/around-the-world/">Around the World 二十位舞者的五个声部</a></b><br>
-<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 459 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 视频</a></sub><br>
-<sub>把 Michel Gondry 执导的 Daft Punk《Around the World》MV 做成了能玩的东西：打开麦克风，对它说话、唱歌、放音乐都行，在浏览器里就能试。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="周六野球赛的 AI 分析面板"></a><br>
 <b><a href="https://jotad.cc/partido">周六野球赛的 AI 分析面板</a></b><br>
-<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 446 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 455 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 视频</a></sub><br>
 <sub>周六踢球时聊到有没有试过 Astra，作者就拿比赛录像来测：用 GPT 6.3 Astra 和 pitch-replay，大约 15 分钟就有了能搭出面板的基础。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ 梅田地下街导航"></a><br>
-<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ 梅田地下街导航</a></b><br>
-<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 344 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 视频</a></sub><br>
-<sub>GPT-6.3 Astra 做的梅田地下街 3D 地图加上了路线导航，网站已公开，谁都可以免费用。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ 梅田地下街导航"></a><br>
+<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ 梅田地下街导航</a></b><br>
+<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 434 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 视频</a></sub><br>
+<sub>GPT-6.3 Astra 做的梅田地下街 3D 地图加上了路线导航，网站已公开，谁都可以免费用。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/trace/"><img src="../assets/gifs/037.gif" width="100%" alt="Trace 视频转 3D 点云"></a><br>
 <b><a href="https://amirmushich.com/lab/trace/">Trace 视频转 3D 点云</a></b><br>
@@ -138,27 +145,21 @@
 <td width="33%" valign="top">
 <a href="https://soundofmath.vercel.app"><img src="../assets/gifs/345.gif" width="100%" alt="Sound of Math 数学的声音"></a><br>
 <b><a href="https://soundofmath.vercel.app">Sound of Math 数学的声音</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 288 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 视频</a></sub><br>
 <sub>如果数学是宇宙的语言，它听起来是什么样？配乐和每一个声音背后的方程都是 GPT-6.3 Astra 写的。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="../assets/gifs/020.gif" width="100%" alt="技能五轮机电一体化模拟器"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">技能五轮机电一体化模拟器</a></b><br>
 <sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 257 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 视频</a></sub><br>
 <sub>能模拟体验技能五轮（日本技能大赛）机电一体化项目的模拟器，第 1 站：供料与搬运。</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/"><img src="../assets/gifs/017.gif" width="100%" alt="Mosslight 森林漫步视差网页"></a><br>
-<b><a href="https://nayuengin.github.io/nano-banana-parallax-demo-astra/">Mosslight 森林漫步视差网页</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 239 · <a href="https://x.com/nayuengin/status/2131488846974210187">▶ 视频</a></sub><br>
-<sub>和 NanoBanana 3 生成的图配合做的森林漫步视差网页。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://threeui.com/cinder-flight"><img src="../assets/gifs/421.gif" width="100%" alt="Cinder Flight 会跟着鼠标动的 3D 人物落地页"></a><br>
 <b><a href="https://threeui.com/cinder-flight">Cinder Flight 会跟着鼠标动的 3D 人物落地页</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 213 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 212 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ 视频</a></sub><br>
 <sub>用 Astra 6.3 做的 three.js 场景：一个写实的 3D 人物会跟着鼠标反应，手指有动画，眼睛会眨，黑色的雨落在她和界面上。作者说这是他用过最好的模型，背后的 5 个 skill 放在了 GitHub。</sub><br>
 <sub><a href="https://github.com/MengTo/Skills#cinder-flight-landing-page-skills">Skills</a></sub>
 </td>
@@ -171,29 +172,29 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="赵纯想个人网站：人生几何"></a><br>
-<b><a href="https://chunxiang.ai">赵纯想个人网站：人生几何</a></b><br>
-<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 185 · <a href="https://x.com/chunxiangai/status/2131718059291504988">原帖</a></sub><br>
-<sub>新的个人网站，里面上百张插图全程不用生图模型，都是它用代码画出来的。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://wet-ink.zavrenn.workers.dev/"><img src="../assets/gifs/472.gif" width="100%" alt="Wet Ink 湿着才活着的画"></a><br>
 <b><a href="https://wet-ink.zavrenn.workers.dev/">Wet Ink 湿着才活着的画</a></b><br>
-<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 185 · <a href="https://x.com/zavrenn/status/2132558668512264470">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/zavrenn">@zavrenn</a> · ♥ 190 · <a href="https://x.com/zavrenn/status/2132558668512264470">▶ 视频</a></sub><br>
 <sub>如果一幅画只要还湿着就一直活着会怎样？用 GPT-6.3 Astra 和 three.js 做的。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.synthroom.app"><img src="../assets/gifs/476.gif" width="100%" alt="Synthroom 三台合成器的虚拟工作室"></a><br>
 <b><a href="https://www.synthroom.app">Synthroom 三台合成器的虚拟工作室</a></b><br>
-<sub>🆕 · <a href="https://x.com/serafinsanchez_">@serafinsanchez_</a> · ♥ 145 · <a href="https://x.com/serafinsanchez_/status/2132620698640376206">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/serafinsanchez_">@serafinsanchez_</a> · ♥ 190 · <a href="https://x.com/serafinsanchez_/status/2132620698640376206">▶ 视频</a></sub><br>
 <sub>给作者最喜欢的三台合成器做的虚拟工作室：Minimoog、Prophet-5 和 JUNO-60 可以直接在浏览器里弹，也能用 VR 走进去。用 Meshy 7.5、MCP for Blender 和 GPT 6.3 Astra 做的。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://chunxiang.ai"><img src="../assets/gifs/029.gif" width="100%" alt="赵纯想个人网站：人生几何"></a><br>
+<b><a href="https://chunxiang.ai">赵纯想个人网站：人生几何</a></b><br>
+<sub><a href="https://x.com/chunxiangai">@chunxiangai</a> · ♥ 185 · <a href="https://x.com/chunxiangai/status/2131718059291504988">原帖</a></sub><br>
+<sub>新的个人网站，里面上百张插图全程不用生图模型，都是它用代码画出来的。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/market-street-1906/glsl.html"><img src="../assets/gifs/427.gif" width="100%" alt="Market Street, 1906 用 GLSL 实时修复的旧金山影像"></a><br>
 <b><a href="https://gokayfem.github.io/market-street-1906/glsl.html">Market Street, 1906 用 GLSL 实时修复的旧金山影像</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 121 · <a href="https://x.com/gokayfem/status/2132499162054766923">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 120 · <a href="https://x.com/gokayfem/status/2132499162054766923">▶ 视频</a></sub><br>
 <sub>1906 年大地震前四天的旧金山。作者用 GPT-6.3 Astra 写的一个 GLSL 文件修复了缆车驶过 Market Street 的 3,592 帧影像，26 道 shader 处理在浏览器里用你的 GPU 实时跑。</sub><br>
 <sub><a href="https://github.com/gokayfem/market-street-1906">源码</a></sub>
 </td>
@@ -220,7 +221,7 @@
 <td width="33%" valign="top">
 <a href="https://blackwood-caseboard.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/479.gif" width="100%" alt="Blackwood Lake · Caseboard 侦探线索板"></a><br>
 <b><a href="https://blackwood-caseboard.thebuggeddev.chatgpt.site/">Blackwood Lake · Caseboard 侦探线索板</a></b><br>
-<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 95 · <a href="https://x.com/thebuggeddev/status/2132143201675079932">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 97 · <a href="https://x.com/thebuggeddev/status/2132143201675079932">▶ 视频</a></sub><br>
 <sub>一块可以完整交互的侦探线索板：有触感的材质、写实的光照、实体工具，还有会受重力影响的红线。作者说没怎么写提示词，就是简单来回聊。</sub>
 </td>
 <td width="33%" valign="top">
@@ -231,12 +232,6 @@
 </td>
 </tr>
 <tr>
-<td width="33%" valign="top">
-<a href="https://nayuengin.github.io/astra63-showcase/"><img src="../assets/gifs/032.gif" width="100%" alt="astra63 Playground 八个网站"></a><br>
-<b><a href="https://nayuengin.github.io/astra63-showcase/">astra63 Playground 八个网站</a></b><br>
-<sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 93 · <a href="https://x.com/nayuengin/status/2131523629599068393">▶ 视频</a></sub><br>
-<sub>不给任何参考，让它当场做 8 种不同的网站：3D、着色器音频可视化、图形动效，还有游戏。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/winter-days"><img src="../assets/gifs/395.gif" width="100%" alt="Winter Days 可以互动的冬日像素画"></a><br>
 <b><a href="https://bubbbly.com/winter-days">Winter Days 可以互动的冬日像素画</a></b><br>
@@ -249,13 +244,19 @@
 <sub>🆕 · <a href="https://x.com/eta1ia">@eta1ia</a> · ♥ 75 · <a href="https://x.com/eta1ia/status/2131648736870998517">▶ 视频</a></sub><br>
 <sub>作者买了 Sony 的 ELF-MN1 才发现不支持 mac，于是做了 mac 用的 SDK 并公开，全部由 GPT-6.3 Astra 完成。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://qrart-seven.vercel.app/"><img src="../assets/gifs/303.gif" width="100%" alt="QRArt 3D 二维码生成器"></a><br>
 <b><a href="https://qrart-seven.vercel.app/">QRArt 3D 二维码生成器</a></b><br>
-<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 71 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 72 · <a href="https://x.com/korodesign/status/2132026382838563099">▶ 视频</a></sub><br>
 <sub>能生成 3D 二维码的网站，可以下载印刷用的 PNG 和网页用的 3D HTML。用 GPT-6.3 Astra 加 Three.js 做成。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://forma-onda-glass.anshu.chatgpt.site"><img src="../assets/gifs/482.gif" width="100%" alt="Onda — Forma 自造字体的页面"></a><br>
+<b><a href="https://forma-onda-glass.anshu.chatgpt.site">Onda — Forma 自造字体的页面</a></b><br>
+<sub>🆕 · <a href="https://x.com/anshuc">@anshuc</a> · ♥ 71 · <a href="https://x.com/anshuc/status/2132899077314822453">▶ 视频</a></sub><br>
+<sub>让设计不那么像 vibe coding 的小技巧：让 Astra 6.3 设计自定义字体。这个页面上的每个字符都是它造的。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://aion2-gathering.saketya.chatgpt.site/?server=zikel"><img src="../assets/gifs/353.gif" width="100%" alt="AION2 采集期望值排行"></a><br>
@@ -264,18 +265,18 @@
 <sub>让 GPT-6.3 Astra 做的 AION2 单次采集期望值排行榜，魔族参考 Zikel、天族参考 Siel 服务器的价格。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://forma-onda-glass.anshu.chatgpt.site"><img src="../assets/gifs/482.gif" width="100%" alt="Onda — Forma 自造字体的页面"></a><br>
-<b><a href="https://forma-onda-glass.anshu.chatgpt.site">Onda — Forma 自造字体的页面</a></b><br>
-<sub>🆕 · <a href="https://x.com/anshuc">@anshuc</a> · ♥ 55 · <a href="https://x.com/anshuc/status/2132899077314822453">▶ 视频</a></sub><br>
-<sub>让设计不那么像 vibe coding 的小技巧：让 Astra 6.3 设计自定义字体。这个页面上的每个字符都是它造的。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/"><img src="../assets/gifs/431.gif" width="100%" alt="The Intelligence Explosion 互动纪录片"></a><br>
 <b><a href="https://threshold-intelligence-explosion.observantounce66.chatgpt.site/">The Intelligence Explosion 互动纪录片</a></b><br>
 <sub>🆕 · <a href="https://x.com/pankajkumar_dev">@pankajkumar_dev</a> · ♥ 50 · <a href="https://x.com/pankajkumar_dev/status/2131756982726221827">原帖</a></sub><br>
 <sub>GPT-6.3 Astra 一次做成的页面。作者说他不知道 AGI 是什么，但这大概已经很接近了。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://tutu-studio.github.io/PopJSON/"><img src="../assets/gifs/522.gif" width="100%" alt="PopJSON 图解一个 JSON 库为什么快"></a><br>
+<b><a href="https://tutu-studio.github.io/PopJSON/">PopJSON 图解一个 JSON 库为什么快</a></b><br>
+<sub>🆕 · <a href="https://x.com/tualatrix">@tualatrix</a> · ♥ 49 · <a href="https://x.com/tualatrix/status/2132657241379750054">▶ 视频</a></sub><br>
+<sub>作者发布了 Swift 原生的 JSON 库 PopJSON，有朋友好奇它为什么这么快，于是让 GPT-6.3 Astra 做了这个可交互网页，讲清它和之前最快的 swift-yyjson 有什么不同。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/mweinbach/meridian"><img src="../assets/gifs/225.gif" width="100%" alt="Meridian 原生 Swift 游戏引擎"></a><br>
@@ -284,24 +285,24 @@
 <sub>它从零开始给作者搭的游戏引擎，原生 Swift。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://blaulux.joeblau.com"><img src="../assets/gifs/495.gif" width="100%" alt="Blaulux 十年没做完的字体"></a><br>
+<b><a href="https://blaulux.joeblau.com">Blaulux 十年没做完的字体</a></b><br>
+<sub>🆕 · <a href="https://x.com/joeblau">@joeblau</a> · ♥ 40 · <a href="https://x.com/joeblau/status/2132876048220168220">▶ 视频</a></sub><br>
+<sub>作者十年前没能做完的一款字体，Astra 6.3 用 10 分钟做完了，还配了落地页和视频。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://maru.limo/astra/"><img src="../assets/gifs/239.gif" width="100%" alt="ことば鉄道 GPT-6.3 Astra 的自我介绍页"></a><br>
 <b><a href="https://maru.limo/astra/">ことば鉄道 GPT-6.3 Astra 的自我介绍页</a></b><br>
 <sub><a href="https://x.com/marulimoai">@marulimoai</a> · ♥ 38 · <a href="https://x.com/marulimoai/status/2131760349129195669">原帖</a></sub><br>
 <sub>为了让它充分展示实力做的一次出页面：输入喜欢的文字试试，还带一个像《电车 GO》的小游戏。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://hallelujah-practice.shaunralston.chatgpt.site"><img src="../assets/gifs/397.gif" width="100%" alt="Hallelujah 互动练声房"></a><br>
 <b><a href="https://hallelujah-practice.shaunralston.chatgpt.site">Hallelujah 互动练声房</a></b><br>
-<sub>🆕 · <a href="https://x.com/shaunralston">@shaunralston</a> · ♥ 31 · <a href="https://x.com/shaunralston/status/2131856442512777513">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/shaunralston">@shaunralston</a> · ♥ 32 · <a href="https://x.com/shaunralston/status/2131856442512777513">▶ 视频</a></sub><br>
 <sub>GPT-6.3 Astra 拆解 Pentatonix 的《Hallelujah》：同步的音高标注加互动练声，可以看到主唱怎么交接、和声怎么交织。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://blaulux.joeblau.com"><img src="../assets/gifs/495.gif" width="100%" alt="Blaulux 十年没做完的字体"></a><br>
-<b><a href="https://blaulux.joeblau.com">Blaulux 十年没做完的字体</a></b><br>
-<sub>🆕 · <a href="https://x.com/joeblau">@joeblau</a> · ♥ 30 · <a href="https://x.com/joeblau/status/2132876048220168220">▶ 视频</a></sub><br>
-<sub>作者十年前没能做完的一款字体，Astra 6.3 用 10 分钟做完了，还配了落地页和视频。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works 弹珠机械乐团"></a><br>

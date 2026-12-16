@@ -1,4 +1,4 @@
-# 🎮 Jeux · les 158
+# 🎮 Jeux · les 170
 
 [← Retour à la liste](../README.fr.md) · [English](games.md) · [简体中文](games.zh-CN.md) · [繁體中文](games.zh-TW.md) · [日本語](games.ja.md) · [한국어](games.ko.md) · [Español](games.es.md) · [Português](games.pt-BR.md) · **Français** · [Deutsch](games.de.md) · [Русский](games.ru.md)
 
@@ -9,13 +9,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="../assets/gifs/001.gif" width="100%" alt="Aftershock"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.5k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.6k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Vidéo</a></sub><br>
 <sub>Un jeu de destruction que son créateur dit avoir obtenu en un seul essai avec GPT-6.3 Astra. Une carte de paquebot, Capsize, a été ajoutée le lendemain.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="../assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.4k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.6k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Vidéo</a></sub><br>
 <sub>Un monde 3D entier construit en 1 heure et 11 minutes, qui tourne directement dans le navigateur depuis un seul fichier HTML de moins de 15 Mo. Aucune ressource externe.</sub>
 </td>
 <td width="33%" valign="top">
@@ -49,19 +49,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://25d.earthtojake.com"><img src="../assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
 <b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
-<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.5k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.6k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ Vidéo</a></sub><br>
 <sub>Enfant, le créateur adorait les jeux Spider-Man, et il aime le style pictural 2.5D des films Spider-Verse : il a donc demandé à Astra 6.3 un jeu de voltige dans ce style.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="../assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 4.5k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 5.5k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ Vidéo</a></sub><br>
 <sub>Le créateur voulait voir jusqu'où on peut pousser les effets visuels d'un jeu de navigateur avec GPT-6.3 Astra et three.js.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/starglade-astra/"><img src="../assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
 <b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.1k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.2k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'arène de combat réalisé avec GPT-6.3 Astra, three.js et fal, jouable dans le navigateur sur ordinateur et mobile.</sub>
 </td>
 </tr>
@@ -128,15 +128,15 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="../assets/gifs/250.gif" width="100%" alt="BREAK"></a><br>
-<b><a href="https://action-3d.cheekygleam4096.chatgpt.site/">BREAK</a></b><br>
-<sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.2k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ Vidéo</a></sub><br>
-<sub>Le créateur dit qu'Astra 6.3 a compris la demande sans peine et l'a réalisée vite. Le jeu tourne de façon fluide.</sub>
+<a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="../assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
+<b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
+<sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.3k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ Vidéo</a></sub><br>
+<sub>Pliez la carte en papier que vous tenez et la ville se plie aussi : deux toits distants de 45.72 mètres se retrouvent à 2.6 mètres. Sautez, dépliez, et vous voilà de l'autre côté du fleuve, le tout pour livrer un colis. Un seul fichier HTML de 8.47 MB.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sites.uravation.com/shibuya-afterglow/"><img src="../assets/gifs/283.gif" width="100%" alt="Shibuya AFTERGLOW"></a><br>
 <b><a href="https://sites.uravation.com/shibuya-afterglow/">Shibuya AFTERGLOW</a></b><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 1.2k · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 1.3k · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ Vidéo</a></sub><br>
 <sub>Un jeu de style GTA situé à Shibuya, réalisé en mode Persistent à partir d'un seul prompt laissé tourner environ 6 heures. Environ 13 km de routes, plus de 200 voitures et environ 1 800 piétons par une nuit après la pluie. Les voitures se cabossent, on peut changer de véhicule, et il y a des missions de poursuite. Les bâtiments, voitures et personnages sont environ 500 modèles 3D faits dans Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -147,6 +147,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="../assets/gifs/250.gif" width="100%" alt="BREAK"></a><br>
+<b><a href="https://action-3d.cheekygleam4096.chatgpt.site/">BREAK</a></b><br>
+<sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.2k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ Vidéo</a></sub><br>
+<sub>Le créateur dit qu'Astra 6.3 a compris la demande sans peine et l'a réalisée vite. Le jeu tourne de façon fluide.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="../assets/gifs/298.gif" width="100%" alt="Changfeng · Vol au-dessus de la mer de nuages"></a><br>
 <b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · Vol au-dessus de la mer de nuages</a></b><br>
@@ -159,26 +165,40 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 1.0k · <a href="https://x.com/daradoescode/status/2131632836381962518">▶ Vidéo</a></sub><br>
 <sub>Son créateur a fait refaire par GPT-6.3 Astra les visuels de son jeu de vélo WebGPU et a été bluffé par le saut de qualité en 3D.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://patch.gg/blendi/the-wandering-house"><img src="../assets/gifs/010.gif" width="100%" alt="The Wandering House"></a><br>
-<b><a href="https://patch.gg/blendi/the-wandering-house">The Wandering House</a></b><br>
-<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 943 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ Vidéo</a></sub><br>
-<sub>Inspiré du Château ambulant. Son créateur dit l'avoir obtenu en un seul essai ; open source et jouable.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://patch.gg/blendi/the-wandering-house"><img src="../assets/gifs/010.gif" width="100%" alt="The Wandering House"></a><br>
+<b><a href="https://patch.gg/blendi/the-wandering-house">The Wandering House</a></b><br>
+<sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 947 · <a href="https://x.com/BlendiByl/status/2131625330167402954">▶ Vidéo</a></sub><br>
+<sub>Inspiré du Château ambulant. Son créateur dit l'avoir obtenu en un seul essai ; open source et jouable.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://strada-passo-sera.lexn8.chatgpt.site/"><img src="../assets/gifs/378.gif" width="100%" alt="STRADA — Passo Sera"></a><br>
 <b><a href="https://strada-passo-sera.lexn8.chatgpt.site/">STRADA — Passo Sera</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 911 · <a href="https://x.com/LexnLin/status/2132279413462974506">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 913 · <a href="https://x.com/LexnLin/status/2132279413462974506">▶ Vidéo</a></sub><br>
 <sub>48 heures de GPT-Astra 6.3 en mode Persistent. Pour son créateur, c'est sans doute le meilleur jeu de conduite qu'il ait jamais vu tourner dans un navigateur.</sub><br>
 <sub><a href="https://github.com/Leonxlnx/Strada">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="../assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
+<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
+<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 859 · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ Vidéo</a></sub><br>
+<sub>Un jeu de course dans les montagnes de Fayfa, au sud de l'Arabie saoudite, réalisé en 9 heures environ avec Astra. De vraies données d'altitude façonnent le relief. Jouable sur mobile sans téléchargement.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://github.com/HLgangban/slay-the-singularity"><img src="../assets/gifs/222.gif" width="100%" alt="Slay the Singularity"></a><br>
 <b><a href="https://github.com/HLgangban/slay-the-singularity">Slay the Singularity</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 852 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 853 · <a href="https://x.com/798145343h/status/2131681016695931359">▶ Vidéo</a></sub><br>
 <sub>Un petit jeu né de deux échanges avec 6.3 Astra. Le gameplay s'inspire de Slay the Spire 2, et au second échange, l'univers graphique a été refait dans le style de Persona 5. Astra a généré elle-même les éléments graphiques, réussis du premier coup.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom"><img src="../assets/gifs/470.gif" width="100%" alt="Above the Forgotten Kingdom"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom">Above the Forgotten Kingdom</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 851 · <a href="https://x.com/pradeepXkapoor/status/2132774197252464838">▶ Vidéo</a></sub><br>
+<sub>Une démo Windows pour voir jusqu'où pousser les graphismes : un jeu où l'on chevauche un dragon, en C# avec des shaders Direct3D, à environ 54 fps en 1080p. Windows uniquement.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sepehr071.github.io/sunflower-drive"><img src="../assets/gifs/014.gif" width="100%" alt="Sunflower Drive"></a><br>
@@ -189,70 +209,56 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site"><img src="../assets/gifs/416.gif" width="100%" alt="Ganondorf · Great Demon King"></a><br>
-<b><a href="https://ganondorf-duel-236-r8x.reibs.chatgpt.site">Ganondorf · Great Demon King</a></b><br>
-<sub>🆕 · <a href="https://x.com/AlexReibman">@AlexReibman</a> · ♥ 736 · <a href="https://x.com/AlexReibman/status/2132548908463329621">▶ Vidéo</a></sub><br>
-<sub>Le créateur voulait jouer au remake de Zelda Ocarina of Time, mais n'a pas de Switch 2 ; il a donc envoyé un court extrait à GPT 6.3 Astra pour qu'il le refasse. Il affirme que la fidélité du gameplay est quasi de 1:1, objets compris, et que ça tourne dans le navigateur.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sudestada.firt.chatgpt.site/"><img src="../assets/gifs/106.gif" width="100%" alt="SUDESTADA : Buenos Aires"></a><br>
 <b><a href="https://sudestada.firt.chatgpt.site/">SUDESTADA : Buenos Aires</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 670 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 672 · <a href="https://x.com/maxifirtman/status/2131550554119655506">▶ Vidéo</a></sub><br>
 <sub>À qui ne demandait guère plus qu'un FPS ultra réaliste situé à Buenos Aires, le modèle a livré le jeu et une bande-annonce 4K en 1 heure et 12 minutes.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://emberfall-hollow-playtest.openai.chatgpt.site/"><img src="../assets/gifs/011.gif" width="100%" alt="Emberfall : The Hollow Below"></a><br>
 <b><a href="https://emberfall-hollow-playtest.openai.chatgpt.site/">Emberfall : The Hollow Below</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 651 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 653 · <a href="https://x.com/Dimillian/status/2131495034520297508">▶ Vidéo</a></sub><br>
 <sub>Un RPG d'action 2D en pixel art sur un moteur maison. Aucune génération d'images : tout est dessiné par le code, avec la vieille astuce qui consiste à rendre la 3D directement en pixel art.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://truco-argentino-pampa-arcade.firt.chatgpt.site"><img src="../assets/gifs/012.gif" width="100%" alt="Truco Argentino : Pampa Arcade"></a><br>
 <b><a href="https://truco-argentino-pampa-arcade.firt.chatgpt.site">Truco Argentino : Pampa Arcade</a></b><br>
 <sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 636 · <a href="https://x.com/maxifirtman/status/2131502071002063281">Publication</a></sub><br>
 <sub>Le jeu de cartes argentin Truco avec un look de borne d'arcade des années 80, à partir d'un seul prompt en mode Persistent. Il a fallu 12 minutes, dont 1 200 parties de test jouées seul. Fonctionne sur téléphone, tablette et ordinateur.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0"><img src="../assets/gifs/381.gif" width="100%" alt="Asgard — Sunwing"></a><br>
-<b><a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0">Asgard — Sunwing</a></b><br>
-<sub>🆕 · <a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 623 · <a href="https://x.com/aniketjart/status/2132272999688737101">▶ Vidéo</a></sub><br>
-<sub>Un simulateur de vol à Asgard réalisé avec 6.3 Astra, three.js et Crayon en 4 heures.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom"><img src="../assets/gifs/470.gif" width="100%" alt="Above the Forgotten Kingdom"></a><br>
-<b><a href="https://github.com/pradeepxkapoor/above-the-forgotten-kingdom">Above the Forgotten Kingdom</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 620 · <a href="https://x.com/pradeepXkapoor/status/2132774197252464838">▶ Vidéo</a></sub><br>
-<sub>Une démo Windows pour voir jusqu'où pousser les graphismes : un jeu où l'on chevauche un dragon, en C# avec des shaders Direct3D, à environ 54 fps en 1080p. Windows uniquement.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0"><img src="../assets/gifs/381.gif" width="100%" alt="Asgard — Sunwing"></a><br>
+<b><a href="https://app.usecrayon.ai/play/f4568d04-8de3-4553-b925-be558373ecc0">Asgard — Sunwing</a></b><br>
+<sub>🆕 · <a href="https://x.com/aniketjart">@aniketjart</a> · ♥ 622 · <a href="https://x.com/aniketjart/status/2132272999688737101">▶ Vidéo</a></sub><br>
+<sub>Un simulateur de vol à Asgard réalisé avec 6.3 Astra, three.js et Crayon en 4 heures.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://parallax.dannylimanseta.com/"><img src="../assets/gifs/339.gif" width="100%" alt="Parallax — Extraction sur les toits"></a><br>
 <b><a href="https://parallax.dannylimanseta.com/">Parallax — Extraction sur les toits</a></b><br>
-<sub>🆕 · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 565 · <a href="https://x.com/DannyLimanseta/status/2132134233363873956">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DannyLimanseta">@DannyLimanseta</a> · ♥ 569 · <a href="https://x.com/DannyLimanseta/status/2132134233363873956">▶ Vidéo</a></sub><br>
 <sub>Une démo de parkour à la première personne en ThreeJS. Le créateur dit que les mouvements des mains et des jambes en FPS ne sont pas parfaits, mais les meilleurs qu'il ait vus. Il a fallu 3-4 heures et plus de 35% de son quota hebdomadaire Codex Pro en mode Ultra.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://1956.litbase.hu"><img src="../assets/gifs/018.gif" width="100%" alt="Corvin ’56"></a><br>
 <b><a href="https://1956.litbase.hu">Corvin ’56</a></b><br>
-<sub><a href="https://x.com/bella_artur">@bella_artur</a> · ♥ 560 · <a href="https://x.com/bella_artur/status/2131719671632306414">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/bella_artur">@bella_artur</a> · ♥ 559 · <a href="https://x.com/bella_artur/status/2131719671632306414">▶ Vidéo</a></sub><br>
 <sub>Un jeu sur la révolution hongroise de 1956, réalisé en un seul essai.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://storm-passage.pages.dev"><img src="../assets/gifs/384.gif" width="100%" alt="Storm Passage"></a><br>
-<b><a href="https://storm-passage.pages.dev">Storm Passage</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · ♥ 529 · <a href="https://x.com/0xGoldTooth/status/2132183321002029304">▶ Vidéo</a></sub><br>
-<sub>Réalisé du premier coup par Astra 6.3 en mode Persistent, et entièrement jouable.</sub><br>
-<sub><a href="https://github.com/0xGoldTooth/storm-passage">Code source</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://storm-passage.pages.dev"><img src="../assets/gifs/384.gif" width="100%" alt="Storm Passage"></a><br>
+<b><a href="https://storm-passage.pages.dev">Storm Passage</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xGoldTooth">@0xGoldTooth</a> · ♥ 528 · <a href="https://x.com/0xGoldTooth/status/2132183321002029304">▶ Vidéo</a></sub><br>
+<sub>Réalisé du premier coup par Astra 6.3 en mode Persistent, et entièrement jouable.</sub><br>
+<sub><a href="https://github.com/0xGoldTooth/storm-passage">Code source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/keyboard-skies/"><img src="../assets/gifs/016.gif" width="100%" alt="Keyboard Skies"></a><br>
 <b><a href="https://kevintngo.github.io/keyboard-skies/">Keyboard Skies</a></b><br>
-<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 488 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 492 · <a href="https://x.com/kevin_t_ngo/status/2131588668800565550">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'évasion au clavier réalisé avec fal et Astra 6.3. Plus vous courez longtemps, plus vous allez vite. Open source.</sub>
 </td>
 <td width="33%" valign="top">
@@ -262,19 +268,34 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Après avoir regardé la vidéo de Barovia, le fils du créateur a demandé : « Papa, tu peux me faire Minecraft… mais plus joli ? » Quelques heures avec GPT-6.3 Astra plus tard, le jeu était installé sur son téléphone. Une PWA installable, jouable hors ligne.</sub><br>
 <sub><a href="https://github.com/LazyLuigi/Rubcraft">Code source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://slop.cc/smoov"><img src="../assets/gifs/340.gif" width="100%" alt="Smoove Hollow"></a><br>
 <b><a href="https://slop.cc/smoov">Smoove Hollow</a></b><br>
 <sub>🆕 · <a href="https://x.com/boneGPT">@boneGPT</a> · ♥ 462 · <a href="https://x.com/boneGPT/status/2132173400059564392">▶ Vidéo</a></sub><br>
 <sub>Le créateur a laissé Astra 6.3 mijoter pendant la nuit et s'est réveillé avec un jeu entièrement jouable : 5 quartiers, 40 arrêts de train, 10 voisins avec amitiés et quêtes personnelles, cycles jour/nuit et météo, économie d'extraction de charbon, pêche, agriculture, adoption d'animaux, plus bowling, mini-golf, flipper et bien d'autres mini-jeux.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/jeep-pass"><img src="../assets/gifs/022.gif" width="100%" alt="Jeep Pass"></a><br>
 <b><a href="https://starknightt.github.io/jeep-pass">Jeep Pass</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 452 · <a href="https://x.com/prasenx/status/2131745326801498354">▶ Vidéo</a></sub><br>
 <sub>Un col de montagne enneigé praticable en voiture, en three.js et sans modèles 3D. Il a fallu 44 minutes avec l'abonnement ChatGPT à 20 $, qui ont consommé toute la limite de 5 heures.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://low-sun-five.vercel.app/"><img src="../assets/gifs/463.gif" width="100%" alt="Low Sun 3.0"></a><br>
+<b><a href="https://low-sun-five.vercel.app/">Low Sun 3.0</a></b><br>
+<sub>🆕 · <a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 419 · <a href="https://x.com/OdinLovis/status/2132738320530919862">▶ Vidéo</a></sub><br>
+<sub>Un jeu de course inspiré de Burnout, construit sur le moteur maison du créateur avec beaucoup de GLSL. Il tourne dans le navigateur d'un téléphone. Fait avec fal et Astra 6.3, code ouvert.</sub><br>
+<sub><a href="https://github.com/lovisdotio/low-sun">Code source</a></sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://opengame.io/g/zunpkg3h46"><img src="../assets/gifs/510.gif" width="100%" alt="Lost Marbles 2"></a><br>
+<b><a href="https://opengame.io/g/zunpkg3h46">Lost Marbles 2</a></b><br>
+<sub>🆕 · <a href="https://x.com/MeticulAi">@MeticulAi</a> · ♥ 389 · <a href="https://x.com/MeticulAi/status/2132852738375688354">▶ Vidéo</a></sub><br>
+<sub>Astra 6.3 a entièrement refondu le jeu le plus joué de son créateur et ajouté 16 nouveaux mondes. Dans le nouveau mode, les 3 derniers sont éliminés toutes les 5 secondes et le dernier survivant gagne.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/blockworld-hdr"><img src="../assets/gifs/099.gif" width="100%" alt="Blockworld HDR"></a><br>
@@ -285,7 +306,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://thin-ice-snowclub.love.chatgpt.site/"><img src="../assets/gifs/289.gif" width="100%" alt="THIN ICE"></a><br>
 <b><a href="https://thin-ice-snowclub.love.chatgpt.site/">THIN ICE</a></b><br>
-<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 366 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 376 · <a href="https://x.com/ChrisGPT/status/2132012562812109037">▶ Vidéo</a></sub><br>
 <sub>GPT 6.3 a passé 7 heures et demie à le construire avec Codex, et a rendu une bande-annonce cinématique dans la même conversation. Vous affrontez jusqu'à 49 bots sur quatre couches de glace, et chaque pas fissure le sol. Soyez le dernier debout. 16 tenues, 4 arènes, gratuit sur PC ou téléphone.</sub>
 </td>
 </tr>
@@ -293,8 +314,15 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://yanliu.life-benchmark.com"><img src="../assets/gifs/422.gif" width="100%" alt="Yanliu — un jeu xianxia où l'on invoque un dragon"></a><br>
 <b><a href="http://yanliu.life-benchmark.com">Yanliu — un jeu xianxia où l'on invoque un dragon</a></b><br>
-<sub>🆕 · <a href="https://x.com/elidlicom">@elidlicom</a> · ♥ 352 · <a href="https://x.com/elidlicom/status/2132486090645000647">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/elidlicom">@elidlicom</a> · ♥ 354 · <a href="https://x.com/elidlicom/status/2132486090645000647">▶ Vidéo</a></sub><br>
 <sub>Un jeu xianxia en 3D réalisé avec GPT-6.3 Astra et jouable dans le navigateur : décollez sur une épée volante depuis le marché du matin, frôlez le pont de pierre, suivez la cascade jusqu'à une cloche au sommet de la montagne, sonnez-la pour invoquer un dragon doré et chevauchez-le au-dessus des montagnes. Quand vous revenez en volant, la nuit est tombée et des lanternes célestes s'élèvent de la rivière.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://gusteaus.udulaa.com/"><img src="../assets/gifs/511.gif" width="100%" alt="Gusteau's · A Pinch of Paris"></a><br>
+<b><a href="https://gusteaus.udulaa.com/">Gusteau's · A Pinch of Paris</a></b><br>
+<sub>🆕 · <a href="https://x.com/UdulaAbeykoon">@UdulaAbeykoon</a> · ♥ 350 · <a href="https://x.com/UdulaAbeykoon/status/2132879873555185879">▶ Vidéo</a></sub><br>
+<sub>Ratatouille était le film préféré du créateur dans son enfance ; il a donc demandé à Astra 6.3 un jeu dans ce style Pixar chaleureux. Le code est ouvert.</sub><br>
+<sub><a href="https://github.com/UdulaAbeykoon/gusteaus">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://racing.sideprojects.fun"><img src="../assets/gifs/383.gif" width="100%" alt="Race My City"></a><br>
@@ -302,31 +330,24 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/abhagsain">@abhagsain</a> · ♥ 348 · <a href="https://x.com/abhagsain/status/2131659049246581024">▶ Vidéo</a></sub><br>
 <sub>Le créateur a demandé à GPT 6.3 un jeu de course en monde ouvert sur les routes de Dubaï, puis il est parti. En 6 heures, il l'a construit avec TypeScript, three.js et WebGL : données OpenStreetMap, bâtiments et voitures pour 497 quartiers faits dans Blender, épreuves de course, mode drift et multijoueur en ligne. Ça marche sur mobile ou sur le web.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://hellrally-by-jav.vercel.app/"><img src="../assets/gifs/423.gif" width="100%" alt="HELLRALLY • Combat Racing"></a><br>
-<b><a href="https://hellrally-by-jav.vercel.app/">HELLRALLY • Combat Racing</a></b><br>
-<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 336 · <a href="https://x.com/javpixel_art/status/2132507591414554981">▶ Vidéo</a></sub><br>
-<sub>Hot Wheels rencontre le heavy metal : un jeu de course rapide bâti sur le heavy metal et l'esthétique des années 90. Réalisé avec Astra 6.3 et three.js, avec des pistes créées dans Suno et des effets sonores d'ElevenLabs. Tourne de façon fluide dans le navigateur.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://low-sun-five.vercel.app/"><img src="../assets/gifs/463.gif" width="100%" alt="Low Sun 3.0"></a><br>
-<b><a href="https://low-sun-five.vercel.app/">Low Sun 3.0</a></b><br>
-<sub>🆕 · <a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 327 · <a href="https://x.com/OdinLovis/status/2132738320530919862">▶ Vidéo</a></sub><br>
-<sub>Un jeu de course inspiré de Burnout, construit sur le moteur maison du créateur avec beaucoup de GLSL. Il tourne dans le navigateur d'un téléphone. Fait avec fal et Astra 6.3, code ouvert.</sub><br>
-<sub><a href="https://github.com/lovisdotio/low-sun">Code source</a></sub>
+<a href="https://hellrally-by-jav.vercel.app/"><img src="../assets/gifs/423.gif" width="100%" alt="HELLRALLY • Combat Racing"></a><br>
+<b><a href="https://hellrally-by-jav.vercel.app/">HELLRALLY • Combat Racing</a></b><br>
+<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 339 · <a href="https://x.com/javpixel_art/status/2132507591414554981">▶ Vidéo</a></sub><br>
+<sub>Hot Wheels rencontre le heavy metal : un jeu de course rapide bâti sur le heavy metal et l'esthétique des années 90. Réalisé avec Astra 6.3 et three.js, avec des pistes créées dans Suno et des effets sonores d'ElevenLabs. Tourne de façon fluide dans le navigateur.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@aianddesign/godspeed"><img src="../assets/gifs/367.gif" width="100%" alt="GODSPEED"></a><br>
 <b><a href="https://www.spawn.co/@aianddesign/godspeed">GODSPEED</a></b><br>
-<sub>🆕 · <a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 322 · <a href="https://x.com/AIandDesign/status/2132262707709751618">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 324 · <a href="https://x.com/AIandDesign/status/2132262707709751618">▶ Vidéo</a></sub><br>
 <sub>Le premier jeu du créateur construit de zéro sur Spawn 7, avec beaucoup de modélisation dans Blender via Astra 6.3. Imaginez Jet Set Radio Future rencontrant Subway Surfers, avec une touche de jeu de rythme. Pas en un seul coup, ni en brûlant des milliards de tokens, juste un forfait OpenAI à $100.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/games/konbini.html"><img src="../assets/gifs/028.gif" width="100%" alt="Konbini : A seaside 7-Eleven"></a><br>
 <b><a href="https://bubbbly.com/games/konbini.html">Konbini : A seaside 7-Eleven</a></b><br>
-<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 307 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 308 · <a href="https://x.com/ann_nnng/status/2131697001763148184">▶ Vidéo</a></sub><br>
 <sub>Un petit jeu né d'une première prise en main de Blender avec Astra 6.3. Il a conçu seul toute la scène et les personnages.</sub>
 </td>
 </tr>
@@ -334,7 +355,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/"><img src="../assets/gifs/080.gif" width="100%" alt="Pocket QB"></a><br>
 <b><a href="https://pocket-qb-game.weathered-boat-4f14.workers.dev/">Pocket QB</a></b><br>
-<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 270 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/alexbbritton22">@alexbbritton22</a> · ♥ 280 · <a href="https://x.com/alexbbritton22/status/2131802898938102259">▶ Vidéo</a></sub><br>
 <sub>Mené de 3 points, 1 min 48 à jouer, deux temps morts et 70 yards à parcourir. Un mini-jeu de quarterback avec un nouveau défi chaque jour.</sub>
 </td>
 <td width="33%" valign="top">
@@ -346,7 +367,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://overslop.nathanschroeder.dev"><img src="../assets/gifs/425.gif" width="100%" alt="OVERSLOP — Endless Arena"></a><br>
 <b><a href="https://overslop.nathanschroeder.dev">OVERSLOP — Endless Arena</a></b><br>
-<sub>🆕 · <a href="https://x.com/nater02">@nater02</a> · ♥ 247 · <a href="https://x.com/nater02/status/2132513214852456497">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nater02">@nater02</a> · ♥ 253 · <a href="https://x.com/nater02/status/2132513214852456497">▶ Vidéo</a></sub><br>
 <sub>Un petit projet de week-end avec GPT Astra 6.3 devenu un FPS roguelike étonnamment addictif. Bonne chance pour atteindre la manche 30+.</sub>
 </td>
 </tr>
@@ -358,23 +379,29 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un jeu réalisé en 18 minutes seulement, qui ne pèse que 604 Ko.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://cloverwind-farm.dzambrini.chatgpt.site"><img src="../assets/gifs/471.gif" width="100%" alt="Cloverwind Farm"></a><br>
+<b><a href="https://cloverwind-farm.dzambrini.chatgpt.site">Cloverwind Farm</a></b><br>
+<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 236 · <a href="https://x.com/DanielZambrini/status/2132628939176620431">▶ Vidéo</a></sub><br>
+<sub>Stardew Valley rencontre Farming Simulator. Fait par Astra 6.3 en mode persistant en moins de 3 heures, avec quelques prompts. Tous les assets, vidéo comprise, ont été générés par le modèle, avec des sons d'ElevenLabs.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://imminence-game.netlify.app/"><img src="../assets/gifs/475.gif" width="100%" alt="Imminence"></a><br>
+<b><a href="https://imminence-game.netlify.app/">Imminence</a></b><br>
+<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 236 · <a href="https://x.com/emollick/status/2132702949541618061">▶ Vidéo</a></sub><br>
+<sub>Le prompt : « Fais un jeu sur Imminence. Quelque chose de très grand, de très étrange est en train d'arriver.... » En un seul essai. Le créateur dit qu'il montre les points forts de 6.3 (3D, code, concepts) et ses travers (il adore les cloches et les échos, et l'écriture et l'intrigue sont plus faibles).</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://windupbay.vercel.app/"><img src="../assets/gifs/288.gif" width="100%" alt="Windup Bay"></a><br>
 <b><a href="https://windupbay.vercel.app/">Windup Bay</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 225 · <a href="https://x.com/DeryaTR_/status/2131878174145528269">▶ Vidéo</a></sub><br>
 <sub>Un jeu de course créé par GPT-6.3 Astra où les voitures sont elles-mêmes les personnages du RPG. Collectionnez des voitures, faites-les monter de niveau, personnalisez leurs performances et débloquez des évolutions permanentes. Chaque course peut vous donner de nouveaux pouvoirs.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://cloverwind-farm.dzambrini.chatgpt.site"><img src="../assets/gifs/471.gif" width="100%" alt="Cloverwind Farm"></a><br>
-<b><a href="https://cloverwind-farm.dzambrini.chatgpt.site">Cloverwind Farm</a></b><br>
-<sub>🆕 · <a href="https://x.com/DanielZambrini">@DanielZambrini</a> · ♥ 223 · <a href="https://x.com/DanielZambrini/status/2132628939176620431">▶ Vidéo</a></sub><br>
-<sub>Stardew Valley rencontre Farming Simulator. Fait par Astra 6.3 en mode persistant en moins de 3 heures, avec quelques prompts. Tous les assets, vidéo comprise, ont été générés par le modèle, avec des sons d'ElevenLabs.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://play.blcnyy.dev/whisker-bay"><img src="../assets/gifs/112.gif" width="100%" alt="Whisker Bay"></a><br>
 <b><a href="https://play.blcnyy.dev/whisker-bay">Whisker Bay</a></b><br>
-<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 218 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/BLCNYY">@BLCNYY</a> · ♥ 219 · <a href="https://x.com/BLCNYY/status/2131511491702518091">▶ Vidéo</a></sub><br>
 <sub>Un simulateur de chat en monde ouvert réalisé en un seul essai en une heure. Le modèle a aussi enregistré la vidéo de gameplay.</sub>
 </td>
 <td width="33%" valign="top">
@@ -382,12 +409,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <b><a href="https://github.com/keijiro/astra-cryptbound">Cryptbound</a></b><br>
 <sub><a href="https://x.com/_kzr">@_kzr</a> · ♥ 216 · <a href="https://x.com/_kzr/status/2132026125111230725">▶ Vidéo</a></sub><br>
 <sub>Un test de GPT-6.3 Astra avec le même prompt qu'avant, avec des assets du Unity CLI Generator. Le créateur le trouve fort en construction de scène et en direction visuelle, le plus beau de ses prototypes réalisés du premier coup, même si le gameplay est plutôt banal. Le prompt et les ressources sont dans le dépôt.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://imminence-game.netlify.app/"><img src="../assets/gifs/475.gif" width="100%" alt="Imminence"></a><br>
-<b><a href="https://imminence-game.netlify.app/">Imminence</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 215 · <a href="https://x.com/emollick/status/2132702949541618061">▶ Vidéo</a></sub><br>
-<sub>Le prompt : « Fais un jeu sur Imminence. Quelque chose de très grand, de très étrange est en train d'arriver.... » En un seul essai. Le créateur dit qu'il montre les points forts de 6.3 (3D, code, concepts) et ses travers (il adore les cloches et les échos, et l'écriture et l'intrigue sont plus faibles).</sub>
 </td>
 </tr>
 <tr>
@@ -414,13 +435,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://astraboy-sky-circuit.vercel.app/"><img src="../assets/gifs/044.gif" width="100%" alt="Astra Boy : Sky Circuit"></a><br>
 <b><a href="https://astraboy-sky-circuit.vercel.app/">Astra Boy : Sky Circuit</a></b><br>
-<sub><a href="https://x.com/fal">@fal</a> · ♥ 196 · <a href="https://x.com/fal/status/2131547952401309803">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/fal">@fal</a> · ♥ 197 · <a href="https://x.com/fal/status/2131547952401309803">▶ Vidéo</a></sub><br>
 <sub>Codex avec le MCP fal a généré les concept arts, puis modélisé, rigué et animé le personnage du jeu dans Blender.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://millzach.github.io/skybreak/"><img src="../assets/gifs/349.gif" width="100%" alt="Skybreak"></a><br>
 <b><a href="https://millzach.github.io/skybreak/">Skybreak</a></b><br>
-<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 193 · <a href="https://x.com/ZryMiller/status/2131918853018144772">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ZryMiller">@ZryMiller</a> · ♥ 194 · <a href="https://x.com/ZryMiller/status/2131918853018144772">▶ Vidéo</a></sub><br>
 <sub>Un jeu de combat complet inspiré de Dragon Ball Z, construit par Astra 6.3 ; le créateur dit qu'il est agréable et soigné à jouer. Fait en un peu moins de 8 heures pour environ 5% de son forfait à $500, entièrement dans le navigateur avec three.js.</sub>
 </td>
 <td width="33%" valign="top">
@@ -460,7 +481,7 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="http://tractor.gimeno.dev"><img src="../assets/gifs/426.gif" width="100%" alt="Caballón Orbital"></a><br>
 <b><a href="http://tractor.gimeno.dev">Caballón Orbital</a></b><br>
-<sub>🆕 · <a href="https://x.com/SergioGMN">@SergioGMN</a> · ♥ 147 · <a href="https://x.com/SergioGMN/status/2132551155377144056">Publication</a></sub><br>
+<sub>🆕 · <a href="https://x.com/SergioGMN">@SergioGMN</a> · ♥ 150 · <a href="https://x.com/SergioGMN/status/2132551155377144056">Publication</a></sub><br>
 <sub>Plus une démo qu'un jeu, dit le créateur, et la moitié des tokens est partie dans le boss final (vers la 10e minute). Le tout a été développé avec GPT 6.3 Astra en moins de 48 heures.</sub>
 </td>
 <td width="33%" valign="top">
@@ -473,6 +494,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros"><img src="../assets/gifs/442.gif" width="100%" alt="Parkour With Guns"></a><br>
+<b><a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros">Parkour With Guns</a></b><br>
+<sub>🆕 · <a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 144 · <a href="https://x.com/Andrew_Blumson/status/2132526936601551122">▶ Vidéo</a></sub><br>
+<sub>Le créateur voulait un jeu mobile on-rails avec des gestes de balayage comme Subway Surfers, sans le copier. Codex avec Astra 6.3 a tourné 15 heures dans Spawn pour le réaliser. Il y a des classements pour les meilleurs scores et les courses les plus rapides, plus un classement séparé et un équipement bonus pour les niveaux parfaits.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://lambent-frangollo-b5122a.netlify.app"><img src="../assets/gifs/253.gif" width="100%" alt="Windloom Ridge"></a><br>
 <b><a href="https://lambent-frangollo-b5122a.netlify.app">Windloom Ridge</a></b><br>
 <sub><a href="https://x.com/YFeng2022">@YFeng2022</a> · ♥ 138 · <a href="https://x.com/YFeng2022/status/2131673569138479267">▶ Vidéo</a></sub><br>
@@ -481,22 +508,16 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <td width="33%" valign="top">
 <a href="https://play-last-light.kumodeckreview.chatgpt.site/"><img src="../assets/gifs/045.gif" width="100%" alt="LAST LIGHT : MANHATTAN"></a><br>
 <b><a href="https://play-last-light.kumodeckreview.chatgpt.site/">LAST LIGHT : MANHATTAN</a></b><br>
-<sub><a href="https://x.com/notf">@notf</a> · ♥ 115 · <a href="https://x.com/notf/status/2131515537612214365">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/notf">@notf</a> · ♥ 116 · <a href="https://x.com/notf/status/2131515537612214365">▶ Vidéo</a></sub><br>
 <sub>Un jeu de combat contre des zombies dans les rues de New York, écrit en Rust sans Unreal ni Three.js. Le modèle a lui-même fait la modélisation 3D, le rigging et les mouvements de la ville et des personnages, en 20 minutes environ.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://skyrift.lucian-sw-kim.chatgpt.site"><img src="../assets/gifs/048.gif" width="100%" alt="SKYRIFT"></a><br>
 <b><a href="https://skyrift.lucian-sw-kim.chatgpt.site">SKYRIFT</a></b><br>
 <sub><a href="https://x.com/lucian__03">@lucian__03</a> · ♥ 114 · <a href="https://x.com/lucian__03/status/2131674140650426604">▶ Vidéo</a></sub><br>
 <sub>Une ligne de prompt (fais le jeu Three.js dont tu es le plus sûr, dans un seul fichier HTML) et 24 minutes plus tard : un contre-la-montre aérien en 3D sans images ni modèles externes. L'appareil, les reflets sur l'eau, les cascades et les planètes sont tous du code.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros"><img src="../assets/gifs/442.gif" width="100%" alt="Parkour With Guns"></a><br>
-<b><a href="https://www.spawn.co/@blumsonbros/parkour-with-guns-by-the-blumson-bros">Parkour With Guns</a></b><br>
-<sub>🆕 · <a href="https://x.com/Andrew_Blumson">@Andrew_Blumson</a> · ♥ 106 · <a href="https://x.com/Andrew_Blumson/status/2132526936601551122">▶ Vidéo</a></sub><br>
-<sub>Le créateur voulait un jeu mobile on-rails avec des gestes de balayage comme Subway Surfers, sans le copier. Codex avec Astra 6.3 a tourné 15 heures dans Spawn pour le réaliser. Il y a des classements pour les meilleurs scores et les courses les plus rapides, plus un classement séparé et un équipement bonus pour les niveaux parfaits.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://typegpu-kit-slipstream.vercel.app/"><img src="../assets/gifs/035.gif" width="100%" alt="Slipstream"></a><br>
@@ -505,17 +526,23 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un jeu de vol réalisé avec TypeGPU Kit. Votre téléphone sert de manche : le jeu et la manette tournent dans le navigateur et communiquent par WebRTC.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://vertical-tower-rpn.rpn24.chatgpt.site"><img src="../assets/gifs/046.gif" width="100%" alt="VERTICAL : Tower Simulator"></a><br>
-<b><a href="https://vertical-tower-rpn.rpn24.chatgpt.site">VERTICAL : Tower Simulator</a></b><br>
-<sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 88 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ Vidéo</a></sub><br>
-<sub>À qui demandait un Sim Tower en 3D pour jouer pendant un vol, le modèle a livré en 15 minutes : construisez 30 étages, encaissez les loyers, gérez les ascenseurs, gardez les locataires contents et zoomez pour suivre chacun au fil de sa journée.</sub>
+<a href="https://catalanrooms.cat/"><img src="../assets/gifs/513.gif" width="100%" alt="Les Catalan Rooms"></a><br>
+<b><a href="https://catalanrooms.cat/">Les Catalan Rooms</a></b><br>
+<sub>🆕 · <a href="https://x.com/senyorfont">@senyorfont</a> · ♥ 93 · <a href="https://x.com/senyorfont/status/2132916688987586816">▶ Vidéo</a></sub><br>
+<sub>Noël 1996 chez grand-mère, et le tió, la bûche de Noël catalane, n'est plus là où vous l'aviez laissé. Une courte expérience d'horreur pour tester les capacités de GPT-6.3 Astra. La démo est jouable.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://vertical-tower-rpn.rpn24.chatgpt.site"><img src="../assets/gifs/046.gif" width="100%" alt="VERTICAL : Tower Simulator"></a><br>
+<b><a href="https://vertical-tower-rpn.rpn24.chatgpt.site">VERTICAL : Tower Simulator</a></b><br>
+<sub><a href="https://x.com/rpnickson">@rpnickson</a> · ♥ 89 · <a href="https://x.com/rpnickson/status/2131504090370970072">▶ Vidéo</a></sub><br>
+<sub>À qui demandait un Sim Tower en 3D pour jouer pendant un vol, le modèle a livré en 15 minutes : construisez 30 étages, encaissez les loyers, gérez les ascenseurs, gardez les locataires contents et zoomez pour suivre chacun au fil de sa journée.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://three-point-club-shotmaker.vercel.app/"><img src="../assets/gifs/389.gif" width="100%" alt="Shotmaker · Streetball"></a><br>
 <b><a href="https://three-point-club-shotmaker.vercel.app/">Shotmaker · Streetball</a></b><br>
-<sub>🆕 · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 86 · <a href="https://x.com/DeryaTR_/status/2132218410947756193">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 87 · <a href="https://x.com/DeryaTR_/status/2132218410947756193">▶ Vidéo</a></sub><br>
 <sub>Un jeu de basket créé avec GPT-6.3 Astra : du streetball en 1v1, 2v2 et 3v3 dans le navigateur. Les personnages 3D ont été faits avec three.js et Blender et sont personnalisables.</sub>
 </td>
 <td width="33%" valign="top">
@@ -524,15 +551,15 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 76 · <a href="https://x.com/k2sbhai/status/2131781882895618251">▶ Vidéo</a></sub><br>
 <sub>Un jeu fait avec GPT 6.3 Astra. L'auteur du post dit que c'est le jeu le plus drôle à essayer le week-end.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://georgevibing.github.io/somewhere-in-the-clouds/"><img src="../assets/gifs/446.gif" width="100%" alt="Somewhere in the Clouds"></a><br>
 <b><a href="https://georgevibing.github.io/somewhere-in-the-clouds/">Somewhere in the Clouds</a></b><br>
-<sub>🆕 · <a href="https://x.com/georgevibing">@georgevibing</a> · ♥ 74 · <a href="https://x.com/georgevibing/status/2132538490071994711">▶ Vidéo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/georgevibing">@georgevibing</a> · ♥ 75 · <a href="https://x.com/georgevibing/status/2132538490071994711">▶ Vidéo</a></sub><br>
 <sub>Une petite démo de simulateur de vol que le créateur a faite en poussant les capacités 3D d'Astra 6.3. Tourne dans le navigateur. Three.js, WebGPU et TypeScript, environ 1,5M de tokens en sortie, licence MIT.</sub><br>
 <sub><a href="https://github.com/georgevibing/somewhere-in-the-clouds">Code source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/"><img src="../assets/gifs/047.gif" width="100%" alt="Mitsubachi Biyori"></a><br>
 <b><a href="https://mitsubachi-biyori.yebisu0529.chatgpt.site/">Mitsubachi Biyori</a></b><br>
@@ -545,20 +572,28 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/notf">@notf</a> · ♥ 68 · <a href="https://x.com/notf/status/2131562506388955328">▶ Vidéo</a></sub><br>
 <sub>Ni moteur de jeu ni bibliothèque de physique : frappez les immeubles, ramassez les gravats et lancez-les, ils se brisent encore. La physique de destruction est écrite à la main en Rust.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://high-steel.openai.chatgpt.site"><img src="../assets/gifs/514.gif" width="100%" alt="High Steel · New York, 1928"></a><br>
+<b><a href="https://high-steel.openai.chatgpt.site">High Steel · New York, 1928</a></b><br>
+<sub>🆕 · <a href="https://x.com/pvncher">@pvncher</a> · ♥ 68 · <a href="https://x.com/pvncher/status/2132910079196426255">▶ Vidéo</a></sub><br>
+<sub>Une ancienne démo réinventée avec Astra 6.3 : New York en 1928, une destruction démesurée et la simulation du trafic de toute une ville, dans le navigateur avec WebGPU.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://gta.finiyang.com"><img src="../assets/gifs/429.gif" width="100%" alt="Ocean Drive · Tide FM 87.6"></a><br>
 <b><a href="https://gta.finiyang.com">Ocean Drive · Tide FM 87.6</a></b><br>
 <sub>🆕 · <a href="https://x.com/FiniYang">@FiniYang</a> · ♥ 65 · <a href="https://x.com/FiniYang/status/2132442683826426055">▶ Vidéo</a></sub><br>
 <sub>Le créateur a demandé à Astra 6.3 d'étendre une scène d'Ocean Drive à Miami en trois modes : balade libre avec conduite, café et photos de cartes postales, une course chronométrée de 60 secondes pour livrer une bande master, et un duel 1v1 contre une voiture de sport jaune. Les plus de 60 assets 3D de la rue ont été générés avec Tripo 3D et retravaillés dans Blender ; le tout pèse environ 79 Mo et tourne dans le navigateur.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vesperborn.vercel.app/"><img src="../assets/gifs/312.gif" width="100%" alt="Vesperborn • The Sunken Choir"></a><br>
 <b><a href="https://vesperborn.vercel.app/">Vesperborn • The Sunken Choir</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 59 · <a href="https://x.com/Av1dlive/status/2132106300284878972">▶ Vidéo</a></sub><br>
 <sub>4 heures 46 minutes de travail de GPT-6.3 Astra, avec Unreal, Blender et GPT-Image 2.6. Le créateur n'a aucune expérience en game design et lui a donné 5 heures et un seul prompt.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://four-gates-valley-v15.vercel.app/"><img src="../assets/gifs/352.gif" width="100%" alt="GPT Valley"></a><br>
 <b><a href="https://four-gates-valley-v15.vercel.app/">GPT Valley</a></b><br>
@@ -571,14 +606,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/angelbrodin">@angelbrodin</a> · ♥ 58 · <a href="https://x.com/angelbrodin/status/2131849794754908369">▶ Vidéo</a></sub><br>
 <sub>Fan de jeux indés comme To the Moon, le créateur a réalisé d'un seul coup son propre jeu indé avec GPT 6.3 Astra en mode de raisonnement persistant. Il a même fait une bande-annonce. Le tout depuis un téléphone, dans l'app ChatGPT.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rokumongames.com/play/apex-coast"><img src="../assets/gifs/428.gif" width="100%" alt="Rokumon Racing"></a><br>
 <b><a href="https://rokumongames.com/play/apex-coast">Rokumon Racing</a></b><br>
 <sub>🆕 · <a href="https://x.com/Sarut0biSasuke">@Sarut0biSasuke</a> · ♥ 58 · <a href="https://x.com/Sarut0biSasuke/status/2132138999632343248">▶ Vidéo</a></sub><br>
 <sub>Le créateur a donné à ChatGPT-6.3 Astra une image d'une voiture de sport orange et lui a demandé un modèle Blender utilisable dans un jeu de course. Quelques heures après que la première voiture était prête, elle roulait sur un circuit côtier de 2,8 km dans le navigateur. Il y a maintenant 6 voitures avec leur propre comportement, 2 circuits et 5 pilotes IA, le tout sous three.js.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starknightt.github.io/volcano-run"><img src="../assets/gifs/438.gif" width="100%" alt="Volcano Run"></a><br>
 <b><a href="https://starknightt.github.io/volcano-run">Volcano Run</a></b><br>
@@ -592,14 +627,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/BLACKST0CK">@BLACKST0CK</a> · ♥ 56 · <a href="https://x.com/BLACKST0CK/status/2132272226779140312">▶ Vidéo</a></sub><br>
 <sub>Quelques heures de plus d'Astra 6.3 pour les effets et les graphismes. Bilan du jeu : 31 prompts, 9.8 heures-agent, 360M tokens, environ $223 de calcul en équivalent API.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://k2s1.github.io/paper-snow/"><img src="../assets/gifs/351.gif" width="100%" alt="Paper Snow"></a><br>
 <b><a href="https://k2s1.github.io/paper-snow/">Paper Snow</a></b><br>
 <sub>🆕 · <a href="https://x.com/k2sbhai">@k2sbhai</a> · ♥ 53 · <a href="https://x.com/k2sbhai/status/2131773419624796487">▶ Vidéo</a></sub><br>
 <sub>Un jeu fait en un seul coup : 1 heure 38 minutes et $25, sans assets téléchargés, tout en code. Le créateur admet que le résultat n'est pas aussi bon qu'il l'espérait.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ancient-siege-playtest.petergostev.chatgpt.site/"><img src="../assets/gifs/260.gif" width="100%" alt="Ancient Siege"></a><br>
 <b><a href="https://ancient-siege-playtest.petergostev.chatgpt.site/">Ancient Siege</a></b><br>
@@ -613,14 +648,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 49 · <a href="https://x.com/anstapnever/status/2132548744600248796">▶ Vidéo</a></sub><br>
 <sub>Un jeu Unreal construit en 3,5 heures avec Unreal, Tripo et Blender. Chaque robot, voiture et rocher vient de Tripo.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall-pi.vercel.app/"><img src="../assets/gifs/050.gif" width="100%" alt="RIFTFALL : The Last Beacon"></a><br>
 <b><a href="https://riftfall-pi.vercel.app/">RIFTFALL : The Last Beacon</a></b><br>
 <sub><a href="https://x.com/Lummox_eth">@Lummox_eth</a> · ♥ 47 · <a href="https://x.com/Lummox_eth/status/2131767529282376074">▶ Vidéo</a></sub><br>
 <sub>Une invasion extraterrestre dans un onglet de navigateur : quatre vagues, un trou noir et un boss final. Même la bande-son a une seconde phase.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://artem-kaseka.github.io/become-the-wind/"><img src="../assets/gifs/434.gif" width="100%" alt="Become the Wind"></a><br>
 <b><a href="https://artem-kaseka.github.io/become-the-wind/">Become the Wind</a></b><br>
@@ -633,19 +668,25 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 44 · <a href="https://x.com/lanshu/status/2131520819851592024">▶ Vidéo</a></sub><br>
 <sub>Un jeu réalisé à partir d'une seule phrase en 32 minutes.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bonbon-rally.vercel.app/"><img src="../assets/gifs/299.gif" width="100%" alt="Bonbon Rally · Pluie du crépuscule"></a><br>
 <b><a href="https://bonbon-rally.vercel.app/">Bonbon Rally · Pluie du crépuscule</a></b><br>
 <sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 44 · <a href="https://x.com/0xTanlang/status/2131949235105128635">▶ Vidéo</a></sub><br>
 <sub>Un jeu de course au style bonbon fait avec GPT 6.3 Astra, avec pluie et brouillard dynamiques, reflets sur route mouillée, particules de drift et même des oreilles de lapin qui rebondissent. Le jeu entier ne pèse que 9 Mo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://nikolays.github.io/PGSimCity-NightShift/"><img src="../assets/gifs/358.gif" width="100%" alt="PGSimCity: Night Shift"></a><br>
 <b><a href="https://nikolays.github.io/PGSimCity-NightShift/">PGSimCity: Night Shift</a></b><br>
 <sub>🆕 · <a href="https://x.com/samokhvalov">@samokhvalov</a> · ♥ 43 · <a href="https://x.com/samokhvalov/status/2132127555016880192">▶ Vidéo</a></sub><br>
 <sub>Un jeu à la première personne qu'Astra 6.3 a conçu pour découvrir les nouveautés de Postgres 19. En résolvant des quêtes de DBA, on peut exécuter du SQL sur un vrai Postgres 19 directement dans le navigateur (WASM).</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://seeconever.github.io/skyfray"><img src="../assets/gifs/516.gif" width="100%" alt="SKYFRAY"></a><br>
+<b><a href="https://seeconever.github.io/skyfray">SKYFRAY</a></b><br>
+<sub>🆕 · <a href="https://x.com/seeconvm">@seeconvm</a> · ♥ 43 · <a href="https://x.com/seeconvm/status/2132898522810790376">▶ Vidéo</a></sub><br>
+<sub>Un battle royale avec construction, réalisé avec GPT 6.3 Astra, three.js et Blender. Gratuit dans un navigateur de bureau.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://heisei-game-castle.pages.dev"><img src="../assets/gifs/304.gif" width="100%" alt="HEISEI Game Castle"></a><br>
@@ -655,6 +696,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://linuskon.github.io/earthworks-rts/"><img src="../assets/gifs/517.gif" width="100%" alt="Age of Vibe Coders"></a><br>
+<b><a href="https://linuskon.github.io/earthworks-rts/">Age of Vibe Coders</a></b><br>
+<sub>🆕 · <a href="https://x.com/Linus_K_AI">@Linus_K_AI</a> · ♥ 42 · <a href="https://x.com/Linus_K_AI/status/2132961487602040982">▶ Vidéo</a></sub><br>
+<sub>Le premier RTS sur navigateur de son créateur dormait depuis des semaines ; quelques heures de GPT-6.3 Astra l'ont rendu jouable. Deux factions, en solo contre un bot.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://opengame.io/@fate/og-warfare"><img src="../assets/gifs/114.gif" width="100%" alt="OG Warfare"></a><br>
 <b><a href="https://opengame.io/@fate/og-warfare">OG Warfare</a></b><br>
@@ -669,20 +716,28 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un jeu de golf réalisé avec Astra 6.3. Hébergez-le vous-même pour le mode LAN local ; les PR et nouveaux parcours sont bienvenus.</sub><br>
 <sub><a href="https://github.com/gnulnx/AstraLinks">Code source</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://glassdistrict.freesoul.games/"><img src="../assets/gifs/518.gif" width="100%" alt="Glass District · East Line"></a><br>
+<b><a href="https://glassdistrict.freesoul.games/">Glass District · East Line</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 38 · <a href="https://x.com/Alex_Vainshtein/status/2132465792406949889">▶ Vidéo</a></sub><br>
+<sub>Une démo jouable de tir à la première personne, réalisée en quelques heures avec GPT-6.3 Astra et plusieurs itérations. Fonctionne dans le navigateur.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://pelicanrun.pages.dev"><img src="../assets/gifs/115.gif" width="100%" alt="PELICAN RUN"></a><br>
 <b><a href="https://pelicanrun.pages.dev">PELICAN RUN</a></b><br>
 <sub><a href="https://x.com/MacArray">@MacArray</a> · ♥ 36 · <a href="https://x.com/MacArray/status/2131737379740496167">▶ Vidéo</a></sub><br>
 <sub>Après des années à faire du vélo pour des benchmarks d'IA, le pélican gagne sa liberté : un jeu 3D où il quitte un laboratoire d'IA à vélo. En mode sans fin.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://afterburn-racing.vercel.app/"><img src="../assets/gifs/297.gif" width="100%" alt="Afterburn · Rocket Racing"></a><br>
 <b><a href="https://afterburn-racing.vercel.app/">Afterburn · Rocket Racing</a></b><br>
-<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 34 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ Vidéo</a></sub><br>
+<sub><a href="https://x.com/akshdeeps_001">@akshdeeps_001</a> · ♥ 36 · <a href="https://x.com/akshdeeps_001/status/2131787642203451597">▶ Vidéo</a></sub><br>
 <sub>Un jeu de course complet qu'Astra 6.3 a construit dans Codex en 31 minutes. 5 cartes, boosts de fusée et flips aériens, dans le navigateur. L'usage hebdomadaire est passé de 100 % à 88 %.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://wy51ai.github.io/w-grid-rush/"><img src="../assets/gifs/356.gif" width="100%" alt="Grid Rush"></a><br>
 <b><a href="https://wy51ai.github.io/w-grid-rush/">Grid Rush</a></b><br>
@@ -696,13 +751,20 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 33 · <a href="https://x.com/paji_a/status/2132100514242572469">▶ Vidéo</a></sub><br>
 <sub>Un concept de penalty à tirer d'un glissé de doigt, que le créateur a fait transformer en démo vidéo 3D ; le jeu jouable est sorti terminé avec.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://yuguang-islands.pages.dev"><img src="../assets/gifs/396.gif" width="100%" alt="Yuguang Islands — pêche sur des îles en 3D"></a><br>
 <b><a href="https://yuguang-islands.pages.dev">Yuguang Islands — pêche sur des îles en 3D</a></b><br>
 <sub>🆕 · <a href="https://x.com/Jason23818126">@Jason23818126</a> · ♥ 33 · <a href="https://x.com/Jason23818126/status/2131924566218006818">▶ Vidéo</a></sub><br>
 <sub>Un jeu de pêche 3D sur des îles, créé de zéro en 2 heures avec GPT-6.3 Astra : 6 zones marines, 60 espèces de poissons, 8 bateaux, plus la plongée, la poursuite des requins-baleines et l'observation des aurores. Modélisation procédurale avec Blender et Python, rendu en Three.js, playtests automatisés avec Playwright.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://deepvein.anstapx.chatgpt.site"><img src="../assets/gifs/519.gif" width="100%" alt="Deepvein"></a><br>
+<b><a href="https://deepvein.anstapx.chatgpt.site">Deepvein</a></b><br>
+<sub>🆕 · <a href="https://x.com/anstapnever">@anstapnever</a> · ♥ 33 · <a href="https://x.com/anstapnever/status/2132935824497102988">▶ Vidéo</a></sub><br>
+<sub>Le créateur ne sait pas coder. Il a dit 60 fois à GPT 6.3 Astra « on dirait de la m*rde », a décrit ce qu'il avait en tête et a obtenu un jeu de minage en 1 jour.</sub><br>
+<sub><a href="https://github.com/anstapnever/deepvein-game">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://microduck-goal.vercel.app/"><img src="../assets/gifs/259.gif" width="100%" alt="Microduck Goal"></a><br>
@@ -711,33 +773,39 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Le créateur ne pouvait pas attendre la sortie d'un jeu et l'a refait avec Astra 6.3, presque du premier coup. Multijoueur local pour l'instant.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://orbitrider.bilal.here"><img src="../assets/gifs/484.gif" width="100%" alt="Orbit Rider"></a><br>
+<b><a href="https://orbitrider.bilal.here">Orbit Rider</a></b><br>
+<sub>🆕 · <a href="https://x.com/bil0090">@bil0090</a> · ♥ 32 · <a href="https://x.com/bil0090/status/2132914924477186217">▶ Vidéo</a></sub><br>
+<sub>Construit en 24 heures, entièrement avec Astra en mode Persistent. Il a sorti le jeu du premier coup, puis une douzaine de relances l'ont amélioré. Même la vidéo de démo a été faite par Astra.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://web-app-100-site.pages.dev/apps/902/"><img src="../assets/gifs/355.gif" width="100%" alt="DARK BULLETS"></a><br>
+<b><a href="https://web-app-100-site.pages.dev/apps/902/">DARK BULLETS</a></b><br>
+<sub>🆕 · <a href="https://x.com/apurishimono">@apurishimono</a> · ♥ 31 · <a href="https://x.com/apurishimono/status/2132045379659264412">▶ Vidéo</a></sub><br>
+<sub>Le créateur dit qu'une idée d'enfance est devenue réalité grâce à GPT-6.3 Astra : le premier jeu qu'il ait jamais fait, ou fait faire.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://www.spawn.co/@25th/back-door/play"><img src="../assets/gifs/052.gif" width="100%" alt="Back Door"></a><br>
 <b><a href="https://www.spawn.co/@25th/back-door/play">Back Door</a></b><br>
 <sub><a href="https://x.com/25THPRMR">@25THPRMR</a> · ♥ 30 · <a href="https://x.com/25THPRMR/status/2131526072986460421">▶ Vidéo</a></sub><br>
 <sub>Un jeu d'arène contre des zombies sur Spawn que son créateur dit avoir obtenu en un seul essai.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://koharu-village.pages.dev/"><img src="../assets/gifs/053.gif" width="100%" alt="Koharu Village"></a><br>
 <b><a href="https://koharu-village.pages.dev/">Koharu Village</a></b><br>
 <sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 30 · <a href="https://x.com/paarangatrai/status/2131496015996019057">▶ Vidéo</a></sub><br>
 <sub>Un jeu de village japonais construit à partir d'une seule ligne de prompt.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://web-app-100-site.pages.dev/apps/902/"><img src="../assets/gifs/355.gif" width="100%" alt="DARK BULLETS"></a><br>
-<b><a href="https://web-app-100-site.pages.dev/apps/902/">DARK BULLETS</a></b><br>
-<sub>🆕 · <a href="https://x.com/apurishimono">@apurishimono</a> · ♥ 30 · <a href="https://x.com/apurishimono/status/2132045379659264412">▶ Vidéo</a></sub><br>
-<sub>Le créateur dit qu'une idée d'enfance est devenue réalité grâce à GPT-6.3 Astra : le premier jeu qu'il ait jamais fait, ou fait faire.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://freefall-port-city.vercel.app/?v=15"><img src="../assets/gifs/398.gif" width="100%" alt="Freefall Protocol · Moon Tide"></a><br>
 <b><a href="https://freefall-port-city.vercel.app/?v=15">Freefall Protocol · Moon Tide</a></b><br>
 <sub>🆕 · <a href="https://x.com/RJasonHA">@RJasonHA</a> · ♥ 29 · <a href="https://x.com/RJasonHA/status/2132397276454633742">▶ Vidéo</a></sub><br>
 <sub>Une ville pour quelqu'un doté de superpouvoirs, créée avec GPT 6.3 Astra : vous démarrez en étant la personne la plus forte du coin, avec super vitesse, vol à bang supersonique, coups de poing qui traversent les immeubles, super sauts, vol plané et un voyage jusqu'à la Lune. Il y a aussi une vue à la première personne.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site"><img src="../assets/gifs/439.gif" width="100%" alt="Rexblade"></a><br>
 <b><a href="https://rexblade-prism-duel.neelesh-gadi-3551.chatgpt.site">Rexblade</a></b><br>
@@ -750,14 +818,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/cats_juice">@cats_juice</a> · ♥ 27 · <a href="https://x.com/cats_juice/status/2131682750428275027">▶ Vidéo</a></sub><br>
 <sub>Une version en 20 minutes du futur jeu Sandcastle. Son créateur dit que les détails ne correspondent pas à l'original, mais que l'effet d'ensemble impressionne. La vidéo de lancement a demandé 10 minutes de plus au modèle.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@aianddesign/pulse-evolved"><img src="../assets/gifs/054.gif" width="100%" alt="PULSE//EVOLVED"></a><br>
 <b><a href="https://www.spawn.co/@aianddesign/pulse-evolved">PULSE//EVOLVED</a></b><br>
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 25 · <a href="https://x.com/AIandDesign/status/2131562976297763316">▶ Vidéo</a></sub><br>
 <sub>Le créateur a demandé à Astra 6.3 d'améliorer son jeu de tir musical Pulse Breach, inspiré de Rez. Voici le résultat après une heure ou deux et quelques itérations.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://utns3d.pages.dev/"><img src="../assets/gifs/240.gif" width="100%" alt="Under the Starry Night 3D"></a><br>
 <b><a href="https://utns3d.pages.dev/">Under the Starry Night 3D</a></b><br>
@@ -770,19 +838,19 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/kayshen_xu">@kayshen_xu</a> · ♥ 25 · <a href="https://x.com/kayshen_xu/status/2131942690866745535">▶ Vidéo</a></sub><br>
 <sub>Un jeu musical pour enfants fait avec 6.3 Astra : terminez les niveaux pour collectionner 12 petits monstres, chacun avec sa propre voix, et touchez l'écran pour composer votre propre chanson.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://still-ashore-production.up.railway.app/"><img src="../assets/gifs/521.gif" width="100%" alt="STILL ASHORE"></a><br>
+<b><a href="https://still-ashore-production.up.railway.app/">STILL ASHORE</a></b><br>
+<sub>🆕 · <a href="https://x.com/zeeshan_utd">@zeeshan_utd</a> · ♥ 25 · <a href="https://x.com/zeeshan_utd/status/2132818561181876659">▶ Vidéo</a></sub><br>
+<sub>« J'ai arrêté de marcher. Pas les bruits de pas. » Un jeu d'horreur et de survie en Arctique réalisé avec Astra 6.3. À jouer au casque.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://rs.devsecai.sh"><img src="../assets/gifs/057.gif" width="100%" alt="Rogue Signal"></a><br>
 <b><a href="https://rs.devsecai.sh">Rogue Signal</a></b><br>
 <sub><a href="https://x.com/devsec_ai">@devsec_ai</a> · ♥ 24 · <a href="https://x.com/devsec_ai/status/2131572938478616877">▶ Vidéo</a></sub><br>
 <sub>Un FPS au thème Omarchy réalisé sans MCP ni API externes, après deux heures et quatre itérations en effort extra high.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://orbitrider.bilal.here"><img src="../assets/gifs/484.gif" width="100%" alt="Orbit Rider"></a><br>
-<b><a href="https://orbitrider.bilal.here">Orbit Rider</a></b><br>
-<sub>🆕 · <a href="https://x.com/bil0090">@bil0090</a> · ♥ 24 · <a href="https://x.com/bil0090/status/2132914924477186217">▶ Vidéo</a></sub><br>
-<sub>Construit en 24 heures, entièrement avec Astra en mode Persistent. Il a sorti le jeu du premier coup, puis une douzaine de relances l'ont amélioré. Même la vidéo de démo a été faite par Astra.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://racklab.eriktaveras.com/"><img src="../assets/gifs/073.gif" width="100%" alt="Racklab Tycoon"></a><br>
@@ -790,14 +858,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/ErikTaveras">@ErikTaveras</a> · ♥ 23 · <a href="https://x.com/ErikTaveras/status/2131756709790031966">Publication</a></sub><br>
 <sub>Son créateur a donné à Astra une vidéo de son homelab pour recréer le matériel en 3D, et le résultat était assez bon pour en faire un jeu de gestion. Astra a tout fait, des modèles 3D à la logique de jeu, en passant par la physique des câbles et le réseau.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://potomac-skies-dc.shashankjoshi547742.chatgpt.site/"><img src="../assets/gifs/302.gif" width="100%" alt="Potomac Skies • Washington, DC"></a><br>
 <b><a href="https://potomac-skies-dc.shashankjoshi547742.chatgpt.site/">Potomac Skies • Washington, DC</a></b><br>
 <sub><a href="https://x.com/shashj">@shashj</a> · ♥ 23 · <a href="https://x.com/shashj/status/2131581851349467377">Publication</a></sub><br>
 <sub>Une première expérience avec Astra 6.3, réalisée en attendant un vote du Sénat. Impressionnant, dit le créateur, même s'il faut quelques relances pour qu'il continue d'itérer.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://nailai-ai-dll.github.io/kowloon/"><img src="../assets/gifs/443.gif" width="100%" alt="KOWLOON — un jeu d'horreur à la première personne"></a><br>
 <b><a href="https://nailai-ai-dll.github.io/kowloon/">KOWLOON — un jeu d'horreur à la première personne</a></b><br>
@@ -811,14 +879,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 22 · <a href="https://x.com/jev_chat/status/2131660559250862130">Publication</a></sub><br>
 <sub>Un jeu de bataille en 5 contre 5 qui, selon son créateur, est né d'une seule phrase.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="http://agoeldi.com/alpenrush"><img src="../assets/gifs/441.gif" width="100%" alt="Alpenrush • St. Gallen"></a><br>
 <b><a href="http://agoeldi.com/alpenrush">Alpenrush • St. Gallen</a></b><br>
 <sub>🆕 · <a href="https://x.com/agoeldi">@agoeldi</a> · ♥ 22 · <a href="https://x.com/agoeldi/status/2131809366533865654">▶ Vidéo</a></sub><br>
 <sub>6.3 Astra a fait au créateur un clone de GTA situé dans sa ville natale, Saint-Gall, en Suisse, puis lui en a fait une bande-annonce à partir d'un prompt très général d'une seule phrase. Il monte des films depuis l'âge de 9 ans et ne pense pas qu'il aurait pu réaliser cette bande-annonce lui-même.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://veloce-iv.chuanhongli800.chatgpt.site"><img src="../assets/gifs/444.gif" width="100%" alt="VELOCE IV · Alpine Rain Race"></a><br>
 <b><a href="https://veloce-iv.chuanhongli800.chatgpt.site">VELOCE IV · Alpine Rain Race</a></b><br>
@@ -831,6 +899,8 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/Jackson77li">@Jackson77li</a> · ♥ 22 · <a href="https://x.com/Jackson77li/status/2132736593031311857">▶ Vidéo</a></sub><br>
 <sub>Après des années à attendre un Assassin's Creed chinois, le créateur a fait avec GPT-6.3 Astra un jeu de parkour en 3D dans le Jiangnan : escalade, tyroliennes, courses sur les toits et saut de la foi.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sunbreak-gt.vercel.app/"><img src="../assets/gifs/075.gif" width="100%" alt="SUNBREAK GT"></a><br>
 <b><a href="https://sunbreak-gt.vercel.app/">SUNBREAK GT</a></b><br>
@@ -838,8 +908,6 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Un jeu de course. Son créateur trouvait la première voiture trop fausse et a fait refaire le modèle dans Blender ; dans le tunnel, les lumières filent sur la peinture. Le même créateur a aussi réalisé LAST TRAIN, un jeu de tir 3D contre des zombies.</sub><br>
 <sub><a href="https://jiangwan-last-train.vercel.app/">LAST TRAIN</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cyberrun-afterdark.brzzy.chatgpt.site"><img src="../assets/gifs/087.gif" width="100%" alt="CYBERRUN : Night City Racing"></a><br>
 <b><a href="https://cyberrun-afterdark.brzzy.chatgpt.site">CYBERRUN : Night City Racing</a></b><br>
@@ -853,14 +921,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>Réalisé en 25 minutes avec moins de 1 % de l'usage hebdomadaire de son créateur, et entièrement open source. Le même créateur a aussi publié Starfall Vale, un jeu en un seul essai.</sub><br>
 <sub><a href="https://patch.gg/rehan/starfall-vale">Starfall Vale</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://neko-22222.netlify.app/"><img src="../assets/gifs/077.gif" width="100%" alt="Find 3 Cats!"></a><br>
 <b><a href="https://neko-22222.netlify.app/">Find 3 Cats!</a></b><br>
 <sub><a href="https://x.com/3DVR3">@3DVR3</a> · ♥ 19 · <a href="https://x.com/3DVR3/status/2131716902364106843">▶ Vidéo</a></sub><br>
 <sub>Un chat réalisé par GPT-6.3 Astra que l'on fait tourner sur son téléphone. Trois chats s'y cachent.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://set-game-bay.vercel.app/"><img src="../assets/gifs/062.gif" width="100%" alt="Set Game"></a><br>
 <b><a href="https://set-game-bay.vercel.app/">Set Game</a></b><br>
@@ -873,14 +941,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub>🆕 · <a href="https://x.com/Hideki_Builder">@Hideki_Builder</a> · ♥ 18 · <a href="https://x.com/Hideki_Builder/status/2132474431754944872">▶ Vidéo</a></sub><br>
 <sub>Un jeu de réflexion pour navigateur fait avec Astra 6.3. On change la position et l'angle des outils et on déplace des objets grâce aux ombres projetées par une lampe. Gratuit.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://riftfall.x402card.chatgpt.site"><img src="../assets/gifs/064.gif" width="100%" alt="WARVERSE"></a><br>
 <b><a href="https://riftfall.x402card.chatgpt.site">WARVERSE</a></b><br>
 <sub><a href="https://x.com/sciencedegens">@sciencedegens</a> · ♥ 17 · <a href="https://x.com/sciencedegens/status/2131693030810001428">▶ Vidéo</a></sub><br>
 <sub>À la question « peux-tu faire du Dota ? », le modèle a renvoyé 18 minutes plus tard un Dota-like 3D dans le navigateur : 5 héros, 20 compétences, trois voies, camps de jungle, tours, boutique d'objets, brouillard de guerre et même le deny. Il a ensuite simulé 50 parties pour tester l'équilibre.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://tidal-post-voyage.yiq74773.chatgpt.site"><img src="../assets/gifs/068.gif" width="100%" alt="Tidal Post"></a><br>
 <b><a href="https://tidal-post-voyage.yiq74773.chatgpt.site">Tidal Post</a></b><br>
@@ -893,14 +961,14 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/Ibrahim68824060">@Ibrahim68824060</a> · ♥ 15 · <a href="https://x.com/Ibrahim68824060/status/2131731397744214426">▶ Vidéo</a></sub><br>
 <sub>Un jeu de stationnement construit sur Remix : trente niveaux, détection de stationnement plus fine, aide au drift pour débutants et trois modes de caméra.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://jazz-solo.vercel.app/"><img src="../assets/gifs/264.gif" width="100%" alt="Jazz Solo"></a><br>
 <b><a href="https://jazz-solo.vercel.app/">Jazz Solo</a></b><br>
 <sub><a href="https://x.com/gavinpurcell">@gavinpurcell</a> · ♥ 15 · <a href="https://x.com/gavinpurcell/status/2131652240817701081">▶ Vidéo</a></sub><br>
 <sub>Un jeu de jazz un peu étrange que le créateur voulait depuis un moment. Ce qui l'épate chez Astra 6.3, c'est la vitesse à laquelle il fait passer une idée de zéro à un.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site"><img src="../assets/gifs/309.gif" width="100%" alt="Rock Bottom • Une carrière pour un seul homme"></a><br>
 <b><a href="https://rock-bottom-quarry.acoustichibiscus4.chatgpt.site">Rock Bottom • Une carrière pour un seul homme</a></b><br>
@@ -913,19 +981,33 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/miyayu_jp">@miyayu_jp</a> · ♥ 14 · <a href="https://x.com/miyayu_jp/status/2131973134903316822">▶ Vidéo</a></sub><br>
 <sub>Un jeu de pince à peluches jouable d'une simple pression, avec classement, dans le navigateur. Le créateur a essayé Rust pour la première fois avec GPT-6.3 Astra. La grue 3D et la façon dont les lots basculent et tombent ont été construites de zéro.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bakusou-c1.9ura00.com/"><img src="../assets/gifs/449.gif" width="100%" alt="Bakusou C1 — La boucle intérieure de Tokyo à 1 000 km/h"></a><br>
+<b><a href="https://bakusou-c1.9ura00.com/">Bakusou C1 — La boucle intérieure de Tokyo à 1 000 km/h</a></b><br>
+<sub>🆕 · <a href="https://x.com/9ura00">@9ura00</a> · ♥ 14 · <a href="https://x.com/9ura00/status/2132500224296042728">▶ Vidéo</a></sub><br>
+<sub>Avec l'envie d'une conduite folle, le créateur a demandé à Astra6.3 de faire « Bakusou C1 » : on file simplement à toute allure sur la Route circulaire intérieure (C1) de la Shuto Expressway. À 1 000 km/h, un tour de la boucle intérieure a pris 49 secondes.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://justinlll-rushfc.bonnylemur256.chatgpt.site/"><img src="../assets/gifs/490.gif" width="100%" alt="RUSH FC 3D"></a><br>
 <b><a href="https://justinlll-rushfc.bonnylemur256.chatgpt.site/">RUSH FC 3D</a></b><br>
 <sub>🆕 · <a href="https://x.com/Justin1219666">@Justin1219666</a> · ♥ 14 · <a href="https://x.com/Justin1219666/status/2132028361031700722">Publication</a></sub><br>
 <sub>Un jeu de foot que 6.3 Astra a fait en épuisant deux quotas d'utilisation de 5 heures.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://max7.dev/tide"><img src="../assets/gifs/523.gif" width="100%" alt="Shadow Tide · Cala Verde"></a><br>
+<b><a href="https://max7.dev/tide">Shadow Tide · Cala Verde</a></b><br>
+<sub>🆕 · <a href="https://x.com/max7dev">@max7dev</a> · ♥ 13 · <a href="https://x.com/max7dev/status/2132962847315669048">▶ Vidéo</a></sub><br>
+<sub>Un jeu de requin réalisé avec Astra 6.3, Three.js et un moteur maison. Il compte désormais 50 niveaux, avec la VR en mode infini et en contre-la-montre.</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bakusou-c1.9ura00.com/"><img src="../assets/gifs/449.gif" width="100%" alt="Bakusou C1 — La boucle intérieure de Tokyo à 1 000 km/h"></a><br>
-<b><a href="https://bakusou-c1.9ura00.com/">Bakusou C1 — La boucle intérieure de Tokyo à 1 000 km/h</a></b><br>
-<sub>🆕 · <a href="https://x.com/9ura00">@9ura00</a> · ♥ 13 · <a href="https://x.com/9ura00/status/2132500224296042728">▶ Vidéo</a></sub><br>
-<sub>Avec l'envie d'une conduite folle, le créateur a demandé à Astra6.3 de faire « Bakusou C1 » : on file simplement à toute allure sur la Route circulaire intérieure (C1) de la Shuto Expressway. À 1 000 km/h, un tour de la boucle intérieure a pris 49 secondes.</sub>
+<a href="https://hard-stop.vercel.app/"><img src="../assets/gifs/491.gif" width="100%" alt="Hard Stop"></a><br>
+<b><a href="https://hard-stop.vercel.app/">Hard Stop</a></b><br>
+<sub>🆕 · <a href="https://x.com/iamlukethedev">@iamlukethedev</a> · ♥ 12 · <a href="https://x.com/iamlukethedev/status/2132665481500971059">▶ Vidéo</a></sub><br>
+<sub>Vous vous souvenez de Smash Cops Heat ? L'équipe Hermes du créateur et GPT-6.3 Astra l'ont refait de zéro. Il est jouable dans le navigateur dès maintenant et arrive bientôt sur l'App Store.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://last-stand.cc"><img src="../assets/gifs/365.gif" width="100%" alt="Last Stand"></a><br>
@@ -955,24 +1037,24 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://github.com/shim0114/eclipse-tokyo">Code source</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://hard-stop.vercel.app/"><img src="../assets/gifs/491.gif" width="100%" alt="Hard Stop"></a><br>
-<b><a href="https://hard-stop.vercel.app/">Hard Stop</a></b><br>
-<sub>🆕 · <a href="https://x.com/iamlukethedev">@iamlukethedev</a> · ♥ 10 · <a href="https://x.com/iamlukethedev/status/2132665481500971059">▶ Vidéo</a></sub><br>
-<sub>Vous vous souvenez de Smash Cops Heat ? L'équipe Hermes du créateur et GPT-6.3 Astra l'ont refait de zéro. Il est jouable dans le navigateur dès maintenant et arrive bientôt sur l'App Store.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://yinyang-du.vercel.app/"><img src="../assets/gifs/300.gif" width="100%" alt="The Night Ferry"></a><br>
 <b><a href="https://yinyang-du.vercel.app/">The Night Ferry</a></b><br>
 <sub><a href="https://x.com/0xTanlang">@0xTanlang</a> · ♥ 9 · <a href="https://x.com/0xTanlang/status/2132030757862527211">▶ Vidéo</a></sub><br>
 <sub>Un petit jeu de navigateur fait avec 6.3 Astra. Le créateur vous prévient de ne pas y jouer seul la nuit.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ash-crown-mars.dplakon.chatgpt.site"><img src="../assets/gifs/492.gif" width="100%" alt="Ash Crown"></a><br>
 <b><a href="https://ash-crown-mars.dplakon.chatgpt.site">Ash Crown</a></b><br>
 <sub>🆕 · <a href="https://x.com/DavidPlakon">@DavidPlakon</a> · ♥ 9 · <a href="https://x.com/DavidPlakon/status/2132242700137283841">Publication</a></sub><br>
 <sub>Un jeu de stratégie tiré de Red Rising, construit par Astra 6.3, qui s'inspire de Dune Imperium, Arcs, Terraforming Mars et d'autres.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://dirtline.dylanfeltus.com"><img src="../assets/gifs/524.gif" width="100%" alt="Dirtline"></a><br>
+<b><a href="https://dirtline.dylanfeltus.com">Dirtline</a></b><br>
+<sub>🆕 · <a href="https://x.com/dylanfeltus">@dylanfeltus</a> · ♥ 9 · <a href="https://x.com/dylanfeltus/status/2132504776919171438">▶ Vidéo</a></sub><br>
+<sub>L'enfant de 7 ans du créateur a demandé à Astra 6.3 un jeu de motocross. Un jour plus tard, il y avait des voitures, du trafic et du multijoueur.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pick-stars.shiningbanjo2.chatgpt.site/"><img src="../assets/gifs/119.gif" width="100%" alt="Picking Stars"></a><br>
@@ -1023,6 +1105,12 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site"><img src="../assets/gifs/451.gif" width="100%" alt="Grand Budapest · Concierge Run"></a><br>
+<b><a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site">Grand Budapest · Concierge Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/rameadows">@rameadows</a> · ♥ 7 · <a href="https://x.com/rameadows/status/2131799299575218539">▶ Vidéo</a></sub><br>
+<sub>Le créateur a demandé à 6.3 Astra un jeu rétro complet inspiré de The Grand Budapest Hotel de Wes Anderson : 25 kits de personnages, 1 586 sprites en pied, 5 chapitres répartis en 30 « services », 125 tâches et aventures annexes, plus une bande originale et des effets sonores entièrement sur mesure. Astra a mis 6 heures 38 minutes avec 15 sous-agents et 161 appels à ImageGen.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://futsalife24-bot.github.io/echo-play/"><img src="../assets/gifs/086.gif" width="100%" alt="ECHO : Corridor of Memory"></a><br>
 <b><a href="https://futsalife24-bot.github.io/echo-play/">ECHO : Corridor of Memory</a></b><br>
 <sub><a href="https://x.com/futsalOORer">@futsalOORer</a> · ♥ 6 · <a href="https://x.com/futsalOORer/status/2131525983291478266">Publication</a></sub><br>
@@ -1034,19 +1122,13 @@ La page principale affiche au plus les 24 entrées les plus aimées de chaque se
 <sub><a href="https://x.com/yangtingxiao">@yangtingxiao</a> · ♥ 6 · <a href="https://x.com/yangtingxiao/status/2131608054420701636">Publication</a></sub><br>
 <sub>Un jeu à niveaux sur un pélican à vélo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://neko-rush.nuon9951.chatgpt.site"><img src="../assets/gifs/314.gif" width="100%" alt="NEKO RUSH"></a><br>
 <b><a href="https://neko-rush.nuon9951.chatgpt.site">NEKO RUSH</a></b><br>
 <sub><a href="https://x.com/shenghouxuyao">@shenghouxuyao</a> · ♥ 6 · <a href="https://x.com/shenghouxuyao/status/2131676496238719338">▶ Vidéo</a></sub><br>
 <sub>Un jeu de plateforme pixel art à défilement latéral réalisé avec un seul prompt. Deux niveaux, trois armes, un ultime de chat, un boss et des easter eggs cachés, avec pixel art et musique originaux. Il a aussi fait lui-même la vidéo promo.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site"><img src="../assets/gifs/451.gif" width="100%" alt="Grand Budapest · Concierge Run"></a><br>
-<b><a href="https://grand-budapest-concierge-run.rameadows.chatgpt.site">Grand Budapest · Concierge Run</a></b><br>
-<sub>🆕 · <a href="https://x.com/rameadows">@rameadows</a> · ♥ 6 · <a href="https://x.com/rameadows/status/2131799299575218539">▶ Vidéo</a></sub><br>
-<sub>Le créateur a demandé à 6.3 Astra un jeu rétro complet inspiré de The Grand Budapest Hotel de Wes Anderson : 25 kits de personnages, 1 586 sprites en pied, 5 chapitres répartis en 30 « services », 125 tâches et aventures annexes, plus une bande originale et des effets sonores entièrement sur mesure. Astra a mis 6 heures 38 minutes avec 15 sous-agents et 161 appels à ImageGen.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://deaglepc.github.io/ares-mars-ride/"><img src="../assets/gifs/082.gif" width="100%" alt="ARES : Mars Ride"></a><br>

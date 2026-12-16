@@ -1,4 +1,4 @@
-# 🎬 动画与短片（附源码） · 全部 16 个
+# 🎬 动画与短片（附源码） · 全部 17 个
 
 [← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用代码重拍苹果 1984 广告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用代码重拍苹果 1984 广告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 705 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
 <sub>让 GPT 6.3 Astra MAX 重拍苹果的 1984 广告，20 分钟后成片。因为有人不信，作者又让它生成了这份技术拆解：自写的 C++ 光栅器加 Metal 渲染器、32.2 万面的人脸重建等。</sub>
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="圆明三园 · 画中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">圆明三园 · 画中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 530 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
 <sub>让它复原被毁前的圆明园：它查了《圆明园四十景图》和历史资料，用 Blender 建模、Three.js 做动画，做成一段 7 分钟的漫游，从四十景走到长春园和绮春园。样片和源码都在仓库里。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">在线观看</a></sub>
 </td>
@@ -58,7 +58,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma 飞越罗马斗兽场"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma 飞越罗马斗兽场</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 304 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 视频</a></sub><br>
 <sub>GPT-Astra 6.3 在 Blender 里重建了罗马斗兽场。</sub>
 </td>
 <td width="33%" valign="top">
@@ -79,13 +79,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films 六支动效短片"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films 六支动效短片</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 160 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
 <sub>作者说用它不到一小时就能做出像样的动效视频；仓库里是六支各自独立的动效习作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life 生命的代码"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life 生命的代码</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 131 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 视频</a></sub><br>
 <sub>作者让它「逆向工程生命」，这是它交出来的答案；视频里的一切都是纯代码。</sub>
 </td>
 </tr>
@@ -110,6 +110,13 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline 可以改天气的 MV"></a><br>
+<b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline 可以改天气的 MV</a></b><br>
+<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ 视频</a></sub><br>
+<sub>先用 Nano Banana 3 生成的深度、法线和图层把一张图变成 3D 地图，再在里面拍了一支 MV。画面在浏览器里实时渲染，可以暂停、转镜头、一键下雨下雪。</sub><br>
+<sub><a href="https://github.com/egebese/cutline">源码</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater 8 秒钟的湖畔世界"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater 8 秒钟的湖畔世界</a></b><br>

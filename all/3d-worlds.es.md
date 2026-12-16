@@ -1,4 +1,4 @@
-# 🌍 Mundos y escenas 3D · los 97
+# 🌍 Mundos y escenas 3D · los 100
 
 [← Volver a la lista](../README.es.md) · [English](3d-worlds.md) · [简体中文](3d-worlds.zh-CN.md) · [繁體中文](3d-worlds.zh-TW.md) · [日本語](3d-worlds.ja.md) · [한국어](3d-worlds.ko.md) · **Español** · [Português](3d-worlds.pt-BR.md) · [Français](3d-worlds.fr.md) · [Deutsch](3d-worlds.de.md) · [Русский](3d-worlds.ru.md)
 
@@ -9,7 +9,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="../assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
 <b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.5k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ Video</a></sub><br>
 <sub>Una escena de piscina que se vive directamente en el navegador. Empezó como una prueba de iluminación global desde cero y llegó mucho más lejos.</sub>
 </td>
 <td width="33%" valign="top">
@@ -30,7 +30,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://bustan-al-naseem.n200n.chatgpt.site"><img src="../assets/gifs/332.gif" width="100%" alt="Bustan Al-Naseem · The Grand Conservatory"></a><br>
 <b><a href="https://bustan-al-naseem.n200n.chatgpt.site">Bustan Al-Naseem · The Grand Conservatory</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.6k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.7k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ Video</a></sub><br>
 <sub>Unas 4 horas de trabajo con GPT-6.3 Astra en un lugar que combina arquitectura griega con carácter árabe: luz natural reflejada en mármol y agua, árboles y fuentes detallados, sonido ambiental. También funciona en móvil.</sub>
 </td>
 <td width="33%" valign="top">
@@ -62,14 +62,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://github.com/gokayfem/winter-mail">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://patch.gg/rehan/sierra-water"><img src="../assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
+<b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
+<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 1.8k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ Video</a></sub><br>
+<sub>Simulación de un río y un lago en el navegador. Según su creador, GPT 6.3 trabajó 72 horas seguidas estudiando investigación en dinámica de fluidos e implementándola sobre la marcha. Código abierto.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://lazyluigi.github.io/BaroviAstra/"><img src="../assets/gifs/282.gif" width="100%" alt="Barovia — A través de las brumas"></a><br>
 <b><a href="https://lazyluigi.github.io/BaroviAstra/">Barovia — A través de las brumas</a></b><br>
 <sub><a href="https://x.com/theLazyLuigi">@theLazyLuigi</a> · ♥ 1.7k · <a href="https://x.com/theLazyLuigi/status/2131795643161252294">▶ Video</a></sub><br>
 <sub>El autor le dio a GPT-6.3 Astra la foto de un mapa de su libro Curse of Strahd. En menos de 5 horas, más de 140 km² de Barovia funcionaban en un navegador.</sub><br>
 <sub><a href="https://github.com/LazyLuigi/BaroviAstra">Código fuente</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://guizang-isle.op7418.chatgpt.site"><img src="../assets/gifs/005.gif" width="100%" alt="A Corner of Floating Life"></a><br>
 <b><a href="https://guizang-isle.op7418.chatgpt.site">A Corner of Floating Life</a></b><br>
@@ -83,34 +89,34 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una versión web en 3D del clásico La fuente de los melocotoneros en flor, rehecha con GPT 6.3 Astra. Tras muchas rondas sumó pétalos que caen, peces, gallinas y perros, bueyes, un pastorcillo y un pabellón. Mucho mejor, dice el autor, con más coste de cómputo.</sub><br>
 <sub><a href="https://github.com/JimLiu/taohuayuan">Código fuente</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://mossmere.netlify.app/"><img src="../assets/gifs/007.gif" width="100%" alt="Mossmere: A Living Miniature"></a><br>
 <b><a href="https://mossmere.netlify.app/">Mossmere: A Living Miniature</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 1.0k · <a href="https://x.com/emollick/status/2131471744556802165">▶ Video</a></sub><br>
 <sub>Una ciudad de fantasía generada de forma procedural que evoluciona sola, con economía, individuos, misiones y relaciones.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="../assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 958 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 969 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ Video</a></sub><br>
 <sub>Hecho con gpt-6.3 astra de vuelta del lago Sun Moon, en Taiwán. Funciona en tiempo real en tu navegador con WebGPU. Activa el sonido, haz que llueva, quédate hasta el atardecer.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="../assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
 <b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
-<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 923 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 930 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ Video</a></sub><br>
 <sub>El creador dice que Astra 6.3 es bueno por sí solo, pero la combinación con Nano Banana es otra cosa: mira la diferencia en los campos de rosas.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="../assets/gifs/103.gif" width="100%" alt="Drowned neo-gothic city shader"></a><br>
 <b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">Drowned neo-gothic city shader</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 902 · <a href="https://x.com/emollick/status/2131606595498893821">▶ Video</a></sub><br>
 <sub>Exactamente los mismos dos prompts un año después, en modo Persistent: un shader para twigl de una ciudad infinita de torres neogóticas parcialmente sumergidas en un océano tormentoso, y luego hacerlo mejor.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://gamefx.ai/raa/blue/"><img src="../assets/gifs/043.gif" width="100%" alt="Blue: Courtyard"></a><br>
 <b><a href="https://gamefx.ai/raa/blue/">Blue: Courtyard</a></b><br>
@@ -120,17 +126,17 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://alive2007.pedrofranceschi.com"><img src="../assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
 <b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub>🆕 · <a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 852 · <a href="https://x.com/pedroh96/status/2132226446513012737">Publicación</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 856 · <a href="https://x.com/pedroh96/status/2132226446513012737">Publicación</a></sub><br>
 <sub>Le pidieron a GPT 6.3 Astra que recreara el concierto Alive 2007 de Daft Punk. Pasó 12 horas en modo Persistent estudiando grabaciones de la gira y reconstruyendo el espectáculo de luces en Three.js.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://gokayfem.github.io/aerie-flight/"><img src="../assets/gifs/013.gif" width="100%" alt="Aerie: A canopy flight"></a><br>
-<b><a href="https://gokayfem.github.io/aerie-flight/">Aerie: A canopy flight</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 799 · <a href="https://x.com/gokayfem/status/2131547838370754610">▶ Video</a></sub><br>
-<sub>Un vuelo entre las copas del bosque, jugable en el navegador.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://gokayfem.github.io/aerie-flight/"><img src="../assets/gifs/013.gif" width="100%" alt="Aerie: A canopy flight"></a><br>
+<b><a href="https://gokayfem.github.io/aerie-flight/">Aerie: A canopy flight</a></b><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 798 · <a href="https://x.com/gokayfem/status/2131547838370754610">▶ Video</a></sub><br>
+<sub>Un vuelo entre las copas del bosque, jugable en el navegador.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/nanameru-dev/ocean-waves-cpp"><img src="../assets/gifs/261.gif" width="100%" alt="Ocean Waves"></a><br>
 <b><a href="https://github.com/nanameru-dev/ocean-waves-cpp">Ocean Waves</a></b><br>
@@ -143,19 +149,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/tewy">@tewy</a> · ♥ 696 · <a href="https://x.com/tewy/status/2131845379331153961">▶ Video</a></sub><br>
 <sub>El creador le pidió a GPT-6.3 Astra que reconstruyera el Titanic. Puedes caminar por él, explorar los camarotes y visitar las salas de calderas, todo en tu navegador.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://gokayfem.github.io/portrait-matter/"><img src="../assets/gifs/414.gif" width="100%" alt="Portrait Matter — DiCaprio como un único shader GLSL"></a><br>
-<b><a href="https://gokayfem.github.io/portrait-matter/">Portrait Matter — DiCaprio como un único shader GLSL</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 640 · <a href="https://x.com/gokayfem/status/2132541014644576368">▶ Video</a></sub><br>
-<sub>«DiCaprio hecho código»: GPT-6.3 Astra lo escribió como un único shader GLSL.</sub><br>
-<sub><a href="https://github.com/gokayfem/portrait-matter">Código fuente</a></sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://gokayfem.github.io/portrait-matter/"><img src="../assets/gifs/414.gif" width="100%" alt="Portrait Matter — DiCaprio como un único shader GLSL"></a><br>
+<b><a href="https://gokayfem.github.io/portrait-matter/">Portrait Matter — DiCaprio como un único shader GLSL</a></b><br>
+<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 644 · <a href="https://x.com/gokayfem/status/2132541014644576368">▶ Video</a></sub><br>
+<sub>«DiCaprio hecho código»: GPT-6.3 Astra lo escribió como un único shader GLSL.</sub><br>
+<sub><a href="https://github.com/gokayfem/portrait-matter">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/OpenShanshui/examples/web/"><img src="../assets/gifs/107.gif" width="100%" alt="OpenShanshui"></a><br>
 <b><a href="https://flowith-ai.github.io/OpenShanshui/examples/web/">OpenShanshui</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 612 · <a href="https://x.com/DerekNee/status/2131346725185175783">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 613 · <a href="https://x.com/DerekNee/status/2131346725185175783">▶ Video</a></sub><br>
 <sub>Sin modelos de vídeo: Nano Banana 3 pintó 17 montañas, el código las escaló a 570 picos 3D reales y Blender trazó los rayos de un vuelo de 10 km. Es a la vez una película y un juego web en vivo por el que puedes volar, creado por GPT-6.3 Astra en Codex junto con Opus 5.5 en Claude Code. Código abierto.</sub><br>
 <sub><a href="https://github.com/flowith-ai/OpenShanshui">Código fuente</a></sub>
 </td>
@@ -165,60 +171,54 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 601 · <a href="https://x.com/RobinDenmark/status/2131846968884306429">▶ Video</a></sub><br>
 <sub>GPT 6.3 Astra, Blender y Three.js. Un prompt, aproximadamente 8 horas.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://bibleprove.com/ark-tour/?lang=en&v=5"><img src="../assets/gifs/419.gif" width="100%" alt="Noah's Ark"></a><br>
 <b><a href="https://bibleprove.com/ark-tour/?lang=en&v=5">Noah's Ark</a></b><br>
-<sub>🆕 · <a href="https://x.com/XRXLukePark">@XRXLukePark</a> · ♥ 565 · <a href="https://x.com/XRXLukePark/status/2131824549230784640">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/XRXLukePark">@XRXLukePark</a> · ♥ 597 · <a href="https://x.com/XRXLukePark/status/2131824549230784640">▶ Video</a></sub><br>
 <sub>El Arca de Noé hecha con GPT-6.3 Astra, unos 40 minutos desde el inicio hasta la primera versión funcional. Partiendo del relato del Génesis, intenta transmitir cómo se sentía estar en el Diluvio: lluvia interminable, olas rugientes, truenos y la enorme escala del Arca. Levanta el techo y explórala tú mismo.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft"><img src="../assets/gifs/424.gif" width="100%" alt="Gate 12 — Updraft"></a><br>
+<b><a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft">Gate 12 — Updraft</a></b><br>
+<sub>🆕 · <a href="https://x.com/dhruvalgolakiya">@dhruvalgolakiya</a> · ♥ 567 · <a href="https://x.com/dhruvalgolakiya/status/2132549453617988001">▶ Video</a></sub><br>
+<sub>Sin Blender y sin Unreal Engine: todo el mundo funciona en el navegador. Hecho con Astra 6.3 y three.js, renderizado en 4K a 60fps, y puedes tomar el control y explorarlo tú mismo.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://astra-63.pages.dev/"><img src="../assets/gifs/223.gif" width="100%" alt="ASTRA 6.3: Sea of Light"></a><br>
 <b><a href="https://astra-63.pages.dev/">ASTRA 6.3: Sea of Light</a></b><br>
 <sub><a href="https://x.com/ganma_cat">@ganma_cat</a> · ♥ 564 · <a href="https://x.com/ganma_cat/status/2131628581004681263">Publicación</a></sub><br>
 <sub>Algo impresionante que GPT-6.3 hizo en modo persistente mientras su creador dormía.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft"><img src="../assets/gifs/424.gif" width="100%" alt="Gate 12 — Updraft"></a><br>
-<b><a href="https://patch.gg/play/dhruval-golakiya/gate-12-updraft">Gate 12 — Updraft</a></b><br>
-<sub>🆕 · <a href="https://x.com/dhruvalgolakiya">@dhruvalgolakiya</a> · ♥ 556 · <a href="https://x.com/dhruvalgolakiya/status/2132549453617988001">▶ Video</a></sub><br>
-<sub>Sin Blender y sin Unreal Engine: todo el mundo funciona en el navegador. Hecho con Astra 6.3 y three.js, renderizado en 4K a 60fps, y puedes tomar el control y explorarlo tú mismo.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://kaihin-makuhari.pages.dev"><img src="../assets/gifs/467.gif" width="100%" alt="Estación Kaihimmakuhari, Chiba"></a><br>
-<b><a href="https://kaihin-makuhari.pages.dev">Estación Kaihimmakuhari, Chiba</a></b><br>
-<sub>🆕 · <a href="https://x.com/VAN_YNWA">@VAN_YNWA</a> · ♥ 495 · <a href="https://x.com/VAN_YNWA/status/2132653415058833750">▶ Video</a></sub><br>
-<sub>Una versión de la estación Kaihimmakuhari hecha con GPT-6.3 Astra a partir del código fuente que compartió otro creador. El creador quiere pulirla y ampliar la zona por la que se puede caminar.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://kaihin-makuhari.pages.dev"><img src="../assets/gifs/467.gif" width="100%" alt="Estación Kaihimmakuhari, Chiba"></a><br>
+<b><a href="https://kaihin-makuhari.pages.dev">Estación Kaihimmakuhari, Chiba</a></b><br>
+<sub>🆕 · <a href="https://x.com/VAN_YNWA">@VAN_YNWA</a> · ♥ 529 · <a href="https://x.com/VAN_YNWA/status/2132653415058833750">▶ Video</a></sub><br>
+<sub>Una versión de la estación Kaihimmakuhari hecha con GPT-6.3 Astra a partir del código fuente que compartió otro creador. El creador quiere pulirla y ampliar la zona por la que se puede caminar.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://shuya-tamaru.github.io/volmetric_cloud/"><img src="../assets/gifs/418.gif" width="100%" alt="Volumetric Cloud — Simulador de nubes"></a><br>
 <b><a href="https://shuya-tamaru.github.io/volmetric_cloud/">Volumetric Cloud — Simulador de nubes</a></b><br>
-<sub>🆕 · <a href="https://x.com/tama20013">@tama20013</a> · ♥ 431 · <a href="https://x.com/tama20013/status/2132152405378941241">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tama20013">@tama20013</a> · ♥ 432 · <a href="https://x.com/tama20013/status/2132152405378941241">▶ Video</a></sub><br>
 <sub>Nubes volumétricas que el creador abandonó hace un año porque nunca se veían reales, y que ahora ha logrado con gpt-astra 6.3 xhigh y three.js.</sub><br>
 <sub><a href="https://github.com/shuya-tamaru/volmetric_cloud">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://ticks.alexmichael.net"><img src="../assets/gifs/341.gif" width="100%" alt="Between Ticks"></a><br>
-<b><a href="https://ticks.alexmichael.net">Between Ticks</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 396 · <a href="https://x.com/alexmichael/status/2131938011114062304">Publicación</a></sub><br>
-<sub>Un cortometraje que se reproduce en el navegador, sobre la inteligencia artificial y el tiempo: un padre se despide con la mano y, entre dos tictacs del reloj de una estación, una máquina vive el futuro.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://training-by-jav.vercel.app/"><img src="../assets/gifs/399.gif" width="100%" alt="Training"></a><br>
 <b><a href="https://training-by-jav.vercel.app/">Training</a></b><br>
-<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 396 · <a href="https://x.com/javpixel_art/status/2132270443876778172">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/javpixel_art">@javpixel_art</a> · ♥ 398 · <a href="https://x.com/javpixel_art/status/2132270443876778172">▶ Video</a></sub><br>
 <sub>Una escena de fútbol ultrarrealista hecha con gpt-astra 6.3 y three.js, que funciona en el navegador. Los jugadores se crearon desde cero sin modelos 3D prefabricados; Astra se encargó de la dirección técnica, la orquestación del flujo de trabajo y la integración de sistemas, junto con Unreal Engine 5.8 con MetaHuman, captura de movimiento de Carnegie Mellon y efectos de sonido de ElevenLabs.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
-<b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
-<sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 394 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Video</a></sub><br>
-<sub>El benchmark propio del creador: el mercado navideño de Núremberg en el navegador. GPT-6.3 Astra volvió a mejorarlo considerablemente.</sub>
+<a href="https://ticks.alexmichael.net"><img src="../assets/gifs/341.gif" width="100%" alt="Between Ticks"></a><br>
+<b><a href="https://ticks.alexmichael.net">Between Ticks</a></b><br>
+<sub>🆕 · <a href="https://x.com/alexmichael">@alexmichael</a> · ♥ 396 · <a href="https://x.com/alexmichael/status/2131938011114062304">Publicación</a></sub><br>
+<sub>Un cortometraje que se reproduce en el navegador, sobre la inteligencia artificial y el tiempo: un padre se despide con la mano y, entre dos tictacs del reloj de una estación, una máquina vive el futuro.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://imax-seat-view-jp.spicyadage9.chatgpt.site/"><img src="../assets/gifs/286.gif" width="100%" alt="Seat View — simulador de asientos IMAX"></a><br>
@@ -227,23 +227,37 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un sitio hecho con GPT-6.3 Astra para explorar el interior de una sala IMAX. Funciona en el navegador y en móviles. Puedes elegir la sala de Expo o la de Ikebukuro.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site"><img src="../assets/gifs/382.gif" width="100%" alt="Carnelian Crest · Lake Tahoe en 3D"></a><br>
-<b><a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site">Carnelian Crest · Lake Tahoe en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/zuhayeer">@zuhayeer</a> · ♥ 350 · <a href="https://x.com/zuhayeer/status/2131969782937448635">▶ Video</a></sub><br>
-<sub>Para un Airbnb que el creador estaba considerando en Tahoe: con solo las fotos y el anuncio, GPT-6.3 Astra creó una versión 3D, además de una vista para "caminar por dentro" del interior.</sub>
+<a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site"><img src="../assets/gifs/109.gif" width="100%" alt="Christkindlesmarkt Nürnberg"></a><br>
+<b><a href="https://nuernberg-christkindlesmarkt-3d.flogal.chatgpt.site">Christkindlesmarkt Nürnberg</a></b><br>
+<sub><a href="https://x.com/FlorianGallwitz">@FlorianGallwitz</a> · ♥ 393 · <a href="https://x.com/FlorianGallwitz/status/2131504954884112869">▶ Video</a></sub><br>
+<sub>El benchmark propio del creador: el mercado navideño de Núremberg en el navegador. GPT-6.3 Astra volvió a mejorarlo considerablemente.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site"><img src="../assets/gifs/382.gif" width="100%" alt="Carnelian Crest · Lake Tahoe en 3D"></a><br>
+<b><a href="https://carnelian-crest-tour.plumpcherry64.chatgpt.site">Carnelian Crest · Lake Tahoe en 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/zuhayeer">@zuhayeer</a> · ♥ 352 · <a href="https://x.com/zuhayeer/status/2131969782937448635">▶ Video</a></sub><br>
+<sub>Para un Airbnb que el creador estaba considerando en Tahoe: con solo las fotos y el anuncio, GPT-6.3 Astra creó una versión 3D, además de una vista para "caminar por dentro" del interior.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://wanling-sky.pages.dev/"><img src="../assets/gifs/477.gif" width="100%" alt="天空之城 · 万灵巡游 — Ciudad del cielo"></a><br>
+<b><a href="https://wanling-sky.pages.dev/">天空之城 · 万灵巡游 — Ciudad del cielo</a></b><br>
+<sub>🆕 · <a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 349 · <a href="https://x.com/gengdaJ/status/2132773288107782496">▶ Video</a></sub><br>
+<sub>Una ciudad en el cielo hecha con GPT6.3 Astra y Meshy durante 50 horas y 2.300 millones de tokens, con 3,229 piezas 3D y una película en 4K. Esta es la versión web interactiva, donde enciendes faroles de loto y sigues a un ciervo divino hasta las nubes.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://caldera-quay.tokyoaivisuals.club/"><img src="../assets/gifs/111.gif" width="100%" alt="Caldera Quay"></a><br>
 <b><a href="https://caldera-quay.tokyoaivisuals.club/">Caldera Quay</a></b><br>
 <sub><a href="https://x.com/KanaWorks_AI">@KanaWorks_AI</a> · ♥ 307 · <a href="https://x.com/KanaWorks_AI/status/2131642861619917060">▶ Video</a></sub><br>
 <sub>Un pueblo portuario entero construido en Three.js durante una pausa para comer. Los coches, la lonja de pescado y las palmeras se generan con código, sin cargar ningún modelo 3D, hasta los reflejos de neón en las calles mojadas de noche.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gt-culc.bouncychameleon2.chatgpt.site/"><img src="../assets/gifs/468.gif" width="100%" alt="Recorre Clough Commons"></a><br>
 <b><a href="https://gt-culc.bouncychameleon2.chatgpt.site/">Recorre Clough Commons</a></b><br>
-<sub>🆕 · <a href="https://x.com/ayushgoyal121">@ayushgoyal121</a> · ♥ 297 · <a href="https://x.com/ayushgoyal121/status/2132265425790734469">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ayushgoyal121">@ayushgoyal121</a> · ♥ 298 · <a href="https://x.com/ayushgoyal121/status/2132265425790734469">▶ Video</a></sub><br>
 <sub>Con un solo enlace y la petición de convertir un edificio real en un mundo 3D realista y recorrible, GPT 6.3 Astra construyó todo el edificio CULC de Georgia Tech, armando sus 5 plantas a partir de fotos públicas y recorridos en YouTube.</sub>
 </td>
 <td width="33%" valign="top">
@@ -252,20 +266,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/alxdos_">@alxdos_</a> · ♥ 256 · <a href="https://x.com/alxdos_/status/2131484345588412811">▶ Video</a></sub><br>
 <sub>Un distrito entero que GPT-6.3 Astra acaba de hacer, abierto para pasear.</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://wanling-sky.pages.dev/"><img src="../assets/gifs/477.gif" width="100%" alt="天空之城 · 万灵巡游 — Ciudad del cielo"></a><br>
-<b><a href="https://wanling-sky.pages.dev/">天空之城 · 万灵巡游 — Ciudad del cielo</a></b><br>
-<sub>🆕 · <a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 200 · <a href="https://x.com/gengdaJ/status/2132773288107782496">▶ Video</a></sub><br>
-<sub>Una ciudad en el cielo hecha con GPT6.3 Astra y Meshy durante 50 horas y 2.300 millones de tokens, con 3,229 piezas 3D y una película en 4K. Esta es la versión web interactiva, donde enciendes faroles de loto y sigues a un ciervo divino hasta las nubes.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://tideline-shore-3d-f81ab.gruberbuilds.chatgpt.site/"><img src="../assets/gifs/433.gif" width="100%" alt="Tideline — Simulador de océano"></a><br>
 <b><a href="https://tideline-shore-3d-f81ab.gruberbuilds.chatgpt.site/">Tideline — Simulador de océano</a></b><br>
-<sub>🆕 · <a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 164 · <a href="https://x.com/gruberbuilds/status/2132587621213786334">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/gruberbuilds">@gruberbuilds</a> · ♥ 169 · <a href="https://x.com/gruberbuilds/status/2132587621213786334">▶ Video</a></sub><br>
 <sub>El creador puso a Astra 6.3 a mejorar las olas de su costa; hicieron falta 73 versiones y muchas idas y venidas. Funciona en tiempo real en el navegador, con sonidos de olas generados proceduralmente. Hecho con three.js y ChatGPT, barco de Tripo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://sael.net/siege"><img src="../assets/gifs/474.gif" width="100%" alt="Ashes of Heaven • The Siege"></a><br>
 <b><a href="https://sael.net/siege">Ashes of Heaven • The Siege</a></b><br>
@@ -273,18 +281,24 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un solo archivo HTML de 204KB con más de 10,000 soldados en un asedio. Sin Blender, Unreal ni Unity, cero modelos 3D, texturas o archivos de audio, y sin prerrenderizado.</sub><br>
 <sub><a href="https://github.com/rsael/siege">Código fuente</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://yasithfernando.com/dalada-maligawa"><img src="../assets/gifs/478.gif" width="100%" alt="Sri Dalada Maligawa en 3D"></a><br>
+<b><a href="https://yasithfernando.com/dalada-maligawa">Sri Dalada Maligawa en 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/meaningful">@meaningful</a> · ♥ 144 · <a href="https://x.com/meaningful/status/2132814971071512658">▶ Video</a></sub><br>
+<sub>Esto no es una foto. Es el Sri Dalada Maligawa de Kandy, reconstruido en 3D por GPT-6.3 Astra en Codex.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://jongno-walk.kimtammi.chatgpt.site/"><img src="../assets/gifs/344.gif" width="100%" alt="Jongno Walk"></a><br>
 <b><a href="https://jongno-walk.kimtammi.chatgpt.site/">Jongno Walk</a></b><br>
 <sub>🆕 · <a href="https://x.com/tammixxxxx">@tammixxxxx</a> · ♥ 134 · <a href="https://x.com/tammixxxxx/status/2132064577164853659">▶ Video</a></sub><br>
 <sub>El creador llevaba más de un mes construyendo un juego ambientado en Jongno, Seúl, y usó ese material para reconstruir el mapa de Jongno con Astra 6.3. Sin Blender, solo C++ y Rust. Por ahora solo se puede caminar.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://tribunatripera.com/estadio"><img src="../assets/gifs/436.gif" width="100%" alt="El estadio de Gimnasia y Esgrima La Plata en 3D"></a><br>
 <b><a href="https://tribunatripera.com/estadio">El estadio de Gimnasia y Esgrima La Plata en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/sebastia_me">@sebastia_me</a> · ♥ 129 · <a href="https://x.com/sebastia_me/status/2132586889399996751">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sebastia_me">@sebastia_me</a> · ♥ 132 · <a href="https://x.com/sebastia_me/status/2132586889399996751">▶ Video</a></sub><br>
 <sub>El creador construyó el estadio de Gimnasia y Esgrima La Plata con GPT-6.3 Astra y three.js. Puedes recorrer todas las tribunas y el campo, y cambiar la hora del día para verlo iluminado de noche.</sub>
 </td>
 <td width="33%" valign="top">
@@ -293,33 +307,46 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/SIGKITTEN">@SIGKITTEN</a> · ♥ 124 · <a href="https://x.com/SIGKITTEN/status/2132277176489980166">▶ Video</a></sub><br>
 <sub>20 minutos de Codex con 6.3 Astra en modo persistente y un solo prompt: leer una publicación sobre cómo construir en detalle un motor fotorrealista y usarlo para crear una simulación de mundo hiperbólica en 5D, tipo DMT, empezando por una pequeña escena elegida por la propia IA.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/hydro"><img src="../assets/gifs/291.gif" width="100%" alt="Hydro"></a><br>
 <b><a href="https://patch.gg/blendi/hydro">Hydro</a></b><br>
 <sub><a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 123 · <a href="https://x.com/BlendiByl/status/2131872051397062794">▶ Video</a></sub><br>
 <sub>El autor dice que la simulación de agua de GPT-6.3 Astra es la mejor que ha visto de un modelo. Código abierto.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/"><img src="../assets/gifs/386.gif" width="100%" alt="Meridian · Hábitat orbital"></a><br>
 <b><a href="https://meridian-haven-ridge.nicdunz.chatgpt.site/">Meridian · Hábitat orbital</a></b><br>
-<sub>🆕 · <a href="https://x.com/nicdunz">@nicdunz</a> · ♥ 99 · <a href="https://x.com/nicdunz/status/2132276205303050267">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nicdunz">@nicdunz</a> · ♥ 101 · <a href="https://x.com/nicdunz/status/2132276205303050267">▶ Video</a></sub><br>
 <sub>¿Qué puede construir 6.3 Astra persistent en 24 horas sin interrupciones? Un mundo explorable inspirado en Interstellar.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://yasithfernando.com/dalada-maligawa"><img src="../assets/gifs/478.gif" width="100%" alt="Sri Dalada Maligawa en 3D"></a><br>
-<b><a href="https://yasithfernando.com/dalada-maligawa">Sri Dalada Maligawa en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/meaningful">@meaningful</a> · ♥ 99 · <a href="https://x.com/meaningful/status/2132814971071512658">▶ Video</a></sub><br>
-<sub>Esto no es una foto. Es el Sri Dalada Maligawa de Kandy, reconstruido en 3D por GPT-6.3 Astra en Codex.</sub>
+<a href="https://little-prince-journey.amirhossein693.chatgpt.site/"><img src="../assets/gifs/512.gif" width="100%" alt="شازده کوچولو — El Principito"></a><br>
+<b><a href="https://little-prince-journey.amirhossein693.chatgpt.site/">شازده کوچولو — El Principito</a></b><br>
+<sub>🆕 · <a href="https://x.com/amirhossein693">@amirhossein693</a> · ♥ 99 · <a href="https://x.com/amirhossein693/status/2132096841617412399">▶ Video</a></sub><br>
+<sub>El Principito contado en 3D interactivo, en persa e inglés. Haz girar su planeta y viaja con él capítulo a capítulo.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://toys.jamesomalley.co.uk/conwayhall3d/"><img src="../assets/gifs/031.gif" width="100%" alt="Conway Hall in 3D"></a><br>
 <b><a href="https://toys.jamesomalley.co.uk/conwayhall3d/">Conway Hall in 3D</a></b><br>
 <sub><a href="https://x.com/Psythor">@Psythor</a> · ♥ 97 · <a href="https://x.com/Psythor/status/2131533997901517224">▶ Video</a></sub><br>
 <sub>Con una hora y el nivel extra alto, el modelo renderizó un modelo 3D completo de Conway Hall, en el centro de Londres. Haz clic y explóralo.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nim442.github.io/cdmx-eagle/"><img src="../assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
+<b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
+<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 96 · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ Video</a></sub><br>
+<sub>Tras un viaje a Ciudad de México, el creador quiso verla como la ciudad azteca sobre un lago que fue, y Astra 6.3 hizo un juego en el que la sobrevuelas entera como un águila. Sin three.js, solo WebGPU, 48 horas en modo persistente. Código y prompts abiertos.</sub><br>
+<sub><a href="https://github.com/nim442/cdmx-eagle">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://git-cathedral.vercel.app"><img src="../assets/gifs/390.gif" width="100%" alt="Three.js Git Cathedral"></a><br>
+<b><a href="https://git-cathedral.vercel.app">Three.js Git Cathedral</a></b><br>
+<sub>🆕 · <a href="https://x.com/makio64">@makio64</a> · ♥ 91 · <a href="https://x.com/makio64/status/2132328002755178798">▶ Video</a></sub><br>
+<sub>Las paredes están hechas de código real de Three.js (r187 → r188dev): 224 commits de 48 contribuidores, escritos en vivo. Hecho con Astra6.3 y UltraText.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://hand-lyart.vercel.app/"><img src="../assets/gifs/041.gif" width="100%" alt="Hand Study"></a><br>
@@ -327,19 +354,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/korodesign">@korodesign</a> · ♥ 89 · <a href="https://x.com/korodesign/status/2131712937610154175">▶ Video</a></sub><br>
 <sub>Una mano modelada solo con código y renderizada con Three.js. Nadie creía que fuera código, así que el creador hizo esta página que puedes manejar tú mismo.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ur.cris.fast"><img src="../assets/gifs/343.gif" width="100%" alt="El Claustro · Universidad del Rosario"></a><br>
 <b><a href="https://ur.cris.fast">El Claustro · Universidad del Rosario</a></b><br>
 <sub>🆕 · <a href="https://x.com/camilocbarrera">@camilocbarrera</a> · ♥ 89 · <a href="https://x.com/camilocbarrera/status/2132150576100278386">▶ Video</a></sub><br>
 <sub>Creado en el GovTech Hackathon durante un fin de semana con Astra 6.3: una recreación en 3D de El Claustro de la Universidad del Rosario, uno de los edificios históricos más emblemáticos de Bogotá.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://git-cathedral.vercel.app"><img src="../assets/gifs/390.gif" width="100%" alt="Three.js Git Cathedral"></a><br>
-<b><a href="https://git-cathedral.vercel.app">Three.js Git Cathedral</a></b><br>
-<sub>🆕 · <a href="https://x.com/makio64">@makio64</a> · ♥ 89 · <a href="https://x.com/makio64/status/2132328002755178798">▶ Video</a></sub><br>
-<sub>Las paredes están hechas de código real de Three.js (r187 → r188dev): 224 commits de 48 contribuidores, escritos en vivo. Hecho con Astra6.3 y UltraText.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://gta-williamsburg.ghosttyped.chatgpt.site/"><img src="../assets/gifs/257.gif" width="100%" alt="GTA Williamsburg"></a><br>
@@ -350,7 +371,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://tunguz.github.io/stanford-quad/"><img src="../assets/gifs/387.gif" width="100%" alt="Main Quad · Universidad de Stanford"></a><br>
 <b><a href="https://tunguz.github.io/stanford-quad/">Main Quad · Universidad de Stanford</a></b><br>
-<sub>🆕 · <a href="https://x.com/tunguz">@tunguz</a> · ♥ 80 · <a href="https://x.com/tunguz/status/2131755338353279484">Publicación</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tunguz">@tunguz</a> · ♥ 79 · <a href="https://x.com/tunguz/status/2131755338353279484">Publicación</a></sub><br>
 <sub>Un render 3D inmersivo del Main Quad de Stanford hecho con Astra 6.3. No se descargó ningún recurso; se construyó a partir de fotos y planos de internet. Hizo falta pulirlo unas cuantas veces, y el creador dice que probablemente aún tiene muchos errores.</sub>
 </td>
 </tr>
@@ -399,7 +420,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://ink-valley.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/432.gif" width="100%" alt="Ink Valley — Camaleón mecánico"></a><br>
 <b><a href="https://ink-valley.thebuggeddev.chatgpt.site/">Ink Valley — Camaleón mecánico</a></b><br>
-<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 48 · <a href="https://x.com/thebuggeddev/status/2131791788654682219">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 49 · <a href="https://x.com/thebuggeddev/status/2131791788654682219">▶ Video</a></sub><br>
 <sub>GPT 6.3 Astra diseñó, ideó y desarrolló este camaleón mecánico increíblemente detallado, con física realista.</sub>
 </td>
 <td width="33%" valign="top">
@@ -425,7 +446,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://nishibi-500kv.paji-a.chatgpt.site/"><img src="../assets/gifs/348.gif" width="100%" alt="Nishibi to Tetto · 500 kV"></a><br>
 <b><a href="https://nishibi-500kv.paji-a.chatgpt.site/">Nishibi to Tetto · 500 kV</a></b><br>
-<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 34 · <a href="https://x.com/paji_a/status/2132120491498635749">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 36 · <a href="https://x.com/paji_a/status/2132120491498635749">▶ Video</a></sub><br>
 <sub>Una escena de torres de alta tensión bajo el sol de la tarde. Lo único que dijo el creador: con Astra 6.3, el mundo se va a romper.</sub>
 </td>
 <td width="33%" valign="top">
@@ -449,24 +470,24 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>El creador simplemente le dijo a Astra que hiciera algo genial y obtuvo esta película y una ciudad en la que se puede entrar. La ciudad está construida íntegramente con código y se dice que representa sus trabajos anteriores.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://orbital-city-flight.paji-a.chatgpt.site/"><img src="../assets/gifs/440.gif" width="100%" alt="ORBITAL CITY — un vuelo de dron en 3D"></a><br>
-<b><a href="https://orbital-city-flight.paji-a.chatgpt.site/">ORBITAL CITY — un vuelo de dron en 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 28 · <a href="https://x.com/paji_a/status/2132314409762754641">▶ Video</a></sub><br>
-<sub>El único comentario del creador: qué no puede hacer Astra6.3…</sub>
+<a href="https://orbital-drop.keenporcupine129.chatgpt.site"><img src="../assets/gifs/489.gif" width="100%" alt="ORBITAL DROP"></a><br>
+<b><a href="https://orbital-drop.keenporcupine129.chatgpt.site">ORBITAL DROP</a></b><br>
+<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 30 · <a href="https://x.com/Haruk9an/status/2132784926239985969">▶ Video</a></sub><br>
+<sub>Un salto sin cortes desde el espacio exterior hasta la Tierra: reentrada atmosférica, nubes volumétricas y vuelo con traje de alas. Todo en Three.js, en 1 hora y 22 minutos.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://orbital-city-flight.paji-a.chatgpt.site/"><img src="../assets/gifs/440.gif" width="100%" alt="ORBITAL CITY — un vuelo de dron en 3D"></a><br>
+<b><a href="https://orbital-city-flight.paji-a.chatgpt.site/">ORBITAL CITY — un vuelo de dron en 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/paji_a">@paji_a</a> · ♥ 29 · <a href="https://x.com/paji_a/status/2132314409762754641">▶ Video</a></sub><br>
+<sub>El único comentario del creador: qué no puede hacer Astra6.3…</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://hqman.me/demo/villa-oliva/"><img src="../assets/gifs/357.gif" width="100%" alt="Villa Oliva"></a><br>
 <b><a href="https://hqman.me/demo/villa-oliva/">Villa Oliva</a></b><br>
 <sub>🆕 · <a href="https://x.com/hqmank">@hqmank</a> · ♥ 27 · <a href="https://x.com/hqmank/status/2131735194445230196">▶ Video</a></sub><br>
 <sub>GPT-6.3 Astra construyó la villa soñada del creador con un solo prompt.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths"></a><br>
-<b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths</a></b><br>
-<sub><a href="https://x.com/VibeMediaStudio">@VibeMediaStudio</a> · ♥ 25 · <a href="https://x.com/VibeMediaStudio/status/2131561906997506226">▶ Video</a></sub><br>
-<sub>Una piscina entera por la que se puede caminar en el navegador. El detalle al que el creador vuelve una y otra vez es una diminuta salpicadura: las yemas de los dedos del nadador nunca llegan a romper del todo la superficie.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://zurich-3d-limmat-explorer.flowygear128.chatgpt.site"><img src="../assets/gifs/058.gif" width="100%" alt="Zürich 3D"></a><br>
@@ -476,6 +497,12 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://vibemediastudio.com/irwell-baths"><img src="../assets/gifs/056.gif" width="100%" alt="Irwell Baths"></a><br>
+<b><a href="https://vibemediastudio.com/irwell-baths">Irwell Baths</a></b><br>
+<sub><a href="https://x.com/VibeMediaStudio">@VibeMediaStudio</a> · ♥ 24 · <a href="https://x.com/VibeMediaStudio/status/2131561906997506226">▶ Video</a></sub><br>
+<sub>Una piscina entera por la que se puede caminar en el navegador. El detalle al que el creador vuelve una y otra vez es una diminuta salpicadura: las yemas de los dedos del nadador nunca llegan a romper del todo la superficie.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://luce-optical-bench.mrmaymay.chatgpt.site"><img src="../assets/gifs/263.gif" width="100%" alt="Luce"></a><br>
 <b><a href="https://luce-optical-bench.mrmaymay.chatgpt.site">Luce</a></b><br>
@@ -488,14 +515,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/tkm_hmng8">@tkm_hmng8</a> · ♥ 22 · <a href="https://x.com/tkm_hmng8/status/2131700242240442589">▶ Video</a></sub><br>
 <sub>Una pieza web nacida de una sola petición: hacer fuegos artificiales con el vilano de los dientes de león.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://ww1-simulations.jhallard.com/somme/play/"><img src="../assets/gifs/469.gif" width="100%" alt="El Somme · Ovillers, 1916"></a><br>
 <b><a href="https://ww1-simulations.jhallard.com/somme/play/">El Somme · Ovillers, 1916</a></b><br>
 <sub>🆕 · <a href="https://x.com/john__allard">@john__allard</a> · ♥ 21 · <a href="https://x.com/john__allard/status/2131987835033170270">▶ Video</a></sub><br>
 <sub>Astra 6.3 convirtió la simulación de la batalla del Somme del creador en un campo de batalla 3D jugable que funciona en el navegador. Exploras los últimos diez minutos de bombardeo antes de la carga de la infantería británica el 1 de julio de 1916.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://rocinante-sim.up.railway.app/"><img src="../assets/gifs/486.gif" width="100%" alt="Rocinante • Explorador de la nave"></a><br>
 <b><a href="https://rocinante-sim.up.railway.app/">Rocinante • Explorador de la nave</a></b><br>
@@ -508,14 +535,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/AIandDesign">@AIandDesign</a> · ♥ 20 · <a href="https://x.com/AIandDesign/status/2131589796099469565">▶ Video</a></sub><br>
 <sub>Un vuelo en three.js a través de las nubes de Júpiter, imaginadas rebosantes de vida e inspiradas en Cosmos de Carl Sagan. Esta versión es una renovación completa hecha por Astra 6.3.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://kawaguchiko-village.pages.dev"><img src="../assets/gifs/065.gif" width="100%" alt="Kawaguchiko Village"></a><br>
 <b><a href="https://kawaguchiko-village.pages.dev">Kawaguchiko Village</a></b><br>
 <sub><a href="https://x.com/raihankhan_rk">@raihankhan_rk</a> · ♥ 20 · <a href="https://x.com/raihankhan_rk/status/2131747990209794264">▶ Video</a></sub><br>
 <sub>Un pueblo entero junto al lago, bajo el monte Fuji, en 3D y hecho de una sola vez.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://post.tiezhu.dev/autumn/"><img src="../assets/gifs/363.gif" width="100%" alt="Bosque de otoño"></a><br>
 <b><a href="https://post.tiezhu.dev/autumn/">Bosque de otoño</a></b><br>
@@ -524,26 +551,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://github.com/RongleCat/miniature-atlas">Miniature Atlas</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://garden-of-daylight.pages.dev/"><img src="../assets/gifs/487.gif" width="100%" alt="Garden of Daylight"></a><br>
-<b><a href="https://garden-of-daylight.pages.dev/">Garden of Daylight</a></b><br>
-<sub>🆕 · <a href="https://x.com/teddyaisi">@teddyaisi</a> · ♥ 20 · <a href="https://x.com/teddyaisi/status/2131965753234759940">▶ Video</a></sub><br>
-<sub>Un solo archivo HTML con todo un mundo 3D por el que puedes pasear. GPT-6.3 Astra trabajó 7 horas con three.js y Blender en modo persistente.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://orbital-drop.keenporcupine129.chatgpt.site"><img src="../assets/gifs/489.gif" width="100%" alt="ORBITAL DROP"></a><br>
-<b><a href="https://orbital-drop.keenporcupine129.chatgpt.site">ORBITAL DROP</a></b><br>
-<sub>🆕 · <a href="https://x.com/Haruk9an">@Haruk9an</a> · ♥ 19 · <a href="https://x.com/Haruk9an/status/2132784926239985969">▶ Video</a></sub><br>
-<sub>Un salto sin cortes desde el espacio exterior hasta la Tierra: reentrada atmosférica, nubes volumétricas y vuelo con traje de alas. Todo en Three.js, en 1 hora y 22 minutos.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn"><img src="../assets/gifs/060.gif" width="100%" alt="NIGHT CITY 2077"></a><br>
 <b><a href="https://gpt-astra-6-3-cyberpunk2077.riba2534.cn">NIGHT CITY 2077</a></b><br>
 <sub><a href="https://x.com/riba2534">@riba2534</a> · ♥ 18 · <a href="https://x.com/riba2534/status/2131520232036741592">Publicación</a></sub><br>
 <sub>Un paseo por una ciudad al estilo Cyberpunk 2077 con modelos de edificios originales, tráfico en movimiento, coches voladores, reflejos de noche lluviosa y una banda sonora electrónica. La misma publicación incluye TIDEBREAK, un shooter 3D hecho en 21 minutos.</sub><br>
 <sub><a href="https://gpt-astra-6-3-tidebreak.riba2534.cn/">TIDEBREAK</a> · <a href="https://gpt-astra-6-3-sundrift.riba2534.cn/">SUNDRIFT</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beigaofeng.jamesx.pro/"><img src="../assets/gifs/078.gif" width="100%" alt="Cyber Beigaofeng"></a><br>
 <b><a href="https://beigaofeng.jamesx.pro/">Cyber Beigaofeng</a></b><br>
@@ -556,8 +571,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 16 · <a href="https://x.com/coolish/status/2132418736657428550">▶ Video</a></sub><br>
 <sub>La vista en primera persona de Thanos convertida en una página web en la que puedes mirar a tu alrededor, controlada con el giroscopio del móvil.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://skynet2000.github.io/shuiyue-garden/"><img src="../assets/gifs/067.gif" width="100%" alt="Shuiyue Garden"></a><br>
 <b><a href="https://skynet2000.github.io/shuiyue-garden/">Shuiyue Garden</a></b><br>
@@ -565,6 +578,8 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un jardín de Suzhou en 3D generado solo con código y con el que se puede interactuar. El mismo creador hizo también POLAR SHIFT, un shooter web en 3D, en 11 minutos.</sub><br>
 <sub><a href="https://skynet2000.github.io/polar-shift/">POLAR SHIFT</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vasconcelos.cris.fast"><img src="../assets/gifs/069.gif" width="100%" alt="Biblioteca Vasconcelos"></a><br>
 <b><a href="https://vasconcelos.cris.fast">Biblioteca Vasconcelos</a></b><br>
@@ -578,14 +593,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>El templo de Kailasa en Ellora, tallado de arriba abajo en una sola roca hace más de 1.200 años, recreado en 3D. Incluye el código fuente.</sub><br>
 <sub><a href="https://github.com/sansynx/elloracaves">Código fuente</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://jewel-rain-vortex.karmi-nguyen.chatgpt.site/"><img src="../assets/gifs/448.gif" width="100%" alt="Rain Vortex · Jewel Changi Airport"></a><br>
 <b><a href="https://jewel-rain-vortex.karmi-nguyen.chatgpt.site/">Rain Vortex · Jewel Changi Airport</a></b><br>
 <sub>🆕 · <a href="https://x.com/karmiphuc">@karmiphuc</a> · ♥ 14 · <a href="https://x.com/karmiphuc/status/2132361067233939550">▶ Video</a></sub><br>
 <sub>Astra 6.3 en modo Persistent recreó el Rain Vortex de Jewel Changi: 2 horas para un solucionador de iluminación en C++/WASM y shaders volumétricos, y luego 8 horas construyendo, sin que se lo pidieran, las 7 plantas transitables.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://beyond-the-spiderverse.vercel.app/"><img src="../assets/gifs/074.gif" width="100%" alt="Halation Junction"></a><br>
 <b><a href="https://beyond-the-spiderverse.vercel.app/">Halation Junction</a></b><br>
@@ -598,14 +613,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/DWUDatabase">@DWUDatabase</a> · ♥ 12 · <a href="https://x.com/DWUDatabase/status/2131744144347537717">Publicación</a></sub><br>
 <sub>El creador pasó una prueba de imagen estándar por Nano Banana 3 y luego le pidió a Astra 6.3 que la mejorara. Una escena con temática de Doctor Who.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://atlas.finiyang.com/works/nantianmen-carrier/"><img src="../assets/gifs/445.gif" width="100%" alt="Nantianmen · Luanniao, portaaviones aeroespacial"></a><br>
 <b><a href="https://atlas.finiyang.com/works/nantianmen-carrier/">Nantianmen · Luanniao, portaaviones aeroespacial</a></b><br>
 <sub>🆕 · <a href="https://x.com/FiniYang">@FiniYang</a> · ♥ 12 · <a href="https://x.com/FiniYang/status/2132378551211139416">▶ Video</a></sub><br>
 <sub>El creador ejecutó el mismo encargo, el portaaviones aeroespacial «Nantianmen · Luanniao», en la versión de pruebas tempranas del 7 de diciembre y en la versión final de GPT-6.3 Astra, y muestra ambos. Es 3D en tiempo real en código puro, con catapultas de hangar, desmontaje de blindaje y un escudo de aurora; la versión final se puede arrastrar en 360° y Espacio lanza un caza.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://santa-barbara-coastal-light.arrows-9741.chatgpt.site"><img src="../assets/gifs/265.gif" width="100%" alt="Santa Barbara · Coastal Light"></a><br>
 <b><a href="https://santa-barbara-coastal-light.arrows-9741.chatgpt.site">Santa Barbara · Coastal Light</a></b><br>
@@ -618,14 +633,14 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 9 · <a href="https://x.com/taiyo_ai_gakuse/status/2131688454618853837">▶ Video</a></sub><br>
 <sub>El meme del novio distraído como escena 3D.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://terafab-texas-drive.brzzy.chatgpt.site"><img src="../assets/gifs/493.gif" width="100%" alt="Terafab — Condado de Grimes, TX"></a><br>
 <b><a href="https://terafab-texas-drive.brzzy.chatgpt.site">Terafab — Condado de Grimes, TX</a></b><br>
 <sub>🆕 · <a href="https://x.com/ggabrielmmm">@ggabrielmmm</a> · ♥ 8 · <a href="https://x.com/ggabrielmmm/status/2131937838015131766">Publicación</a></sub><br>
 <sub>Para captar la enorme escala de Terafab, el creador la construyó en 3D con Astra. Recórrela como Optimus, conduce un Cybertruck o pisa a fondo un Roadster. 2,5 millas, una sola fábrica.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://iron-armor-studio-37x.praiseworthywave.chatgpt.site"><img src="../assets/gifs/118.gif" width="100%" alt="Iron Man MARK III armor showroom"></a><br>
 <b><a href="https://iron-armor-studio-37x.praiseworthywave.chatgpt.site">Iron Man MARK III armor showroom</a></b><br>
@@ -638,13 +653,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>🆕 · <a href="https://x.com/stevenqian">@stevenqian</a> · ♥ 6 · <a href="https://x.com/stevenqian/status/2132075778347339933">▶ Video</a></sub><br>
 <sub>Un experimento con Astra que partió de tres fotos de referencia del crucero chino Zhiyuan y ahora tiene una película 4K de 2 minutos y un mundo 3D interactivo. El creador dice que el tiempo que ahorró la IA lo dedicó a buscar en archivos británicos y japoneses y a discutir con ella sobre los letreros de las tiendas en 1894.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://pompeii-beneath-the-ash.sholzie.chatgpt.site"><img src="../assets/gifs/494.gif" width="100%" alt="Pompeii · Beneath the Ash"></a><br>
 <b><a href="https://pompeii-beneath-the-ash.sholzie.chatgpt.site">Pompeii · Beneath the Ash</a></b><br>
 <sub>🆕 · <a href="https://x.com/Solaawodiya">@Solaawodiya</a> · ♥ 6 · <a href="https://x.com/Solaawodiya/status/2132492558357930247">▶ Video</a></sub><br>
 <sub>El creador le pidió a GPT-6.3 Astra algo parecido a una pieza anterior, esta vez sobre Pompeya.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="Baoding in 1894"></a><br>
+<b><a href="https://jiegex.com/baoding/">Baoding in 1894</a></b><br>
+<sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 5 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ Video</a></sub><br>
+<sub>La ciudad de Baoding tal como era hace 132 años, reconstruida en 39 minutos: un casco antiguo 3D de 2,43 km² con 6.904 casas, 16.284 árboles y 30 lugares que visitar, en un único archivo HTML de menos de 5 MB.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://play-glasswork-home.notf0208.chatgpt.site/"><img src="../assets/gifs/090.gif" width="100%" alt="Glasswork: Saturday House"></a><br>
@@ -653,10 +674,10 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Una demo de física en la que se lanzan bolas por una casa: rompe la pata de una mesa y el jarrón también cae. Las bolas de goma, arcilla y acero rompen la misma ventana de forma distinta. Rust, Wasm y WebGPU.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://jiegex.com/baoding/"><img src="../assets/gifs/081.gif" width="100%" alt="Baoding in 1894"></a><br>
-<b><a href="https://jiegex.com/baoding/">Baoding in 1894</a></b><br>
-<sub><a href="https://x.com/jev_chat">@jev_chat</a> · ♥ 4 · <a href="https://x.com/jev_chat/status/2131646467391832409">▶ Video</a></sub><br>
-<sub>La ciudad de Baoding tal como era hace 132 años, reconstruida en 39 minutos: un casco antiguo 3D de 2,43 km² con 6.904 casas, 16.284 árboles y 30 lugares que visitar, en un único archivo HTML de menos de 5 MB.</sub>
+<a href="https://github.com/envarel/3d-lab"><img src="../assets/gifs/525.gif" width="100%" alt="Envarel 3D Lab"></a><br>
+<b><a href="https://github.com/envarel/3d-lab">Envarel 3D Lab</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 5 · <a href="https://x.com/Alex_Vainshtein/status/2131989896952676550">▶ Video</a></sub><br>
+<sub>Un F-22 y un AH-1 Cobra que GPT-6.3 Astra creó en Blender, publicados en abierto con otros modelos 3D del creador para que examines los archivos.</sub>
 </td>
 </tr>
 <tr>

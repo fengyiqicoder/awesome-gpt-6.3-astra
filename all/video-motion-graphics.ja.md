@@ -1,4 +1,4 @@
-# 🎞 モーショングラフィックスと PV · 全 41 件
+# 🎞 モーショングラフィックスと PV · 全 44 件
 
 [← メインリストに戻る](../README.ja.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · **日本語** · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -17,13 +17,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="最も魔法のようなダークモード切り替え"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">最も魔法のようなダークモード切り替え</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.6k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.8k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="サンプルから One More Time を再現"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">サンプルから One More Time を再現</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.4k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -81,13 +81,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="Astra 6.3、mo1、ローカル Flux、ヘッドレス Blender で作った 3D ノート"></a><br>
+<b><a href="https://x.com/KMkota0/status/2132877830362951779">Astra 6.3、mo1、ローカル Flux、ヘッドレス Blender で作った 3D ノート</a></b><br>
+<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 1.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="26分で作ったローンチ動画"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">26分で作ったローンチ動画</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.7k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131588515662274771"><img src="../assets/gifs/272.gif" width="100%" alt="画面録画ツールのプロモ動画"></a><br>
 <b><a href="https://x.com/shenfanlaogou/status/2131588515662274771">画面録画ツールのプロモ動画</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.6k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2131512792993943833"><img src="../assets/gifs/151.gif" width="100%" alt="Codex の持続モード向けの動画"></a><br>
 <b><a href="https://x.com/LexnLin/status/2131512792993943833">Codex の持続モード向けの動画</a></b><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.5k · <a href="https://x.com/LexnLin/status/2131512792993943833">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sayhi2ai_jp/status/2131667717275193793"><img src="../assets/gifs/325.gif" width="100%" alt="1 枚のイラストから作った Live2D アバター"></a><br>
 <b><a href="https://x.com/sayhi2ai_jp/status/2131667717275193793">1 枚のイラストから作った Live2D アバター</a></b><br>
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.5k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="MCP 経由で DaVinci 上で動く GPT-6.3 Astra"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2131506886113427584">MCP 経由で DaVinci 上で動く GPT-6.3 Astra</a></b><br>
 <sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.4k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="ショットごとに作った4Kミュージックビデオ"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">ショットごとに作った4Kミュージックビデオ</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.4k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="1回のプロンプトから生まれたブランド"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">1回のプロンプトから生まれたブランド</a></b><br>
 <sub><a href="https://x.com/yahyavision">@yahyavision</a> · ♥ 1.3k · <a href="https://x.com/yahyavision/status/2131469524407091217">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="../assets/gifs/159.gif" width="100%" alt="水墨画の中国龍、純粋なコードだけで"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131519395314925694">水墨画の中国龍、純粋なコードだけで</a></b><br>
@@ -160,20 +166,28 @@
 <sub>🆕 · <a href="https://x.com/eback_4u">@eback_4u</a> · ♥ 1.2k · <a href="https://x.com/eback_4u/status/2131640071124365748">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="1枚のイラストから作ったループアニメーション"></a><br>
 <b><a href="https://x.com/makeryinc/status/2131618364045074517">1枚のイラストから作ったループアニメーション</a></b><br>
 <sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 1.1k · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="$4.36で作ったモーションデザイン動画"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">$4.36で作ったモーションデザイン動画</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.1k · <a href="https://x.com/notjazii/status/2131490904997515461">▶ 動画</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="Astra による VFX 編集：手のひらのミニチュアスタジオ"></a><br>
+<b><a href="https://x.com/DotCSV/status/2132933748253409433">Astra による VFX 編集：手のひらのミニチュアスタジオ</a></b><br>
+<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.1k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ 動画</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="../assets/gifs/168.gif" width="100%" alt="棒人間で再現したダンス"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2131530719952576700">棒人間で再現したダンス</a></b><br>
@@ -186,14 +200,14 @@
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 998 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="約 10 分でワンショット生成した広告"></a><br>
 <b><a href="https://x.com/Henrik_wes/status/2132239322615030190">約 10 分でワンショット生成した広告</a></b><br>
 <sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 933 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="6.3 の勝利画面アニメーション"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">6.3 の勝利画面アニメーション</a></b><br>
@@ -206,18 +220,24 @@
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 674 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 動画</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2132850601822175451"><img src="../assets/gifs/532.gif" width="100%" alt="作者がいまだに信じられない製品モーション動画"></a><br>
+<b><a href="https://x.com/LexnLin/status/2132850601822175451">作者がいまだに信じられない製品モーション動画</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 609 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ 動画</a></sub><br>
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="カウボーイビバップの Rush をドラムンベースで再解釈"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">カウボーイビバップの Rush をドラムンベースで再解釈</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 581 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="マシンにあった素材だけで作った動画"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">マシンにあった素材だけで作った動画</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 579 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="カウボーイビバップの Rush をドラムンベースで再解釈"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131577159823294553">カウボーイビバップの Rush をドラムンベースで再解釈</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 575 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -237,7 +257,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="発売初日のリアクション動画"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">発売初日のリアクション動画</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 510 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 516 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -257,7 +277,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="ピアノの即興をストリングスに"></a><br>
 <b><a href="https://x.com/kieranklaassen/status/2131499602310472147">ピアノの即興をストリングスに</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 397 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 399 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.2k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/randallsimx/status/2131852446620139771"><img src="../assets/gifs/400.gif" width="100%" alt="作者花了 3 个月想在 Blender 里做一段《崩坏：星穹铁道》过场动画；GPT-6.3 一次做成，用了 15 小时、200 美元套餐周额度的 132%。"></a><br>
 <b><a href="https://x.com/randallsimx/status/2131852446620139771">作者花了 3 个月想在 Blender 里做一段《崩坏：星穹铁道》过场动画；GPT-6.3 一次做成，用了 15 小时、200 美元套餐周额度的 132%。</a></b><br>
-<sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.6k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -81,13 +81,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV，约 3 小时：特效、舞台、运镜、口型几乎都交给 Astra，作者只调了 shader 和给反馈；背景素材是 Tripo 生成的。"></a><br>
+<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV，约 3 小时：特效、舞台、运镜、口型几乎都交给 Astra，作者只调了 shader 和给反馈；背景素材是 Tripo 生成的。</a></b><br>
+<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.4k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/EpiphanyFall/status/2131694236802416728"><img src="../assets/gifs/327.gif" width="100%" alt="两辆 F1 赛车在斯帕的雨中缠斗。全部是 AI 写的代码，没用 Blender，渲染、分镜、音频和剪辑一共只用了 Plus 周额度的 13%。"></a><br>
 <b><a href="https://x.com/EpiphanyFall/status/2131694236802416728">两辆 F1 赛车在斯帕的雨中缠斗。全部是 AI 写的代码，没用 Blender，渲染、分镜、音频和剪辑一共只用了 Plus 周额度的 13%。</a></b><br>
 <sub><a href="https://x.com/EpiphanyFall">@EpiphanyFall</a> · ♥ 1.3k · <a href="https://x.com/EpiphanyFall/status/2131694236802416728">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="约 1 小时做出的《迦太基围城》。"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">约 1 小时做出的《迦太基围城》。</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/danielfradin">@danielfradin</a> · ♥ 1.1k · <a href="https://x.com/danielfradin/status/2131474793073692736">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nayuengin/status/2131495293971832968"><img src="../assets/gifs/170.gif" width="100%" alt="让它以人类为主题写一首歌词，用 Suno MCP 做成歌，选出它觉得好的一首，再把 MV 也做了。一次成片。"></a><br>
 <b><a href="https://x.com/nayuengin/status/2131495293971832968">让它以人类为主题写一首歌词，用 Suno MCP 做成歌，选出它觉得好的一首，再把 MV 也做了。一次成片。</a></b><br>
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.1k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="这首歌从作曲、混音到母带都是它完成的：没用 Suno、ElevenLabs，也没用 Ableton 或 FL Studio，靠的是 Python、NumPy、SciPy 和一个自己写的 C++ 合成器。"></a><br>
 <b><a href="https://x.com/maxescu/status/2131840036022665419">这首歌从作曲、混音到母带都是它完成的：没用 Suno、ElevenLabs，也没用 Ableton 或 FL Studio，靠的是 Python、NumPy、SciPy 和一个自己写的 C++ 合成器。</a></b><br>
@@ -120,30 +126,24 @@
 <sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 1.1k · <a href="https://x.com/coolish/status/2131806258634305973">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="../assets/gifs/505.gif" width="100%" alt="用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV，约 3 小时：特效、舞台、运镜、口型几乎都交给 Astra，作者只调了 shader 和给反馈；背景素材是 Tripo 生成的。"></a><br>
-<b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">用 GPT-6.3 Astra 和 Tripo 做的 3D 舞蹈 MV，约 3 小时：特效、舞台、运镜、口型几乎都交给 Astra，作者只调了 shader 和给反馈；背景素材是 Tripo 生成的。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.0k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 视频</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="让它想一个年收入千万美元的生意，并用一个不存在的产品演示：它画了汽水罐、设计包装、搭了商店，还做了三种语言的 108 条广告。"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">让它想一个年收入千万美元的生意，并用一个不存在的产品演示：它画了汽水罐、设计包装、搭了商店，还做了三种语言的 108 条广告。</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 957 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 960 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 935 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 938 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="这段视频没有一帧是拍的：它配合 GPT Image 从零做出来。"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">这段视频没有一帧是拍的：它配合 GPT Image 从零做出来。</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 856 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 859 · <a href="https://x.com/leodev/status/2131561469754192173">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -157,7 +157,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="它控制鼠标在 Windows 画图里作画，主题是伦敦街头，全程三十几分钟。"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">它控制鼠标在 Windows 画图里作画，主题是伦敦街头，全程三十几分钟。</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 558 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -171,19 +171,19 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="让它写了个科幻剧本《隔壁有海》，再按剧本用纯代码制作，两小时成片。"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">让它写了个科幻剧本《隔壁有海》，再按剧本用纯代码制作，两小时成片。</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 442 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 443 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="让它展示它眼中的世界，全部从零生成，没用 Blender 和任何音效库。"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">让它展示它眼中的世界，全部从零生成，没用 Blender 和任何音效库。</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 398 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
 
 </td>
 </tr>

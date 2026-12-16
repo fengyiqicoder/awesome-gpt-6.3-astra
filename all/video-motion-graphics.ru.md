@@ -1,4 +1,4 @@
-# 🎞 Моушн-дизайн и промо · все 41
+# 🎞 Моушн-дизайн и промо · все 44
 
 [← Назад к списку](../README.ru.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · **Русский**
 
@@ -17,13 +17,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="Самый волшебный переключатель тёмного режима"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">Самый волшебный переключатель тёмного режима</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.6k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.8k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="Воссоздание One More Time по сэмплам"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">Воссоздание One More Time по сэмплам</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.4k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -81,13 +81,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="3D-блокнот: Astra 6.3, mo1, локальный Flux и Blender без интерфейса"></a><br>
+<b><a href="https://x.com/KMkota0/status/2132877830362951779">3D-блокнот: Astra 6.3, mo1, локальный Flux и Blender без интерфейса</a></b><br>
+<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 1.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="Ролик к запуску за 26 минут"></a><br>
 <b><a href="https://x.com/baran__robin/status/2131546810984603878">Ролик к запуску за 26 минут</a></b><br>
 <sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.7k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/shenfanlaogou/status/2131588515662274771"><img src="../assets/gifs/272.gif" width="100%" alt="Промо-ролик для программы записи экрана"></a><br>
 <b><a href="https://x.com/shenfanlaogou/status/2131588515662274771">Промо-ролик для программы записи экрана</a></b><br>
@@ -100,14 +106,14 @@
 <sub><a href="https://x.com/imjustnewatai">@imjustnewatai</a> · ♥ 1.6k · <a href="https://x.com/imjustnewatai/status/2131510792445206581">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2131512792993943833"><img src="../assets/gifs/151.gif" width="100%" alt="Видео для постоянного режима в Codex"></a><br>
 <b><a href="https://x.com/LexnLin/status/2131512792993943833">Видео для постоянного режима в Codex</a></b><br>
 <sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.5k · <a href="https://x.com/LexnLin/status/2131512792993943833">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/sayhi2ai_jp/status/2131667717275193793"><img src="../assets/gifs/325.gif" width="100%" alt="Live2D-аватар из одной иллюстрации"></a><br>
 <b><a href="https://x.com/sayhi2ai_jp/status/2131667717275193793">Live2D-аватар из одной иллюстрации</a></b><br>
@@ -120,14 +126,14 @@
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.5k · <a href="https://x.com/nayuengin/status/2131537966090866692">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ForwardEditor/status/2131506886113427584"><img src="../assets/gifs/231.gif" width="100%" alt="GPT-6.3 Astra в DaVinci через MCP"></a><br>
 <b><a href="https://x.com/ForwardEditor/status/2131506886113427584">GPT-6.3 Astra в DaVinci через MCP</a></b><br>
 <sub><a href="https://x.com/ForwardEditor">@ForwardEditor</a> · ♥ 1.4k · <a href="https://x.com/ForwardEditor/status/2131506886113427584">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/banteg/status/2131497583852061153"><img src="../assets/gifs/175.gif" width="100%" alt="Музыкальный клип в 4K, по одному кадру за раз"></a><br>
 <b><a href="https://x.com/banteg/status/2131497583852061153">Музыкальный клип в 4K, по одному кадру за раз</a></b><br>
@@ -140,14 +146,14 @@
 <sub><a href="https://x.com/sellandhold">@sellandhold</a> · ♥ 1.4k · <a href="https://x.com/sellandhold/status/2131569361093804378">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/yahyavision/status/2131469524407091217"><img src="../assets/gifs/221.gif" width="100%" alt="Бренд из одного промпта"></a><br>
 <b><a href="https://x.com/yahyavision/status/2131469524407091217">Бренд из одного промпта</a></b><br>
 <sub><a href="https://x.com/yahyavision">@yahyavision</a> · ♥ 1.3k · <a href="https://x.com/yahyavision/status/2131469524407091217">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="../assets/gifs/159.gif" width="100%" alt="Китайский дракон в стиле тушевой живописи, чистый код"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131519395314925694">Китайский дракон в стиле тушевой живописи, чистый код</a></b><br>
@@ -160,20 +166,28 @@
 <sub>🆕 · <a href="https://x.com/eback_4u">@eback_4u</a> · ♥ 1.2k · <a href="https://x.com/eback_4u/status/2131640071124365748">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="Зацикленная анимация из одной иллюстрации"></a><br>
 <b><a href="https://x.com/makeryinc/status/2131618364045074517">Зацикленная анимация из одной иллюстрации</a></b><br>
 <sub><a href="https://x.com/makeryinc">@makeryinc</a> · ♥ 1.1k · <a href="https://x.com/makeryinc/status/2131618364045074517">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Моушн-дизайн-видео за $4,36"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">Моушн-дизайн-видео за $4,36</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.1k · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="VFX-монтаж от Astra: миниатюрная студия в руке"></a><br>
+<b><a href="https://x.com/DotCSV/status/2132933748253409433">VFX-монтаж от Astra: миниатюрная студия в руке</a></b><br>
+<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.1k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/miyayu_jp/status/2131530719952576700"><img src="../assets/gifs/168.gif" width="100%" alt="Танец, воссозданный человечками из палочек"></a><br>
 <b><a href="https://x.com/miyayu_jp/status/2131530719952576700">Танец, воссозданный человечками из палочек</a></b><br>
@@ -186,14 +200,14 @@
 <sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 998 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="Рекламный ролик, сделанный с первой попытки примерно за 10 минут"></a><br>
 <b><a href="https://x.com/Henrik_wes/status/2132239322615030190">Рекламный ролик, сделанный с первой попытки примерно за 10 минут</a></b><br>
 <sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 933 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="Анимация экрана победы 6.3"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">Анимация экрана победы 6.3</a></b><br>
@@ -206,18 +220,24 @@
 <sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 674 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/LexnLin/status/2132850601822175451"><img src="../assets/gifs/532.gif" width="100%" alt="Продуктовый моушн-ролик, в который автор до сих пор не верит"></a><br>
+<b><a href="https://x.com/LexnLin/status/2132850601822175451">Продуктовый моушн-ролик, в который автор до сих пор не верит</a></b><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 609 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ Видео</a></sub><br>
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="Rush из Cowboy Bebop в версии драм-н-бейс"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">Rush из Cowboy Bebop в версии драм-н-бейс</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 581 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="Видео из всего, что было на компьютере"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">Видео из всего, что было на компьютере</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 579 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="Rush из Cowboy Bebop в версии драм-н-бейс"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131577159823294553">Rush из Cowboy Bebop в версии драм-н-бейс</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 575 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -237,7 +257,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="Видео с реакциями первого дня"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">Видео с реакциями первого дня</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 510 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 516 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -257,7 +277,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="Фортепианная импровизация, превращённая в струнную аранжировку"></a><br>
 <b><a href="https://x.com/kieranklaassen/status/2131499602310472147">Фортепианная импровизация, превращённая в струнную аранжировку</a></b><br>
-<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 397 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 399 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
