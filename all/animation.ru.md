@@ -1,4 +1,4 @@
-# 🎬 Анимация и фильмы · все 17
+# 🎬 Анимация и фильмы · все 20
 
 [← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.9k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 5.0k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Видео</a></sub><br>
 <sub>Ещё одна попытка сделать паркур-фильм с Крейгом Федериги, на этот раз на C++ и на 100% кодом.</sub>
 </td>
 <td width="33%" valign="top">
@@ -22,22 +22,37 @@
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.4k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.5k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Видео</a></sub><br>
 <sub>1,000 анимированных GLSL-фрагментных шейдеров, написанных с GPT-6.3 Astra за 24 часа; каждый кадр видео — это код. Выложено в открытый доступ вместе с Shader Skills для кодинг-агентов.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/JimGHTB12/cincinnati-1848"><img src="../assets/gifs/563.gif" width="100%" alt="Цинциннати, 1848"></a><br>
+<b><a href="https://github.com/JimGHTB12/cincinnati-1848">Цинциннати, 1848</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 1.5k · <a href="https://x.com/Jimosax/status/2132180309798183023">▶ Видео</a></sub><br>
+<sub>По одному дагеротипу 1848 года рой агентов Astra с нуля написал трассировщик путей на CUDA/OptiX и физический 3D-аудиодвижок, без Blender и файлов текстур.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://w1379.com/works/edinburgh/"><img src="../assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
+<b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ Видео</a></sub><br>
+<sub>Часть Старого города Эдинбурга, воссозданная в Blender с GPT-6.3 Astra: 14 планов из одной редактируемой 3D-сцены, музыку тоже аранжировала Astra. Весь 3D-проект и исходный промпт открыты.</sub><br>
+<sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">Исходный код</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Видео</a></sub><br>
 <sub>Рекламный ролик Apple «1984», переснятый GPT 6.3 Astra MAX за 20 минут. Поскольку люди сомневались, автор попросил модель написать этот технический разбор: собственный растеризатор на C++ и рендерер на Metal, реконструкция лица из 322 тысяч полигонов и другое.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 632 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Видео</a></sub><br>
 <sub>Демонстрация 3D-моделирования и видеомонтажа Astra: одно плавное непрерывное движение камеры, которое начинается на уровне кварков и отъезжает к чему-то гораздо большему.</sub>
 </td>
 <td width="33%" valign="top">
@@ -47,18 +62,18 @@
 <sub>Реконструкция Старого Летнего дворца до его разрушения. Astra изучил альбом «Сорок видов» и исторические источники, сделал модели в Blender и анимацию на Three.js — получилась 7-минутная прогулка. Видео и исходники лежат в репозитории.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 390 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
 <sub>Сайт с галереей всех моделей, загрузкой файлов Blender и таймлайном итераций. Каждую модель корабля создала GPT-6.3 Astra в Blender, затем собрала в полную сцену и отрендерила в видео. Для планеты использованы преобразованные спутниковые данные.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — полёт сквозь Колизей"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — полёт сквозь Колизей</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Видео</a></sub><br>
 <sub>GPT-Astra 6.3 воссоздал Колизей в Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -68,14 +83,14 @@
 <sub>Целый научно-фантастический фильм, написанный кодом за 51 минуту на чистом JavaScript, Three.js и WebGL2: собственный конвейер рендеринга, процедурно сгенерированные планеты и корабли (7 833 детали на главном корабле), 24 565 осколков льда, музыка и звуки, синтезированные кодом. HTML-плеер позволяет поставить на паузу и осмотреть сцену в 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">Пост</a></sub><br>
 <sub>Короткометражка в 3D, сделанная в облачной среде Codex в постоянном режиме, с GPU Google Colab для рендера и Gemini API для голосов. Без генерации видео.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -88,14 +103,14 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Видео</a></sub><br>
 <sub>Автор попросил GPT Astra 6.3 провести обратную разработку жизни, и это его попытка написать код жизни. Всё в видео — чистый код.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
 <sub>Фильм, который Astra 6.3 написал на ассемблере. 3½ часа правок; одна программа в 116.5 KiB генерирует каждый кадр и каждый бит.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — прогулка в Blender"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — прогулка в Blender</a></b><br>
@@ -108,8 +123,6 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Видео</a></sub><br>
 <sub>Трёхминутная аниме-дуэль. Astra поставила весь бой и синхронизировала движения с музыкой.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -117,10 +130,18 @@
 <sub>Глубина, нормали и слои из Nano Banana 3 превращают одно изображение в 3D-карту, внутри которой снят клип. Всё рендерится в браузере в реальном времени: можно поставить паузу, подвигать камеру и включить дождь.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">Исходный код</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 17 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Видео</a></sub><br>
+<sub>Анимационная короткометражка на 90 секунд. Автор попросил GPT 6.3 Astra сначала провести исследование и избегать однотипного ИИ-дизайна. Обратите внимание на переходы; репозиторий открыт для ремиксов.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>
-<sub>🆕 · <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ Видео</a></sub><br>
 <sub>8-секундное видео: 2,580,745 статичных треугольников, 22 основные математические формулы и 192 независимо отрендеренных кадра на обычном ноутбуке, без внешних изображений, моделей, записей и вызовов генерации изображений/видео. В репозитории описано, как это сделано.</sub>
 </td>
 </tr>

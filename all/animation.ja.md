@@ -1,4 +1,4 @@
-# 🎬 アニメーションと映像 · 全 17 件
+# 🎬 アニメーションと映像 · 全 20 件
 
 [← メインリストに戻る](../README.ja.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · **日本語** · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.9k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 5.0k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ 動画</a></sub><br>
 <sub>Craig Federighi のパルクール映像への再挑戦。今回は C++ で、100%コードのみ。</sub>
 </td>
 <td width="33%" valign="top">
@@ -22,22 +22,37 @@
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.4k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.5k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra と24時間で書いた1,000本のアニメーション GLSL フラグメントシェーダー。動画の全カットがコードです。コーディング Agent 向けの Shader Skills と一緒にオープンソース化。</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/JimGHTB12/cincinnati-1848"><img src="../assets/gifs/563.gif" width="100%" alt="シンシナティ、1848 年"></a><br>
+<b><a href="https://github.com/JimGHTB12/cincinnati-1848">シンシナティ、1848 年</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 1.5k · <a href="https://x.com/Jimosax/status/2132180309798183023">▶ 動画</a></sub><br>
+<sub>1848 年の銀板写真 1 枚を渡された Astra エージェント群が、CUDA/OptiX パストレーサーと 3D 物理オーディオエンジンをゼロから記述。Blender もテクスチャファイルも不使用。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://w1379.com/works/edinburgh/"><img src="../assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
+<b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ 動画</a></sub><br>
+<sub>GPT-6.3 Astra でエディンバラ旧市街の一部を Blender に再現。編集可能な 1 つの 3D シーンから 14 カット、音楽の編曲も Astra。3D プロジェクト一式と元のプロンプトを公開。</sub><br>
+<sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">ソースコード</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
 <sub>Apple の1984年のCMを GPT 6.3 Astra MAX が20分でリメイク。疑う声があったため、制作者はモデルにこの技術解説を書かせた。独自の C++ ラスタライザーと Metal レンダラー、32.2万ポリゴンの顔再構築など。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 632 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
 <sub>Astra の3Dモデリングと動画編集のデモ。クォークのレベルから始まり、より大きな世界へと引いていく、途切れのない滑らかなカメラワーク。</sub>
 </td>
 <td width="33%" valign="top">
@@ -47,18 +62,18 @@
 <sub>破壊される前の円明園の復元。Astra が『円明園四十景図』と史料を調べ、Blender でモデリング、Three.js でアニメーションを付けて 7 分間のツアーにした。映像とソースはリポジトリにある。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 390 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
 <sub>すべてのモデルのギャラリー、Blender ファイルのダウンロード、イテレーションのタイムラインがあるサイト。どの船のモデルも GPT-6.3 Astra が Blender で作り、完全なシーンに組み上げて動画にレンダリングしました。惑星には加工した衛星データを使っています。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — コロッセオを飛び抜ける"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — コロッセオを飛び抜ける</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
 <sub>GPT-Astra 6.3 が Blender でコロッセオを再建。</sub>
 </td>
 <td width="33%" valign="top">
@@ -68,14 +83,14 @@
 <sub>SF映画まるごとを、純粋な JavaScript、Three.js、WebGL2 で51分でコーディング。独自のレンダリングパイプライン、手続き的に生成された惑星と宇宙船(メイン船は7,833パーツ)、24,565個の氷の破片、コードから合成された音楽と効果音。HTMLプレーヤーで一時停止して、シーンを3Dで探索できる。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">投稿</a></sub><br>
 <sub>Codex のクラウド環境で持続モードを使って作られた3Dレンダリングの短編。レンダリングは Google Colab の GPU、音声は Gemini API。動画生成は使っていない。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -88,14 +103,14 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 動画</a></sub><br>
 <sub>GPT Astra 6.3 に「生命をリバースエンジニアリングして」と頼んだ結果。これが生命のコードへの挑戦で、動画に映るものはすべて純粋なコード。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 動画</a></sub><br>
 <sub>Astra 6.3 がアセンブリで書いた映画。編集に3時間半。116.5 KiB の1つのプログラムがすべてのフレームとすべてのビートを生成します。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989 年の九龍城砦 — Blender ウォークスルー"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">1989 年の九龍城砦 — Blender ウォークスルー</a></b><br>
@@ -108,8 +123,6 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 動画</a></sub><br>
 <sub>3分間のアニメ対決。Astra が戦闘全体を振り付け、動きを音楽に同期させた。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -117,10 +130,18 @@
 <sub>Nano Banana 3 の深度・法線・レイヤーで 1 枚の画像を 3D マップにし、その中で MV を撮影。ブラウザでリアルタイム描画されるので、一時停止してカメラを動かし、雨を降らせられる。</sub><br>
 <sub><a href="https://github.com/egebese/cutline">ソースコード</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 17 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ 動画</a></sub><br>
+<sub>90 秒の短編アニメ。まず調査をして、誰もが作る似たような AI デザインを避けるよう GPT 6.3 Astra に依頼。場面転換に注目。リポジトリは改変自由。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>
-<sub>🆕 · <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ 動画</a></sub><br>
 <sub>8秒の動画：2,580,745個の静的な三角形、22個の核となる数式、192フレームを、普通のノート PC で個別にレンダリング。外部の画像、モデル、録音、画像・動画生成の呼び出しは一切なし。作り方はリポジトリに記録されています。</sub>
 </td>
 </tr>

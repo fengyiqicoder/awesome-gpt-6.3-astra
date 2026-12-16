@@ -1,4 +1,4 @@
-# 🎬 Animation & Film (with source) · all 17
+# 🎬 Animation & Film (with source) · all 20
 
 [← Back to the main list](../README.md) · **English** · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -9,7 +9,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="../assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.9k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Video</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 5.0k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Video</a></sub><br>
 <sub>Another go at the Craig Federighi parkour film, this time in C++ and 100% in code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -22,22 +22,37 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="../assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.4k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.5k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Video</a></sub><br>
 <sub>1,000 animated GLSL fragment shaders written with GPT-6.3 Astra in 24 hours; every shot in the video is code. Open-sourced alongside Shader Skills for coding agents.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/JimGHTB12/cincinnati-1848"><img src="../assets/gifs/563.gif" width="100%" alt="Cincinnati, 1848"></a><br>
+<b><a href="https://github.com/JimGHTB12/cincinnati-1848">Cincinnati, 1848</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 1.5k · <a href="https://x.com/Jimosax/status/2132180309798183023">▶ Video</a></sub><br>
+<sub>Given one 1848 daguerreotype, a swarm of Astra agents wrote a CUDA/OptiX path tracer and a 3D physics audio engine from scratch, with no Blender and no texture files.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://w1379.com/works/edinburgh/"><img src="../assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
+<b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ Video</a></sub><br>
+<sub>Part of Edinburgh's Old Town rebuilt in Blender with GPT-6.3 Astra: 14 shots from one editable 3D scene, with music arranged by Astra too. The full 3D project and the original prompt are public.</sub><br>
+<sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">Source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>Apple's 1984 ad remade by GPT 6.3 Astra MAX in 20 minutes. Because people doubted it, the creator had the model write this technical breakdown: a custom C++ rasterizer and Metal renderer, a 322k-polygon face reconstruction and more.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 632 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
 <sub>A demonstration of Astra's 3D modelling and video editing: one smooth, continuous camera move that starts at the quark level and pulls out into something much bigger.</sub>
 </td>
 <td width="33%" valign="top">
@@ -47,18 +62,18 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>A reconstruction of the Old Summer Palace before it was destroyed. Astra studied the Forty Scenes album and historical sources, modeled in Blender and animated with Three.js to make a 7-minute tour. Footage and source are in the repo.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 390 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
 <sub>A site with a gallery of all the models, downloads of the Blender files and a timeline of the iterations. Every ship model was created by GPT-6.3 Astra in Blender, then assembled into a full scene that it rendered into the video. The planet uses some transformed satellite data.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — a flight through the Colosseum"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — a flight through the Colosseum</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 rebuilt the Colosseum in Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -68,14 +83,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>An entire sci-fi film coded in 51 minutes in pure JavaScript, Three.js and WebGL2: a custom rendering pipeline, procedurally generated planets and spaceships (7,833 parts on the main ship), 24,565 ice fragments, and music and sound synthesized from code. An HTML player lets you pause and explore the scene in 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">Post</a></sub><br>
 <sub>A 3D-rendered short made in a Codex cloud environment in persistence mode, with Google Colab GPUs for rendering and the Gemini API for voices. No video generation.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -88,14 +103,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
 <sub>The creator asked GPT Astra 6.3 to reverse-engineer life, and this is its attempt at the code of life. Everything in the video is pure code.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub>🆕 · <a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Video</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Video</a></sub><br>
 <sub>A film Astra 6.3 coded in assembly. 3½ hours of edits; one 116.5 KiB program generates every frame and every beat.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — a Blender walkthrough"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — a Blender walkthrough</a></b><br>
@@ -108,8 +123,6 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Video</a></sub><br>
 <sub>A 3-minute anime duel. Astra choreographed the entire fight and synchronized the movement with the music.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -117,10 +130,18 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Depth, normals and layers from Nano Banana 3 turn a single image into a 3D map, and a music video is shot inside it. It renders live in the browser, so you can pause, move the camera and make it rain.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">Source</a></sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
+<b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 17 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Video</a></sub><br>
+<sub>A 90-second animated short. The creator asked GPT 6.3 Astra to research first and avoid the repetitive AI designs everyone makes. Watch the transitions; the repo is open to remix.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>
-<sub>🆕 · <a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Michaelzsguo">@Michaelzsguo</a> · ♥ 5 · <a href="https://x.com/Michaelzsguo/status/2131879997174648862">▶ Video</a></sub><br>
 <sub>An 8-second video: 2,580,745 static triangles, 22 core math formulas and 192 independently rendered frames on an ordinary laptop, with no external images, models, recordings or image/video generation calls. The repo documents how it was made.</sub>
 </td>
 </tr>

@@ -5,9 +5,9 @@
 <h3>Things people built with GPT-6.3 Astra that you can actually open and play</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/live_works-343-6b4eff)](#-games)
-[![Demos](https://img.shields.io/badge/video_demos-182-ff7a59)](#-video-demos)
-[![Links checked](https://img.shields.io/badge/links_checked-2026--12--16-2ea44f)](#-contributing)
+[![Works](https://img.shields.io/badge/live_works-382-6b4eff)](#-games)
+[![Demos](https://img.shields.io/badge/video_demos-192-ff7a59)](#-video-demos)
+[![Links checked](https://img.shields.io/badge/links_checked-2026--12--17-2ea44f)](#-contributing)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 **English** · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -16,13 +16,13 @@
 
 </div>
 
-343 live works and 182 video demos built with GPT-6.3 Astra, every link checked 2026-12-16. A ⭐ keeps it coming.
+382 live works and 192 video demos built with GPT-6.3 Astra, every link checked 2026-12-17. A ⭐ keeps it coming.
 
 
 
 ## 📑 Contents
 
-[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 170 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 100 · [🧰 Web Pages & Tools](#-web-pages--tools) 56 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 17 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 44 · [📚 Explainers & Education](#-explainers--education) 31 · [🧊 3D & Simulations](#-3d--simulations) 51 · [🕹 Gameplay Videos](#-gameplay-videos) 29 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 27 · [🤝 Contributing](#-contributing)
+[⭐ Most Loved](#-most-loved) · [🆕 Recent](#-recent) · [🎮 Games](#-games) 190 · [🌍 3D Worlds & Scenes](#-3d-worlds--scenes) 107 · [🧰 Web Pages & Tools](#-web-pages--tools) 65 · [🎬 Animation & Film (with source)](#-animation--film-with-source) 20 · [🎞 Motion Graphics & Promos](#-motion-graphics--promos) 47 · [📚 Explainers & Education](#-explainers--education) 32 · [🧊 3D & Simulations](#-3d--simulations) 56 · [🕹 Gameplay Videos](#-gameplay-videos) 29 · [🎵 Music, MVs & Short Films](#-music-mvs--short-films) 28 · [🤝 Contributing](#-contributing)
 
 ## ⭐ Most Loved
 
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/gifs/001.gif" width="100%" alt="Aftershock"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.6k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.7k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
 <sub>A destruction game the creator says GPT-6.3 Astra one-shotted. A cruise-ship map, Capsize, was added the next day.</sub>
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.6k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.8k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
 <sub>An entire 3D world built in 1 hour and 11 minutes, running straight in the browser from a single HTML file under 15 MB. No external assets.</sub>
 </td>
 </tr>
@@ -78,7 +78,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/gifs/001.gif" width="100%" alt="Aftershock"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.6k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.7k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
 <sub>A destruction game the creator says GPT-6.3 Astra one-shotted. A cruise-ship map, Capsize, was added the next day.</sub>
 </td>
 <td width="33%" valign="top">
@@ -90,7 +90,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.6k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.8k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
 <sub>An entire 3D world built in 1 hour and 11 minutes, running straight in the browser from a single HTML file under 15 MB. No external assets.</sub>
 </td>
 </tr>
@@ -123,13 +123,13 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@mattshumer/aftershock"><img src="assets/gifs/001.gif" width="100%" alt="Aftershock"></a><br>
 <b><a href="https://www.spawn.co/@mattshumer/aftershock">Aftershock</a></b><br>
-<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.6k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
+<sub><a href="https://x.com/mattshumer_">@mattshumer_</a> · ♥ 17.7k · <a href="https://x.com/mattshumer_/status/2131474253505573013">▶ Video</a></sub><br>
 <sub>A destruction game the creator says GPT-6.3 Astra one-shotted. A cruise-ship map, Capsize, was added the next day.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.6k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.8k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ Video</a></sub><br>
 <sub>An entire 3D world built in 1 hour and 11 minutes, running straight in the browser from a single HTML file under 15 MB. No external assets.</sub>
 </td>
 <td width="33%" valign="top">
@@ -149,17 +149,23 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
 <b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 7.8k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ Video</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 7.9k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ Video</a></sub><br>
 <sub>Two prompts and 1 hour 2 minutes: first an open-world racing game inspired by Forza Horizon, then the world turned into a cyberpunk metropolis where technology coexists with nature. Zero external assets, Three.js and WebGPU in a single HTML file, using 3.6% of a $200 Pro plan quota.</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
+<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
+<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 7.2k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ Video</a></sub><br>
+<sub>The creator wanted to see how far browser game VFX could be pushed with GPT-6.3 Astra and three.js.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="assets/gifs/093.gif" width="100%" alt="Vespers of the Drowned"></a><br>
 <b><a href="https://vespers-requiem.tokengremlin.chatgpt.site/">Vespers of the Drowned</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.7k · <a href="https://x.com/TokenGremlin/status/2131539183445446770">▶ Video</a></sub><br>
 <sub>A dark fantasy RPG in Three.js: a monumental gothic cathedral, flooded courtyards, colossal statues and a knight with articulated armor and a dynamic cape. Under an hour with no external assets; characters have 56-bone skeletons and 10 animations, all in a single 9.3 MB HTML file.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://25d.earthtojake.com"><img src="assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
 <b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
@@ -167,15 +173,9 @@ Posted in the last 14 days, sorted by likes.
 <sub>The creator loved Spider-Man games as a kid and the 2.5D painterly look of the Spider-Verse films, so he asked Astra 6.3 for a web-swinging game in that style.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
-<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 5.5k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ Video</a></sub><br>
-<sub>The creator wanted to see how far browser game VFX could be pushed with GPT-6.3 Astra and three.js.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://kevintngo.github.io/starglade-astra/"><img src="assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
 <b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.2k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.3k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ Video</a></sub><br>
 <sub>A battle arena game made with GPT-6.3 Astra, three.js and fal, playable in the browser on desktop and mobile.</sub>
 </td>
 </tr>
@@ -189,7 +189,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://www.spawn.co/@grummz/metro-mayhem"><img src="assets/gifs/337.gif" width="100%" alt="Metro Mayhem"></a><br>
 <b><a href="https://www.spawn.co/@grummz/metro-mayhem">Metro Mayhem</a></b><br>
-<sub>🆕 · <a href="https://x.com/Grummz">@Grummz</a> · ♥ 2.4k · <a href="https://x.com/Grummz/status/2132241246118871444">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Grummz">@Grummz</a> · ♥ 2.4k · <a href="https://x.com/Grummz/status/2132241246118871444">▶ Video</a></sub><br>
 <sub>To check whether Matt Shumer's game was "faked", the creator built his own on Spawn with Astra 6.3. Not one-shot: 4.5 hours of iteration in a single morning session gave him multiplayer, full destruction, a moving tram and a giant dirigible, using 16% of his usage.</sub>
 </td>
 <td width="33%" valign="top">
@@ -209,7 +209,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://fortsembly.a-miro.com/"><img src="assets/gifs/333.gif" width="100%" alt="Fortsembly · Drift Isle"></a><br>
 <b><a href="https://fortsembly.a-miro.com/">Fortsembly · Drift Isle</a></b><br>
-<sub>🆕 · <a href="https://x.com/Amirobtw">@Amirobtw</a> · ♥ 2.1k · <a href="https://x.com/Amirobtw/status/2132180111092769076">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Amirobtw">@Amirobtw</a> · ♥ 2.1k · <a href="https://x.com/Amirobtw/status/2132180111092769076">▶ Video</a></sub><br>
 <sub>The creator says GPT-6.3 Astra recreated Fortnite in Assembly and C++ in 3 hours, and that it runs 5x faster than the real thing.</sub>
 </td>
 <td width="33%" valign="top">
@@ -222,10 +222,30 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
+<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
+<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.6k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ Video</a></sub><br>
+<sub>A racing game in the Fayfa mountains of southern Saudi Arabia, made over about 9 hours with Astra. Real elevation data shapes the mountains. It runs on phones with no download.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — an open-source flight sim for the browser"></a><br>
+<b><a href="https://github.com/felixpy/tailfin">Tailfin — an open-source flight sim for the browser</a></b><br>
+<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 1.5k · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ Video</a></sub><br>
+<sub>An open-source flight sim built by GPT-6.3 Astra on three.js WebGPU and TSL: the real Earth streamed live with satellite maps, terrain, 3D cities and night lights, 322 destinations plus search to fly anywhere, a Cirrus SR22T G7 and an Airbus A350-1000 with real cockpits, volumetric clouds, day-night lighting, storms, 7 cameras and a photo mode.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/gifs/004.gif" width="100%" alt="Paris Métro Simulator"></a><br>
 <b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro Simulator</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ Video</a></sub><br>
 <sub>A 1:1 simulation of the Paris Métro with live data. Ride as a passenger or drive the train. Built almost in one shot with a persistent run.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
+<b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
+<sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ Video</a></sub><br>
+<sub>Fold the paper map in your hands and the city folds too: two rooftops 45.72 meters apart end up 2.6 meters apart. Jump across, unfold, and you are over the river, all to deliver one package. A single 8.47 MB HTML file.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/breakwater"><img src="assets/gifs/098.gif" width="100%" alt="Breakwater"></a><br>
@@ -242,47 +262,27 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
-<b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
-<sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.3k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ Video</a></sub><br>
-<sub>Fold the paper map in your hands and the city folds too: two rooftops 45.72 meters apart end up 2.6 meters apart. Jump across, unfold, and you are over the river, all to deliver one package. A single 8.47 MB HTML file.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://sites.uravation.com/shibuya-afterglow/"><img src="assets/gifs/283.gif" width="100%" alt="Shibuya AFTERGLOW"></a><br>
 <b><a href="https://sites.uravation.com/shibuya-afterglow/">Shibuya AFTERGLOW</a></b><br>
 <sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 1.3k · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ Video</a></sub><br>
 <sub>A GTA-style game set in Shibuya, made in Persistent mode from one prompt left running for about 6 hours. About 13 km of roads, more than 200 cars and about 1,800 pedestrians on a night after rain. Cars dent, you can switch vehicles, and there are chase missions. The buildings, cars and people are about 500 3D models made in Blender.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — an open-source flight sim for the browser"></a><br>
-<b><a href="https://github.com/felixpy/tailfin">Tailfin — an open-source flight sim for the browser</a></b><br>
-<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 1.2k · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ Video</a></sub><br>
-<sub>An open-source flight sim built by GPT-6.3 Astra on three.js WebGPU and TSL: the real Earth streamed live with satellite maps, terrain, 3D cities and night lights, 322 destinations plus search to fly anywhere, a Cirrus SR22T G7 and an Airbus A350-1000 with real cockpits, volumetric clouds, day-night lighting, storms, 7 cameras and a photo mode.</sub>
+<a href="https://rain-in-the-rice-valley.cheekycress64.chatgpt.site/"><img src="assets/gifs/536.gif" width="100%" alt="Rain in the Rice Valley"></a><br>
+<b><a href="https://rain-in-the-rice-valley.cheekycress64.chatgpt.site/">Rain in the Rice Valley</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alokkolala">@Alokkolala</a> · ♥ 1.3k · <a href="https://x.com/Alokkolala/status/2132355877118349410">▶ Video</a></sub><br>
+<sub>A rainy Japanese countryside to walk through, past rice fields and hydrangeas. The creator says it took just one simple prompt to Astra 6.3.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="assets/gifs/250.gif" width="100%" alt="BREAK"></a><br>
 <b><a href="https://action-3d.cheekygleam4096.chatgpt.site/">BREAK</a></b><br>
 <sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.2k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ Video</a></sub><br>
 <sub>The creator says Astra 6.3 understood the request easily and built it fast. The game runs smoothly.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://changfeng-guizang.op7418.chatgpt.site"><img src="assets/gifs/298.gif" width="100%" alt="Changfeng · Flight over the Sea of Clouds"></a><br>
-<b><a href="https://changfeng-guizang.op7418.chatgpt.site">Changfeng · Flight over the Sea of Clouds</a></b><br>
-<sub><a href="https://x.com/op7418">@op7418</a> · ♥ 1.2k · <a href="https://x.com/op7418/status/2132077646934888751">▶ Video</a></sub><br>
-<sub>A mecha flight game that GPT-6.3 Astra made in 6 hours of Persistent mode.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://bike.daracloud.uk"><img src="assets/gifs/102.gif" width="100%" alt="Citadel Downhill"></a><br>
-<b><a href="https://bike.daracloud.uk">Citadel Downhill</a></b><br>
-<sub><a href="https://x.com/daradoescode">@daradoescode</a> · ♥ 1.0k · <a href="https://x.com/daradoescode/status/2131632836381962518">▶ Video</a></sub><br>
-<sub>The creator had GPT-6.3 Astra redo the visuals of his WebGPU biking game and was floored by the step up in 3D work.</sub>
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.md">See all 170 →</a></b></p>
+<p align="center"><b><a href="all/games.md">See all 190 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -299,13 +299,13 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://catskills-cabin-in-3d.marvin471512.chatgpt.site/"><img src="assets/gifs/331.gif" width="100%" alt="Catskills Cabin in 3D"></a><br>
 <b><a href="https://catskills-cabin-in-3d.marvin471512.chatgpt.site/">Catskills Cabin in 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/MSchwaibold">@MSchwaibold</a> · ♥ 5.1k · <a href="https://x.com/MSchwaibold/status/2131883492782776766">▶ Video</a></sub><br>
+<sub><a href="https://x.com/MSchwaibold">@MSchwaibold</a> · ♥ 5.2k · <a href="https://x.com/MSchwaibold/status/2131883492782776766">▶ Video</a></sub><br>
 <sub>Staying at an Airbnb cabin, the creator wanted a more interactive way to explore the property, fed Astra 6.3 the photos from the listing and got this 3D version.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://norio.github.io/tokyo-platform/"><img src="assets/gifs/249.gif" width="100%" alt="Kōenji Station, Tokyo"></a><br>
 <b><a href="https://norio.github.io/tokyo-platform/">Kōenji Station, Tokyo</a></b><br>
-<sub><a href="https://x.com/norio">@norio</a> · ♥ 4.8k · <a href="https://x.com/norio/status/2131837319884013804">▶ Video</a></sub><br>
+<sub><a href="https://x.com/norio">@norio</a> · ♥ 4.9k · <a href="https://x.com/norio/status/2131837319884013804">▶ Video</a></sub><br>
 <sub>A three.js station scene that GPT-6.3 Astra (max) produced in one go in under 40 minutes, now walkable in the browser. It is not well optimized, so it needs a fairly capable machine.</sub><br>
 <sub><a href="https://github.com/norio/tokyo-platform">Source</a></sub>
 </td>
@@ -314,8 +314,14 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://bustan-al-naseem.n200n.chatgpt.site"><img src="assets/gifs/332.gif" width="100%" alt="Bustan Al-Naseem · The Grand Conservatory"></a><br>
 <b><a href="https://bustan-al-naseem.n200n.chatgpt.site">Bustan Al-Naseem · The Grand Conservatory</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.7k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ Video</a></sub><br>
+<sub><a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.7k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ Video</a></sub><br>
 <sub>About 4 hours of work with GPT-6.3 Astra on a place that combines Greek architecture with Arabic character: natural light reflecting on marble and water, detailed trees and fountains, ambient sound. It also runs on mobile.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://patch.gg/rehan/sierra-water"><img src="assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
+<b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
+<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.1k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ Video</a></sub><br>
+<sub>A river and lake simulation in the browser. The creator says GPT 6.3 ran continuously for 72 hours, studying fluid dynamics research and implementing it as it went. Open source.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playkoharu.online"><img src="assets/gifs/237.gif" width="100%" alt="Koharu Village"></a><br>
@@ -323,14 +329,21 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 2.8k · <a href="https://x.com/paarangatrai/status/2131505196941680846">Post</a></sub><br>
 <sub>A 3D Japanese village in the browser that GPT-6.3 Astra one-shotted.</sub>
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://nim442.github.io/cdmx-eagle/"><img src="assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
+<b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
+<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 2.6k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ Video</a></sub><br>
+<sub>After a trip to Mexico City, the creator wanted to see it as an Aztec city on a lake, so Astra 6.3 built a game where you fly over all of it as an eagle. No three.js, just WebGPU, 48 hours in persistent mode. Code and prompts are open source.</sub><br>
+<sub><a href="https://github.com/nim442/cdmx-eagle">Source</a></sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://tools.oyasumi-gamedev.com/rokehan/"><img src="assets/gifs/279.gif" width="100%" alt="Dokodemo Location Scout: the whole Earth"></a><br>
 <b><a href="https://tools.oyasumi-gamedev.com/rokehan/">Dokodemo Location Scout: the whole Earth</a></b><br>
 <sub><a href="https://x.com/sharp_maker">@sharp_maker</a> · ♥ 2.0k · <a href="https://x.com/sharp_maker/status/2131643568305701039">▶ Video</a></sub><br>
 <sub>The creator had Astra 6.3 build the Earth, with mountains and seas from around the world (the cities were already there). It used about 70% of a week's quota on the 3,000 yen plan. Free to play.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://cloud-lab-lovis.vercel.app/"><img src="assets/gifs/248.gif" width="100%" alt="Cloud Lab"></a><br>
 <b><a href="https://cloud-lab-lovis.vercel.app/">Cloud Lab</a></b><br>
@@ -338,21 +351,15 @@ Posted in the last 14 days, sorted by likes.
 <sub>GPT-6.3 Astra turned research papers on how clouds scatter light into a WebGL library. You can slice a cloud open, move the sun and fly through the gap in real time. Open source.</sub><br>
 <sub><a href="https://github.com/lovisdotio/cloud-lab">Source</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gokayfem.github.io/winter-mail/"><img src="assets/gifs/391.gif" width="100%" alt="Winter Mail"></a><br>
 <b><a href="https://gokayfem.github.io/winter-mail/">Winter Mail</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.9k · <a href="https://x.com/gokayfem/status/2132389074631823773">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 1.9k · <a href="https://x.com/gokayfem/status/2132389074631823773">▶ Video</a></sub><br>
 <sub>The whole video is a single mathematical function. GPT-6.3 Astra did it in 20 minutes using fragment shaders, 50KB of code in total, and it runs live in the browser.</sub><br>
 <sub><a href="https://github.com/gokayfem/winter-mail">Source</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://patch.gg/rehan/sierra-water"><img src="assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
-<b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
-<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 1.8k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ Video</a></sub><br>
-<sub>A river and lake simulation in the browser. The creator says GPT 6.3 ran continuously for 72 hours, studying fluid dynamics research and implementing it as it went. Open source.</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://lazyluigi.github.io/BaroviAstra/"><img src="assets/gifs/282.gif" width="100%" alt="Barovia — Through the Mists"></a><br>
 <b><a href="https://lazyluigi.github.io/BaroviAstra/">Barovia — Through the Mists</a></b><br>
@@ -360,6 +367,14 @@ Posted in the last 14 days, sorted by likes.
 <sub>The creator gave GPT-6.3 Astra a photo of a map from their Curse of Strahd book. Less than 5 hours later, more than 140 km² of Barovia was running in a browser.</sub><br>
 <sub><a href="https://github.com/LazyLuigi/BaroviAstra">Source</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://aurelia-pool.sisi44.chatgpt.site"><img src="assets/gifs/562.gif" width="100%" alt="Aurelia, the Pool Pavilion"></a><br>
+<b><a href="https://aurelia-pool.sisi44.chatgpt.site">Aurelia, the Pool Pavilion</a></b><br>
+<sub>🆕 · <a href="https://x.com/ish_creative">@ish_creative</a> · ♥ 1.5k · <a href="https://x.com/ish_creative/status/2132061972267176069">▶ Video</a></sub><br>
+<sub>A seaside pool pavilion you can walk around freely. The author says the HTML is only 124 KB.</sub>
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://guizang-isle.op7418.chatgpt.site"><img src="assets/gifs/005.gif" width="100%" alt="A Corner of Floating Life"></a><br>
 <b><a href="https://guizang-isle.op7418.chatgpt.site">A Corner of Floating Life</a></b><br>
@@ -373,34 +388,34 @@ Posted in the last 14 days, sorted by likes.
 <sub>A 3D web retelling of the classic Peach Blossom Spring, redone with GPT 6.3 Astra. After many rounds it gained falling petals, fish, chickens and dogs, oxen, a herd boy and a pavilion. Much better, the creator says, at a higher compute cost.</sub><br>
 <sub><a href="https://github.com/JimLiu/taohuayuan">Source</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mossmere.netlify.app/"><img src="assets/gifs/007.gif" width="100%" alt="Mossmere: A Living Miniature"></a><br>
 <b><a href="https://mossmere.netlify.app/">Mossmere: A Living Miniature</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 1.0k · <a href="https://x.com/emollick/status/2131471744556802165">▶ Video</a></sub><br>
 <sub>A procedurally generated fantasy city that evolves on its own, with an economy, individuals, quests and relationships.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 969 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 982 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ Video</a></sub><br>
 <sub>Made with gpt-6.3 astra on the way back from Sun Moon Lake in Taiwan. It runs in real time in your browser with WebGPU. Turn on sound, make it rain, stay for sunset.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
 <b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
-<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 930 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 933 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ Video</a></sub><br>
 <sub>The creator says Astra 6.3 is good on its own, but the combo with Nano Banana is something else: look at the difference in the rose fields.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="assets/gifs/103.gif" width="100%" alt="Drowned neo-gothic city shader"></a><br>
 <b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">Drowned neo-gothic city shader</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 902 · <a href="https://x.com/emollick/status/2131606595498893821">▶ Video</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 904 · <a href="https://x.com/emollick/status/2131606595498893821">▶ Video</a></sub><br>
 <sub>The same two prompts exactly one year later, in Persistent mode: a shader for twigl of an infinite city of neo-gothic towers partially drowned in a stormy ocean, then make it better.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://gamefx.ai/raa/blue/"><img src="assets/gifs/043.gif" width="100%" alt="Blue: Courtyard"></a><br>
 <b><a href="https://gamefx.ai/raa/blue/">Blue: Courtyard</a></b><br>
@@ -410,8 +425,14 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://alive2007.pedrofranceschi.com"><img src="assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
 <b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub>🆕 · <a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 856 · <a href="https://x.com/pedroh96/status/2132226446513012737">Post</a></sub><br>
+<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 861 · <a href="https://x.com/pedroh96/status/2132226446513012737">Post</a></sub><br>
 <sub>GPT 6.3 Astra was asked to recreate Daft Punk's Alive 2007 concert. It spent 12 hours in Persistent mode studying tour footage and rebuilding the light show in Three.js.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://london-on-foot.tillythecoder.chatgpt.site/"><img src="assets/gifs/561.gif" width="100%" alt="London on Foot"></a><br>
+<b><a href="https://london-on-foot.tillythecoder.chatgpt.site/">London on Foot</a></b><br>
+<sub>🆕 · <a href="https://x.com/tillythecoder">@tillythecoder</a> · ♥ 848 · <a href="https://x.com/tillythecoder/status/2131866180247818506">▶ Video</a></sub><br>
+<sub>A walkable London that starts on Westminster Bridge. The author notes it even put ads on the Tube escalators.</sub>
 </td>
 </tr>
 <tr>
@@ -430,35 +451,13 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://rms-titanic-1912.alextew.chatgpt.site/"><img src="assets/gifs/361.gif" width="100%" alt="RMS Titanic • 1912"></a><br>
 <b><a href="https://rms-titanic-1912.alextew.chatgpt.site/">RMS Titanic • 1912</a></b><br>
-<sub>🆕 · <a href="https://x.com/tewy">@tewy</a> · ♥ 696 · <a href="https://x.com/tewy/status/2131845379331153961">▶ Video</a></sub><br>
+<sub><a href="https://x.com/tewy">@tewy</a> · ♥ 695 · <a href="https://x.com/tewy/status/2131845379331153961">▶ Video</a></sub><br>
 <sub>The creator asked GPT-6.3 Astra to rebuild the Titanic. You can walk around it, explore the cabins and visit the boiler rooms, all in your browser.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://gokayfem.github.io/portrait-matter/"><img src="assets/gifs/414.gif" width="100%" alt="Portrait Matter — DiCaprio as a single GLSL shader"></a><br>
-<b><a href="https://gokayfem.github.io/portrait-matter/">Portrait Matter — DiCaprio as a single GLSL shader</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 644 · <a href="https://x.com/gokayfem/status/2132541014644576368">▶ Video</a></sub><br>
-<sub>"DiCaprio as code": GPT-6.3 Astra wrote him as a single GLSL shader.</sub><br>
-<sub><a href="https://github.com/gokayfem/portrait-matter">Source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://flowith-ai.github.io/OpenShanshui/examples/web/"><img src="assets/gifs/107.gif" width="100%" alt="OpenShanshui"></a><br>
-<b><a href="https://flowith-ai.github.io/OpenShanshui/examples/web/">OpenShanshui</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 613 · <a href="https://x.com/DerekNee/status/2131346725185175783">▶ Video</a></sub><br>
-<sub>No video models: Nano Banana 3 painted 17 mountains, code scaled them to 570 real 3D peaks and Blender path traced a 10 km flight. It is both a film and a live web game you can fly around in, built by GPT-6.3 Astra in Codex together with Opus 5.5 in Claude Code. Open source.</sub><br>
-<sub><a href="https://github.com/flowith-ai/OpenShanshui">Source</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://vivarium-12.vercel.app/"><img src="assets/gifs/338.gif" width="100%" alt="Cloud Forest · Vivarium"></a><br>
-<b><a href="https://vivarium-12.vercel.app/">Cloud Forest · Vivarium</a></b><br>
-<sub>🆕 · <a href="https://x.com/RobinDenmark">@RobinDenmark</a> · ♥ 601 · <a href="https://x.com/RobinDenmark/status/2131846968884306429">▶ Video</a></sub><br>
-<sub>GPT 6.3 Astra, Blender and Three.js. One prompt, approximately 8 hours.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.md">See all 100 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.md">See all 107 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -481,7 +480,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://natamai.com/guitar"><img src="assets/gifs/278.gif" width="100%" alt="Beat It Simulated"></a><br>
 <b><a href="https://natamai.com/guitar">Beat It Simulated</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.6k · <a href="https://x.com/_mnat_/status/2131961432640258138">▶ Video</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 6.7k · <a href="https://x.com/_mnat_/status/2131961432640258138">▶ Video</a></sub><br>
 <sub>A real-time physical simulation of the guitar solo in Michael Jackson's "Beat It", running in the browser. Astra reverse engineered the guitar tone and approximated the finger movements of the studio recording, including pinch harmonics, bends and tremolos.</sub>
 </td>
 </tr>
@@ -515,13 +514,13 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://industrial-atlas.netlify.app/"><img src="assets/gifs/336.gif" width="100%" alt="The Next Industrial Revolution"></a><br>
 <b><a href="https://industrial-atlas.netlify.app/">The Next Industrial Revolution</a></b><br>
-<sub>🆕 · <a href="https://x.com/emollick">@emollick</a> · ♥ 1.8k · <a href="https://x.com/emollick/status/2132220571727618099">Post</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 1.8k · <a href="https://x.com/emollick/status/2132220571727618099">Post</a></sub><br>
 <sub>The creator had GPT-6.3 Astra go through 1,012 NAICS industries and imagine ways they could be transformed with AI. Not all are good, but it can inspire.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://sashasaw.github.io/qwen-atlas/"><img src="assets/gifs/334.gif" width="100%" alt="Neural Atlas · Qwen4 in 3D"></a><br>
 <b><a href="https://sashasaw.github.io/qwen-atlas/">Neural Atlas · Qwen4 in 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ Video</a></sub><br>
 <sub>A three.js visualisation of the Qwen4-35B-A3B architecture: follow one token through the entire neural network of the LLM.</sub>
 </td>
 </tr>
@@ -529,9 +528,16 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="assets/gifs/452.gif" width="100%" alt="Opensky — an open-source alternative to Skydive"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky — an open-source alternative to Skydive</a></b><br>
-<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.4k · <a href="https://x.com/saadkamal/status/2132620847311716805">Post</a></sub><br>
+<sub>🆕 · <a href="https://x.com/saadkamal">@saadkamal</a> · ♥ 1.5k · <a href="https://x.com/saadkamal/status/2132620847311716805">Post</a></sub><br>
 <sub>The creator made an open-source version of Skydive with Astra 6.3. Available on Mac, Windows and Linux, it works with an existing ChatGPT subscription, an API key or OpenRouter.</sub><br>
 <sub><a href="https://saadkamal.github.io/opensky/">Homepage</a></sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://openpiano.net"><img src="assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
+<b><a href="https://openpiano.net">OpenPiano</a></b><br>
+<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.1k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ Video</a></sub><br>
+<sub>A photorealistic three.js MIDI piano player. Connect your agent via MCP and watch it play for you. The creator credits GPT 6.3 Astra's work in Blender. Free and open source.</sub><br>
+<sub><a href="https://github.com/qiao/openpiano">Source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://demobench.janekm.com"><img src="assets/gifs/009.gif" width="100%" alt="DemoBench: 4KiB demos"></a><br>
@@ -539,26 +545,33 @@ Posted in the last 14 days, sorted by likes.
 <sub><a href="https://x.com/janekm">@janekm</a> · ♥ 1.0k · <a href="https://x.com/janekm/status/2131509568417284606">▶ Video</a></sub><br>
 <sub>A benchmark of tiny demos written by AI agents. Astra 6.3's entry fits all code, models, music, renderer and synthesiser in 4,091 bytes.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="assets/gifs/380.gif" width="100%" alt="Uravation — a company site in 9 scenes, led by a blue butterfly"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation — a company site in 9 scenes, led by a blue butterfly</a></b><br>
-<sub>🆕 · <a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 678 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ Video</a></sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 682 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ Video</a></sub><br>
 <sub>The creator had Codex with GPT-6.3 Astra build his company's website with just 7 rounds of loose feedback, about 1 hour 20 minutes from start to finish. The scenery moves through meadow, forest, a seaside train and dusk; Codex drew the 20 images itself and plays the music in code.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
+<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 630 · <a href="https://x.com/genmon/status/2132089244768464967">▶ Video</a></sub><br>
+<sub>Daft Punk's Around the World video, directed by Michel Gondry, made real by Astra 6.3: use the mic, talk to it, sing to it, play music to it. Runs in your browser.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · Window Seat"></a><br>
+<b><a href="https://genmon.github.io/star-guitar/">Star Guitar · Window Seat</a></b><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 612 · <a href="https://x.com/genmon/status/2131869392199901568">▶ Video</a></sub><br>
+<sub>Astra 6.3 reconstructed Michel Gondry's music video for Star Guitar by The Chemical Brothers: as if from a train window, landscape features appear in response to the music. This version is generative. Play any music through the mic, or whistle or clap. All real-time, all in the browser.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · Window Seat"></a><br>
-<b><a href="https://genmon.github.io/star-guitar/">Star Guitar · Window Seat</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 611 · <a href="https://x.com/genmon/status/2131869392199901568">▶ Video</a></sub><br>
-<sub>Astra 6.3 reconstructed Michel Gondry's music video for Star Guitar by The Chemical Brothers: as if from a train window, landscape features appear in response to the music. This version is generative. Play any music through the mic, or whistle or clap. All real-time, all in the browser.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://openpiano.net"><img src="assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
-<b><a href="https://openpiano.net">OpenPiano</a></b><br>
-<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 599 · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ Video</a></sub><br>
-<sub>A photorealistic three.js MIDI piano player. Connect your agent via MCP and watch it play for you. The creator credits GPT 6.3 Astra's work in Blender. Free and open source.</sub><br>
-<sub><a href="https://github.com/qiao/openpiano">Source</a></sub>
+<a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x"><img src="assets/gifs/540.gif" width="100%" alt="The Longest Second"></a><br>
+<b><a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x">The Longest Second</a></b><br>
+<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 576 · <a href="https://x.com/j4kcdq/status/2133134602428400008">Post</a></sub><br>
+<sub>An interactive film about an AI response, slowed down, in Chinese and English. Headphones recommended. The creator's comment: hard to imagine this is just a slide deck.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="assets/gifs/015.gif" width="100%" alt="TreeGen Studio"></a><br>
@@ -567,49 +580,41 @@ Posted in the last 14 days, sorted by likes.
 <sub>A procedural vegetation generator for Three.js built in about 5.5 hours: 131 species, shrubs and wildflowers, forests of up to 100,000 plants, procedural PBR textures and game-ready LODs. Free and open source.</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">Source</a></sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://umeda.zizly.co/"><img src="assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — Umeda underground navigator"></a><br>
+<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — Umeda underground navigator</a></b><br>
+<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 504 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ Video</a></sub><br>
+<sub>A 3D map of Osaka's Umeda underground maze that GPT-6.3 Astra has been building, now with route navigation. The site is public and free for anyone.</sub>
+</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
-<b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub>🆕 · <a href="https://x.com/genmon">@genmon</a> · ♥ 514 · <a href="https://x.com/genmon/status/2132089244768464967">▶ Video</a></sub><br>
-<sub>Daft Punk's Around the World video, directed by Michel Gondry, made real by Astra 6.3: use the mic, talk to it, sing to it, play music to it. Runs in your browser.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://mengto.com"><img src="assets/gifs/415.gif" width="100%" alt="Room 07 — a retro-futuristic 3D room"></a><br>
 <b><a href="https://mengto.com">Room 07 — a retro-futuristic 3D room</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 491 · <a href="https://x.com/MengTo/status/2131663119051350087">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 492 · <a href="https://x.com/MengTo/status/2131663119051350087">▶ Video</a></sub><br>
 <sub>A retro-futuristic 3D room built with Astra 6.3. Open the books to explore the creator's skills and the game cartridges of his childhood, sit at the laptop to see his projects, and follow the clues around the room to solve a mystery. The 5 three.js skills behind it are open source.</sub><br>
 <sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://jotad.cc/partido"><img src="assets/gifs/420.gif" width="100%" alt="A Saturday football match, analyzed with AI"></a><br>
 <b><a href="https://jotad.cc/partido">A Saturday football match, analyzed with AI</a></b><br>
-<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 455 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 479 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ Video</a></sub><br>
 <sub>After a chat at Saturday football about whether anyone had tried Astra, the creator tested it on the match video: with GPT 6.3 Astra and pitch-replay, he had the basics of a dashboard in about 15 minutes.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://umeda.zizly.co/"><img src="assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — Umeda underground navigator"></a><br>
-<b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — Umeda underground navigator</a></b><br>
-<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 434 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ Video</a></sub><br>
-<sub>A 3D map of Osaka's Umeda underground maze that GPT-6.3 Astra has been building, now with route navigation. The site is public and free for anyone.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/trace/"><img src="assets/gifs/037.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://amirmushich.com/lab/trace/">Trace</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 327 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ Video</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 329 · <a href="https://x.com/AmirMushich/status/2131752179845546132">▶ Video</a></sub><br>
 <sub>A tool made in two hours that 3D-scans your video into a point cloud, stylizes it with data-tracking graphics and shows the depth scan.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://soundofmath.vercel.app"><img src="assets/gifs/345.gif" width="100%" alt="Sound of Math"></a><br>
-<b><a href="https://soundofmath.vercel.app">Sound of Math</a></b><br>
-<sub>🆕 · <a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ Video</a></sub><br>
-<sub>If math is the language of the universe, what does it sound like? GPT-6.3 Astra wrote the score and the equations behind every sound you hear.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://soundofmath.vercel.app"><img src="assets/gifs/345.gif" width="100%" alt="Sound of Math"></a><br>
+<b><a href="https://soundofmath.vercel.app">Sound of Math</a></b><br>
+<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ Video</a></sub><br>
+<sub>If math is the language of the universe, what does it sound like? GPT-6.3 Astra wrote the score and the equations behind every sound you hear.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="assets/gifs/020.gif" width="100%" alt="Skills Olympics mechatronics simulator"></a><br>
 <b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">Skills Olympics mechatronics simulator</a></b><br>
@@ -617,22 +622,15 @@ Posted in the last 14 days, sorted by likes.
 <sub>A simulator for trying the mechatronics event of Japan's national skills competition. Station 1: supply and transfer.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://threeui.com/cinder-flight"><img src="assets/gifs/421.gif" width="100%" alt="Cinder Flight — a landing page with a 3D model that reacts to the mouse"></a><br>
-<b><a href="https://threeui.com/cinder-flight">Cinder Flight — a landing page with a 3D model that reacts to the mouse</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 212 · <a href="https://x.com/MengTo/status/2131771385957773449">▶ Video</a></sub><br>
-<sub>A three.js scene made with Astra 6.3: a realistic 3D model reacts to the mouse, her fingers are animated, her eyes blink, and black rain falls on her and the UI. The creator calls it by far the best model he has used and shared the 5 skills behind it on GitHub.</sub><br>
-<sub><a href="https://github.com/MengTo/Skills#cinder-flight-landing-page-skills">Skills</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://punto-de-vista.firt.chatgpt.site"><img src="assets/gifs/021.gif" width="100%" alt="Punto de vista"></a><br>
-<b><a href="https://punto-de-vista.firt.chatgpt.site">Punto de vista</a></b><br>
-<sub><a href="https://x.com/maxifirtman">@maxifirtman</a> · ♥ 203 · <a href="https://x.com/maxifirtman/status/2131574080411161073">▶ Video</a></sub><br>
-<sub>Asked for a video that would surprise a skeptic, the model also attached this interactive piece about sculpture and sound.</sub>
+<a href="https://github.com/madebysourasith-sudo/squeeze-club-hero"><img src="assets/gifs/569.gif" width="100%" alt="Squeeze Club Hero"></a><br>
+<b><a href="https://github.com/madebysourasith-sudo/squeeze-club-hero">Squeeze Club Hero</a></b><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 225 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ Video</a></sub><br>
+<sub>A single-file Three.js soda landing page: tilt the can, play with the droplets, and shake the browser until it bursts.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.md">See all 56 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.md">See all 65 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -643,7 +641,7 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour"><img src="assets/gifs/095.gif" width="100%" alt="Parkour"></a><br>
 <b><a href="https://github.com/petergpt/cpp-3d-styles/tree/main/films/parkour">Parkour</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 4.9k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Video</a></sub><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 5.0k · <a href="https://x.com/petergostev/status/2131487507871322476">▶ Video</a></sub><br>
 <sub>Another go at the Craig Federighi parkour film, this time in C++ and 100% in code.</sub>
 </td>
 <td width="33%" valign="top">
@@ -656,22 +654,37 @@ Posted in the last 14 days, sorted by likes.
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/glsl-studies"><img src="assets/gifs/335.gif" width="100%" alt="GLSL Studies"></a><br>
 <b><a href="https://github.com/gokayfem/glsl-studies">GLSL Studies</a></b><br>
-<sub>🆕 · <a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.4k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.5k · <a href="https://x.com/gokayfem/status/2132155118778757339">▶ Video</a></sub><br>
 <sub>1,000 animated GLSL fragment shaders written with GPT-6.3 Astra in 24 hours; every shot in the video is code. Open-sourced alongside Shader Skills for coding agents.</sub><br>
 <sub><a href="https://github.com/gokayfem/shader-skills">Shader Skills</a></sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://github.com/JimGHTB12/cincinnati-1848"><img src="assets/gifs/563.gif" width="100%" alt="Cincinnati, 1848"></a><br>
+<b><a href="https://github.com/JimGHTB12/cincinnati-1848">Cincinnati, 1848</a></b><br>
+<sub>🆕 · <a href="https://x.com/Jimosax">@Jimosax</a> · ♥ 1.5k · <a href="https://x.com/Jimosax/status/2132180309798183023">▶ Video</a></sub><br>
+<sub>Given one 1848 daguerreotype, a swarm of Astra agents wrote a CUDA/OptiX path tracer and a 3D physics audio engine from scratch, with no Blender and no texture files.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://w1379.com/works/edinburgh/"><img src="assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
+<b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ Video</a></sub><br>
+<sub>Part of Edinburgh's Old Town rebuilt in Blender with GPT-6.3 Astra: 14 shots from one editable 3D scene, with music arranged by Astra too. The full 3D project and the original prompt are public.</sub><br>
+<sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">Source</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 709 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>Apple's 1984 ad remade by GPT 6.3 Astra MAX in 20 minutes. Because people doubted it, the creator had the model write this technical breakdown: a custom C++ rasterizer and Metal renderer, a 322k-polygon face reconstruction and more.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 632 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
 <sub>A demonstration of Astra's 3D modelling and video editing: one smooth, continuous camera move that starts at the quark level and pulls out into something much bigger.</sub>
 </td>
 <td width="33%" valign="top">
@@ -681,18 +694,18 @@ Posted in the last 14 days, sorted by likes.
 <sub>A reconstruction of the Old Summer Palace before it was destroyed. Astra studied the Forty Scenes album and historical sources, modeled in Blender and animated with Three.js to make a 7-minute tour. Footage and source are in the repo.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 390 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
 <sub>A site with a gallery of all the models, downloads of the Blender files and a timeline of the iterations. Every ship model was created by GPT-6.3 Astra in Blender, then assembled into a full scene that it rendered into the video. The planet uses some transformed satellite data.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="assets/gifs/385.gif" width="100%" alt="Roma — a flight through the Colosseum"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — a flight through the Colosseum</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 305 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 rebuilt the Colosseum in Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -702,14 +715,14 @@ Posted in the last 14 days, sorted by likes.
 <sub>An entire sci-fi film coded in 51 minutes in pure JavaScript, Three.js and WebGL2: a custom rendering pipeline, procedurally generated planets and spaceships (7,833 parts on the main ship), 24,565 ice fragments, and music and sound synthesized from code. An HTML player lets you pause and explore the scene in 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">Post</a></sub><br>
 <sub>A 3D-rendered short made in a Codex cloud environment in persistence mode, with Google Colab GPUs for rendering and the Gemini API for voices. No video generation.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -725,7 +738,7 @@ Posted in the last 14 days, sorted by likes.
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.md">See all 17 →</a></b></p>
+<p align="center"><b><a href="all/animation.md">See all 20 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -738,21 +751,21 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="assets/gifs/268.gif" width="100%" alt="A drawing timelapse test"></a><br>
-<b><a href="https://x.com/toyxyz3/status/2131669576094249384">A drawing timelapse test</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.0k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="assets/gifs/368.gif" width="100%" alt="The most magical dark mode toggle"></a><br>
+<b><a href="https://x.com/matteodotsui/status/2131776178218561556">The most magical dark mode toggle</a></b><br>
+<sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 13.4k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="assets/gifs/368.gif" width="100%" alt="The most magical dark mode toggle"></a><br>
-<b><a href="https://x.com/matteodotsui/status/2131776178218561556">The most magical dark mode toggle</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.8k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="assets/gifs/268.gif" width="100%" alt="A drawing timelapse test"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">A drawing timelapse test</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.2k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="assets/gifs/128.gif" width="100%" alt="Recreating One More Time from samples"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">Recreating One More Time from samples</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Video</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.7k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -760,19 +773,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="assets/gifs/372.gif" width="100%" alt="A legendary Dialyn animation replicated from scratch"></a><br>
 <b><a href="https://x.com/soranoumihime/status/2132034422165942634">A legendary Dialyn animation replicated from scratch</a></b><br>
-<sub>🆕 · <a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.8k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ Video</a></sub><br>
+<sub><a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.8k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ydmdv/status/2131747260471922905"><img src="assets/gifs/370.gif" width="100%" alt="Made in Codex to mark GPT-6.3's release"></a><br>
 <b><a href="https://x.com/ydmdv/status/2131747260471922905">Made in Codex to mark GPT-6.3's release</a></b><br>
-<sub>🆕 · <a href="https://x.com/ydmdv">@ydmdv</a> · ♥ 6.1k · <a href="https://x.com/ydmdv/status/2131747260471922905">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ydmdv">@ydmdv</a> · ♥ 6.2k · <a href="https://x.com/ydmdv/status/2131747260471922905">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2131741919051137442"><img src="assets/gifs/373.gif" width="100%" alt="Goku SSJ3 with the whole drawing process"></a><br>
 <b><a href="https://x.com/teKa088/status/2131741919051137442">Goku SSJ3 with the whole drawing process</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.6k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.6k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -792,7 +805,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/just_nikhil01/status/2132100460861628887"><img src="assets/gifs/377.gif" width="100%" alt="An Opus 5.6 launch video made with Astra 6.3"></a><br>
 <b><a href="https://x.com/just_nikhil01/status/2132100460861628887">An Opus 5.6 launch video made with Astra 6.3</a></b><br>
-<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
+<sub><a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -804,21 +817,21 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="assets/gifs/529.gif" width="100%" alt="A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender"></a><br>
+<b><a href="https://x.com/KMkota0/status/2132877830362951779">A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.6k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/adonis_singh/status/2131578534569152544"><img src="assets/gifs/242.gif" width="100%" alt="An edit critiqued by a second Astra"></a><br>
 <b><a href="https://x.com/adonis_singh/status/2131578534569152544">An edit critiqued by a second Astra</a></b><br>
 <sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.5k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="assets/gifs/529.gif" width="100%" alt="A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender"></a><br>
-<b><a href="https://x.com/KMkota0/status/2132877830362951779">A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 1.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.md">See all 44 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.md">See all 47 →</a></b></p>
 
 ### 📚 Explainers & Education
 
@@ -827,7 +840,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="assets/gifs/526.gif" width="100%" alt="Four shredded documents, put back together from one scan"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">Four shredded documents, put back together from one scan</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 71.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 89.9k · <a href="https://x.com/thijs/status/2132926162313920640">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -839,7 +852,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="assets/gifs/374.gif" width="100%" alt="Bohemian Rhapsody recreated from a single beep"></a><br>
 <b><a href="https://x.com/ethanplusai/status/2132153524020502844">Bohemian Rhapsody recreated from a single beep</a></b><br>
-<sub>🆕 · <a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 17.3k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 17.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -853,37 +866,43 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="assets/gifs/371.gif" width="100%" alt="Reading writing and drawing from hand and pen movement"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">Reading writing and drawing from hand and pen movement</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 11.9k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Video</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.1k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ Video</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/oraphaelmoura/status/2132657022755852591"><img src="assets/gifs/577.gif" width="100%" alt="Breaking down a FURIA round from the CS Major"></a><br>
+<b><a href="https://x.com/oraphaelmoura/status/2132657022755852591">Breaking down a FURIA round from the CS Major</a></b><br>
+<sub>🆕 · <a href="https://x.com/oraphaelmoura">@oraphaelmoura</a> · ♥ 7.0k · <a href="https://x.com/oraphaelmoura/status/2132657022755852591">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="assets/gifs/130.gif" width="100%" alt="Mbappé goal analysis in under 10 minutes"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">Mbappé goal analysis in under 10 minutes</a></b><br>
 <sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.5k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Nostroah/status/2131796004521603208"><img src="assets/gifs/369.gif" width="100%" alt="A breakdown of a favorite song on the first try"></a><br>
 <b><a href="https://x.com/Nostroah/status/2131796004521603208">A breakdown of a favorite song on the first try</a></b><br>
-<sub>🆕 · <a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.4k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.5k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="A ripped-up document, pieced together from one photo"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132916764879261709">A ripped-up document, pieced together from one photo</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 4.3k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="assets/gifs/496.gif" width="100%" alt="Detecting motion with ESP32 WiFi signals"></a><br>
 <b><a href="https://x.com/josegarciaor/status/2132056423597322548">Detecting motion with ESP32 WiFi signals</a></b><br>
 <sub>🆕 · <a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="assets/gifs/137.gif" width="100%" alt="Street Fighter 6 match turned into a commentary video"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">Street Fighter 6 match turned into a commentary video</a></b><br>
@@ -896,16 +915,10 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.3k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="assets/gifs/402.gif" width="100%" alt="Sensing a home with WiFi signals"></a><br>
-<b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">Sensing a home with WiFi signals</a></b><br>
-<sub>🆕 · <a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 3.0k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ Video</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.md">See all 31 →</a></b></p>
+<p align="center"><b><a href="all/video-explainers.md">See all 32 →</a></b></p>
 
 ### 🧊 3D & Simulations
 
@@ -914,13 +927,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="assets/gifs/120.gif" width="100%" alt="Something ends. Something begins."></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Something ends. Something begins.</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.6k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Video</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.7k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="assets/gifs/122.gif" width="100%" alt="The original Sutro Baths, recreated in Blender"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">The original Sutro Baths, recreated in Blender</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.3k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Video</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.4k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -946,21 +959,21 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="assets/gifs/136.gif" width="100%" alt="A C++ film: 19 cuts, 32.4 million polygons"></a><br>
 <b><a href="https://x.com/studio_yebisu/status/2131579293029597259">A C++ film: 19 cuts, 32.4 million polygons</a></b><br>
-<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 5.4k · <a href="https://x.com/studio_yebisu/status/2131579293029597259">▶ Video</a></sub><br>
+<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 5.5k · <a href="https://x.com/studio_yebisu/status/2131579293029597259">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="assets/gifs/139.gif" width="100%" alt="A Spider-Man: No Way Home scene, recreated in code"></a><br>
-<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">A Spider-Man: No Way Home scene, recreated in code</a></b><br>
-<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ Video</a></sub><br>
+<a href="https://x.com/nacho_gorriti_/status/2132145783101325801"><img src="assets/gifs/583.gif" width="100%" alt="Rebuilding Mar del Plata's lost rambla"></a><br>
+<b><a href="https://x.com/nacho_gorriti_/status/2132145783101325801">Rebuilding Mar del Plata's lost rambla</a></b><br>
+<sub>🆕 · <a href="https://x.com/nacho_gorriti_">@nacho_gorriti_</a> · ♥ 4.2k · <a href="https://x.com/nacho_gorriti_/status/2132145783101325801">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/pter/status/2131511624758669562"><img src="assets/gifs/140.gif" width="100%" alt="Realistic ocean simulator with 50,000 species"></a><br>
-<b><a href="https://x.com/pter/status/2131511624758669562">Realistic ocean simulator with 50,000 species</a></b><br>
-<sub><a href="https://x.com/pter">@pter</a> · ♥ 2.9k · <a href="https://x.com/pter/status/2131511624758669562">▶ Video</a></sub><br>
+<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="assets/gifs/139.gif" width="100%" alt="A Spider-Man: No Way Home scene, recreated in code"></a><br>
+<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">A Spider-Man: No Way Home scene, recreated in code</a></b><br>
+<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -972,6 +985,12 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/pter/status/2131511624758669562"><img src="assets/gifs/140.gif" width="100%" alt="Realistic ocean simulator with 50,000 species"></a><br>
+<b><a href="https://x.com/pter/status/2131511624758669562">Realistic ocean simulator with 50,000 species</a></b><br>
+<sub><a href="https://x.com/pter">@pter</a> · ♥ 2.9k · <a href="https://x.com/pter/status/2131511624758669562">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="assets/gifs/321.gif" width="100%" alt="A dance made in 18-year-old MikuMikuDance"></a><br>
 <b><a href="https://x.com/kabumaru555/status/2131780222253236361">A dance made in 18-year-old MikuMikuDance</a></b><br>
 <sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ Video</a></sub><br>
@@ -980,19 +999,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/gokayfem/status/2131692150463271202"><img src="assets/gifs/164.gif" width="100%" alt="A whole scene from a single mathematical function"></a><br>
 <b><a href="https://x.com/gokayfem/status/2131692150463271202">A whole scene from a single mathematical function</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/goodside/status/2132004419512549836"><img src="assets/gifs/376.gif" width="100%" alt="A 16 KiB demo written byte by byte in machine code"></a><br>
-<b><a href="https://x.com/goodside/status/2132004419512549836">A 16 KiB demo written byte by byte in machine code</a></b><br>
-<sub>🆕 · <a href="https://x.com/goodside">@goodside</a> · ♥ 2.6k · <a href="https://x.com/goodside/status/2132004419512549836">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.7k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ Video</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.md">See all 51 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.md">See all 56 →</a></b></p>
 
 ### 🕹 Gameplay Videos
 
@@ -1025,19 +1038,25 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="A peek mid-run: a first-person sledgehammer game"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">A peek mid-run: a first-person sledgehammer game</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.6k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="assets/gifs/141.gif" width="100%" alt="A Three.js game in 19 minutes"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">A Three.js game in 19 minutes</a></b><br>
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.4k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="assets/gifs/323.gif" width="100%" alt="An anime-style open world in three.js"></a><br>
 <b><a href="https://x.com/EternalLink3D/status/2131878045426548948">An anime-style open world in three.js</a></b><br>
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="assets/gifs/142.gif" width="100%" alt="GTA-style game from one prompt and one follow-up"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">GTA-style game from one prompt and one follow-up</a></b><br>
@@ -1050,24 +1069,18 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.3k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ Video</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="A peek mid-run: a first-person sledgehammer game"></a><br>
-<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">A peek mid-run: a first-person sledgehammer game</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.3k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Video</a></sub><br>
-
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="assets/gifs/500.gif" width="100%" alt="A Diablo-inspired game mixing 2D sprites and 3D scenes"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">A Diablo-inspired game mixing 2D sprites and 3D scenes</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.1k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MengTo/status/2132739210604171482"><img src="assets/gifs/500.gif" width="100%" alt="A Diablo-inspired game mixing 2D sprites and 3D scenes"></a><br>
-<b><a href="https://x.com/MengTo/status/2132739210604171482">A Diablo-inspired game mixing 2D sprites and 3D scenes</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.0k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1100,7 +1113,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="assets/gifs/401.gif" width="100%" alt="Gohan's SSJ2 transformation recreated in 10 minutes"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">Gohan's SSJ2 transformation recreated in 10 minutes</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.2k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -1118,13 +1131,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/randallsimx/status/2131852446620139771"><img src="assets/gifs/400.gif" width="100%" alt="A Honkai Star Rail cutscene in Blender, in one shot"></a><br>
-<b><a href="https://x.com/randallsimx/status/2131852446620139771">A Honkai Star Rail cutscene in Blender, in one shot</a></b><br>
-<sub>🆕 · <a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ Video</a></sub><br>
+<a href="https://x.com/matsutouya_/status/2132402949913715084"><img src="assets/gifs/584.gif" width="100%" alt="Let It Be, played on a tin can"></a><br>
+<b><a href="https://x.com/matsutouya_/status/2132402949913715084">Let It Be, played on a tin can</a></b><br>
+<sub>🆕 · <a href="https://x.com/matsutouya_">@matsutouya_</a> · ♥ 3.0k · <a href="https://x.com/matsutouya_/status/2132402949913715084">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/randallsimx/status/2131852446620139771"><img src="assets/gifs/400.gif" width="100%" alt="A Honkai Star Rail cutscene in Blender, in one shot"></a><br>
+<b><a href="https://x.com/randallsimx/status/2131852446620139771">A Honkai Star Rail cutscene in Blender, in one shot</a></b><br>
+<sub><a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/3DVR3/status/2131646734388642148"><img src="assets/gifs/146.gif" width="100%" alt="A video it made when told to make whatever it liked"></a><br>
 <b><a href="https://x.com/3DVR3/status/2131646734388642148">A video it made when told to make whatever it liked</a></b><br>
@@ -1137,14 +1156,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/shiromamono">@shiromamono</a> · ♥ 2.4k · <a href="https://x.com/shiromamono/status/2131581060828086774">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131526550495588660"><img src="assets/gifs/147.gif" width="100%" alt="A favourite C++ film"></a><br>
 <b><a href="https://x.com/petergostev/status/2131526550495588660">A favourite C++ film</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.0k · <a href="https://x.com/petergostev/status/2131526550495588660">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="assets/gifs/182.gif" width="100%" alt="Rebuilding a world from 56 seconds of sound"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Rebuilding a world from 56 seconds of sound</a></b><br>
@@ -1152,21 +1171,15 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/gabrielchua/status/2131479019971555620"><img src="assets/gifs/154.gif" width="100%" alt="A cat pushing a glass of water off the table"></a><br>
-<b><a href="https://x.com/gabrielchua/status/2131479019971555620">A cat pushing a glass of water off the table</a></b><br>
-<sub><a href="https://x.com/gabrielchua">@gabrielchua</a> · ♥ 1.5k · <a href="https://x.com/gabrielchua/status/2131479019971555620">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="assets/gifs/505.gif" width="100%" alt="A 3D dance MV with GPT-6.3 Astra and Tripo"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">A 3D dance MV with GPT-6.3 Astra and Tripo</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.4k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.6k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ Video</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.md">See all 27 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.md">See all 28 →</a></b></p>
 
 <div align="right"><a href="#-contents">↑ Back to contents</a></div>
 
@@ -1188,7 +1201,8 @@ All works belong to their creators. This repository only indexes them, keeping s
 
 ## 📰 News
 
+- **2026-12-17**: +41 live works and +10 video demos. 
 - **2026-12-16**: +51 live works and +20 video demos. 
-- **2026-12-15**: +42 live works and +10 video demos. 
-- **2026-12-14**: +60 live works and +20 video demos. 
+- **2026-12-15**: +41 live works and +10 video demos. 
+- **2026-12-14**: +59 live works and +20 video demos. 
 - **2026-12-13**: First release — 193 live works + 132 video demos, each with a GIF preview.

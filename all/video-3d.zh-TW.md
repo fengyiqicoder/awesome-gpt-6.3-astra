@@ -1,4 +1,4 @@
-# 🧊 3D 與模擬 · 全部 51 個
+# 🧊 3D 與模擬 · 全部 56 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · **繁體中文** · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · [Русский](video-3d.ru.md)
 
@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="../assets/gifs/120.gif" width="100%" alt="Unreal、fal 和 Blender 搭配，12 小時做出來的作品早期預覽。"></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Unreal、fal 和 Blender 搭配，12 小時做出來的作品早期預覽。</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.6k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.7k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="../assets/gifs/122.gif" width="100%" alt="在 Blender 裡復原 1966 年毀於大火的 Sutro Baths：幾乎沒有影像留存，它找來歷史建築圖紙和幾百張老照片來還原。"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">在 Blender 裡復原 1966 年毀於大火的 Sutro Baths：幾乎沒有影像留存，它找來歷史建築圖紙和幾百張老照片來還原。</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.3k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.4k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -43,21 +43,21 @@
 <td width="33%" valign="top">
 <a href="https://x.com/studio_yebisu/status/2131579293029597259"><img src="../assets/gifs/136.gif" width="100%" alt="用 C++ 做的影片：沒有任何實拍素材，約 1 小時 7 分鐘，19 個鏡頭共約 3240 萬面。"></a><br>
 <b><a href="https://x.com/studio_yebisu/status/2131579293029597259">用 C++ 做的影片：沒有任何實拍素材，約 1 小時 7 分鐘，19 個鏡頭共約 3240 萬面。</a></b><br>
-<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 5.4k · <a href="https://x.com/studio_yebisu/status/2131579293029597259">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 5.5k · <a href="https://x.com/studio_yebisu/status/2131579293029597259">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="../assets/gifs/139.gif" width="100%" alt="用程式碼復刻《蜘蛛人：無家日》的經典一幕：3D 模型、角色動畫、燈光、材質和運鏡。"></a><br>
-<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">用程式碼復刻《蜘蛛人：無家日》的經典一幕：3D 模型、角色動畫、燈光、材質和運鏡。</a></b><br>
-<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ 影片</a></sub><br>
+<a href="https://x.com/nacho_gorriti_/status/2132145783101325801"><img src="../assets/gifs/583.gif" width="100%" alt="重建馬德普拉塔消失的海濱長廊"></a><br>
+<b><a href="https://x.com/nacho_gorriti_/status/2132145783101325801">重建馬德普拉塔消失的海濱長廊</a></b><br>
+<sub>🆕 · <a href="https://x.com/nacho_gorriti_">@nacho_gorriti_</a> · ♥ 4.2k · <a href="https://x.com/nacho_gorriti_/status/2132145783101325801">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/pter/status/2131511624758669562"><img src="../assets/gifs/140.gif" width="100%" alt="花一週做的擬真海洋模擬器：5 萬多個物種，各有記憶、內部解剖結構和生命週期；可以操控任何物種，世界裡 1 小時等於 1 個月。"></a><br>
-<b><a href="https://x.com/pter/status/2131511624758669562">花一週做的擬真海洋模擬器：5 萬多個物種，各有記憶、內部解剖結構和生命週期；可以操控任何物種，世界裡 1 小時等於 1 個月。</a></b><br>
-<sub><a href="https://x.com/pter">@pter</a> · ♥ 2.9k · <a href="https://x.com/pter/status/2131511624758669562">▶ 影片</a></sub><br>
+<a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="../assets/gifs/139.gif" width="100%" alt="用程式碼復刻《蜘蛛人：無家日》的經典一幕：3D 模型、角色動畫、燈光、材質和運鏡。"></a><br>
+<b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">用程式碼復刻《蜘蛛人：無家日》的經典一幕：3D 模型、角色動畫、燈光、材質和運鏡。</a></b><br>
+<sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -69,6 +69,12 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/pter/status/2131511624758669562"><img src="../assets/gifs/140.gif" width="100%" alt="花一週做的擬真海洋模擬器：5 萬多個物種，各有記憶、內部解剖結構和生命週期；可以操控任何物種，世界裡 1 小時等於 1 個月。"></a><br>
+<b><a href="https://x.com/pter/status/2131511624758669562">花一週做的擬真海洋模擬器：5 萬多個物種，各有記憶、內部解剖結構和生命週期；可以操控任何物種，世界裡 1 小時等於 1 個月。</a></b><br>
+<sub><a href="https://x.com/pter">@pter</a> · ♥ 2.9k · <a href="https://x.com/pter/status/2131511624758669562">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/kabumaru555/status/2131780222253236361"><img src="../assets/gifs/321.gif" width="100%" alt="用 18 年前的 MikuMikuDance 做的舞蹈"></a><br>
 <b><a href="https://x.com/kabumaru555/status/2131780222253236361">用 18 年前的 MikuMikuDance 做的舞蹈</a></b><br>
 <sub><a href="https://x.com/kabumaru555">@kabumaru555</a> · ♥ 2.7k · <a href="https://x.com/kabumaru555/status/2131780222253236361">▶ 影片</a></sub><br>
@@ -77,17 +83,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gokayfem/status/2131692150463271202"><img src="../assets/gifs/164.gif" width="100%" alt="整個場景只是一個數學函數。"></a><br>
 <b><a href="https://x.com/gokayfem/status/2131692150463271202">整個場景只是一個數學函數。</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.6k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/goodside/status/2132004419512549836"><img src="../assets/gifs/376.gif" width="100%" alt="用機器碼逐位元組寫成的 16 KiB 展示作品"></a><br>
-<b><a href="https://x.com/goodside/status/2132004419512549836">用機器碼逐位元組寫成的 16 KiB 展示作品</a></b><br>
-<sub>🆕 · <a href="https://x.com/goodside">@goodside</a> · ♥ 2.6k · <a href="https://x.com/goodside/status/2132004419512549836">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 2.7k · <a href="https://x.com/gokayfem/status/2131692150463271202">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/goodside/status/2132004419512549836"><img src="../assets/gifs/376.gif" width="100%" alt="用機器碼逐位元組寫成的 16 KiB 展示作品"></a><br>
+<b><a href="https://x.com/goodside/status/2132004419512549836">用機器碼逐位元組寫成的 16 KiB 展示作品</a></b><br>
+<sub><a href="https://x.com/goodside">@goodside</a> · ♥ 2.6k · <a href="https://x.com/goodside/status/2132004419512549836">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/ghosttyped/status/2131543893795639654"><img src="../assets/gifs/269.gif" width="100%" alt="把照片變成低多邊形 3D 模型"></a><br>
 <b><a href="https://x.com/ghosttyped/status/2131543893795639654">把照片變成低多邊形 3D 模型</a></b><br>
@@ -97,17 +103,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/max7dev/status/2131820088084906209"><img src="../assets/gifs/375.gif" width="100%" alt="建構在 Three.js 之上的自製引擎"></a><br>
 <b><a href="https://x.com/max7dev/status/2131820088084906209">建構在 Three.js 之上的自製引擎</a></b><br>
-<sub>🆕 · <a href="https://x.com/max7dev">@max7dev</a> · ♥ 2.5k · <a href="https://x.com/max7dev/status/2131820088084906209">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/max7dev">@max7dev</a> · ♥ 2.5k · <a href="https://x.com/max7dev/status/2131820088084906209">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Khazix0918/status/2131536108823662964"><img src="../assets/gifs/132.gif" width="100%" alt="兩個小時用 Blender 做出《流浪地球 2》裡的太空電梯特效。"></a><br>
 <b><a href="https://x.com/Khazix0918/status/2131536108823662964">兩個小時用 Blender 做出《流浪地球 2》裡的太空電梯特效。</a></b><br>
 <sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 2.4k · <a href="https://x.com/Khazix0918/status/2131536108823662964">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2131605814012154240"><img src="../assets/gifs/150.gif" width="100%" alt="給它一個 Zillow 房源連結，要一段帶旁白的看房影片：它能把 2D 平面圖正確擺成空間，旁白和畫面對得上，還會自己回看、發現錯誤再改 3D 渲染。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2131605814012154240">給它一個 Zillow 房源連結，要一段帶旁白的看房影片：它能把 2D 平面圖正確擺成空間，旁白和畫面對得上，還會自己回看、發現錯誤再改 3D 渲染。</a></b><br>
@@ -120,44 +126,58 @@
 <sub><a href="https://x.com/0interestrates">@0interestrates</a> · ♥ 2.4k · <a href="https://x.com/0interestrates/status/2131570192144908325">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ambertanuki/status/2132579171742429257"><img src="../assets/gifs/497.gif" width="100%" alt="完全用 Blender 製作的場景"></a><br>
 <b><a href="https://x.com/ambertanuki/status/2132579171742429257">完全用 Blender 製作的場景</a></b><br>
 <sub>🆕 · <a href="https://x.com/ambertanuki">@ambertanuki</a> · ♥ 2.3k · <a href="https://x.com/ambertanuki/status/2132579171742429257">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/M8Mateusz/status/2132105563907526925"><img src="../assets/gifs/586.gif" width="100%" alt="在 Rhino 中建模的公寓掃描"></a><br>
+<b><a href="https://x.com/M8Mateusz/status/2132105563907526925">在 Rhino 中建模的公寓掃描</a></b><br>
+<sub>🆕 · <a href="https://x.com/M8Mateusz">@M8Mateusz</a> · ♥ 2.3k · <a href="https://x.com/M8Mateusz/status/2132105563907526925">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="在 Unreal Engine 裡重建 Deckard 的公寓"></a><br>
 <b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">在 Unreal Engine 裡重建 Deckard 的公寓</a></b><br>
 <sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2131845061910372816">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="1 天做出的電影感技術展示"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">1 天做出的電影感技術展示</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。"></a><br>
-<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。</a></b><br>
-<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.9k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 影片</a></sub><br>
+<a href="https://x.com/kiaran_ritchie/status/2132892169233158294"><img src="../assets/gifs/578.gif" width="100%" alt="Astra 6.3 製作關鍵影格動畫"></a><br>
+<b><a href="https://x.com/kiaran_ritchie/status/2132892169233158294">Astra 6.3 製作關鍵影格動畫</a></b><br>
+<sub>🆕 · <a href="https://x.com/kiaran_ritchie">@kiaran_ritchie</a> · ♥ 1.9k · <a href="https://x.com/kiaran_ritchie/status/2132892169233158294">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/norio/status/2132485780388073814"><img src="../assets/gifs/459.gif" width="100%" alt="用 three.js 在 38 分鐘內做出的鎌倉高校前平交道"></a><br>
 <b><a href="https://x.com/norio/status/2132485780388073814">用 three.js 在 38 分鐘內做出的鎌倉高校前平交道</a></b><br>
 <sub>🆕 · <a href="https://x.com/norio">@norio</a> · ♥ 1.9k · <a href="https://x.com/norio/status/2132485780388073814">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。"></a><br>
+<b><a href="https://x.com/aurai_aiart/status/2131555404312420671">讓它做一座廢墟都市，重做三次、超高檔，也沒碰到 5 小時用量上限。</a></b><br>
+<sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.9k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/bnj/status/2132532471740924199"><img src="../assets/gifs/499.gif" width="100%" alt="《三體》裡的地下掩體世界"></a><br>
 <b><a href="https://x.com/bnj/status/2132532471740924199">《三體》裡的地下掩體世界</a></b><br>
-<sub>🆕 · <a href="https://x.com/bnj">@bnj</a> · ♥ 1.6k · <a href="https://x.com/bnj/status/2132532471740924199">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/bnj">@bnj</a> · ♥ 1.7k · <a href="https://x.com/bnj/status/2132532471740924199">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -175,19 +195,25 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Melothemyth777/status/2131670599596650608"><img src="../assets/gifs/173.gif" width="100%" alt="只給一句提示詞「先從造出法拉利 458 Italia 的 V8 引擎開始」，2 小時 11 分鐘後交回這支法拉利影片。"></a><br>
-<b><a href="https://x.com/Melothemyth777/status/2131670599596650608">只給一句提示詞「先從造出法拉利 458 Italia 的 V8 引擎開始」，2 小時 11 分鐘後交回這支法拉利影片。</a></b><br>
-<sub><a href="https://x.com/Melothemyth777">@Melothemyth777</a> · ♥ 1.4k · <a href="https://x.com/Melothemyth777/status/2131670599596650608">▶ 影片</a></sub><br>
+<a href="https://x.com/ChrisGPT/status/2133020660733460905"><img src="../assets/gifs/533.gif" width="100%" alt="用 Three.js 重建的《要塞英雄》片段"></a><br>
+<b><a href="https://x.com/ChrisGPT/status/2133020660733460905">用 Three.js 重建的《要塞英雄》片段</a></b><br>
+<sub>🆕 · <a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.6k · <a href="https://x.com/ChrisGPT/status/2133020660733460905">▶ 影片</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/Melothemyth777/status/2131670599596650608"><img src="../assets/gifs/173.gif" width="100%" alt="只給一句提示詞「先從造出法拉利 458 Italia 的 V8 引擎開始」，2 小時 11 分鐘後交回這支法拉利影片。"></a><br>
+<b><a href="https://x.com/Melothemyth777/status/2131670599596650608">只給一句提示詞「先從造出法拉利 458 Italia 的 V8 引擎開始」，2 小時 11 分鐘後交回這支法拉利影片。</a></b><br>
+<sub><a href="https://x.com/Melothemyth777">@Melothemyth777</a> · ♥ 1.5k · <a href="https://x.com/Melothemyth777/status/2131670599596650608">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dkundel/status/2131537806073684464"><img src="../assets/gifs/162.gif" width="100%" alt="一句提示詞、Persistent 模式、6 小時預算：從駕駛者視角穿過日落時分疏林的 40 秒短片，渲染器是它從零寫的。"></a><br>
 <b><a href="https://x.com/dkundel/status/2131537806073684464">一句提示詞、Persistent 模式、6 小時預算：從駕駛者視角穿過日落時分疏林的 40 秒短片，渲染器是它從零寫的。</a></b><br>
 <sub><a href="https://x.com/dkundel">@dkundel</a> · ♥ 1.4k · <a href="https://x.com/dkundel/status/2131537806073684464">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/udiWertheimer/status/2131618575257346511"><img src="../assets/gifs/167.gif" width="100%" alt="《Astra 6.3: Doomsday》：畫面下半部分全是它生成的程式碼，在 iPhone 瀏覽器裡即時執行。"></a><br>
 <b><a href="https://x.com/udiWertheimer/status/2131618575257346511">《Astra 6.3: Doomsday》：畫面下半部分全是它生成的程式碼，在 iPhone 瀏覽器裡即時執行。</a></b><br>
@@ -200,14 +226,14 @@
 <sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 1.4k · <a href="https://x.com/JaydenDavisNC/status/2131377384796618921">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131681890008441060"><img src="../assets/gifs/186.gif" width="100%" alt="把一張 Midjourney V9 的圖在 Blender 裡做成完整的動畫場景，不到 30 分鐘。"></a><br>
 <b><a href="https://x.com/maxescu/status/2131681890008441060">把一張 Midjourney V9 的圖在 Blender 裡做成完整的動畫場景，不到 30 分鐘。</a></b><br>
 <sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 1.4k · <a href="https://x.com/maxescu/status/2131681890008441060">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="《三體》水滴，一句話生成：一鏡到底從微觀紋理拉遠到人類聯合艦隊，再到水滴銳角轉向串穿整個艦隊；用了 6% 的週額度、1.5 小時。"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">《三體》水滴，一句話生成：一鏡到底從微觀紋理拉遠到人類聯合艦隊，再到水滴銳角轉向串穿整個艦隊；用了 6% 的週額度、1.5 小時。</a></b><br>
@@ -220,18 +246,18 @@
 <sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.2k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/pradeepXkapoor/status/2132203912140562936"><img src="../assets/gifs/458.gif" width="100%" alt="GPT 6.3 Astra 做的 3D 高斯潑濺"></a><br>
-<b><a href="https://x.com/pradeepXkapoor/status/2132203912140562936">GPT 6.3 Astra 做的 3D 高斯潑濺</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 1.1k · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="為短片打造的整座 3D 德州小鎮"></a><br>
 <b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">為短片打造的整座 3D 德州小鎮</a></b><br>
-<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 1.0k · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 1.1k · <a href="https://x.com/eliott__mogenet/status/2132546182865920083">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/pradeepXkapoor/status/2132203912140562936"><img src="../assets/gifs/458.gif" width="100%" alt="GPT 6.3 Astra 做的 3D 高斯潑濺"></a><br>
+<b><a href="https://x.com/pradeepXkapoor/status/2132203912140562936">GPT 6.3 Astra 做的 3D 高斯潑濺</a></b><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 1.1k · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -240,14 +266,14 @@
 <sub>🆕 · <a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 1.0k · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="讓它幹了 30 分鐘左右做出的 Blender 場景，沒給任何具體指示。"></a><br>
 <b><a href="https://x.com/Yokohara_h/status/2131779633070977345">讓它幹了 30 分鐘左右做出的 Blender 場景，沒給任何具體指示。</a></b><br>
 <sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 992 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="花 4 小時用 Blender 建模渲染的《清明上河圖》故事短片：9840 個物件、約 1.5 平方公里的場景。"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">花 4 小時用 Blender 建模渲染的《清明上河圖》故事短片：9840 個物件、約 1.5 平方公里的場景。</a></b><br>
@@ -260,18 +286,18 @@
 <sub><a href="https://x.com/skirano">@skirano</a> · ♥ 875 · <a href="https://x.com/skirano/status/2131528006225084892">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="3D 建模的鋼鐵人著裝場面"></a><br>
-<b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">3D 建模的鋼鐵人著裝場面</a></b><br>
-<sub>🆕 · <a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 844 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="3D 建模的鋼鐵人著裝場面"></a><br>
+<b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">3D 建模的鋼鐵人著裝場面</a></b><br>
+<sub><a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 849 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="作者的「城堡測試」：細節是歷來最足的一次，夜景質感很好，連渲染 24 分鐘完成。"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">作者的「城堡測試」：細節是歷來最足的一次，夜景質感很好，連渲染 24 分鐘完成。</a></b><br>
-<sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 795 · <a href="https://x.com/nemumusitocha/status/2131504258235445485">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 796 · <a href="https://x.com/nemumusitocha/status/2131504258235445485">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -280,14 +306,14 @@
 <sub><a href="https://x.com/Octoberry">@Octoberry</a> · ♥ 751 · <a href="https://x.com/Octoberry/status/2130941699446734966">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/thtbee_/status/2131487743868051797"><img src="../assets/gifs/189.gif" width="100%" alt="一次生成的 three.js 場景，用時 1 小時 23 分鐘，花費約 $9.74。"></a><br>
 <b><a href="https://x.com/thtbee_/status/2131487743868051797">一次生成的 three.js 場景，用時 1 小時 23 分鐘，花費約 $9.74。</a></b><br>
-<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 728 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 730 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jaredpalmer/status/2131558535834345569"><img src="../assets/gifs/243.gif" width="100%" alt="它一次做出來的。"></a><br>
 <b><a href="https://x.com/jaredpalmer/status/2131558535834345569">它一次做出來的。</a></b><br>
@@ -295,45 +321,53 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/FredrikGateh/status/2132859432161939688"><img src="../assets/gifs/581.gif" width="100%" alt="帶著機械狗逛蒸汽龐克城市"></a><br>
+<b><a href="https://x.com/FredrikGateh/status/2132859432161939688">帶著機械狗逛蒸汽龐克城市</a></b><br>
+<sub>🆕 · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · ♥ 618 · <a href="https://x.com/FredrikGateh/status/2132859432161939688">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/notjazii/status/2131508389771460956"><img src="../assets/gifs/172.gif" width="100%" alt="一小時做出的 three.js 太空站穿行，沒用任何外部素材或圖片。"></a><br>
 <b><a href="https://x.com/notjazii/status/2131508389771460956">一小時做出的 three.js 太空站穿行，沒用任何外部素材或圖片。</a></b><br>
-<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 594 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 595 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131869270233522260"><img src="../assets/gifs/409.gif" width="100%" alt="歐尼爾圓筒的內部"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131869270233522260">歐尼爾圓筒的內部</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 589 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 595 · <a href="https://x.com/Dr_Singularity/status/2131869270233522260">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="在 Blender 裡重建牛頓紀念堂"></a><br>
+<b><a href="https://x.com/emollick/status/2131837838727467199">在 Blender 裡重建牛頓紀念堂</a></b><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 576 · <a href="https://x.com/emollick/status/2131837838727467199">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="在 Blender 裡重建牛頓紀念堂"></a><br>
-<b><a href="https://x.com/emollick/status/2131837838727467199">在 Blender 裡重建牛頓紀念堂</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 575 · <a href="https://x.com/emollick/status/2131837838727467199">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/ChrisGPT/status/2133020660733460905"><img src="../assets/gifs/533.gif" width="100%" alt="用 Three.js 重建的《要塞英雄》片段"></a><br>
-<b><a href="https://x.com/ChrisGPT/status/2133020660733460905">用 Three.js 重建的《要塞英雄》片段</a></b><br>
-<sub>🆕 · <a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 566 · <a href="https://x.com/ChrisGPT/status/2133020660733460905">▶ 影片</a></sub><br>
+<a href="https://x.com/Yokohara_h/status/2133167525286522959"><img src="../assets/gifs/582.gif" width="100%" alt="Blender 裡的變形機器人對戰"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2133167525286522959">Blender 裡的變形機器人對戰</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 568 · <a href="https://x.com/Yokohara_h/status/2133167525286522959">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="../assets/gifs/534.gif" width="100%" alt="飯店套房的 3D 虛擬導覽"></a><br>
 <b><a href="https://x.com/HamidoAI1/status/2132739224537383337">飯店套房的 3D 虛擬導覽</a></b><br>
-<sub>🆕 · <a href="https://x.com/HamidoAI1">@HamidoAI1</a> · ♥ 510 · <a href="https://x.com/HamidoAI1/status/2132739224537383337">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/HamidoAI1">@HamidoAI1</a> · ♥ 559 · <a href="https://x.com/HamidoAI1/status/2132739224537383337">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="又一個房屋演示：沒有鏡頭特效，原生 4K 的 Blender Cycles 畫面拼成的影片。"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">又一個房屋演示：沒有鏡頭特效，原生 4K 的 Blender Cycles 畫面拼成的影片。</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 503 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="給幾張參考圖和一句提示詞，讓它用無頭模式調 Blender 寫程式碼，20 分鐘做出 30 秒的 3D 無人機穿越影片。"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131588853458755916">給幾張參考圖和一句提示詞，讓它用無頭模式調 Blender 寫程式碼，20 分鐘做出 30 秒的 3D 無人機穿越影片。</a></b><br>

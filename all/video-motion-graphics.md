@@ -1,4 +1,4 @@
-# 🎞 Motion Graphics & Promos · all 44
+# 🎞 Motion Graphics & Promos · all 47
 
 [← Back to the main list](../README.md) · **English** · [简体中文](video-motion-graphics.zh-CN.md) · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -9,21 +9,21 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <table>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="A drawing timelapse test"></a><br>
-<b><a href="https://x.com/toyxyz3/status/2131669576094249384">A drawing timelapse test</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.0k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
+<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="The most magical dark mode toggle"></a><br>
+<b><a href="https://x.com/matteodotsui/status/2131776178218561556">The most magical dark mode toggle</a></b><br>
+<sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 13.4k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="../assets/gifs/368.gif" width="100%" alt="The most magical dark mode toggle"></a><br>
-<b><a href="https://x.com/matteodotsui/status/2131776178218561556">The most magical dark mode toggle</a></b><br>
-<sub>🆕 · <a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 12.8k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ Video</a></sub><br>
+<a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="A drawing timelapse test"></a><br>
+<b><a href="https://x.com/toyxyz3/status/2131669576094249384">A drawing timelapse test</a></b><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.2k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="../assets/gifs/128.gif" width="100%" alt="Recreating One More Time from samples"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">Recreating One More Time from samples</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.5k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Video</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.7k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -31,19 +31,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/soranoumihime/status/2132034422165942634"><img src="../assets/gifs/372.gif" width="100%" alt="A legendary Dialyn animation replicated from scratch"></a><br>
 <b><a href="https://x.com/soranoumihime/status/2132034422165942634">A legendary Dialyn animation replicated from scratch</a></b><br>
-<sub>🆕 · <a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.8k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ Video</a></sub><br>
+<sub><a href="https://x.com/soranoumihime">@soranoumihime</a> · ♥ 6.8k · <a href="https://x.com/soranoumihime/status/2132034422165942634">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/ydmdv/status/2131747260471922905"><img src="../assets/gifs/370.gif" width="100%" alt="Made in Codex to mark GPT-6.3's release"></a><br>
 <b><a href="https://x.com/ydmdv/status/2131747260471922905">Made in Codex to mark GPT-6.3's release</a></b><br>
-<sub>🆕 · <a href="https://x.com/ydmdv">@ydmdv</a> · ♥ 6.1k · <a href="https://x.com/ydmdv/status/2131747260471922905">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ydmdv">@ydmdv</a> · ♥ 6.2k · <a href="https://x.com/ydmdv/status/2131747260471922905">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2131741919051137442"><img src="../assets/gifs/373.gif" width="100%" alt="Goku SSJ3 with the whole drawing process"></a><br>
 <b><a href="https://x.com/teKa088/status/2131741919051137442">Goku SSJ3 with the whole drawing process</a></b><br>
-<sub>🆕 · <a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.6k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 4.6k · <a href="https://x.com/teKa088/status/2131741919051137442">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -63,7 +63,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/just_nikhil01/status/2132100460861628887"><img src="../assets/gifs/377.gif" width="100%" alt="An Opus 5.6 launch video made with Astra 6.3"></a><br>
 <b><a href="https://x.com/just_nikhil01/status/2132100460861628887">An Opus 5.6 launch video made with Astra 6.3</a></b><br>
-<sub>🆕 · <a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
+<sub><a href="https://x.com/just_nikhil01">@just_nikhil01</a> · ♥ 3.2k · <a href="https://x.com/just_nikhil01/status/2132100460861628887">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -75,23 +75,43 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender"></a><br>
+<b><a href="https://x.com/KMkota0/status/2132877830362951779">A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.6k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/adonis_singh/status/2131578534569152544"><img src="../assets/gifs/242.gif" width="100%" alt="An edit critiqued by a second Astra"></a><br>
 <b><a href="https://x.com/adonis_singh/status/2131578534569152544">An edit critiqued by a second Astra</a></b><br>
 <sub><a href="https://x.com/adonis_singh">@adonis_singh</a> · ♥ 2.5k · <a href="https://x.com/adonis_singh/status/2131578534569152544">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender"></a><br>
-<b><a href="https://x.com/KMkota0/status/2132877830362951779">A 3D notebook from Astra 6.3, mo1, local Flux and headless Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 1.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ Video</a></sub><br>
+<a href="https://x.com/linaqruf_/status/2132550080934879609"><img src="../assets/gifs/585.gif" width="100%" alt="A Live2D body for an AI companion"></a><br>
+<b><a href="https://x.com/linaqruf_/status/2132550080934879609">A Live2D body for an AI companion</a></b><br>
+<sub>🆕 · <a href="https://x.com/linaqruf_">@linaqruf_</a> · ♥ 2.3k · <a href="https://x.com/linaqruf_/status/2132550080934879609">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/craftcapitallab/status/2132943787391615367"><img src="../assets/gifs/579.gif" width="100%" alt="A previs tool that writes video prompts"></a><br>
+<b><a href="https://x.com/craftcapitallab/status/2132943787391615367">A previs tool that writes video prompts</a></b><br>
+<sub>🆕 · <a href="https://x.com/craftcapitallab">@craftcapitallab</a> · ♥ 2.0k · <a href="https://x.com/craftcapitallab/status/2132943787391615367">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="A launch video in 26 minutes"></a><br>
+<b><a href="https://x.com/baran__robin/status/2131546810984603878">A launch video in 26 minutes</a></b><br>
+<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.7k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Video</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/baran__robin/status/2131546810984603878"><img src="../assets/gifs/161.gif" width="100%" alt="A launch video in 26 minutes"></a><br>
-<b><a href="https://x.com/baran__robin/status/2131546810984603878">A launch video in 26 minutes</a></b><br>
-<sub><a href="https://x.com/baran__robin">@baran__robin</a> · ♥ 1.7k · <a href="https://x.com/baran__robin/status/2131546810984603878">▶ Video</a></sub><br>
+<a href="https://x.com/0xBenniee/status/2133019320791998469"><img src="../assets/gifs/580.gif" width="100%" alt="An unofficial Apple ad, take two"></a><br>
+<b><a href="https://x.com/0xBenniee/status/2133019320791998469">An unofficial Apple ad, take two</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xBenniee">@0xBenniee</a> · ♥ 1.7k · <a href="https://x.com/0xBenniee/status/2133019320791998469">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -155,19 +175,25 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="VFX editing by Astra: a miniature studio in hand"></a><br>
+<b><a href="https://x.com/DotCSV/status/2132933748253409433">VFX editing by Astra: a miniature studio in hand</a></b><br>
+<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.3k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/j4kcdq/status/2131519395314925694"><img src="../assets/gifs/159.gif" width="100%" alt="Ink-wash Chinese dragon, pure code"></a><br>
 <b><a href="https://x.com/j4kcdq/status/2131519395314925694">Ink-wash Chinese dragon, pure code</a></b><br>
 <sub><a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 1.3k · <a href="https://x.com/j4kcdq/status/2131519395314925694">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/eback_4u/status/2131640071124365748"><img src="../assets/gifs/404.gif" width="100%" alt="GPT-6.3 Astra × DaVinci Resolve via MCP"></a><br>
 <b><a href="https://x.com/eback_4u/status/2131640071124365748">GPT-6.3 Astra × DaVinci Resolve via MCP</a></b><br>
-<sub>🆕 · <a href="https://x.com/eback_4u">@eback_4u</a> · ♥ 1.2k · <a href="https://x.com/eback_4u/status/2131640071124365748">▶ Video</a></sub><br>
+<sub><a href="https://x.com/eback_4u">@eback_4u</a> · ♥ 1.2k · <a href="https://x.com/eback_4u/status/2131640071124365748">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/makeryinc/status/2131618364045074517"><img src="../assets/gifs/190.gif" width="100%" alt="A loop animation from one illustration"></a><br>
 <b><a href="https://x.com/makeryinc/status/2131618364045074517">A loop animation from one illustration</a></b><br>
@@ -178,12 +204,6 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <a href="https://x.com/notjazii/status/2131490904997515461"><img src="../assets/gifs/171.gif" width="100%" alt="Motion design video for $4.36"></a><br>
 <b><a href="https://x.com/notjazii/status/2131490904997515461">Motion design video for $4.36</a></b><br>
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 1.1k · <a href="https://x.com/notjazii/status/2131490904997515461">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="VFX editing by Astra: a miniature studio in hand"></a><br>
-<b><a href="https://x.com/DotCSV/status/2132933748253409433">VFX editing by Astra: a miniature studio in hand</a></b><br>
-<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.1k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -197,13 +217,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/leonyann777/status/2131636809595850906"><img src="../assets/gifs/187.gif" width="100%" alt="A Hangzhou city promo from one sentence"></a><br>
 <b><a href="https://x.com/leonyann777/status/2131636809595850906">A Hangzhou city promo from one sentence</a></b><br>
-<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 998 · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
+<sub><a href="https://x.com/leonyann777">@leonyann777</a> · ♥ 1.0k · <a href="https://x.com/leonyann777/status/2131636809595850906">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Henrik_wes/status/2132239322615030190"><img src="../assets/gifs/457.gif" width="100%" alt="An ad one-shotted in about 10 minutes"></a><br>
 <b><a href="https://x.com/Henrik_wes/status/2132239322615030190">An ad one-shotted in about 10 minutes</a></b><br>
-<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 933 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Henrik_wes">@Henrik_wes</a> · ♥ 932 · <a href="https://x.com/Henrik_wes/status/2132239322615030190">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -211,19 +231,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="A 6.3 victory screen animation"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">A 6.3 victory screen animation</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 827 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="Fugue in D minor"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">Fugue in D minor</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 674 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Video</a></sub><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 828 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2132850601822175451"><img src="../assets/gifs/532.gif" width="100%" alt="A product motion video the creator still can't believe"></a><br>
 <b><a href="https://x.com/LexnLin/status/2132850601822175451">A product motion video the creator still can't believe</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 609 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 713 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="Fugue in D minor"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">Fugue in D minor</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 675 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -231,13 +251,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="Rush from Cowboy Bebop, reinterpreted as drum & bass"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">Rush from Cowboy Bebop, reinterpreted as drum & bass</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 581 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Video</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 589 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="A video made from whatever was on the machine"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">A video made from whatever was on the machine</a></b><br>
-<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 579 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ Video</a></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 581 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -251,13 +271,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="Fixing AI-generated anime with Astra 6.3"></a><br>
 <b><a href="https://x.com/zaramentic/status/2131673268151300293">Fixing AI-generated anime with Astra 6.3</a></b><br>
-<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 564 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ Video</a></sub><br>
+<sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 565 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="Day-one reactions video"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">Day-one reactions video</a></b><br>
-<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 516 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Video</a></sub><br>
+<sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 522 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -283,7 +303,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="Pelican riding a bike, in pure code"></a><br>
 <b><a href="https://x.com/chetaslua/status/2131480885203710069">Pelican riding a bike, in pure code</a></b><br>
-<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 385 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ Video</a></sub><br>
+<sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ Video</a></sub><br>
 
 </td>
 </tr>

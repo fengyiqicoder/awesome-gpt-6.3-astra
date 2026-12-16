@@ -35,19 +35,25 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="Uma espiada no meio do processo: um jogo de marreta em primeira pessoa"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">Uma espiada no meio do processo: um jogo de marreta em primeira pessoa</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.6k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Vídeo</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="../assets/gifs/141.gif" width="100%" alt="Um jogo em Three.js em 19 minutos"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">Um jogo em Three.js em 19 minutos</a></b><br>
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.4k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ Vídeo</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="../assets/gifs/323.gif" width="100%" alt="Um mundo aberto estilo anime em three.js"></a><br>
 <b><a href="https://x.com/EternalLink3D/status/2131878045426548948">Um mundo aberto estilo anime em three.js</a></b><br>
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ Vídeo</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="Jogo estilo GTA a partir de um prompt e um acompanhamento"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">Jogo estilo GTA a partir de um prompt e um acompanhamento</a></b><br>
@@ -60,24 +66,18 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.3k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ Vídeo</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="Uma espiada no meio do processo: um jogo de marreta em primeira pessoa"></a><br>
-<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">Uma espiada no meio do processo: um jogo de marreta em primeira pessoa</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.3k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Vídeo</a></sub><br>
-
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="Um jogo inspirado em Diablo que mistura sprites 2D e cenários 3D"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">Um jogo inspirado em Diablo que mistura sprites 2D e cenários 3D</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.1k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Vídeo</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ Vídeo</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="Um jogo inspirado em Diablo que mistura sprites 2D e cenários 3D"></a><br>
-<b><a href="https://x.com/MengTo/status/2132739210604171482">Um jogo inspirado em Diablo que mistura sprites 2D e cenários 3D</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.0k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -117,13 +117,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="Um jogo de snowboard ambientado em Montreal"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">Um jogo de snowboard ambientado em Montreal</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 878 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 879 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="Um simulador para treinar compradores da Instacart"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">Um simulador para treinar compradores da Instacart</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -131,13 +131,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="Jogabilidade de comboio no deserto estilo Mad Max"></a><br>
 <b><a href="https://x.com/kodavid/status/2131500124484653397">Jogabilidade de comboio no deserto estilo Mad Max</a></b><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 694 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Jogo de corrida estilo doce"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">Jogo de corrida estilo doce</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 676 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 680 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,13 +151,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Jogo de tiro de extração visto de cima com um roadmap de 40 páginas"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">Jogo de tiro de extração visto de cima com um roadmap de 40 páginas</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Teste Astra 6.3 × Unity"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Teste Astra 6.3 × Unity</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 594 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 597 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -191,7 +191,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="Demo de um jogo de Log Horizon na Unreal Engine"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">Demo de um jogo de Log Horizon na Unreal Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 383 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 386 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

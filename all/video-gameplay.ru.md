@@ -35,19 +35,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="Взгляд в процессе работы: игра с кувалдой от первого лица"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">Взгляд в процессе работы: игра с кувалдой от первого лица</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.6k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="../assets/gifs/141.gif" width="100%" alt="Игра на Three.js за 19 минут"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">Игра на Three.js за 19 минут</a></b><br>
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.4k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="../assets/gifs/323.gif" width="100%" alt="Открытый мир в стиле аниме на three.js"></a><br>
 <b><a href="https://x.com/EternalLink3D/status/2131878045426548948">Открытый мир в стиле аниме на three.js</a></b><br>
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="Игра в духе GTA из одного промпта и одной доработки"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">Игра в духе GTA из одного промпта и одной доработки</a></b><br>
@@ -60,24 +66,18 @@
 <sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.3k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="Взгляд в процессе работы: игра с кувалдой от первого лица"></a><br>
-<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">Взгляд в процессе работы: игра с кувалдой от первого лица</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.3k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ Видео</a></sub><br>
-
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="Игра в духе Diablo, смешивающая 2D-спрайты и 3D-сцены"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">Игра в духе Diablo, смешивающая 2D-спрайты и 3D-сцены</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.1k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="Игра в духе Diablo, смешивающая 2D-спрайты и 3D-сцены"></a><br>
-<b><a href="https://x.com/MengTo/status/2132739210604171482">Игра в духе Diablo, смешивающая 2D-спрайты и 3D-сцены</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.0k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -117,13 +117,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="Игра про сноуборд в Монреале"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">Игра про сноуборд в Монреале</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 878 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 879 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="Симулятор для обучения сборщиков заказов Instacart"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">Симулятор для обучения сборщиков заказов Instacart</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -131,13 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="Геймплей с колонной в пустоши в стиле «Безумного Макса»"></a><br>
 <b><a href="https://x.com/kodavid/status/2131500124484653397">Геймплей с колонной в пустоши в стиле «Безумного Макса»</a></b><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 694 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Гоночная игра в стиле конфет"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">Гоночная игра в стиле конфет</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 676 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 680 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,13 +151,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Тест Astra 6.3 × Unity"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Тест Astra 6.3 × Unity</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 594 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 597 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="Демо игры по Log Horizon на Unreal Engine"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">Демо игры по Log Horizon на Unreal Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 383 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 386 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

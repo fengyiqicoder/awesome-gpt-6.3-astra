@@ -35,19 +35,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="作者中途看了一眼 GPT-6.3 Astra 在做什么，发现了这个：拿着大锤到处砸的第一人称游戏，当时它还在继续做。"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">作者中途看了一眼 GPT-6.3 Astra 在做什么，发现了这个：拿着大锤到处砸的第一人称游戏，当时它还在继续做。</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.6k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="../assets/gifs/141.gif" width="100%" alt="19 分钟用 ThreeJS 做出的游戏，没有任何外部素材，全是代码。"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">19 分钟用 ThreeJS 做出的游戏，没有任何外部素材，全是代码。</a></b><br>
 <sub><a href="https://x.com/Avenoxai">@Avenoxai</a> · ♥ 2.4k · <a href="https://x.com/Avenoxai/status/2131502600424149452">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/EternalLink3D/status/2131878045426548948"><img src="../assets/gifs/323.gif" width="100%" alt="用 Astra6.3 和 threejs 花 4 小时左右做的动画风开放世界，也稍微用了些别的服务。稳定 240fps，手机上也能跑。"></a><br>
 <b><a href="https://x.com/EternalLink3D/status/2131878045426548948">用 Astra6.3 和 threejs 花 4 小时左右做的动画风开放世界，也稍微用了些别的服务。稳定 240fps，手机上也能跑。</a></b><br>
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="../assets/gifs/142.gif" width="100%" alt="GTA 风格的游戏，一句提示词加一次追问；35 个 3D 模型都是用 Python 在 Blender 里从零生成的，游戏跑在 Three.js 上。"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">GTA 风格的游戏，一句提示词加一次追问；35 个 3D 模型都是用 Python 在 Blender 里从零生成的，游戏跑在 Three.js 上。</a></b><br>
@@ -60,24 +66,18 @@
 <sub><a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 2.3k · <a href="https://x.com/Arm4x/status/2131809418475966744">▶ 视频</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="../assets/gifs/528.gif" width="100%" alt="作者中途看了一眼 GPT-6.3 Astra 在做什么，发现了这个：拿着大锤到处砸的第一人称游戏，当时它还在继续做。"></a><br>
-<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">作者中途看了一眼 GPT-6.3 Astra 在做什么，发现了这个：拿着大锤到处砸的第一人称游戏，当时它还在继续做。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.3k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 视频</a></sub><br>
-
-</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。"></a><br>
+<b><a href="https://x.com/MengTo/status/2132739210604171482">想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。</a></b><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.1k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/theo/status/2131600272317468776"><img src="../assets/gifs/148.gif" width="100%" alt="它总爱在游戏里加铃铛，作者干脆让它做一个关于铃铛的游戏，还设了定时任务每小时发一句「再多点铃铛」，于是有了 Bellmore。"></a><br>
 <b><a href="https://x.com/theo/status/2131600272317468776">它总爱在游戏里加铃铛，作者干脆让它做一个关于铃铛的游戏，还设了定时任务每小时发一句「再多点铃铛」，于是有了 Bellmore。</a></b><br>
 <sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/MengTo/status/2132739210604171482"><img src="../assets/gifs/500.gif" width="100%" alt="想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。"></a><br>
-<b><a href="https://x.com/MengTo/status/2132739210604171482">想在一款老派的类《暗黑破坏神》游戏里把 2D 精灵和 3D 场景混在一起，这是 Astra 6.3 做出来的结果。</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.0k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -117,13 +117,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KrisLachance/status/2131879754135408709"><img src="../assets/gifs/329.gif" width="100%" alt="以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。"></a><br>
 <b><a href="https://x.com/KrisLachance/status/2131879754135408709">以蒙特利尔为背景的单板滑雪游戏：从皇家山十字架出发，跳过观景台栏杆，沿 Peel 街滑下去。</a></b><br>
-<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 878 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 879 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。</a></b><br>
-<sub>🆕 · <a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -131,13 +131,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kodavid/status/2131500124484653397"><img src="../assets/gifs/188.gif" width="100%" alt="一次做成的《疯狂的麦克斯》式荒漠车队游戏画面。"></a><br>
 <b><a href="https://x.com/kodavid/status/2131500124484653397">一次做成的《疯狂的麦克斯》式荒漠车队游戏画面。</a></b><br>
-<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 694 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。</a></b><br>
-<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 676 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 680 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,13 +151,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="一句提示词做出的 3D 俯视角撤离射击游戏，另附一份 40 页的 3A 级开发路线图。"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">一句提示词做出的 3D 俯视角撤离射击游戏，另附一份 40 页的 3A 级开发路线图。</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 611 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 594 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 597 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="用 Astra 6.3 和 Unreal Engine 做的《记录的地平线》游戏演示，全是实机画面，作者重做了战斗系统，改进了所有法术。"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">用 Astra 6.3 和 Unreal Engine 做的《记录的地平线》游戏演示，全是实机画面，作者重做了战斗系统，改进了所有法术。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 383 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 386 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
