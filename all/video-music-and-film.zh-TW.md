@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="10 分鐘重現悟飯的超級賽亞人 2 變身"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">10 分鐘重現悟飯的超級賽亞人 2 變身</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -137,13 +137,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">讓它想一個年收入千萬美元的生意，並用一個不存在的產品示範：它畫了汽水罐、設計包裝、搭了商店，還做了三種語言的 108 則廣告。</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 961 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 962 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的莊子《逍遙遊》：全片用原創程式碼做三維渲染，光影、海浪、羽翼、粒子和體積雲都是自己寫的，配樂和環境音也由程式碼合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 943 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -177,13 +177,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">讓它寫了個科幻劇本《隔壁有海》，再按劇本用純程式碼製作，兩小時成片。</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">讓它展示它眼中的世界，全部從零生成，沒用 Blender 和任何音效庫。</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 影片</a></sub><br>
 
 </td>
 </tr>

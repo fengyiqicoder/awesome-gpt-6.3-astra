@@ -23,7 +23,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="Gohan's SSJ2 transformation recreated in 10 minutes"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">Gohan's SSJ2 transformation recreated in 10 minutes</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -137,13 +137,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="A $10M business demoed on a product that doesn't exist"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">A $10M business demoed on a product that doesn't exist</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 961 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 962 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Zhuangzi's Free and Easy Wandering"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">Zhuangzi's Free and Easy Wandering</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 943 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -177,13 +177,13 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, a sci-fi short"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, a sci-fi short</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="How it sees the world"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">How it sees the world</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
 
 </td>
 </tr>

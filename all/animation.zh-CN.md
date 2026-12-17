@@ -1,4 +1,4 @@
-# 🎬 动画与短片（附源码） · 全部 20 个
+# 🎬 动画与短片（附源码） · 全部 23 个
 
 [← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -37,14 +37,14 @@
 <td width="33%" valign="top">
 <a href="https://w1379.com/works/edinburgh/"><img src="../assets/gifs/537.gif" width="100%" alt="爱丁堡之花 老城 Blender 重建"></a><br>
 <b><a href="https://w1379.com/works/edinburgh/">爱丁堡之花 老城 Blender 重建</a></b><br>
-<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 1.3k · <a href="https://x.com/w1379_/status/2133134972399784318">▶ 视频</a></sub><br>
 <sub>用 GPT-6.3 Astra 在 Blender 里重建了爱丁堡老城的一段：14 个镜头共用一个可编辑的 3D 场景，配乐也是 Astra 编的。完整 3D 工程和提示词都公开。</sub><br>
 <sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">源码</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用代码重拍苹果 1984 广告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用代码重拍苹果 1984 广告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
 <sub>让 GPT 6.3 Astra MAX 重拍苹果的 1984 广告，20 分钟后成片。因为有人不信，作者又让它生成了这份技术拆解：自写的 C++ 光栅器加 Metal 渲染器、32.2 万面的人脸重建等。</sub>
 </td>
 </tr>
@@ -52,20 +52,20 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata 从原子到数据中心"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata 从原子到数据中心</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 视频</a></sub><br>
 <sub>展示它 3D 建模和视频剪辑能力的演示：镜头平滑连续地从夸克尺度一路拉到更大的东西。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="圆明三园 · 画中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">圆明三园 · 画中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
 <sub>让它复原被毁前的圆明园：它查了《圆明园四十景图》和历史资料，用 Blender 建模、Three.js 做动画，做成一段 7 分钟的漫游，从四十景走到长春园和绮春园。样片和源码都在仓库里。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">在线观看</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet 舰队飞越"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet 舰队飞越</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">原帖</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">原帖</a></sub><br>
 <sub>一个展示页：有全部模型的图库、Blender 文件下载和迭代时间线。每一艘飞船模型都是 GPT-6.3 Astra 在 Blender 里做的，再由它拼成完整场景并渲染成视频；行星用了处理过的卫星数据。</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall 51 分钟写出的科幻短片"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall 51 分钟写出的科幻短片</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 246 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 视频</a></sub><br>
 <sub>纯 JavaScript、Three.js 和 WebGL2 写出的整部科幻短片：自写渲染管线、程序化生成的行星和飞船（主舰有 7,833 个零件）、24,565 块冰屑，音乐和音效由代码合成。还附了一个 HTML 播放器，可以暂停后在 3D 里查看场景。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -94,23 +94,29 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films 六支动效短片"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films 六支动效短片</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
 <sub>作者说用它不到一小时就能做出像样的动效视频；仓库里是六支各自独立的动效习作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life 生命的代码"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life 生命的代码</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 视频</a></sub><br>
 <sub>作者让它「逆向工程生命」，这是它交出来的答案；视频里的一切都是纯代码。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper 用 ARM64 汇编写的短片"></a><br>
-<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper 用 ARM64 汇编写的短片</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 视频</a></sub><br>
-<sub>Astra 6.3 用汇编写出的一部短片：改了 3 个半小时，一个 116.5 KiB 的程序生成每一帧画面和每一个节拍。</sub>
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="八岐大蛇 松江城异闻"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">八岐大蛇 松江城异闻</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 视频</a></sub><br>
+<sub>松江出身的作者一个人做的全 CG 怪兽短片：八岐大蛇来到松江城，城里 88,914 栋建筑都用 3D 重现。网页上能看 3D 正片，也能自由航拍和在街上走。用了 Tripo3D。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper 用 ARM64 汇编写的短片"></a><br>
+<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper 用 ARM64 汇编写的短片</a></b><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 53 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 视频</a></sub><br>
+<sub>Astra 6.3 用汇编写出的一部短片：改了 3 个半小时，一个 116.5 KiB 的程序生成每一帧画面和每一个节拍。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989 年的九龙城寨 Blender 漫游"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">1989 年的九龙城寨 Blender 漫游</a></b><br>
@@ -123,6 +129,8 @@
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 视频</a></sub><br>
 <sub>一支 3 分钟的动画打斗：整场打斗都是它编排的，动作和音乐同步。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline 可以改天气的 MV"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline 可以改天气的 MV</a></b><br>
@@ -130,13 +138,25 @@
 <sub>先用 Nano Banana 3 生成的深度、法线和图层把一张图变成 3D 地图，再在里面拍了一支 MV。画面在浏览器里实时渲染，可以暂停、转镜头、一键下雨下雪。</sub><br>
 <sub><a href="https://github.com/egebese/cutline">源码</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim"><img src="../assets/gifs/597.gif" width="100%" alt="洛汗骑兵冲锋"></a><br>
+<b><a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim">洛汗骑兵冲锋</a></b><br>
+<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ 视频</a></sub><br>
+<sub>用 C++ 从零重现《指环王》里洛汗骑兵的冲锋，14 个镜头、约 48 秒，作者说不到一小时。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread 90 秒动画短片"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread 90 秒动画短片</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 17 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 19 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ 视频</a></sub><br>
 <sub>90 秒的动画短片。作者让 GPT 6.3 Astra 先做调研，避开大家都在做的千篇一律的 AI 设计，再动手；转场是看点。源码开放，可以改编。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="六境 360° 建筑短片"></a><br>
+<b><a href="https://0xmulight.github.io/liujing-360/">六境 360° 建筑短片</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 16 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 视频</a></sub><br>
+<sub>可以转动视角的全景短片，走过吉萨金字塔、长城、泰姬陵、圣家堂、哈利法塔和科隆大教堂。用 Blender 建模、UE5 渲染，近 3 天、36 轮对话。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater 8 秒钟的湖畔世界"></a><br>

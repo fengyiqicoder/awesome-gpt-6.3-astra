@@ -23,7 +23,7 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="Gohans SSJ2-Verwandlung in 10 Minuten nachgebaut"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">Gohans SSJ2-Verwandlung in 10 Minuten nachgebaut</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -137,13 +137,13 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Ein 10-Mio.-$-Geschäft, vorgeführt an einem Produkt, das es nicht gibt"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">Ein 10-Mio.-$-Geschäft, vorgeführt an einem Produkt, das es nicht gibt</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 961 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 962 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="Zhuangzis Freies und ungebundenes Umherschweifen"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">Zhuangzis Freies und ungebundenes Umherschweifen</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 943 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -177,13 +177,13 @@ Die Creator haben ein Video, aber keinen Link geteilt. Klick auf die Vorschau f�
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, ein Sci-Fi-Kurzfilm"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, ein Sci-Fi-Kurzfilm</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Wie es die Welt sieht"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Wie es die Welt sieht</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
 
 </td>
 </tr>

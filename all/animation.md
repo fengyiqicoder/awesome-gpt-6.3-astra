@@ -1,4 +1,4 @@
-# 🎬 Animation & Film (with source) · all 20
+# 🎬 Animation & Film (with source) · all 23
 
 [← Back to the main list](../README.md) · **English** · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -37,14 +37,14 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://w1379.com/works/edinburgh/"><img src="../assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
 <b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
-<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 1.3k · <a href="https://x.com/w1379_/status/2133134972399784318">▶ Video</a></sub><br>
 <sub>Part of Edinburgh's Old Town rebuilt in Blender with GPT-6.3 Astra: 14 shots from one editable 3D scene, with music arranged by Astra too. The full 3D project and the original prompt are public.</sub><br>
 <sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">Source</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>Apple's 1984 ad remade by GPT 6.3 Astra MAX in 20 minutes. Because people doubted it, the creator had the model write this technical breakdown: a custom C++ rasterizer and Metal renderer, a 322k-polygon face reconstruction and more.</sub>
 </td>
 </tr>
@@ -52,20 +52,20 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
 <sub>A demonstration of Astra's 3D modelling and video editing: one smooth, continuous camera move that starts at the quark level and pulls out into something much bigger.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: A Walk Through the Paintings"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: A Walk Through the Paintings</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
 <sub>A reconstruction of the Old Summer Palace before it was destroyed. Astra studied the Forty Scenes album and historical sources, modeled in Blender and animated with Three.js to make a 7-minute tour. Footage and source are in the repo.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
 <sub>A site with a gallery of all the models, downloads of the Blender files and a timeline of the iterations. Every ship model was created by GPT-6.3 Astra in Blender, then assembled into a full scene that it rendered into the video. The planet uses some transformed satellite data.</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Video</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 246 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ Video</a></sub><br>
 <sub>An entire sci-fi film coded in 51 minutes in pure JavaScript, Three.js and WebGL2: a custom rendering pipeline, procedurally generated planets and spaceships (7,833 parts on the main ship), 24,565 ice fragments, and music and sound synthesized from code. An HTML player lets you pause and explore the scene in 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -94,23 +94,29 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
 <sub>The creator says you can make good motion videos in under an hour with it. The repo holds six independent motion design studies.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="../assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Video</a></sub><br>
 <sub>The creator asked GPT Astra 6.3 to reverse-engineer life, and this is its attempt at the code of life. Everything in the video is pure code.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
-<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 52 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Video</a></sub><br>
-<sub>A film Astra 6.3 coded in assembly. 3½ hours of edits; one 116.5 KiB program generates every frame and every beat.</sub>
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: A Matsue Castle Tale"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: A Matsue Castle Tale</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Video</a></sub><br>
+<sub>A solo full-CG monster film by a creator from Matsue: Yamata no Orochi comes to Matsue Castle, with 88,914 of the city's buildings recreated in 3D. On the site you can watch it in 3D, fly freely or walk the streets. Tripo3D was also used.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
+<b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 53 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Video</a></sub><br>
+<sub>A film Astra 6.3 coded in assembly. 3½ hours of edits; one 116.5 KiB program generates every frame and every beat.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — a Blender walkthrough"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — a Blender walkthrough</a></b><br>
@@ -123,6 +129,8 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Video</a></sub><br>
 <sub>A 3-minute anime duel. Astra choreographed the entire fight and synchronized the movement with the music.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -130,13 +138,25 @@ The main page shows at most the top 24 posts with 100+ likes; this page has ever
 <sub>Depth, normals and layers from Nano Banana 3 turn a single image into a 3D map, and a music video is shot inside it. It renders live in the browser, so you can pause, move the camera and make it rain.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">Source</a></sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim"><img src="../assets/gifs/597.gif" width="100%" alt="The Ride of the Rohirrim"></a><br>
+<b><a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim">The Ride of the Rohirrim</a></b><br>
+<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ Video</a></sub><br>
+<sub>The Rohirrim charge from The Lord of the Rings recreated from scratch in C++: 14 shots, about 48 seconds. The creator says it took under an hour.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
-<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 17 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 19 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Video</a></sub><br>
 <sub>A 90-second animated short. The creator asked GPT 6.3 Astra to research first and avoid the repetitive AI designs everyone makes. Watch the transitions; the repo is open to remix.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: a 360° Architecture Film"></a><br>
+<b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: a 360° Architecture Film</a></b><br>
+<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 16 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Video</a></sub><br>
+<sub>A panoramic film you can look around in, visiting the Giza pyramids, the Great Wall, the Taj Mahal, the Sagrada Família, the Burj Khalifa and Cologne Cathedral. Modeled in Blender and rendered in UE5 over about 3 days and 36 rounds of chat.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>

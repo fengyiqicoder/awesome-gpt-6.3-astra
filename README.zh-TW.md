@@ -5,8 +5,8 @@
 <h3>用 GPT-6.3 Astra 做出來、能直接打開玩的東西</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/線上作品-382-6b4eff)](#-遊戲)
-[![Demos](https://img.shields.io/badge/影片展示-192-ff7a59)](#-影片展示)
+[![Works](https://img.shields.io/badge/線上作品-411-6b4eff)](#-遊戲)
+[![Demos](https://img.shields.io/badge/影片展示-201-ff7a59)](#-影片展示)
 [![Links checked](https://img.shields.io/badge/連結實測-2026--12--17-2ea44f)](#-投稿)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
@@ -16,13 +16,13 @@
 
 </div>
 
-382 個能直接打開的作品 + 192 個影片展示，都是用 GPT-6.3 Astra 做的，連結 2026-12-17 實測過。覺得有用就按個 ⭐。
+411 個能直接打開的作品 + 201 個影片展示，都是用 GPT-6.3 Astra 做的，連結 2026-12-17 實測過。覺得有用就按個 ⭐。
 
 
 
 ## 📑 目錄
 
-[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 190 · [🌍 3D 世界與場景](#-3d-世界與場景) 107 · [🧰 網頁與工具](#-網頁與工具) 65 · [🎬 動畫與短片](#-動畫與短片) 20 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 47 · [📚 講解與科普](#-講解與科普) 32 · [🧊 3D 與模擬](#-3d-與模擬) 56 · [🕹 遊戲實機](#-遊戲實機) 29 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 28 · [🤝 投稿](#-投稿)
+[⭐ 最受歡迎](#-最受歡迎) · [🆕 最新](#-最新) · [🎮 遊戲](#-遊戲) 200 · [🌍 3D 世界與場景](#-3d-世界與場景) 116 · [🧰 網頁與工具](#-網頁與工具) 72 · [🎬 動畫與短片](#-動畫與短片) 23 · [🎞 動態設計與宣傳片](#-動態設計與宣傳片) 47 · [📚 講解與科普](#-講解與科普) 36 · [🧊 3D 與模擬](#-3d-與模擬) 59 · [🕹 遊戲實機](#-遊戲實機) 31 · [🎵 音樂、MV 與短片](#-音樂mv-與短片) 28 · [🤝 投稿](#-投稿)
 
 ## ⭐ 最受歡迎
 
@@ -63,7 +63,7 @@
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="assets/gifs/092.gif" width="100%" alt="BLACK RAIN 暴雨中的殭屍城"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">BLACK RAIN 暴雨中的殭屍城</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.7k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.8k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
 <sub>50 分鐘做完，用了 $200 Pro 方案 2% 的額度：暴風雨中的歐洲戰損城市、燃燒的車輛、體積霧、即時反射和成群殭屍。它寫 Python 腳本在 Blender 裡生成了 80 個原創模型（759,212 個三角面），雷聲是即時合成的，整個遊戲 9.86 MB。</sub>
 </td>
 </tr>
@@ -110,7 +110,7 @@
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="assets/gifs/092.gif" width="100%" alt="BLACK RAIN 暴雨中的殭屍城"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">BLACK RAIN 暴雨中的殭屍城</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.7k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.8k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
 <sub>50 分鐘做完，用了 $200 Pro 方案 2% 的額度：暴風雨中的歐洲戰損城市、燃燒的車輛、體積霧、即時反射和成群殭屍。它寫 Python 腳本在 Blender 裡生成了 80 個原創模型（759,212 個三角面），雷聲是即時合成的，整個遊戲 9.86 MB。</sub>
 </td>
 </tr>
@@ -143,20 +143,20 @@
 <td width="33%" valign="top">
 <a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site"><img src="assets/gifs/092.gif" width="100%" alt="BLACK RAIN 暴雨中的殭屍城"></a><br>
 <b><a href="https://blackrain-last-district-7gz.tokengremlin.chatgpt.site">BLACK RAIN 暴雨中的殭屍城</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.7k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.8k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 影片</a></sub><br>
 <sub>50 分鐘做完，用了 $200 Pro 方案 2% 的額度：暴風雨中的歐洲戰損城市、燃燒的車輛、體積霧、即時反射和成群殭屍。它寫 Python 腳本在 Blender 裡生成了 80 個原創模型（759,212 個三角面），雷聲是即時合成的，整個遊戲 9.86 MB。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
-<b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 7.9k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 影片</a></sub><br>
-<sub>兩個提示詞、1 小時 2 分鐘：先做出受 Forza Horizon 啟發的開放世界賽車遊戲，再把世界變成科技與自然共存的賽博龐克大都會。零外部素材，Three.js 和 WebGPU 寫在單一 HTML 檔裡，只用掉 $200 Pro 方案額度的 3.6%。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 7.2k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 8.1k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 影片</a></sub><br>
 <sub>作者想看看用 GPT-6.3 Astra 和 three.js 能把瀏覽器遊戲的特效推到多遠。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
+<b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.0k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 影片</a></sub><br>
+<sub>兩個提示詞、1 小時 2 分鐘：先做出受 Forza Horizon 啟發的開放世界賽車遊戲，再把世界變成科技與自然共存的賽博龐克大都會。零外部素材，Three.js 和 WebGPU 寫在單一 HTML 檔裡，只用掉 $200 Pro 方案額度的 3.6%。</sub>
 </td>
 </tr>
 <tr>
@@ -187,6 +187,20 @@
 <sub>讓它做一個海盜船互相開砲的遊戲，20 分鐘做完；沒用 Blender，只有 Three.js 程式碼。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://split82.itch.io/no-flat-ground"><img src="assets/gifs/589.gif" width="100%" alt="No Flat Ground"></a><br>
+<b><a href="https://split82.itch.io/no-flat-ground">No Flat Ground</a></b><br>
+<sub>🆕 · <a href="https://x.com/Split82">@Split82</a> · ♥ 3.0k · <a href="https://x.com/Split82/status/2133258388536701074">▶ 影片</a></sub><br>
+<sub>根據 YouTube 影片做的城市下坡單車競速：以第一人稱衝下虛構熱那亞的石階和窄巷。花了大約兩天。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://ruin-circuit.vercel.app/"><img src="assets/gifs/590.gif" width="100%" alt="Ruin Circuit"></a><br>
+<b><a href="https://ruin-circuit.vercel.app/">Ruin Circuit</a></b><br>
+<sub>🆕 · <a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 2.8k · <a href="https://x.com/chongdashu/status/2132032608813093243">▶ 影片</a></sub><br>
+<sub>一開始像普通的第一人稱射擊遊戲，接著你會坐進機甲。用 Unreal Engine 5.9、Meshy、Blender 和 ElevenLabs 製作；下載約 276 MB 後就能在瀏覽器裡玩。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://www.spawn.co/@grummz/metro-mayhem"><img src="assets/gifs/337.gif" width="100%" alt="Metro Mayhem"></a><br>
 <b><a href="https://www.spawn.co/@grummz/metro-mayhem">Metro Mayhem</a></b><br>
 <sub><a href="https://x.com/Grummz">@Grummz</a> · ♥ 2.4k · <a href="https://x.com/Grummz/status/2132241246118871444">▶ 影片</a></sub><br>
@@ -198,13 +212,19 @@
 <sub><a href="https://x.com/mindblown_ai">@mindblown_ai</a> · ♥ 2.4k · <a href="https://x.com/mindblown_ai/status/2131832153688113499">▶ 影片</a></sub><br>
 <sub>GPT 6.3 Astra 用 three.js 一次完成的方程式賽車遊戲。沒有用 Unreal，也沒有用 Blender Cycles 算圖，全部在瀏覽器中執行。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://duskward-3js.vercel.app/"><img src="assets/gifs/097.gif" width="100%" alt="Duskward: Cinder Warden Boss 戰"></a><br>
 <b><a href="https://duskward-3js.vercel.app/">Duskward: Cinder Warden Boss 戰</a></b><br>
 <sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 2.2k · <a href="https://x.com/MohammedAshraf/status/2131510340601233874">▶ 影片</a></sub><br>
 <sub>讓它把作者之前的 three.js Boss 戰再提升一個檔次：同一個 Boss、同一個假人，戰鬥、特效、鏡頭和音樂全部重做。電腦和手機瀏覽器都能玩。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — 瀏覽器開源飛行模擬"></a><br>
+<b><a href="https://github.com/felixpy/tailfin">Tailfin — 瀏覽器開源飛行模擬</a></b><br>
+<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 2.2k · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ 影片</a></sub><br>
+<sub>GPT-6.3 Astra 用 three.js WebGPU 與 TSL 打造的開源飛行模擬：即時串流真實地球的衛星地圖、地形、3D 城市與夜間燈光，322 個目的地加上搜尋功能，想飛哪就飛哪；有 Cirrus SR22T G7 與 Airbus A350-1000 兩架附真實駕駛艙的飛機、體積雲、日夜光照、風暴、7 個鏡位與拍照模式。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://fortsembly.a-miro.com/"><img src="assets/gifs/333.gif" width="100%" alt="Fortsembly · Drift Isle"></a><br>
@@ -224,28 +244,28 @@
 <td width="33%" valign="top">
 <a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
 <b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.6k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.7k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 影片</a></sub><br>
 <sub>在沙烏地南部法伊法山區開的賽車遊戲，與 Astra 一起做了約 9 小時。山形用的是真實海拔資料，手機上免下載就能玩。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — 瀏覽器開源飛行模擬"></a><br>
-<b><a href="https://github.com/felixpy/tailfin">Tailfin — 瀏覽器開源飛行模擬</a></b><br>
-<sub>🆕 · <a href="https://x.com/gofelixpy">@gofelixpy</a> · ♥ 1.5k · <a href="https://x.com/gofelixpy/status/2132500262023799267">▶ 影片</a></sub><br>
-<sub>GPT-6.3 Astra 用 three.js WebGPU 與 TSL 打造的開源飛行模擬：即時串流真實地球的衛星地圖、地形、3D 城市與夜間燈光，322 個目的地加上搜尋功能，想飛哪就飛哪；有 Cirrus SR22T G7 與 Airbus A350-1000 兩架附真實駕駛艙的飛機、體積雲、日夜光照、風暴、7 個鏡位與拍照模式。</sub>
+<a href="https://rick-and-morty-game-ten.vercel.app/"><img src="assets/gifs/600.gif" width="100%" alt="The Garage，Rick and Morty 同人遊戲"></a><br>
+<b><a href="https://rick-and-morty-game-ten.vercel.app/">The Garage，Rick and Morty 同人遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/konstipaulus">@konstipaulus</a> · ♥ 1.7k · <a href="https://x.com/konstipaulus/status/2133218342785720624">▶ 影片</a></sub><br>
+<sub>2 天做出的開放世界 Rick and Morty 同人遊戲：探索整棟 Smith 家、開傳送門、在不同次元間穿梭。所有模型、貼圖和音效都是生成的。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/gifs/004.gif" width="100%" alt="Paris Métro 巴黎地鐵模擬器"></a><br>
-<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro 巴黎地鐵模擬器</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 影片</a></sub><br>
-<sub>1:1 的巴黎地鐵模擬，接了即時資料，可以當乘客，也可以自己開車；用 persistent 模式幾乎一次做成。</sub>
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
 <b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
 <sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ 影片</a></sub><br>
 <sub>摺起手中的紙地圖，城市也跟著摺：相距 45.72 公尺的兩個屋頂會縮到 2.6 公尺。跳過去再攤開，就到了河對岸，只為送一個包裹。整個遊戲是一個 8.47 MB 的 HTML 檔。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/gifs/004.gif" width="100%" alt="Paris Métro 巴黎地鐵模擬器"></a><br>
+<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro 巴黎地鐵模擬器</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 影片</a></sub><br>
+<sub>1:1 的巴黎地鐵模擬，接了即時資料，可以當乘客，也可以自己開車；用 persistent 模式幾乎一次做成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/breakwater"><img src="assets/gifs/098.gif" width="100%" alt="Breakwater 18 分鐘做的 FPS"></a><br>
@@ -260,29 +280,9 @@
 <sub>作者的固定測試：車頂綁著梯子的 1996 年 Uno Mille。Fable 5.2 那版 603 KB，Astra 這版只有 174 KB；單一 HTML、不用引擎，連 1.0 引擎的轟鳴和配樂都出自程式碼。</sub>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://sites.uravation.com/shibuya-afterglow/"><img src="assets/gifs/283.gif" width="100%" alt="Shibuya AFTERGLOW"></a><br>
-<b><a href="https://sites.uravation.com/shibuya-afterglow/">Shibuya AFTERGLOW</a></b><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 1.3k · <a href="https://x.com/SuguruKun_ai/status/2131953259095204072">▶ 影片</a></sub><br>
-<sub>以澀谷為舞台的 GTA 風格遊戲，在持續模式下只下一次提示詞、放著跑約 6 小時完成。雨後的夜晚，約 13 公里道路、200 多輛車、約 1,800 名行人。車輛會撞凹、可以換車，還有追逐任務。建築、車輛與人物是用 Blender 製作的約 500 個 3D 模型。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://rain-in-the-rice-valley.cheekycress64.chatgpt.site/"><img src="assets/gifs/536.gif" width="100%" alt="Rain in the Rice Valley"></a><br>
-<b><a href="https://rain-in-the-rice-valley.cheekycress64.chatgpt.site/">Rain in the Rice Valley</a></b><br>
-<sub>🆕 · <a href="https://x.com/Alokkolala">@Alokkolala</a> · ♥ 1.3k · <a href="https://x.com/Alokkolala/status/2132355877118349410">▶ 影片</a></sub><br>
-<sub>雨中的日本鄉間，可以走過稻田與繡球花。作者說只給了 Astra 6.3 一句簡單的提示詞。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://action-3d.cheekygleam4096.chatgpt.site/"><img src="assets/gifs/250.gif" width="100%" alt="BREAK"></a><br>
-<b><a href="https://action-3d.cheekygleam4096.chatgpt.site/">BREAK</a></b><br>
-<sub><a href="https://x.com/ice_n_game">@ice_n_game</a> · ♥ 1.2k · <a href="https://x.com/ice_n_game/status/2131776728871887106">▶ 影片</a></sub><br>
-<sub>作者說 Astra 6.3 很容易理解需求，做得也快。遊戲跑起來很流暢。</sub>
-</td>
-</tr>
 </table>
 
-<p align="center"><b><a href="all/games.zh-TW.md">查看全部 190 個 →</a></b></p>
+<p align="center"><b><a href="all/games.zh-TW.md">查看全部 200 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -312,6 +312,13 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://nim442.github.io/cdmx-eagle/"><img src="assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
+<b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
+<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 3.7k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 影片</a></sub><br>
+<sub>作者去了一趟墨西哥城，想看看它還是湖上阿茲特克城市時的模樣，於是讓 Astra 6.3 做了一款化身老鷹飛越全城的遊戲。沒用 three.js，只用 WebGPU，持續模式跑了 48 小時。程式碼與提示詞皆開源。</sub><br>
+<sub><a href="https://github.com/nim442/cdmx-eagle">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://bustan-al-naseem.n200n.chatgpt.site"><img src="assets/gifs/332.gif" width="100%" alt="Bustan Al-Naseem · The Grand Conservatory"></a><br>
 <b><a href="https://bustan-al-naseem.n200n.chatgpt.site">Bustan Al-Naseem · The Grand Conservatory</a></b><br>
 <sub><a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 3.7k · <a href="https://x.com/NawafAi_/status/2131899404621922799">▶ 影片</a></sub><br>
@@ -320,23 +327,16 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/rehan/sierra-water"><img src="assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
 <b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
-<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.1k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.6k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 影片</a></sub><br>
 <sub>瀏覽器裡的河流與湖水模擬。作者說 GPT 6.3 連續跑了 72 小時，一邊研究流體力學論文，一邊把它實作出來。開源。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://playkoharu.online"><img src="assets/gifs/237.gif" width="100%" alt="Koharu Village 瀏覽器裡的日本小村"></a><br>
 <b><a href="https://playkoharu.online">Koharu Village 瀏覽器裡的日本小村</a></b><br>
 <sub><a href="https://x.com/paarangatrai">@paarangatrai</a> · ♥ 2.8k · <a href="https://x.com/paarangatrai/status/2131505196941680846">原文</a></sub><br>
 <sub>它一次做出來的 3D 日本村莊，直接在瀏覽器裡逛。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://nim442.github.io/cdmx-eagle/"><img src="assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
-<b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
-<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 2.6k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 影片</a></sub><br>
-<sub>作者去了一趟墨西哥城，想看看它還是湖上阿茲特克城市時的模樣，於是讓 Astra 6.3 做了一款化身老鷹飛越全城的遊戲。沒用 three.js，只用 WebGPU，持續模式跑了 48 小時。程式碼與提示詞皆開源。</sub><br>
-<sub><a href="https://github.com/nim442/cdmx-eagle">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://tools.oyasumi-gamedev.com/rokehan/"><img src="assets/gifs/279.gif" width="100%" alt="Dokodemo Location Scout：整個地球"></a><br>
@@ -399,19 +399,19 @@
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 982 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 983 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 影片</a></sub><br>
 <sub>從台灣日月潭回程途中用 gpt-6.3 astra 做的。透過 WebGPU 在瀏覽器中即時執行。可以開聲音、讓天下雨、待到日落。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
 <b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
-<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 933 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 940 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 影片</a></sub><br>
 <sub>作者說 Astra 6.3 單獨用就不錯，搭配 Nano Banana 更是驚人：請看玫瑰田的差別。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="assets/gifs/103.gif" width="100%" alt="風暴海裡的新哥德塔城 shader"></a><br>
 <b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">風暴海裡的新哥德塔城 shader</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 904 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 906 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 影片</a></sub><br>
 <sub>整整一年後用同樣兩句提示詞再跑一次：「做一個能在 twigl 裡執行的 shader，無限延伸、半淹在風暴大海裡的新哥德式塔樓之城」，然後「再做好一點」。Persistent 模式。</sub>
 </td>
 </tr>
@@ -425,13 +425,13 @@
 <td width="33%" valign="top">
 <a href="https://alive2007.pedrofranceschi.com"><img src="assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
 <b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 861 · <a href="https://x.com/pedroh96/status/2132226446513012737">原文</a></sub><br>
+<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 863 · <a href="https://x.com/pedroh96/status/2132226446513012737">原文</a></sub><br>
 <sub>請 GPT 6.3 Astra 重現 Daft Punk 的 Alive 2007 演唱會。它在 Persistent 模式下花了 12 小時研究巡演影片，用 Three.js 重建整場燈光秀。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://london-on-foot.tillythecoder.chatgpt.site/"><img src="assets/gifs/561.gif" width="100%" alt="London on Foot"></a><br>
 <b><a href="https://london-on-foot.tillythecoder.chatgpt.site/">London on Foot</a></b><br>
-<sub>🆕 · <a href="https://x.com/tillythecoder">@tillythecoder</a> · ♥ 848 · <a href="https://x.com/tillythecoder/status/2131866180247818506">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/tillythecoder">@tillythecoder</a> · ♥ 849 · <a href="https://x.com/tillythecoder/status/2131866180247818506">▶ 影片</a></sub><br>
 <sub>可以步行的倫敦，從西敏橋出發。作者說它連地鐵手扶梯旁的廣告都放上了。</sub>
 </td>
 </tr>
@@ -445,7 +445,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/nanameru-dev/ocean-waves-cpp"><img src="assets/gifs/261.gif" width="100%" alt="Ocean Waves"></a><br>
 <b><a href="https://github.com/nanameru-dev/ocean-waves-cpp">Ocean Waves</a></b><br>
-<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 713 · <a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/taiyo_ai_gakuse">@taiyo_ai_gakuse</a> · ♥ 714 · <a href="https://x.com/taiyo_ai_gakuse/status/2131679502229282925">▶ 影片</a></sub><br>
 <sub>GPT 6.3 Astra 在 Mac 上用 C++ 和 Metal 做出的海浪，以允許商用的開源方式釋出。</sub>
 </td>
 <td width="33%" valign="top">
@@ -457,7 +457,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 107 個 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.zh-TW.md">查看全部 116 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -486,11 +486,26 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES 版 BX3D Engine"></a><br>
+<b><a href="https://www.bxfoundry.com/bx3d/">NES 版 BX3D Engine</a></b><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 5.8k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 影片</a></sub><br>
+<sub>一款實驗性的 NES 3D 引擎原型，不靠 3D 加速就能在原版硬體（MMC5）上執行。可以顯示 3D 物件，也能撐起一款 Mario 64 風格的平台遊戲。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://humanoit.dev/"><img src="assets/gifs/588.gif" width="100%" alt="Humanoit"></a><br>
+<b><a href="https://humanoit.dev/">Humanoit</a></b><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 5.4k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 影片</a></sub><br>
+<sub>在瀏覽器裡用的 3D 角色編輯器：解剖結構、布料、頭髮、語音驅動臉部動畫和肌肉擠壓，支援 MCP。以 MIT 授權開源；需要下載貼圖，並搭配一個 GPU 輔助程式。</sub><br>
+<sub><a href="https://github.com/azakhary/humanoit">原始碼</a> · <a href="https://velvet-centrifuge-production.up.railway.app/hands">Hands</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://luma.show/arena"><img src="assets/gifs/096.gif" width="100%" alt="Luma Arena 讓 AI 來控燈"></a><br>
 <b><a href="https://luma.show/arena">Luma Arena 讓 AI 來控燈</a></b><br>
 <sub><a href="https://x.com/julianallchin">@julianallchin</a> · ♥ 3.0k · <a href="https://x.com/julianallchin/status/2131522474248642570">▶ 影片</a></sub><br>
 <sub>一句提示詞編出來的 dubstep 燈光秀，作者說它真的懂 dubstep。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://fruup.petergostev.chatgpt.site"><img src="assets/gifs/008.gif" width="100%" alt="Fruup! 用 C++ 渲染器做配圖的品牌網站"></a><br>
 <b><a href="https://fruup.petergostev.chatgpt.site">Fruup! 用 C++ 渲染器做配圖的品牌網站</a></b><br>
@@ -503,14 +518,14 @@
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 1.9k · <a href="https://x.com/AmirMushich/status/2131825532946047164">▶ 影片</a></sub><br>
 <sub>作者說多虧 Astra 6.3，Liquid Glass 終於解決了。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://bubbbly.com/tree-qr"><img src="assets/gifs/006.gif" width="100%" alt="Merry QR 藏著 QR Code 的聖誕樹"></a><br>
 <b><a href="https://bubbbly.com/tree-qr">Merry QR 藏著 QR Code 的聖誕樹</a></b><br>
 <sub><a href="https://x.com/ann_nnng">@ann_nnng</a> · ♥ 1.9k · <a href="https://x.com/ann_nnng/status/2131592670812504109">▶ 影片</a></sub><br>
 <sub>把聖誕樹變成 QR Code 的網站，沒用 3D 檔案，只有 three.js。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://industrial-atlas.netlify.app/"><img src="assets/gifs/336.gif" width="100%" alt="下一場工業革命"></a><br>
 <b><a href="https://industrial-atlas.netlify.app/">下一場工業革命</a></b><br>
@@ -523,8 +538,6 @@
 <sub><a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ 影片</a></sub><br>
 <sub>用 three.js 把 Qwen4-35B-A3B 的架構視覺化：跟著一個 token 走過這個 LLM 的整個神經網路。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="assets/gifs/452.gif" width="100%" alt="Opensky — Skydive 的開源替代品"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky — Skydive 的開源替代品</a></b><br>
@@ -532,10 +545,12 @@
 <sub>作者用 Astra 6.3 做了 Skydive 的開源版本。支援 Mac、Windows 與 Linux，可搭配現有的 ChatGPT 訂閱、API key 或 OpenRouter 使用。</sub><br>
 <sub><a href="https://saadkamal.github.io/opensky/">Homepage</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://openpiano.net"><img src="assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
 <b><a href="https://openpiano.net">OpenPiano</a></b><br>
-<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.1k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.2k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 影片</a></sub><br>
 <sub>寫實的 three.js MIDI 鋼琴播放器。透過 MCP 接上你的 Agent，看它替你彈。作者稱讚 GPT 6.3 Astra 在 Blender 裡的表現。免費開源。</sub><br>
 <sub><a href="https://github.com/qiao/openpiano">原始碼</a></sub>
 </td>
@@ -545,8 +560,20 @@
 <sub><a href="https://x.com/janekm">@janekm</a> · ♥ 1.0k · <a href="https://x.com/janekm/status/2131509568417284606">▶ 影片</a></sub><br>
 <sub>讓 AI Agent 寫小體積演示的排行榜。Astra 6.3 交的作品只有 4091 位元組，程式碼、模型、音樂、渲染器和合成器都在裡面。</sub>
 </td>
+<td width="33%" valign="top">
+<a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="assets/gifs/591.gif" width="100%" alt="Pluck，石榴遊樂場"></a><br>
+<b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck，石榴遊樂場</a></b><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 783 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 影片</a></sub><br>
+<sub>一顆可以旋轉的逼真石榴，有 52 顆籽可以彈出來。作者說第一次做出來像 PS1 的素材，改寫提示詞後才變成這樣。</sub>
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="環遊世界（Around the World）"></a><br>
+<b><a href="https://genmon.github.io/around-the-world/">環遊世界（Around the World）</a></b><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 705 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 影片</a></sub><br>
+<sub>由 Michel Gondry 執導的 Daft Punk〈Around the World〉MV，被 Astra 6.3 變成現實：可以用麥克風對它說話、對它唱歌、放音樂給它聽。在瀏覽器中執行。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="assets/gifs/380.gif" width="100%" alt="Uravation — 跟著一隻藍蝴蝶走過 9 個場景的公司網站"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation — 跟著一隻藍蝴蝶走過 9 個場景的公司網站</a></b><br>
@@ -554,36 +581,30 @@
 <sub>作者讓搭載 GPT-6.3 Astra 的 Codex 做自家公司的網站，只給了 7 輪隨口的回饋，從開始到完成約 1 小時 20 分鐘。景色從草原、森林、海邊電車一路到黃昏；20 張圖是 Codex 自己畫的，音樂也是用程式碼演奏。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="環遊世界（Around the World）"></a><br>
-<b><a href="https://genmon.github.io/around-the-world/">環遊世界（Around the World）</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 630 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 影片</a></sub><br>
-<sub>由 Michel Gondry 執導的 Daft Punk〈Around the World〉MV，被 Astra 6.3 變成現實：可以用麥克風對它說話、對它唱歌、放音樂給它聽。在瀏覽器中執行。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · 車窗座位"></a><br>
-<b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 車窗座位</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 612 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 影片</a></sub><br>
-<sub>Astra 6.3 重現了 Michel Gondry 為 The Chemical Brothers〈Star Guitar〉拍的 MV：彷彿從火車車窗望出去，景物隨音樂出現。這個版本是生成式的。可以透過麥克風播放任何音樂，或是吹口哨、拍手。全部在瀏覽器中即時執行。</sub>
+<a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x"><img src="assets/gifs/540.gif" width="100%" alt="The Longest Second"></a><br>
+<b><a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x">The Longest Second</a></b><br>
+<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 652 · <a href="https://x.com/j4kcdq/status/2133134602428400008">原文</a></sub><br>
+<sub>把 AI 的一次回答放慢來看的互動影片，有中英文版，建議戴耳機。作者說：很難想像這只是一份簡報。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x"><img src="assets/gifs/540.gif" width="100%" alt="The Longest Second"></a><br>
-<b><a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x">The Longest Second</a></b><br>
-<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 576 · <a href="https://x.com/j4kcdq/status/2133134602428400008">原文</a></sub><br>
-<sub>把 AI 的一次回答放慢來看的互動影片，有中英文版，建議戴耳機。作者說：很難想像這只是一份簡報。</sub>
+<a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · 車窗座位"></a><br>
+<b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 車窗座位</a></b><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 614 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 影片</a></sub><br>
+<sub>Astra 6.3 重現了 Michel Gondry 為 The Chemical Brothers〈Star Guitar〉拍的 MV：彷彿從火車車窗望出去，景物隨音樂出現。這個版本是生成式的。可以透過麥克風播放任何音樂，或是吹口哨、拍手。全部在瀏覽器中即時執行。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://samg-coder.github.io/ProcThreeTree/"><img src="assets/gifs/015.gif" width="100%" alt="TreeGen Studio 程序化植被生成器"></a><br>
 <b><a href="https://samg-coder.github.io/ProcThreeTree/">TreeGen Studio 程序化植被生成器</a></b><br>
-<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 538 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/SamGCoder">@SamGCoder</a> · ♥ 539 · <a href="https://x.com/SamGCoder/status/2131571758138605893">▶ 影片</a></sub><br>
 <sub>前後約 5.5 小時做出的 Three.js 程序化植被生成器：131 個樹種、灌木花草、最多 10 萬株的森林、程序化 PBR 貼圖和可用於遊戲的 LOD，免費開源。</sub><br>
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://umeda.zizly.co/"><img src="assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — 梅田地下街導航"></a><br>
 <b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — 梅田地下街導航</a></b><br>
-<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 504 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 516 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 影片</a></sub><br>
 <sub>GPT-6.3 Astra 一直在搭建的大阪梅田地下迷宮 3D 地圖，現在加上了路線導航。網站公開，所有人都能免費使用。</sub>
 </td>
 </tr>
@@ -598,7 +619,7 @@
 <td width="33%" valign="top">
 <a href="https://jotad.cc/partido"><img src="assets/gifs/420.gif" width="100%" alt="用 AI 分析週六的足球賽"></a><br>
 <b><a href="https://jotad.cc/partido">用 AI 分析週六的足球賽</a></b><br>
-<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 479 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 481 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 影片</a></sub><br>
 <sub>週六踢球時聊到有沒有人試過 Astra，作者就拿比賽錄影來測試：用 GPT 6.3 Astra 和 pitch-replay，大約 15 分鐘就有了儀表板的雛形。</sub>
 </td>
 <td width="33%" valign="top">
@@ -608,29 +629,9 @@
 <sub>2 小時做的工具：把影片掃成 3D 點雲，疊上資料追蹤風格的圖形，還能看深度掃描。</sub>
 </td>
 </tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://soundofmath.vercel.app"><img src="assets/gifs/345.gif" width="100%" alt="數學之聲"></a><br>
-<b><a href="https://soundofmath.vercel.app">數學之聲</a></b><br>
-<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 影片</a></sub><br>
-<sub>如果數學是宇宙的語言，它聽起來是什麼樣子？GPT-6.3 Astra 寫了配樂，以及你聽到的每個聲音背後的方程式。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://mechatronics-sta1.kento-0720.chatgpt.site"><img src="assets/gifs/020.gif" width="100%" alt="技能五輪機電一體化模擬器"></a><br>
-<b><a href="https://mechatronics-sta1.kento-0720.chatgpt.site">技能五輪機電一體化模擬器</a></b><br>
-<sub><a href="https://x.com/lorenics_ceo">@lorenics_ceo</a> · ♥ 257 · <a href="https://x.com/lorenics_ceo/status/2131632253126205671">▶ 影片</a></sub><br>
-<sub>能模擬體驗技能五輪（日本技能大賽）機電一體化項目的模擬器，第 1 站：供料與搬運。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/madebysourasith-sudo/squeeze-club-hero"><img src="assets/gifs/569.gif" width="100%" alt="Squeeze Club Hero"></a><br>
-<b><a href="https://github.com/madebysourasith-sudo/squeeze-club-hero">Squeeze Club Hero</a></b><br>
-<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 225 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ 影片</a></sub><br>
-<sub>單檔 Three.js 汽水到達頁：傾斜罐子、撥弄水珠，搖晃瀏覽器直到它噴發。</sub>
-</td>
-</tr>
 </table>
 
-<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 65 個 →</a></b></p>
+<p align="center"><b><a href="all/web-and-tools.zh-TW.md">查看全部 72 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -669,14 +670,14 @@
 <td width="33%" valign="top">
 <a href="https://w1379.com/works/edinburgh/"><img src="assets/gifs/537.gif" width="100%" alt="Edinburgh Through the Lens"></a><br>
 <b><a href="https://w1379.com/works/edinburgh/">Edinburgh Through the Lens</a></b><br>
-<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 866 · <a href="https://x.com/w1379_/status/2133134972399784318">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/w1379_">@w1379_</a> · ♥ 1.3k · <a href="https://x.com/w1379_/status/2133134972399784318">▶ 影片</a></sub><br>
 <sub>用 GPT-6.3 Astra 在 Blender 重建愛丁堡老城的一部分：14 個鏡頭出自同一個可編輯的 3D 場景，配樂也由 Astra 編排。完整 3D 專案和原始提示詞都已公開。</sub><br>
 <sub><a href="https://github.com/w1379/Edinburgh-Through-the-Lens">原始碼</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用程式碼重拍蘋果 1984 廣告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用程式碼重拍蘋果 1984 廣告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
 <sub>讓 GPT 6.3 Astra MAX 重拍蘋果的 1984 廣告，20 分鐘後成片。因為有人不信，作者又讓它生成了這份技術拆解：自寫的 C++ 光柵器加 Metal 渲染器、32.2 萬面的人臉重建等。</sub>
 </td>
 </tr>
@@ -684,20 +685,20 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="assets/gifs/105.gif" width="100%" alt="Strata 從原子到資料中心"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata 從原子到資料中心</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 633 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
 <sub>展示它 3D 建模和影片剪輯能力的演示：鏡頭平滑連續地從夸克尺度一路拉到更大的東西。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 畫中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 畫中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 529 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
 <sub>重現被毀之前的圓明園。Astra 查閱了《圓明園四十景圖》和歷史資料，用 Blender 建模、Three.js 製作動畫，做成一段 7 分鐘的漫遊。樣片和原始碼都在儲存庫裡。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 391 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
 <sub>一個網站，內含所有模型的圖庫、Blender 檔案下載與迭代時間軸。每艘飛船模型都是 GPT-6.3 Astra 在 Blender 中製作，再組裝成完整場景並算圖成影片。行星使用了經過轉換的衛星資料。</sub>
 </td>
 </tr>
@@ -711,7 +712,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="assets/gifs/100.gif" width="100%" alt="Lanternfall 51 分鐘寫出的科幻短片"></a><br>
 <b><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall">Lanternfall 51 分鐘寫出的科幻短片</a></b><br>
-<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 245 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 246 · <a href="https://x.com/RezAIT00/status/2131537596882825381">▶ 影片</a></sub><br>
 <sub>純 JavaScript、Three.js 和 WebGL2 寫出的整部科幻短片：自寫渲染管線、程序化生成的行星和飛船（主艦有 7,833 個零件）、24,565 塊冰屑，音樂和音效由程式碼合成。還附了一個 HTML 播放器，可以暫停後在 3D 裡查看場景。</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
@@ -726,19 +727,25 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 161 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
 <sub>作者說用它不到一小時就能做出不錯的動態影片。儲存庫裡有六支各自獨立的動態設計習作。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/gokayfem/reverse-engineering-life"><img src="assets/gifs/252.gif" width="100%" alt="Reverse Engineering Life"></a><br>
 <b><a href="https://github.com/gokayfem/reverse-engineering-life">Reverse Engineering Life</a></b><br>
-<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 132 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 影片</a></sub><br>
 <sub>作者請 GPT Astra 6.3 逆向工程「生命」，這是它對生命程式碼的嘗試。影片裡的一切都是純程式碼。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="assets/gifs/603.gif" width="100%" alt="Yamata no Orochi：松江城物語"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi：松江城物語</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 影片</a></sub><br>
+<sub>一位松江出身的創作者獨自完成的全 CG 怪獸電影：八岐大蛇來到松江城，市內 88,914 棟建築都以 3D 重現。在網站上可以用 3D 觀看、自由飛行或走在街上。也用了 Tripo3D。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.zh-TW.md">查看全部 20 個 →</a></b></p>
+<p align="center"><b><a href="all/animation.zh-TW.md">查看全部 23 個 →</a></b></p>
 
 <div align="right"><a href="#-目錄">↑ 回到目錄</a></div>
 
@@ -753,7 +760,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/matteodotsui/status/2131776178218561556"><img src="assets/gifs/368.gif" width="100%" alt="最神奇的深色模式切換"></a><br>
 <b><a href="https://x.com/matteodotsui/status/2131776178218561556">最神奇的深色模式切換</a></b><br>
-<sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 13.4k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/matteodotsui">@matteodotsui</a> · ♥ 13.5k · <a href="https://x.com/matteodotsui/status/2131776178218561556">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -765,7 +772,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131543256177750305"><img src="assets/gifs/128.gif" width="100%" alt="讓它用網路上能找到的取樣，做一段重現 Daft Punk《One More Time》的影片。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131543256177750305">讓它用網路上能找到的取樣，做一段重現 Daft Punk《One More Time》的影片。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.7k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 8.8k · <a href="https://x.com/_mnat_/status/2131543256177750305">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -819,7 +826,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KMkota0/status/2132877830362951779"><img src="assets/gifs/529.gif" width="100%" alt="用 Astra 6.3、mo1、本機 Flux 和無介面 Blender 做的 3D 手帳"></a><br>
 <b><a href="https://x.com/KMkota0/status/2132877830362951779">用 Astra 6.3、mo1、本機 Flux 和無介面 Blender 做的 3D 手帳</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.6k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.8k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -840,7 +847,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="assets/gifs/526.gif" width="100%" alt="四份碎掉的文件，靠一張掃描拼回來"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">四份碎掉的文件，靠一張掃描拼回來</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 89.9k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 92.7k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -858,25 +865,31 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/localghost/status/2133295916090261980"><img src="assets/gifs/616.gif" width="100%" alt="在沒有鍵盤的桌面上打字"></a><br>
+<b><a href="https://x.com/localghost/status/2133295916090261980">在沒有鍵盤的桌面上打字</a></b><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 15.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/gakonst/status/2131513729556815971"><img src="assets/gifs/123.gif" width="100%" alt="Jimi Hendrix 1969 年皇家阿爾伯特音樂廳版《Little Wing》的逐段吉他標註。彈了 22 年吉他的作者說這是他見過最好的一課。"></a><br>
 <b><a href="https://x.com/gakonst/status/2131513729556815971">Jimi Hendrix 1969 年皇家阿爾伯特音樂廳版《Little Wing》的逐段吉他標註。彈了 22 年吉他的作者說這是他見過最好的一課。</a></b><br>
-<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.8k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/gakonst">@gakonst</a> · ♥ 12.9k · <a href="https://x.com/gakonst/status/2131513729556815971">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="assets/gifs/371.gif" width="100%" alt="從手部與筆的動作讀取書寫與繪畫"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">從手部與筆的動作讀取書寫與繪畫</a></b><br>
-<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.1k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/oraphaelmoura/status/2132657022755852591"><img src="assets/gifs/577.gif" width="100%" alt="拆解 CS Major 上 FURIA 的一回合"></a><br>
-<b><a href="https://x.com/oraphaelmoura/status/2132657022755852591">拆解 CS Major 上 FURIA 的一回合</a></b><br>
-<sub>🆕 · <a href="https://x.com/oraphaelmoura">@oraphaelmoura</a> · ♥ 7.0k · <a href="https://x.com/oraphaelmoura/status/2132657022755852591">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.2k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/oraphaelmoura/status/2132657022755852591"><img src="assets/gifs/577.gif" width="100%" alt="拆解 CS Major 上 FURIA 的一回合"></a><br>
+<b><a href="https://x.com/oraphaelmoura/status/2132657022755852591">拆解 CS Major 上 FURIA 的一回合</a></b><br>
+<sub>🆕 · <a href="https://x.com/oraphaelmoura">@oraphaelmoura</a> · ♥ 7.1k · <a href="https://x.com/oraphaelmoura/status/2132657022755852591">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="assets/gifs/130.gif" width="100%" alt="照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。</a></b><br>
@@ -889,14 +902,14 @@
 <sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.5k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="撕碎的文件，靠一張照片拼回來"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132916764879261709">撕碎的文件，靠一張照片拼回來</a></b><br>
 <sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="assets/gifs/496.gif" width="100%" alt="用 ESP32 的 WiFi 訊號偵測動作"></a><br>
 <b><a href="https://x.com/josegarciaor/status/2132056423597322548">用 ESP32 的 WiFi 訊號偵測動作</a></b><br>
@@ -909,16 +922,10 @@
 <sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 4.2k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/TacKn79/status/2131744659064172714"><img src="assets/gifs/166.gif" width="100%" alt="把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。"></a><br>
-<b><a href="https://x.com/TacKn79/status/2131744659064172714">把一段演奏影片丟給它，只說「做個 TAB 譜」，連細微的演奏處理都扒了出來；用的是 Plus 方案。</a></b><br>
-<sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.3k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.zh-TW.md">查看全部 32 個 →</a></b></p>
+<p align="center"><b><a href="all/video-explainers.zh-TW.md">查看全部 36 個 →</a></b></p>
 
 ### 🧊 3D 與模擬
 
@@ -927,7 +934,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/xikhar/status/2131710174582960467"><img src="assets/gifs/120.gif" width="100%" alt="Unreal、fal 和 Blender 搭配，12 小時做出來的作品早期預覽。"></a><br>
 <b><a href="https://x.com/xikhar/status/2131710174582960467">Unreal、fal 和 Blender 搭配，12 小時做出來的作品早期預覽。</a></b><br>
-<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.7k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/xikhar">@xikhar</a> · ♥ 43.8k · <a href="https://x.com/xikhar/status/2131710174582960467">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1005,7 +1012,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.zh-TW.md">查看全部 56 個 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.zh-TW.md">查看全部 59 個 →</a></b></p>
 
 ### 🕹 遊戲實機
 
@@ -1020,7 +1027,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="assets/gifs/453.gif" width="100%" alt="幾小時內從零打造的遊戲與引擎"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">幾小時內從零打造的遊戲與引擎</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 3.9k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1032,15 +1039,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="assets/gifs/144.gif" width="100%" alt="作者直播時用它在 Unreal Engine 裡做出的完整遊戲。"></a><br>
-<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">作者直播時用它在 Unreal Engine 裡做出的完整遊戲。</a></b><br>
-<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.6k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 影片</a></sub><br>
+<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="執行途中偷看一眼：第一人稱大錘遊戲"></a><br>
+<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">執行途中偷看一眼：第一人稱大錘遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.7k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="執行途中偷看一眼：第一人稱大錘遊戲"></a><br>
-<b><a href="https://x.com/Lumen59408892/status/2132743711016808507">執行途中偷看一眼：第一人稱大錘遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.6k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 影片</a></sub><br>
+<a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="assets/gifs/144.gif" width="100%" alt="作者直播時用它在 Unreal Engine 裡做出的完整遊戲。"></a><br>
+<b><a href="https://x.com/_MaxBlade/status/2131582084250567106">作者直播時用它在 Unreal Engine 裡做出的完整遊戲。</a></b><br>
+<sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.6k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1060,7 +1067,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="assets/gifs/142.gif" width="100%" alt="GTA 風格的遊戲，一句提示詞加一次追問；35 個 3D 模型都是用 Python 在 Blender 裡從零生成的，遊戲跑在 Three.js 上。"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">GTA 風格的遊戲，一句提示詞加一次追問；35 個 3D 模型都是用 Python 在 Blender 裡從零生成的，遊戲跑在 Three.js 上。</a></b><br>
-<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.3k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.4k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1074,7 +1081,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132739210604171482"><img src="assets/gifs/500.gif" width="100%" alt="致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲"></a><br>
 <b><a href="https://x.com/MengTo/status/2132739210604171482">致敬《暗黑破壞神》、混合 2D 精靈圖與 3D 場景的遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.1k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.2k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1092,7 +1099,7 @@
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-gameplay.zh-TW.md">查看全部 29 個 →</a></b></p>
+<p align="center"><b><a href="all/video-gameplay.zh-TW.md">查看全部 31 個 →</a></b></p>
 
 ### 🎵 音樂、MV 與短片
 
@@ -1113,7 +1120,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="assets/gifs/401.gif" width="100%" alt="10 分鐘重現悟飯的超級賽亞人 2 變身"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">10 分鐘重現悟飯的超級賽亞人 2 變身</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -1201,8 +1208,8 @@
 
 ## 📰 更新
 
-- **2026-12-17**：新增 41 個作品和 10 個影片展示。
-- **2026-12-16**：新增 51 個作品和 20 個影片展示。
+- **2026-12-17**：新增 70 個作品和 20 個影片展示。
+- **2026-12-16**：新增 51 個作品和 19 個影片展示。
 - **2026-12-15**：新增 41 個作品和 10 個影片展示。
 - **2026-12-14**：新增 59 個作品和 20 個影片展示。
 - **2026-12-13**：首版，193 個作品 + 132 個影片展示，每個都有動圖預覽。

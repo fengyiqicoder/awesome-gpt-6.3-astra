@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="오반의 초사이어인 2 변신을 10분 만에 재현"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">오반의 초사이어인 2 변신을 10분 만에 재현</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -137,13 +137,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="존재하지 않는 제품으로 시연한 $10M 규모의 사업"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">존재하지 않는 제품으로 시연한 $10M 규모의 사업</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 961 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 962 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="장자의 소요유"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">장자의 소요유</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 943 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -177,13 +177,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, SF 단편"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, SF 단편</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="모델은 세계를 어떻게 보는가"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">모델은 세계를 어떻게 보는가</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ 영상</a></sub><br>
 
 </td>
 </tr>

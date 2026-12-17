@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="Превращение Гохана в SSJ2, воссозданное за 10 минут"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">Превращение Гохана в SSJ2, воссозданное за 10 минут</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.4k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -137,13 +137,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gregisenberg/status/2131501087408407006"><img src="../assets/gifs/177.gif" width="100%" alt="Бизнес на $10M, показанный на несуществующем продукте"></a><br>
 <b><a href="https://x.com/gregisenberg/status/2131501087408407006">Бизнес на $10M, показанный на несуществующем продукте</a></b><br>
-<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 961 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gregisenberg">@gregisenberg</a> · ♥ 962 · <a href="https://x.com/gregisenberg/status/2131501087408407006">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="«Беспечное скитание» Чжуан-цзы"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">«Беспечное скитание» Чжуан-цзы</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 943 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -177,13 +177,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, научно-фантастическая короткометражка"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, научно-фантастическая короткометражка</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Как она видит мир"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Как она видит мир</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Видео</a></sub><br>
 
 </td>
 </tr>
