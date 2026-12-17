@@ -1,4 +1,4 @@
-# 📚 설명과 교육 · 전체 36개
+# 📚 설명과 교육 · 전체 38개
 
 [← 메인 목록으로](../README.ko.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · **한국어** · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,7 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="../assets/gifs/526.gif" width="100%" alt="파쇄한 문서 네 장, 스캔 한 번으로 복원"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">파쇄한 문서 네 장, 스캔 한 번으로 복원</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 92.7k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 94.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/localghost/status/2133295916090261980"><img src="../assets/gifs/616.gif" width="100%" alt="키보드 없이 테이블 위에서 타이핑하기"></a><br>
+<b><a href="https://x.com/localghost/status/2133295916090261980">키보드 없이 테이블 위에서 타이핑하기</a></b><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 19.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -20,18 +26,12 @@
 <sub><a href="https://x.com/TheMoustafa_">@TheMoustafa_</a> · ♥ 19.1k · <a href="https://x.com/TheMoustafa_/status/2131471102853722370">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="단 하나의 삐 소리로 재현한 Bohemian Rhapsody"></a><br>
-<b><a href="https://x.com/ethanplusai/status/2132153524020502844">단 하나의 삐 소리로 재현한 Bohemian Rhapsody</a></b><br>
-<sub><a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 17.4k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/localghost/status/2133295916090261980"><img src="../assets/gifs/616.gif" width="100%" alt="키보드 없이 테이블 위에서 타이핑하기"></a><br>
-<b><a href="https://x.com/localghost/status/2133295916090261980">키보드 없이 테이블 위에서 타이핑하기</a></b><br>
-<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 15.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 영상</a></sub><br>
+<a href="https://x.com/ethanplusai/status/2132153524020502844"><img src="../assets/gifs/374.gif" width="100%" alt="단 하나의 삐 소리로 재현한 Bohemian Rhapsody"></a><br>
+<b><a href="https://x.com/ethanplusai/status/2132153524020502844">단 하나의 삐 소리로 재현한 Bohemian Rhapsody</a></b><br>
+<sub><a href="https://x.com/ethanplusai">@ethanplusai</a> · ♥ 17.5k · <a href="https://x.com/ethanplusai/status/2132153524020502844">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -43,31 +43,37 @@
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="손과 펜의 움직임으로 읽기, 쓰기, 그리기 인식"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">손과 펜의 움직임으로 읽기, 쓰기, 그리기 인식</a></b><br>
-<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.2k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.3k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/timbidefi/status/2133287294731702302"><img src="../assets/gifs/618.gif" width="100%" alt="컵 아래 주사위 맞히기"></a><br>
+<b><a href="https://x.com/timbidefi/status/2133287294731702302">컵 아래 주사위 맞히기</a></b><br>
+<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.6k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/oraphaelmoura/status/2132657022755852591"><img src="../assets/gifs/577.gif" width="100%" alt="CS 메이저 FURIA 라운드 분석"></a><br>
 <b><a href="https://x.com/oraphaelmoura/status/2132657022755852591">CS 메이저 FURIA 라운드 분석</a></b><br>
-<sub>🆕 · <a href="https://x.com/oraphaelmoura">@oraphaelmoura</a> · ♥ 7.1k · <a href="https://x.com/oraphaelmoura/status/2132657022755852591">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/oraphaelmoura">@oraphaelmoura</a> · ♥ 7.3k · <a href="https://x.com/oraphaelmoura/status/2132657022755852591">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="10분 만에 끝낸 음바페 골 분석"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">10분 만에 끝낸 음바페 골 분석</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.5k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="좋아하는 노래를 한 번에 분석"></a><br>
-<b><a href="https://x.com/Nostroah/status/2131796004521603208">좋아하는 노래를 한 번에 분석</a></b><br>
-<sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.5k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.6k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="좋아하는 노래를 한 번에 분석"></a><br>
+<b><a href="https://x.com/Nostroah/status/2131796004521603208">좋아하는 노래를 한 번에 분석</a></b><br>
+<sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.6k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132916764879261709"><img src="../assets/gifs/527.gif" width="100%" alt="찢어진 문서를 사진 한 장으로 맞추기"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132916764879261709">찢어진 문서를 사진 한 장으로 맞추기</a></b><br>
@@ -80,14 +86,14 @@
 <sub>🆕 · <a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="스트리트 파이터 6 경기를 해설 영상으로"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">스트리트 파이터 6 경기를 해설 영상으로</a></b><br>
 <sub><a href="https://x.com/gamemangaanime">@gamemangaanime</a> · ♥ 4.2k · <a href="https://x.com/gamemangaanime/status/2131524861654876578">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/TacKn79/status/2131744659064172714"><img src="../assets/gifs/166.gif" width="100%" alt="연주 영상에서 뽑은 기타 타브 악보"></a><br>
 <b><a href="https://x.com/TacKn79/status/2131744659064172714">연주 영상에서 뽑은 기타 타브 악보</a></b><br>
@@ -98,12 +104,6 @@
 <a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="WiFi 신호로 집 안을 감지하기"></a><br>
 <b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">WiFi 신호로 집 안을 감지하기</a></b><br>
 <sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 3.0k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/timbidefi/status/2133287294731702302"><img src="../assets/gifs/618.gif" width="100%" alt="컵 아래 주사위 맞히기"></a><br>
-<b><a href="https://x.com/timbidefi/status/2133287294731702302">컵 아래 주사위 맞히기</a></b><br>
-<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 2.9k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -131,7 +131,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="손동작과 펜 소리로 손글씨 읽어 내기"></a><br>
 <b><a href="https://x.com/saad_im5/status/2131861614479769869">손동작과 펜 소리로 손글씨 읽어 내기</a></b><br>
-<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.7k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.8k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -161,17 +161,17 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/zubububu/status/2132004146098385295"><img src="../assets/gifs/405.gif" width="100%" alt="리듬 게임 채보와 실제 입력 비교"></a><br>
-<b><a href="https://x.com/zubububu/status/2132004146098385295">리듬 게임 채보와 실제 입력 비교</a></b><br>
-<sub><a href="https://x.com/zubububu">@zubububu</a> · ♥ 1.2k · <a href="https://x.com/zubububu/status/2132004146098385295">▶ 영상</a></sub><br>
+<a href="https://x.com/0xJeyx/status/2132887792556359762"><img src="../assets/gifs/531.gif" width="100%" alt="레이 앨런의 2013년 파이널 3점슛 분석"></a><br>
+<b><a href="https://x.com/0xJeyx/status/2132887792556359762">레이 앨런의 2013년 파이널 3점슛 분석</a></b><br>
+<sub>🆕 · <a href="https://x.com/0xJeyx">@0xJeyx</a> · ♥ 1.2k · <a href="https://x.com/0xJeyx/status/2132887792556359762">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/0xJeyx/status/2132887792556359762"><img src="../assets/gifs/531.gif" width="100%" alt="레이 앨런의 2013년 파이널 3점슛 분석"></a><br>
-<b><a href="https://x.com/0xJeyx/status/2132887792556359762">레이 앨런의 2013년 파이널 3점슛 분석</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xJeyx">@0xJeyx</a> · ♥ 1.1k · <a href="https://x.com/0xJeyx/status/2132887792556359762">▶ 영상</a></sub><br>
+<a href="https://x.com/zubububu/status/2132004146098385295"><img src="../assets/gifs/405.gif" width="100%" alt="리듬 게임 채보와 실제 입력 비교"></a><br>
+<b><a href="https://x.com/zubububu/status/2132004146098385295">리듬 게임 채보와 실제 입력 비교</a></b><br>
+<sub><a href="https://x.com/zubububu">@zubububu</a> · ♥ 1.2k · <a href="https://x.com/zubububu/status/2132004146098385295">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -197,13 +197,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="아부다비 그랑프리 해설 영상"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">아부다비 그랑프리 해설 영상</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 875 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 880 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="../assets/gifs/460.gif" width="100%" alt="귀로 채보해 만든 커버곡 기타 레슨 영상"></a><br>
 <b><a href="https://x.com/Numbcoder/status/2132043007767781648">귀로 채보해 만든 커버곡 기타 레슨 영상</a></b><br>
-<sub>🆕 · <a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 702 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 700 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -211,29 +211,43 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="기타 강의 영상을 음표 단위 타브 악보로 만들기"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">기타 강의 영상을 음표 단위 타브 악보로 만들기</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 692 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/nikogrupen/status/2132318090809709028"><img src="../assets/gifs/622.gif" width="100%" alt="법률 업무의 기하학"></a><br>
-<b><a href="https://x.com/nikogrupen/status/2132318090809709028">법률 업무의 기하학</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 633 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 693 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/paz_al3x/status/2133245252785828194"><img src="../assets/gifs/623.gif" width="100%" alt="Voynich, 다큐멘터리"></a><br>
 <b><a href="https://x.com/paz_al3x/status/2133245252785828194">Voynich, 다큐멘터리</a></b><br>
-<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 569 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 650 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/synthwavedd/status/2133615711256002728"><img src="../assets/gifs/661.gif" width="100%" alt="GeoGuessr 25,000점 만점에 24,993점"></a><br>
+<b><a href="https://x.com/synthwavedd/status/2133615711256002728">GeoGuessr 25,000점 만점에 24,993점</a></b><br>
+<sub>🆕 · <a href="https://x.com/synthwavedd">@synthwavedd</a> · ♥ 644 · <a href="https://x.com/synthwavedd/status/2133615711256002728">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="영어 /l/과 /r/은 어떻게 발음하는가"></a><br>
-<b><a href="https://x.com/takeondo_k/status/2131527826792989036">영어 /l/과 /r/은 어떻게 발음하는가</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 550 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 영상</a></sub><br>
+<a href="https://x.com/nikogrupen/status/2132318090809709028"><img src="../assets/gifs/622.gif" width="100%" alt="법률 업무의 기하학"></a><br>
+<b><a href="https://x.com/nikogrupen/status/2132318090809709028">법률 업무의 기하학</a></b><br>
+<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 636 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ 영상</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="영어 /l/과 /r/은 어떻게 발음하는가"></a><br>
+<b><a href="https://x.com/takeondo_k/status/2131527826792989036">영어 /l/과 /r/은 어떻게 발음하는가</a></b><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 551 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/AshRathie/status/2133377613905486241"><img src="../assets/gifs/663.gif" width="100%" alt="참고 사진 없이 맞춘 1,000피스 퍼즐"></a><br>
+<b><a href="https://x.com/AshRathie/status/2133377613905486241">참고 사진 없이 맞춘 1,000피스 퍼즐</a></b><br>
+<sub>🆕 · <a href="https://x.com/AshRathie">@AshRathie</a> · ♥ 534 · <a href="https://x.com/AshRathie/status/2133377613905486241">▶ 영상</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra가 알려 주는 Astra로 C++ 영상 만드는 법"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra가 알려 주는 Astra로 C++ 영상 만드는 법</a></b><br>

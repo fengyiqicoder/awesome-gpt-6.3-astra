@@ -1,4 +1,4 @@
-# 🎬 Animação e filmes · todos os 23
+# 🎬 Animação e filmes · todos os 24
 
 [← Voltar à lista](../README.pt-BR.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · **Português** · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -65,7 +65,7 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">Post</a></sub><br>
 <sub>Um site com galeria de todos os modelos, downloads dos arquivos do Blender e linha do tempo das iterações. Cada modelo de nave foi criado pelo GPT-6.3 Astra no Blender, depois montado em uma cena completa que ele renderizou no vídeo. O planeta usa alguns dados de satélite transformados.</sub>
 </td>
 </tr>
@@ -73,8 +73,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — um voo pelo Coliseu"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — um voo pelo Coliseu</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Vídeo</a></sub><br>
 <sub>O GPT-Astra 6.3 reconstruiu o Coliseu no Blender.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="A Terra dos Mortos de Viva – A Vida é uma Festa"></a><br>
+<b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">A Terra dos Mortos de Viva – A Vida é uma Festa</a></b><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 278 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ Vídeo</a></sub><br>
+<sub>A Terra dos Mortos de Viva – A Vida é uma Festa recriada em um único dia: 137.376 casas e 22 milhões de pontos de luz, construída no Blender e iluminada por um renderizador próprio chamado luz.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
@@ -83,14 +89,14 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>Um filme de ficção científica inteiro codificado em 51 minutos em JavaScript puro, Three.js e WebGL2: pipeline de renderização próprio, planetas e naves gerados proceduralmente (7.833 peças na nave principal), 24.565 fragmentos de gelo, e música e som sintetizados por código. Um player em HTML permite pausar e explorar a cena em 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">Post</a></sub><br>
 <sub>Um curta renderizado em 3D, feito num ambiente em nuvem do Codex em modo persistência, com GPUs do Google Colab para renderizar e a API do Gemini para as vozes. Sem geração de vídeo.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -103,34 +109,34 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Vídeo</a></sub><br>
 <sub>O criador pediu ao GPT Astra 6.3 que fizesse a engenharia reversa da vida, e esta é a tentativa dele do código da vida. Tudo no vídeo é puro código.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: um conto do Castelo de Matsue"></a><br>
-<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: um conto do Castelo de Matsue</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Vídeo</a></sub><br>
-<sub>Um filme de monstro todo em CG feito sozinho por um criador de Matsue: Yamata no Orochi chega ao Castelo de Matsue, com 88.914 prédios da cidade recriados em 3D. No site dá para assistir em 3D, voar livremente ou andar pelas ruas. Também foi usado o Tripo3D.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: um conto do Castelo de Matsue"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: um conto do Castelo de Matsue</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 105 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Vídeo</a></sub><br>
+<sub>Um filme de monstro todo em CG feito sozinho por um criador de Matsue: Yamata no Orochi chega ao Castelo de Matsue, com 88.914 prédios da cidade recriados em 3D. No site dá para assistir em 3D, voar livremente ou andar pelas ruas. Também foi usado o Tripo3D.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 53 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 54 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Vídeo</a></sub><br>
 <sub>Um filme que o Astra 6.3 programou em assembly. 3½ horas de edições; um programa de 116.5 KiB gera cada quadro e cada batida.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — um passeio no Blender"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — um passeio no Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Vídeo</a></sub><br>
 <sub>Como seria caminhar pela Cidade Murada de Kowloon, em Hong Kong, em 1989? O criador recriou um percurso no Blender, desde a roupa estendida no telhado, descendo 48 degraus até as barracas do mercado e saindo num pátio; a renderização em 4K levou mais de 15 horas. Feito com o 6.3 Astra no Capy.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Vídeo</a></sub><br>
 <sub>Um duelo animado de 3 minutos. A Astra coreografou a luta inteira e sincronizou o movimento com a música.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -144,18 +150,18 @@ A página principal mostra no máximo as 24 entradas mais curtidas de cada seç�
 <sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ Vídeo</a></sub><br>
 <sub>A carga dos Rohirrim de O Senhor dos Anéis recriada do zero em C++: 14 planos, cerca de 48 segundos. O criador diz que levou menos de uma hora.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
 <sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 19 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Vídeo</a></sub><br>
 <sub>Um curta animado de 90 segundos. O autor pediu ao GPT 6.3 Astra para pesquisar antes e evitar os designs de IA repetidos que todo mundo faz. Repare nas transições; o repositório está aberto a remixes.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: um filme de arquitetura em 360°"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: um filme de arquitetura em 360°</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 16 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Vídeo</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Vídeo</a></sub><br>
 <sub>Um filme panorâmico em que você pode olhar ao redor, visitando as pirâmides de Gizé, a Grande Muralha, o Taj Mahal, a Sagrada Família, o Burj Khalifa e a Catedral de Colônia. Modelado no Blender e renderizado na UE5 em cerca de 3 dias e 36 rodadas de chat.</sub>
 </td>
 <td width="33%" valign="top">

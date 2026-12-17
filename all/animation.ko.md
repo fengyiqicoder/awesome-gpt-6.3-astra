@@ -1,4 +1,4 @@
-# 🎬 애니메이션과 영상 · 전체 23개
+# 🎬 애니메이션과 영상 · 전체 24개
 
 [← 메인 목록으로](../README.ko.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · **한국어** · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -65,7 +65,7 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
 <sub>모든 모델의 갤러리, Blender 파일 다운로드, 반복 개선 타임라인이 있는 사이트입니다. 모든 함선 모델은 GPT-6.3 Astra가 Blender에서 만들었고, 이를 완전한 장면으로 조립해 영상으로 렌더링했습니다. 행성에는 가공한 위성 데이터를 썼습니다.</sub>
 </td>
 </tr>
@@ -73,8 +73,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — 콜로세움을 가로지르는 비행"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 콜로세움을 가로지르는 비행</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
 <sub>GPT-Astra 6.3이 Blender로 콜로세움을 재건했다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="《코코》의 죽은 자들의 세상"></a><br>
+<b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">《코코》의 죽은 자들의 세상</a></b><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 278 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 영상</a></sub><br>
+<sub>《코코》의 죽은 자들의 세상을 하루 만에 재현했습니다. 집 137,376채, 빛 2,200만 개. Blender로 만들고 luz라는 자체 렌더러로 조명을 넣었습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
@@ -83,14 +89,14 @@
 <sub>순수 JavaScript, Three.js, WebGL2로 51분 만에 코딩한 SF 영화 한 편: 맞춤 렌더링 파이프라인, 절차적으로 생성한 행성과 우주선(주 우주선은 부품 7,833개), 얼음 조각 24,565개, 코드로 합성한 음악과 사운드. HTML 플레이어로 일시정지하고 장면을 3D로 탐색할 수 있습니다.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">게시물</a></sub><br>
 <sub>Codex 클라우드 환경의 지속 모드에서 만든 3D 렌더링 단편. 렌더링은 Google Colab GPU, 음성은 Gemini API를 썼고 영상 생성은 쓰지 않았습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -103,34 +109,34 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ 영상</a></sub><br>
 <sub>제작자가 GPT Astra 6.3에게 생명을 리버스 엔지니어링해 달라고 하자 내놓은, 생명의 코드에 대한 시도. 영상에 보이는 모든 것이 순수한 코드다.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: 마쓰에성 이야기"></a><br>
-<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: 마쓰에성 이야기</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 영상</a></sub><br>
-<sub>마쓰에 출신 제작자가 혼자 만든 풀 CG 괴수 영화: 야마타노오로치가 마쓰에성에 나타나고, 도시 건물 88,914채를 3D로 재현했다. 사이트에서 3D로 감상하거나 자유롭게 날아다니거나 거리를 걸을 수 있다. Tripo3D도 사용했다.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: 마쓰에성 이야기"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: 마쓰에성 이야기</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 105 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 영상</a></sub><br>
+<sub>마쓰에 출신 제작자가 혼자 만든 풀 CG 괴수 영화: 야마타노오로치가 마쓰에성에 나타나고, 도시 건물 88,914채를 3D로 재현했다. 사이트에서 3D로 감상하거나 자유롭게 날아다니거나 거리를 걸을 수 있다. Tripo3D도 사용했다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 53 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 54 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 영상</a></sub><br>
 <sub>Astra 6.3가 어셈블리로 코딩한 영화. 편집에 3시간 반. 116.5 KiB짜리 프로그램 하나가 모든 프레임과 모든 비트를 생성합니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989년의 구룡성채 — Blender 워크스루"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">1989년의 구룡성채 — Blender 워크스루</a></b><br>
-<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ 영상</a></sub><br>
 <sub>1989년 홍콩 구룡성채를 걷는다면 어떤 느낌일까? 제작자는 Blender로 옥상의 빨래터에서 48개의 계단을 내려가 시장 노점을 지나 마당으로 나오는 경로를 재현했다. 4K 렌더링에 15시간 넘게 걸렸다. Capy에서 6.3 Astra로 만들었다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ 영상</a></sub><br>
 <sub>3분짜리 애니메이션 대결. Astra가 전투 전체를 안무하고 움직임을 음악에 맞춰 동기화했다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -144,18 +150,18 @@
 <sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ 영상</a></sub><br>
 <sub>The Lord of the Rings의 로히림 돌격을 C++로 처음부터 재현했다: 14개 숏, 약 48초. 제작자는 1시간도 안 걸렸다고 한다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
 <sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 19 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ 영상</a></sub><br>
 <sub>90초 단편 애니메이션. GPT 6.3 Astra에 먼저 조사하고 모두가 만드는 뻔한 AI 디자인을 피하라고 했습니다. 장면 전환을 눈여겨보세요. 저장소는 자유롭게 리믹스할 수 있습니다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: 360° 건축 영상"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: 360° 건축 영상</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 16 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 영상</a></sub><br>
 <sub>둘러볼 수 있는 파노라마 영상으로 기자 피라미드, 만리장성, 타지마할, 사그라다 파밀리아, 부르즈 할리파, 쾰른 대성당을 찾아간다. Blender로 모델링하고 UE5로 렌더링했으며 약 3일, 36번의 대화가 걸렸다.</sub>
 </td>
 <td width="33%" valign="top">

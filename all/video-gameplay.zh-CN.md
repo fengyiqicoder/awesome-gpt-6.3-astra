@@ -1,4 +1,4 @@
-# 🕹 游戏实机 · 全部 31 个
+# 🕹 游戏实机 · 全部 36 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-gameplay.md) · **简体中文** · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -17,7 +17,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="../assets/gifs/453.gif" width="100%" alt="作者花了几个小时试 gpt astra 6.3 能做到什么，游戏引擎也是它从零写的。"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">作者花了几个小时试 gpt astra 6.3 能做到什么，游戏引擎也是它从零写的。</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -81,13 +81,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="../assets/gifs/657.gif" width="100%" alt="古罗马背景的开放世界动作游戏，花了 3 天和一半的 Astra 额度。"></a><br>
+<b><a href="https://x.com/Christos_antono/status/2133474082456801493">古罗马背景的开放世界动作游戏，花了 3 天和一半的 Astra 额度。</a></b><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 2.0k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/JoshDaws/status/2131888120065069135"><img src="../assets/gifs/328.gif" width="100%" alt="作者 12 岁的儿子用两条提示词让 Astra 6.3 做出了他念叨了好几周的游戏 Tree Toppers。"></a><br>
 <b><a href="https://x.com/JoshDaws/status/2131888120065069135">作者 12 岁的儿子用两条提示词让 Astra 6.3 做出了他念叨了好几周的游戏 Tree Toppers。</a></b><br>
 <sub><a href="https://x.com/JoshDaws">@JoshDaws</a> · ♥ 1.8k · <a href="https://x.com/JoshDaws/status/2131888120065069135">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="一次做成的 Minecraft 克隆。"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">一次做成的 Minecraft 克隆。</a></b><br>
@@ -100,24 +106,38 @@
 <sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.6k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="拿一张参考图，用 Blender 和 Godot 花 26 分钟做出的地铁 FPS。"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">拿一张参考图，用 Blender 和 Godot 花 26 分钟做出的地铁 FPS。</a></b><br>
 <sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.2k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="在一台 10 代 i5 核显笔记本上用 Persistent 模式跑了一夜（约 7 小时），做出类似《极限竞速：地平线》的赛车游戏：3 辆车、4.5 公里海岸地图，全部装进一个 6.1 MB 的离线 HTML；预告片也是它自己拍的。"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2131618042371354793">在一台 10 代 i5 核显笔记本上用 Persistent 模式跑了一夜（约 7 小时），做出类似《极限竞速：地平线》的赛车游戏：3 辆车、4.5 公里海岸地图，全部装进一个 6.1 MB 的离线 HTML；预告片也是它自己拍的。</a></b><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 914 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 视频</a></sub><br>
+<a href="https://x.com/Leo_Elory/status/2133345513713832013"><img src="../assets/gifs/658.gif" width="100%" alt="《疯狂的麦克斯》风格的赛车游戏，4 小时一次做成，没用引擎，只有 Three.js。"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2133345513713832013">《疯狂的麦克斯》风格的赛车游戏，4 小时一次做成，没用引擎，只有 Three.js。</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 1.2k · <a href="https://x.com/Leo_Elory/status/2133345513713832013">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/AllanLomie/status/2133465725465510296"><img src="../assets/gifs/659.gif" width="100%" alt="以喀麦隆村庄为灵感的第一人称射击 Demo《Dernier Relais》，还先在浏览器里重做了 PS5 的系统界面。用了 Three.js、fal 和 Unreal Engine。"></a><br>
+<b><a href="https://x.com/AllanLomie/status/2133465725465510296">以喀麦隆村庄为灵感的第一人称射击 Demo《Dernier Relais》，还先在浏览器里重做了 PS5 的系统界面。用了 Three.js、fal 和 Unreal Engine。</a></b><br>
+<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.0k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/dabit3/status/2133243930598682907"><img src="../assets/gifs/620.gif" width="100%" alt="把 GTA6 式的开放世界搬到《沙丘》的厄拉科斯：逛集市、开车、驾驶飞行器。还用到了 fal、Blender、Unreal 和 Devin。"></a><br>
 <b><a href="https://x.com/dabit3/status/2133243930598682907">把 GTA6 式的开放世界搬到《沙丘》的厄拉科斯：逛集市、开车、驾驶飞行器。还用到了 fal、Blender、Unreal 和 Devin。</a></b><br>
-<sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 911 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 969 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="在一台 10 代 i5 核显笔记本上用 Persistent 模式跑了一夜（约 7 小时），做出类似《极限竞速：地平线》的赛车游戏：3 辆车、4.5 公里海岸地图，全部装进一个 6.1 MB 的离线 HTML；预告片也是它自己拍的。"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131618042371354793">在一台 10 代 i5 核显笔记本上用 Persistent 模式跑了一夜（约 7 小时），做出类似《极限竞速：地平线》的赛车游戏：3 辆车、4.5 公里海岸地图，全部装进一个 6.1 MB 的离线 HTML；预告片也是它自己拍的。</a></b><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 915 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -129,9 +149,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="用 Astra 6.3、Blender 和 Unreal Engine 做的游戏，素材来自 fal 上的 Nano Banana 3、Tripo、TRELLIS.2 和 ElevenLabs。"></a><br>
+<b><a href="https://x.com/agrande/status/2133245786293178399">用 Astra 6.3、Blender 和 Unreal Engine 做的游戏，素材来自 fal 上的 Nano Banana 3、Tripo、TRELLIS.2 和 ElevenLabs。</a></b><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 857 · <a href="https://x.com/agrande/status/2133245786293178399">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">用 GPT-6.3 Astra 做的 Instacart 代购员训练模拟器：在游戏里重建了一整间 Safeway，教你怎么挑新鲜的蔬果、照着详细要求买、别乱换货。</a></b><br>
-<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 849 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,14 +166,14 @@
 <sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">先生成一张糖果风格赛车游戏的图，再让它照着图做出游戏。</a></b><br>
 <sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 681 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="让它做一个《莎木》风格、Dreamcast 时代画面的游戏，50 分钟做完，美术风格相当忠实。"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">让它做一个《莎木》风格、Dreamcast 时代画面的游戏，50 分钟做完，美术风格相当忠实。</a></b><br>
@@ -160,24 +186,38 @@
 <sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 配 Unity 的测试。作者建议想要这种质量就从 Unity 或 Unreal 开始，别全交给 Three.js。</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 597 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961"><img src="../assets/gifs/662.gif" width="100%" alt="《超级机器人大战》风格的游戏。"></a><br>
+<b><a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">《超级机器人大战》风格的游戏。</a></b><br>
+<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 540 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="不到一小时做出的二战狙击游戏。"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">不到一小时做出的二战狙击游戏。</a></b><br>
 <sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 533 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="让它做一个能在 iPad Pro 上玩的《进击的巨人》游戏，用了不到一小时。"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">让它做一个能在 iPad Pro 上玩的《进击的巨人》游戏，用了不到一小时。</a></b><br>
 <sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HowlingGeek0/status/2133320755631051056"><img src="../assets/gifs/664.gif" width="100%" alt="十个 AI 水手的模拟航海，你在旁边观察，并试着指挥或帮忙。"></a><br>
+<b><a href="https://x.com/HowlingGeek0/status/2133320755631051056">十个 AI 水手的模拟航海，你在旁边观察，并试着指挥或帮忙。</a></b><br>
+<sub>🆕 · <a href="https://x.com/HowlingGeek0">@HowlingGeek0</a> · ♥ 529 · <a href="https://x.com/HowlingGeek0/status/2133320755631051056">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -189,25 +229,17 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="用 Astra 6.3、Blender 和 Unreal Engine 做的游戏，素材来自 fal 上的 Nano Banana 3、Tripo、TRELLIS.2 和 ElevenLabs。"></a><br>
-<b><a href="https://x.com/agrande/status/2133245786293178399">用 Astra 6.3、Blender 和 Unreal Engine 做的游戏，素材来自 fal 上的 Nano Banana 3、Tripo、TRELLIS.2 和 ElevenLabs。</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 508 · <a href="https://x.com/agrande/status/2133245786293178399">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="做了 5 年 Unity VR 的开发者，让 ASTRA 6.3 在他自己的 WebXR 引擎里自由发挥，做了一个 Quest 3 手势追踪的作品。"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">做了 5 年 Unity VR 的开发者，让 ASTRA 6.3 在他自己的 WebXR 引擎里自由发挥，做了一个 Quest 3 手势追踪的作品。</a></b><br>
-<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="用 Astra 6.3 和 Unreal Engine 做的《记录的地平线》游戏演示，全是实机画面，作者重做了战斗系统，改进了所有法术。"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">用 Astra 6.3 和 Unreal Engine 做的《记录的地平线》游戏演示，全是实机画面，作者重做了战斗系统，改进了所有法术。</a></b><br>
-<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 387 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 390 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="照作者几十年前玩过的 Amiga 老游戏做的平台跳跃游戏。"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">照作者几十年前玩过的 Amiga 老游戏做的平台跳跃游戏。</a></b><br>

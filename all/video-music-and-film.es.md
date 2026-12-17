@@ -23,7 +23,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="La transformación SSJ2 de Gohan recreada en 10 minutos"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">La transformación SSJ2 de Gohan recreada en 10 minutos</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.6k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.7k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -31,7 +31,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/filicroval/status/2131738485178486833"><img src="../assets/gifs/320.gif" width="100%" alt="Una escena de Witch Hat Atelier recreada con código y Blender"></a><br>
 <b><a href="https://x.com/filicroval/status/2131738485178486833">Una escena de Witch Hat Atelier recreada con código y Blender</a></b><br>
-<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.6k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Video</a></sub><br>
+<sub><a href="https://x.com/filicroval">@filicroval</a> · ♥ 3.7k · <a href="https://x.com/filicroval/status/2131738485178486833">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -143,7 +143,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="El Vagar libre y sin trabas de Zhuangzi"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">El Vagar libre y sin trabas de Zhuangzi</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 949 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 951 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -151,13 +151,13 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/leodev/status/2131561469754192173"><img src="../assets/gifs/232.gif" width="100%" alt="Nada de este vídeo fue filmado"></a><br>
 <b><a href="https://x.com/leodev/status/2131561469754192173">Nada de este vídeo fue filmado</a></b><br>
-<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 860 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
+<sub><a href="https://x.com/leodev">@leodev</a> · ♥ 859 · <a href="https://x.com/leodev/status/2131561469754192173">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Un cortometraje animado en 3D"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">Un cortometraje animado en 3D</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 585 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 587 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -177,13 +177,13 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/gengdaJ/status/2131622534596718738"><img src="../assets/gifs/210.gif" width="100%" alt="The Sea Next Door, un corto de ciencia ficción"></a><br>
 <b><a href="https://x.com/gengdaJ/status/2131622534596718738">The Sea Next Door, un corto de ciencia ficción</a></b><br>
-<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 447 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
+<sub><a href="https://x.com/gengdaJ">@gengdaJ</a> · ♥ 446 · <a href="https://x.com/gengdaJ/status/2131622534596718738">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/amritwt/status/2131607820596613532"><img src="../assets/gifs/212.gif" width="100%" alt="Cómo ve el mundo"></a><br>
 <b><a href="https://x.com/amritwt/status/2131607820596613532">Cómo ve el mundo</a></b><br>
-<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 409 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
+<sub><a href="https://x.com/amritwt">@amritwt</a> · ♥ 408 · <a href="https://x.com/amritwt/status/2131607820596613532">▶ Video</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@ Los creadores publicaron un video pero no un enlace. Haz clic en la vista previa
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="Una pieza de piano estilo juego de ritmo con sus propios visuales"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">Una pieza de piano estilo juego de ritmo con sus propios visuales</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 398 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Video</a></sub><br>
 
 </td>
 </tr>

@@ -1,4 +1,4 @@
-# 🎬 Анимация и фильмы · все 23
+# 🎬 Анимация и фильмы · все 24
 
 [← Назад к списку](../README.ru.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · **Русский**
 
@@ -65,7 +65,7 @@
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 392 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">Пост</a></sub><br>
 <sub>Сайт с галереей всех моделей, загрузкой файлов Blender и таймлайном итераций. Каждую модель корабля создала GPT-6.3 Astra в Blender, затем собрала в полную сцену и отрендерила в видео. Для планеты использованы преобразованные спутниковые данные.</sub>
 </td>
 </tr>
@@ -73,8 +73,14 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — полёт сквозь Колизей"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — полёт сквозь Колизей</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 306 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Видео</a></sub><br>
 <sub>GPT-Astra 6.3 воссоздал Колизей в Blender.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="Страна мёртвых из «Тайны Коко»"></a><br>
+<b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">Страна мёртвых из «Тайны Коко»</a></b><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 278 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ Видео</a></sub><br>
+<sub>Страна мёртвых из «Тайны Коко», воссозданная за один день: 137 376 домов и 22 миллиона световых точек, собрано в Blender и освещено собственным рендерером под названием luz.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/lanternfall"><img src="../assets/gifs/100.gif" width="100%" alt="Lanternfall"></a><br>
@@ -83,14 +89,14 @@
 <sub>Целый научно-фантастический фильм, написанный кодом за 51 минуту на чистом JavaScript, Three.js и WebGL2: собственный конвейер рендеринга, процедурно сгенерированные планеты и корабли (7 833 детали на главном корабле), 24 565 осколков льда, музыка и звуки, синтезированные кодом. HTML-плеер позволяет поставить на паузу и осмотреть сцену в 3D.</sub><br>
 <sub><a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/rose-window">Rose Window</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/pinball-city">Pinball City</a> · <a href="https://github.com/RezAIT00/agent-demos/tree/main/prompts/world-slices-xxl">World Slices XXL</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/"><img src="../assets/gifs/019.gif" width="100%" alt="Starling: The Long Way Home"></a><br>
 <b><a href="https://starling-the-long-way-home.mweinbach.chatgpt.site/">Starling: The Long Way Home</a></b><br>
 <sub><a href="https://x.com/mweinbach">@mweinbach</a> · ♥ 210 · <a href="https://x.com/mweinbach/status/2131467878016700430">Пост</a></sub><br>
 <sub>Короткометражка в 3D, сделанная в облачной среде Codex в постоянном режиме, с GPU Google Colab для рендера и Gemini API для голосов. Без генерации видео.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
@@ -103,34 +109,34 @@
 <sub><a href="https://x.com/gokayfem">@gokayfem</a> · ♥ 134 · <a href="https://x.com/gokayfem/status/2131840435026821544">▶ Видео</a></sub><br>
 <sub>Автор попросил GPT Astra 6.3 провести обратную разработку жизни, и это его попытка написать код жизни. Всё в видео — чистый код.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: сказание о замке Мацуэ"></a><br>
-<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: сказание о замке Мацуэ</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 103 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Видео</a></sub><br>
-<sub>Полностью CG-фильм о монстре, который в одиночку снял автор из Мацуэ: Ямата-но Ороти приходит к замку Мацуэ, а 88,914 зданий города воссозданы в 3D. На сайте можно смотреть его в 3D, свободно летать или гулять по улицам. Также использовался Tripo3D.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: сказание о замке Мацуэ"></a><br>
+<b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: сказание о замке Мацуэ</a></b><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 105 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Видео</a></sub><br>
+<sub>Полностью CG-фильм о монстре, который в одиночку снял автор из Мацуэ: Ямата-но Ороти приходит к замку Мацуэ, а 88,914 зданий города воссозданы в 3D. На сайте можно смотреть его в 3D, свободно летать или гулять по улицам. Также использовался Tripo3D.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 53 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 54 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Видео</a></sub><br>
 <sub>Фильм, который Astra 6.3 написал на ассемблере. 3½ часа правок; одна программа в 116.5 KiB генерирует каждый кадр и каждый бит.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — прогулка в Blender"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — прогулка в Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Видео</a></sub><br>
 <sub>Каково было бы пройти по Коулунскому городу-крепости в Гонконге в 1989 году? Автор воссоздал в Blender маршрут: от белья на крыше вниз по 48 ступеням к рыночным прилавкам и дальше во двор; 4K-рендер занял более 15 часов. Сделано с 6.3 Astra в Capy.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
 <sub><a href="https://x.com/ishuagra02">@ishuagra02</a> · ♥ 32 · <a href="https://x.com/ishuagra02/status/2131786930329124901">▶ Видео</a></sub><br>
 <sub>Трёхминутная аниме-дуэль. Astra поставила весь бой и синхронизировала движения с музыкой.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
@@ -144,18 +150,18 @@
 <sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ Видео</a></sub><br>
 <sub>Атака рохиррим из The Lord of the Rings, воссозданная с нуля на C++: 14 планов, около 48 секунд. Автор говорит, что ушло меньше часа.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
 <sub>🆕 · <a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 19 · <a href="https://x.com/pradeepXkapoor/status/2132984297955152148">▶ Видео</a></sub><br>
 <sub>Анимационная короткометражка на 90 секунд. Автор попросил GPT 6.3 Astra сначала провести исследование и избегать однотипного ИИ-дизайна. Обратите внимание на переходы; репозиторий открыт для ремиксов.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: архитектурный фильм 360°"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: архитектурный фильм 360°</a></b><br>
-<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 16 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Видео</a></sub><br>
 <sub>Панорамный фильм, в котором можно оглядываться: пирамиды Гизы, Великая Китайская стена, Тадж-Махал, Саграда Фамилия, Бурдж-Халифа и Кёльнский собор. Моделирование в Blender, рендер в UE5, около 3 дней и 36 раундов переписки.</sub>
 </td>
 <td width="33%" valign="top">

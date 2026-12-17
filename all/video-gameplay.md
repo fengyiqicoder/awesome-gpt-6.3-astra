@@ -1,4 +1,4 @@
-# 🕹 Gameplay Videos · all 31
+# 🕹 Gameplay Videos · all 36
 
 [← Back to the main list](../README.md) · **English** · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -17,7 +17,7 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="../assets/gifs/453.gif" width="100%" alt="A game and its engine, built from scratch in a few hours"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">A game and its engine, built from scratch in a few hours</a></b><br>
-<sub>🆕 · <a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ Video</a></sub><br>
+<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -81,13 +81,19 @@ Creators posted a video but no public link. Click a preview to watch the origina
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="../assets/gifs/657.gif" width="100%" alt="An open-world action game in ancient Rome"></a><br>
+<b><a href="https://x.com/Christos_antono/status/2133474082456801493">An open-world action game in ancient Rome</a></b><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 2.0k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/JoshDaws/status/2131888120065069135"><img src="../assets/gifs/328.gif" width="100%" alt="Tree Toppers, a game by a 12-year-old"></a><br>
 <b><a href="https://x.com/JoshDaws/status/2131888120065069135">Tree Toppers, a game by a 12-year-old</a></b><br>
 <sub><a href="https://x.com/JoshDaws">@JoshDaws</a> · ♥ 1.8k · <a href="https://x.com/JoshDaws/status/2131888120065069135">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Angaisb_/status/2131488533055463558"><img src="../assets/gifs/149.gif" width="100%" alt="Minecraft clone, one shot"></a><br>
 <b><a href="https://x.com/Angaisb_/status/2131488533055463558">Minecraft clone, one shot</a></b><br>
@@ -100,24 +106,38 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/cagyjan1">@cagyjan1</a> · ♥ 1.6k · <a href="https://x.com/cagyjan1/status/2131612331314688254">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/bijanbowen/status/2131609575136890897"><img src="../assets/gifs/174.gif" width="100%" alt="Subway FPS in 26 minutes"></a><br>
 <b><a href="https://x.com/bijanbowen/status/2131609575136890897">Subway FPS in 26 minutes</a></b><br>
 <sub><a href="https://x.com/bijanbowen">@bijanbowen</a> · ♥ 1.2k · <a href="https://x.com/bijanbowen/status/2131609575136890897">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="A Forza Horizon-like racer built overnight"></a><br>
-<b><a href="https://x.com/SadAlbert10/status/2131618042371354793">A Forza Horizon-like racer built overnight</a></b><br>
-<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 914 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Video</a></sub><br>
+<a href="https://x.com/Leo_Elory/status/2133345513713832013"><img src="../assets/gifs/658.gif" width="100%" alt="A Mad Max-style racing game in Three.js"></a><br>
+<b><a href="https://x.com/Leo_Elory/status/2133345513713832013">A Mad Max-style racing game in Three.js</a></b><br>
+<sub>🆕 · <a href="https://x.com/Leo_Elory">@Leo_Elory</a> · ♥ 1.2k · <a href="https://x.com/Leo_Elory/status/2133345513713832013">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/AllanLomie/status/2133465725465510296"><img src="../assets/gifs/659.gif" width="100%" alt="Dernier Relais, an FPS inspired by rural Cameroon"></a><br>
+<b><a href="https://x.com/AllanLomie/status/2133465725465510296">Dernier Relais, an FPS inspired by rural Cameroon</a></b><br>
+<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.0k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ Video</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/dabit3/status/2133243930598682907"><img src="../assets/gifs/620.gif" width="100%" alt="GTA6, but set on Arrakis"></a><br>
 <b><a href="https://x.com/dabit3/status/2133243930598682907">GTA6, but set on Arrakis</a></b><br>
-<sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 911 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 969 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="A Forza Horizon-like racer built overnight"></a><br>
+<b><a href="https://x.com/SadAlbert10/status/2131618042371354793">A Forza Horizon-like racer built overnight</a></b><br>
+<sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 915 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -129,9 +149,15 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="A game built with Blender and Unreal Engine"></a><br>
+<b><a href="https://x.com/agrande/status/2133245786293178399">A game built with Blender and Unreal Engine</a></b><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 857 · <a href="https://x.com/agrande/status/2133245786293178399">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="A simulator for training Instacart shoppers"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">A simulator for training Instacart shoppers</a></b><br>
-<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 848 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Video</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 849 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -140,14 +166,14 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/kodavid">@kodavid</a> · ♥ 693 · <a href="https://x.com/kodavid/status/2131500124484653397">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/akokoi1/status/2131606697664000172"><img src="../assets/gifs/198.gif" width="100%" alt="Candy-style racing game"></a><br>
 <b><a href="https://x.com/akokoi1/status/2131606697664000172">Candy-style racing game</a></b><br>
 <sub><a href="https://x.com/akokoi1">@akokoi1</a> · ♥ 681 · <a href="https://x.com/akokoi1/status/2131606697664000172">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/alexfredo87/status/2131530143692636231"><img src="../assets/gifs/193.gif" width="100%" alt="A Shenmue-inspired game in 50 minutes"></a><br>
 <b><a href="https://x.com/alexfredo87/status/2131530143692636231">A Shenmue-inspired game in 50 minutes</a></b><br>
@@ -160,24 +186,38 @@ Creators posted a video but no public link. Click a preview to watch the origina
 <sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 × Unity test"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 × Unity test</a></b><br>
 <sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 597 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961"><img src="../assets/gifs/662.gif" width="100%" alt="A Super Robot Wars-style game"></a><br>
+<b><a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">A Super Robot Wars-style game</a></b><br>
+<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 540 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ Video</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/MrTacticalX/status/2131566945082163321"><img src="../assets/gifs/201.gif" width="100%" alt="WW2 sniper game"></a><br>
 <b><a href="https://x.com/MrTacticalX/status/2131566945082163321">WW2 sniper game</a></b><br>
 <sub><a href="https://x.com/MrTacticalX">@MrTacticalX</a> · ♥ 533 · <a href="https://x.com/MrTacticalX/status/2131566945082163321">▶ Video</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/hakmgpt/status/2131517044461838740"><img src="../assets/gifs/273.gif" width="100%" alt="An Attack on Titan game for iPad Pro"></a><br>
 <b><a href="https://x.com/hakmgpt/status/2131517044461838740">An Attack on Titan game for iPad Pro</a></b><br>
 <sub><a href="https://x.com/hakmgpt">@hakmgpt</a> · ♥ 530 · <a href="https://x.com/hakmgpt/status/2131517044461838740">▶ Video</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/HowlingGeek0/status/2133320755631051056"><img src="../assets/gifs/664.gif" width="100%" alt="Ten AI sailors on a simulated voyage"></a><br>
+<b><a href="https://x.com/HowlingGeek0/status/2133320755631051056">Ten AI sailors on a simulated voyage</a></b><br>
+<sub>🆕 · <a href="https://x.com/HowlingGeek0">@HowlingGeek0</a> · ♥ 529 · <a href="https://x.com/HowlingGeek0/status/2133320755631051056">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -189,25 +229,17 @@ Creators posted a video but no public link. Click a preview to watch the origina
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="A game built with Blender and Unreal Engine"></a><br>
-<b><a href="https://x.com/agrande/status/2133245786293178399">A game built with Blender and Unreal Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 508 · <a href="https://x.com/agrande/status/2133245786293178399">▶ Video</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="A Quest 3 hand-tracking build in a custom WebXR engine"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">A Quest 3 hand-tracking build in a custom WebXR engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ Video</a></sub><br>
+<sub><a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ Video</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="A Log Horizon game demo in Unreal Engine"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">A Log Horizon game demo in Unreal Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 387 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Arm4x">@Arm4x</a> · ♥ 390 · <a href="https://x.com/Arm4x/status/2132604668077576469">▶ Video</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="A platformer based on an Amiga classic"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">A platformer based on an Amiga classic</a></b><br>
