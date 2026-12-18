@@ -1,4 +1,4 @@
-# 🎞 动效与宣传片 · 全部 49 个
+# 🎞 动效与宣传片 · 全部 51 个
 
 [← 回到首页](../README.zh-CN.md) · [English](video-motion-graphics.md) · **简体中文** · [繁體中文](video-motion-graphics.zh-TW.md) · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -11,7 +11,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="GPT Astra 6.3 画画过程的延时测试。"></a><br>
 <b><a href="https://x.com/toyxyz3/status/2131669576094249384">GPT Astra 6.3 画画过程的延时测试。</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.5k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="作者的新工作流：Astra 6.3 + mo1 + 本地 Flux + 无界面 Blender，做出一本会翻页的 3D 手账。"></a><br>
 <b><a href="https://x.com/KMkota0/status/2132877830362951779">作者的新工作流：Astra 6.3 + mo1 + 本地 Flux + 无界面 Blender，做出一本会翻页的 3D 手账。</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -163,7 +163,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="作者在最新一期视频里展示的成果之一，这段的特效剪辑由 Astra 完成：他把一个迷你版的自己和工作室拿在手上。"></a><br>
 <b><a href="https://x.com/DotCSV/status/2132933748253409433">作者在最新一期视频里展示的成果之一，这段的特效剪辑由 Astra 完成：他把一个迷你版的自己和工作室拿在手上。</a></b><br>
-<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.4k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.4k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MattiHaapoja/status/2133301992743190555"><img src="../assets/gifs/660.gif" width="100%" alt="电影人让 Astra 6.3 直接在 DaVinci Resolve 里剪片子。"></a><br>
 <b><a href="https://x.com/MattiHaapoja/status/2133301992743190555">电影人让 Astra 6.3 直接在 DaVinci Resolve 里剪片子。</a></b><br>
-<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 952 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 972 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,43 +231,49 @@
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">一觉醒来 6.3 发布了，于是做了一段「6.3 胜利结算」动画。</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 829 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 827 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2132850601822175451"><img src="../assets/gifs/532.gif" width="100%" alt="用 GPT-Astra 6.3 做的产品动效视频，作者说到现在还是不敢相信它有这么好。"></a><br>
 <b><a href="https://x.com/LexnLin/status/2132850601822175451">用 GPT-Astra 6.3 做的产品动效视频，作者说到现在还是不敢相信它有这么好。</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 729 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 734 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 677 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
+<a href="https://x.com/PROTONxkt8/status/2133541995390054473"><img src="../assets/gifs/665.gif" width="100%" alt="用《权力的游戏》片头的风格呈现印度比哈尔邦。"></a><br>
+<b><a href="https://x.com/PROTONxkt8/status/2133541995390054473">用《权力的游戏》片头的风格呈现印度比哈尔邦。</a></b><br>
+<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 691 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/PROTONxkt8/status/2133541995390054473"><img src="../assets/gifs/665.gif" width="100%" alt="用《权力的游戏》片头的风格呈现印度比哈尔邦。"></a><br>
-<b><a href="https://x.com/PROTONxkt8/status/2133541995390054473">用《权力的游戏》片头的风格呈现印度比哈尔邦。</a></b><br>
-<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 619 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 视频</a></sub><br>
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 680 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 596 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 602 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/davelee/status/2133596196325474775"><img src="../assets/gifs/680.gif" width="100%" alt="作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。"></a><br>
+<b><a href="https://x.com/davelee/status/2133596196325474775">作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。</a></b><br>
+<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 602 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">设计师的测试：除了 UI 生成，整套品牌识别设计尤其出色。</a></b><br>
@@ -280,24 +286,18 @@
 <sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 566 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。</a></b><br>
 <sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 522 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/davelee/status/2133596196325474775"><img src="../assets/gifs/680.gif" width="100%" alt="作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。"></a><br>
-<b><a href="https://x.com/davelee/status/2133596196325474775">作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。</a></b><br>
-<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 496 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="给它接上 YMM4 的 MCP，让它做了一段自我介绍视频。"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">给它接上 YMM4 的 MCP，让它做了一段自我介绍视频。</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 471 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 470 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -309,9 +309,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/sandyyy_dev/status/2133889470948946366"><img src="../assets/gifs/701.gif" width="100%" alt="作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。"></a><br>
+<b><a href="https://x.com/sandyyy_dev/status/2133889470948946366">作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。</a></b><br>
+<sub>🆕 · <a href="https://x.com/sandyyy_dev">@sandyyy_dev</a> · ♥ 401 · <a href="https://x.com/sandyyy_dev/status/2133889470948946366">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 399 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 400 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -320,14 +326,20 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/violet_offside/status/2133685828497084896"><img src="../assets/gifs/700.gif" width="100%" alt="作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。"></a><br>
+<b><a href="https://x.com/violet_offside/status/2133685828497084896">作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。</a></b><br>
+<sub>🆕 · <a href="https://x.com/violet_offside">@violet_offside</a> · ♥ 383 · <a href="https://x.com/violet_offside/status/2133685828497084896">▶ 视频</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="ultra 模式一次做出的产品引导流程。"></a><br>
 <b><a href="https://x.com/turingou/status/2131619679534010583">ultra 模式一次做出的产品引导流程。</a></b><br>
 <sub><a href="https://x.com/turingou">@turingou</a> · ♥ 375 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="把一首用 Suno 做的歌交给它，让它做一支风格相符的 MV，一次成片。"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">把一首用 Suno 做的歌交给它，让它做一支风格相符的 MV，一次成片。</a></b><br>

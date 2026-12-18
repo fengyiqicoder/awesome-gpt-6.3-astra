@@ -1,4 +1,4 @@
-# 🎬 動畫與短片 · 全部 24 個
+# 🎬 動畫與短片 · 全部 25 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · **繁體中文** · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用程式碼重拍蘋果 1984 廣告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用程式碼重拍蘋果 1984 廣告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 影片</a></sub><br>
 <sub>讓 GPT 6.3 Astra MAX 重拍蘋果的 1984 廣告，20 分鐘後成片。因為有人不信，作者又讓它生成了這份技術拆解：自寫的 C++ 光柵器加 Metal 渲染器、32.2 萬面的人臉重建等。</sub>
 </td>
 </tr>
@@ -52,20 +52,20 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata 從原子到資料中心"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata 從原子到資料中心</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 636 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 影片</a></sub><br>
 <sub>展示它 3D 建模和影片剪輯能力的演示：鏡頭平滑連續地從夸克尺度一路拉到更大的東西。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 畫中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 畫中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 影片</a></sub><br>
 <sub>重現被毀之前的圓明園。Astra 查閱了《圓明園四十景圖》和歷史資料，用 Blender 建模、Three.js 製作動畫，做成一段 7 分鐘的漫遊。樣片和原始碼都在儲存庫裡。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 394 · <a href="https://x.com/davis7/status/2132046338934374482">原文</a></sub><br>
 <sub>一個網站，內含所有模型的圖庫、Blender 檔案下載與迭代時間軸。每艘飛船模型都是 GPT-6.3 Astra 在 Blender 中製作，再組裝成完整場景並算圖成影片。行星使用了經過轉換的衛星資料。</sub>
 </td>
 </tr>
@@ -73,7 +73,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — 飛越羅馬競技場"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 飛越羅馬競技場</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 影片</a></sub><br>
 <sub>GPT-Astra 6.3 在 Blender 裡重建了羅馬競技場。</sub>
 </td>
 <td width="33%" valign="top">
@@ -100,7 +100,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 影片</a></sub><br>
 <sub>作者說用它不到一小時就能做出不錯的動態影片。儲存庫裡有六支各自獨立的動態設計習作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -140,7 +140,7 @@
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
-<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ 影片</a></sub><br>
 <sub>用 Nano Banana 3 產生的深度、法線與圖層把一張圖變成 3D 地圖，再在裡面拍一支 MV。畫面在瀏覽器即時算繪，可以暫停、移動鏡頭、讓它下雨。</sub><br>
 <sub><a href="https://github.com/egebese/cutline">原始碼</a></sub>
 </td>
@@ -159,11 +159,20 @@
 <sub>90 秒動畫短片。作者要 GPT 6.3 Astra 先做研究，避開人人都在做的重複 AI 設計。留意轉場；儲存庫開放改作。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://evedensity.github.io/Density-List/"><img src="../assets/gifs/692.gif" width="100%" alt="The Last Relay"></a><br>
+<b><a href="https://evedensity.github.io/Density-List/">The Last Relay</a></b><br>
+<sub>🆕 · <a href="https://x.com/Densitylucky">@Densitylucky</a> · ♥ 19 · <a href="https://x.com/Densitylucky/status/2133898387124846756">▶ 影片</a></sub><br>
+<sub>作者 30 天提示詞挑戰的第 10 天：GPT 6.3 Astra 用一條提示詞、以純 Three.js / WebGL2 程式碼生成的 90 秒寬銀幕科幻短片，沒用 Blender，也沒有外部模型、貼圖或音訊。網站裡還有先前的作品和提示詞。</sub><br>
+<sub><a href="https://github.com/EVEDensity/Density-List">原始碼</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms：360° 建築影片"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms：360° 建築影片</a></b><br>
 <sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 影片</a></sub><br>
 <sub>可以四處張望的全景影片，走訪吉薩金字塔、萬里長城、泰姬瑪哈陵、聖家堂、哈里發塔和科隆大教堂。用 Blender 建模、UE5 算圖，大約花了 3 天、36 輪對話。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

@@ -1,4 +1,4 @@
-# 🎬 애니메이션과 영상 · 전체 24개
+# 🎬 애니메이션과 영상 · 전체 25개
 
 [← 메인 목록으로](../README.ko.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · **한국어** · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
 <sub>Apple의 1984 광고를 GPT 6.3 Astra MAX가 20분 만에 다시 만들었습니다. 사람들이 믿지 않자 제작자가 모델에게 이 기술 해설을 쓰게 했습니다: 맞춤 C++ 래스터라이저와 Metal 렌더러, 32만 2천 폴리곤 얼굴 복원 등.</sub>
 </td>
 </tr>
@@ -52,20 +52,20 @@
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 636 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
 <sub>Astra의 3D 모델링과 영상 편집을 보여 주는 데모: 쿼크 수준에서 시작해 훨씬 더 큰 무언가로 물러나는, 끊김 없이 이어지는 하나의 카메라 이동.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 그림 속을 걷다"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 그림 속을 걷다</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
 <sub>파괴되기 전 원명원의 복원. Astra가 『원명원 사십경도』와 사료를 조사하고 Blender로 모델링, Three.js로 애니메이션을 만들어 7분짜리 투어를 완성했다. 영상과 소스는 저장소에 있다.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 394 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
 <sub>모든 모델의 갤러리, Blender 파일 다운로드, 반복 개선 타임라인이 있는 사이트입니다. 모든 함선 모델은 GPT-6.3 Astra가 Blender에서 만들었고, 이를 완전한 장면으로 조립해 영상으로 렌더링했습니다. 행성에는 가공한 위성 데이터를 썼습니다.</sub>
 </td>
 </tr>
@@ -73,7 +73,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — 콜로세움을 가로지르는 비행"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 콜로세움을 가로지르는 비행</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
 <sub>GPT-Astra 6.3이 Blender로 콜로세움을 재건했다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -100,7 +100,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
 <sub>제작자는 이것으로 한 시간도 안 되어 괜찮은 모션 영상을 만들 수 있다고 말한다. 저장소에는 서로 독립된 모션 디자인 습작 6편이 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -140,7 +140,7 @@
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
-<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ 영상</a></sub><br>
 <sub>Nano Banana 3의 깊이, 노멀, 레이어로 이미지 한 장을 3D 맵으로 바꾸고 그 안에서 뮤직비디오를 찍었다. 브라우저에서 실시간 렌더링되어 멈추고, 카메라를 옮기고, 비를 내리게 할 수 있다.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">소스 코드</a></sub>
 </td>
@@ -159,11 +159,20 @@
 <sub>90초 단편 애니메이션. GPT 6.3 Astra에 먼저 조사하고 모두가 만드는 뻔한 AI 디자인을 피하라고 했습니다. 장면 전환을 눈여겨보세요. 저장소는 자유롭게 리믹스할 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://evedensity.github.io/Density-List/"><img src="../assets/gifs/692.gif" width="100%" alt="The Last Relay"></a><br>
+<b><a href="https://evedensity.github.io/Density-List/">The Last Relay</a></b><br>
+<sub>🆕 · <a href="https://x.com/Densitylucky">@Densitylucky</a> · ♥ 19 · <a href="https://x.com/Densitylucky/status/2133898387124846756">▶ 영상</a></sub><br>
+<sub>제작자의 30일 프롬프트 챌린지 10일 차. GPT 6.3 Astra가 프롬프트 하나로 순수 Three.js / WebGL2 코드만 써서 만든 90초 와이드스크린 SF 단편입니다. Blender도, 외부 모델·텍스처·오디오도 쓰지 않았습니다. 사이트에는 이전 작품과 프롬프트도 있습니다.</sub><br>
+<sub><a href="https://github.com/EVEDensity/Density-List">소스 코드</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: 360° 건축 영상"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: 360° 건축 영상</a></b><br>
 <sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 영상</a></sub><br>
 <sub>둘러볼 수 있는 파노라마 영상으로 기자 피라미드, 만리장성, 타지마할, 사그라다 파밀리아, 부르즈 할리파, 쾰른 대성당을 찾아간다. Blender로 모델링하고 UE5로 렌더링했으며 약 3일, 36번의 대화가 걸렸다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

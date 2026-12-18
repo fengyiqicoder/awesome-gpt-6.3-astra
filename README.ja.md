@@ -5,9 +5,9 @@
 <h3>GPT-6.3 Astra で作られた、実際に開いて遊べる作品</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/公開作品-451-6b4eff)](#-ゲーム)
-[![Demos](https://img.shields.io/badge/動画デモ-216-ff7a59)](#-動画デモ)
-[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--18-2ea44f)](#-投稿貢献)
+[![Works](https://img.shields.io/badge/公開作品-460-6b4eff)](#-ゲーム)
+[![Demos](https://img.shields.io/badge/動画デモ-226-ff7a59)](#-動画デモ)
+[![Links checked](https://img.shields.io/badge/リンク確認-2026--12--19-2ea44f)](#-投稿貢献)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · **日本語** · [한국어](README.ko.md) · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -16,13 +16,13 @@
 
 </div>
 
-GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リンクは 2026-12-18 に確認済み。役立ったら ⭐ を。
+GPT-6.3 Astra で作られた公開作品 460 件と動画デモ 226 件。リンクは 2026-12-19 に確認済み。役立ったら ⭐ を。
 
 
 
 ## 📑 目次
 
-[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 217 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 127 · [🧰 Web ページとツール](#-web-ページとツール) 83 · [🎬 アニメーションと映像](#-アニメーションと映像) 24 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 49 · [📚 解説と教育](#-解説と教育) 40 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 60 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 39 · [🎵 音楽・MV・短編](#-音楽mv短編) 28 · [🤝 投稿・貢献](#-投稿貢献)
+[⭐ 人気の作品](#-人気の作品) · [🆕 新着](#-新着) · [🎮 ゲーム](#-ゲーム) 222 · [🌍 3D ワールドとシーン](#-3d-ワールドとシーン) 130 · [🧰 Web ページとツール](#-web-ページとツール) 83 · [🎬 アニメーションと映像](#-アニメーションと映像) 25 · [🎞 モーショングラフィックスと PV](#-モーショングラフィックスと-pv) 51 · [📚 解説と教育](#-解説と教育) 41 · [🧊 3D とシミュレーション](#-3d-とシミュレーション) 62 · [🕹 ゲームプレイ動画](#-ゲームプレイ動画) 43 · [🎵 音楽・MV・短編](#-音楽mv短編) 29 · [🤝 投稿・貢献](#-投稿貢献)
 
 ## ⭐ 人気の作品
 
@@ -35,36 +35,37 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>制作者いわく GPT-6.3 Astra がワンショットで作った破壊ゲーム。翌日には客船マップ Capsize が追加された。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
-<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
-<sub>ブラウザでそのまま体験できるプールのシーン。クリーンルーム方式のグローバルイルミネーション検証として始まり、そこから大きく発展した。</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 動画</a></sub><br>
+<sub>初期の画像モデルに「川を泳ぐサーモン」を頼むと、水に浮かぶ切り身が描かれました。それがゲームに。WebGPUの川でサーモンの切り身になり、倒木をくぐり、急流を跳び越えます。GPT-6.3 Astra製、オープンソース。</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES 用 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES 用 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
 <sub>NES 向けの実験的な 3D エンジンのプロトタイプ。3D アクセラレーションなしで実機（MMC5）上で動く。3D オブジェクトを表示したり、Mario 64 風のプラットフォーマーを動かしたりできる。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
+<sub>ブラウザでそのまま体験できるプールのシーン。クリーンルーム方式のグローバルイルミネーション検証として始まり、そこから大きく発展した。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
 <sub>1時間11分で作られた3D世界まるごと。15 MB未満の単一HTMLファイルからブラウザでそのまま動く。外部アセットなし。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra と three.js で、ブラウザゲームのエフェクトをどこまで押し上げられるか試したかったという。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/byrohan/Vetamore"><img src="assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
-<b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 9.5k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">投稿</a></sub><br>
-<sub>制作者は Astra 6.3 を使って、失われた第一次世界大戦の船の位置を突き止めた。SS Vedamore が消息を絶った当時の地球磁場を再構築し、身元不明の難破船までたどり着いた。使用時間は約2.5時間。</sub>
 </td>
 </tr>
 </table>
@@ -82,36 +83,37 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>制作者いわく GPT-6.3 Astra がワンショットで作った破壊ゲーム。翌日には客船マップ Capsize が追加された。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
-<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
-<sub>ブラウザでそのまま体験できるプールのシーン。クリーンルーム方式のグローバルイルミネーション検証として始まり、そこから大きく発展した。</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 動画</a></sub><br>
+<sub>初期の画像モデルに「川を泳ぐサーモン」を頼むと、水に浮かぶ切り身が描かれました。それがゲームに。WebGPUの川でサーモンの切り身になり、倒木をくぐり、急流を跳び越えます。GPT-6.3 Astra製、オープンソース。</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES 用 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES 用 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
 <sub>NES 向けの実験的な 3D エンジンのプロトタイプ。3D アクセラレーションなしで実機（MMC5）上で動く。3D オブジェクトを表示したり、Mario 64 風のプラットフォーマーを動かしたりできる。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
+<sub>ブラウザでそのまま体験できるプールのシーン。クリーンルーム方式のグローバルイルミネーション検証として始まり、そこから大きく発展した。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
 <sub>1時間11分で作られた3D世界まるごと。15 MB未満の単一HTMLファイルからブラウザでそのまま動く。外部アセットなし。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra と three.js で、ブラウザゲームのエフェクトをどこまで押し上げられるか試したかったという。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/byrohan/Vetamore"><img src="assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
-<b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 9.5k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">投稿</a></sub><br>
-<sub>制作者は Astra 6.3 を使って、失われた第一次世界大戦の船の位置を突き止めた。SS Vedamore が消息を絶った当時の地球磁場を再構築し、身元不明の難破船までたどり着いた。使用時間は約2.5時間。</sub>
 </td>
 </tr>
 </table>
@@ -127,19 +129,26 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>制作者いわく GPT-6.3 Astra がワンショットで作った破壊ゲーム。翌日には客船マップ Capsize が追加された。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
-<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
-<sub>1時間11分で作られた3D世界まるごと。15 MB未満の単一HTMLファイルからブラウザでそのまま動く。外部アセットなし。</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 動画</a></sub><br>
+<sub>初期の画像モデルに「川を泳ぐサーモン」を頼むと、水に浮かぶ切り身が描かれました。それがゲームに。WebGPUの川でサーモンの切り身になり、倒木をくぐり、急流を跳び越えます。GPT-6.3 Astra製、オープンソース。</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">ソースコード</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
-<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
-<sub>GPT-6.3 Astra と three.js で、ブラウザゲームのエフェクトをどこまで押し上げられるか試したかったという。</sub>
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 動画</a></sub><br>
+<sub>1時間11分で作られた3D世界まるごと。15 MB未満の単一HTMLファイルからブラウザでそのまま動く。外部アセットなし。</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
+<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 動画</a></sub><br>
+<sub>GPT-6.3 Astra と three.js で、ブラウザゲームのエフェクトをどこまで押し上げられるか試したかったという。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/gifs/042.gif" width="100%" alt="Slopwater"></a><br>
 <b><a href="https://games.tslop.org/slopwater/">Slopwater</a></b><br>
@@ -152,59 +161,53 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.8k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 動画</a></sub><br>
 <sub>$200 Proクォータの2%を使い50分で作成。嵐の中の戦火に荒れたヨーロッパの街、燃える車両、ボリューメトリックフォグ、リアルタイム反射、ゾンビの群れ。Astra は Python スクリプトを書いて Blender でオリジナルメッシュ80個(759,212ポリゴン)を生成し、雷鳴はリアルタイムで合成。ゲーム全体で9.86 MB。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
 <b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.1k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 動画</a></sub><br>
 <sub>2回のプロンプト、1時間2分：まず Forza Horizon にインスパイアされたオープンワールドのレーシングゲームを作り、次にその世界を、テクノロジーと自然が共存するサイバーパンクの大都市に変えました。外部アセットはゼロ、Three.js と WebGPU を使った単一の HTML ファイルで、$200 の Pro プランの枠の 3.6% しか使っていません。</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://split82.itch.io/no-flat-ground"><img src="assets/gifs/589.gif" width="100%" alt="No Flat Ground"></a><br>
+<b><a href="https://split82.itch.io/no-flat-ground">No Flat Ground</a></b><br>
+<sub>🆕 · <a href="https://x.com/Split82">@Split82</a> · ♥ 7.8k · <a href="https://x.com/Split82/status/2133258388536701074">▶ 動画</a></sub><br>
+<sub>YouTube 動画をもとにした街中のダウンヒル自転車レース。架空のジェノヴァの石段や細い路地を一人称で駆け下りる。制作は約 2 日。</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="assets/gifs/093.gif" width="100%" alt="Vespers of the Drowned"></a><br>
 <b><a href="https://vespers-requiem.tokengremlin.chatgpt.site/">Vespers of the Drowned</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.7k · <a href="https://x.com/TokenGremlin/status/2131539183445446770">▶ 動画</a></sub><br>
 <sub>Three.js のダークファンタジーRPG。巨大なゴシック大聖堂、水没した中庭、巨大な彫像、関節のある鎧とダイナミックなマントをまとった騎士。外部アセットなしで1時間足らず。キャラクターは56ボーンのスケルトンと10種類のアニメーションを持ち、すべて9.3 MBの単一HTMLファイルに収まっている。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://25d.earthtojake.com"><img src="assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
 <b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
-<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.6k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.7k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 動画</a></sub><br>
 <sub>子どもの頃スパイダーマンのゲームが大好きで、映画『スパイダーバース』の 2.5D の絵画調も好きな制作者が、その作風でウェブスイングのゲームを Astra 6.3 に頼んだ。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://split82.itch.io/no-flat-ground"><img src="assets/gifs/589.gif" width="100%" alt="No Flat Ground"></a><br>
-<b><a href="https://split82.itch.io/no-flat-ground">No Flat Ground</a></b><br>
-<sub>🆕 · <a href="https://x.com/Split82">@Split82</a> · ♥ 4.7k · <a href="https://x.com/Split82/status/2133258388536701074">▶ 動画</a></sub><br>
-<sub>YouTube 動画をもとにした街中のダウンヒル自転車レース。架空のジェノヴァの石段や細い路地を一人称で駆け下りる。制作は約 2 日。</sub>
+<a href="https://ruin-circuit.vercel.app/"><img src="assets/gifs/590.gif" width="100%" alt="Ruin Circuit"></a><br>
+<b><a href="https://ruin-circuit.vercel.app/">Ruin Circuit</a></b><br>
+<sub>🆕 · <a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 3.4k · <a href="https://x.com/chongdashu/status/2132032608813093243">▶ 動画</a></sub><br>
+<sub>普通の一人称シューターとして始まり、やがてメカに乗り込む。Unreal Engine 5.9、Meshy、Blender、ElevenLabs で制作。約 276 MB のダウンロード後、ブラウザで遊べる。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/starglade-astra/"><img src="assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
 <b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.3k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra、three.js、fal で作ったバトルアリーナゲーム。PC でもスマホでもブラウザで遊べる。</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://ruin-circuit.vercel.app/"><img src="assets/gifs/590.gif" width="100%" alt="Ruin Circuit"></a><br>
-<b><a href="https://ruin-circuit.vercel.app/">Ruin Circuit</a></b><br>
-<sub>🆕 · <a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 3.2k · <a href="https://x.com/chongdashu/status/2132032608813093243">▶ 動画</a></sub><br>
-<sub>普通の一人称シューターとして始まり、やがてメカに乗り込む。Unreal Engine 5.9、Meshy、Blender、ElevenLabs で制作。約 276 MB のダウンロード後、ブラウザで遊べる。</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blacktide.ododo1981.chatgpt.site"><img src="assets/gifs/003.gif" width="100%" alt="BLACKTIDE: Duel of the Black Sails"></a><br>
 <b><a href="https://blacktide.ododo1981.chatgpt.site">BLACKTIDE: Duel of the Black Sails</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 3.1k · <a href="https://x.com/akakuma0219/status/2131561938668945746">▶ 動画</a></sub><br>
 <sub>1回の依頼から20分で作られた海賊船の砲撃戦。Blender は使わず、Three.js のコードだけで作成。</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://rick-and-morty-game-ten.vercel.app/"><img src="assets/gifs/600.gif" width="100%" alt="The Garage、Rick and Morty のファンゲーム"></a><br>
-<b><a href="https://rick-and-morty-game-ten.vercel.app/">The Garage、Rick and Morty のファンゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstipaulus">@konstipaulus</a> · ♥ 2.8k · <a href="https://x.com/konstipaulus/status/2133218342785720624">▶ 動画</a></sub><br>
-<sub>2 日で作ったオープンワールドの Rick and Morty ファンゲーム。スミス家をまるごと探索し、ポータルを作って次元を行き来できる。モデル、テクスチャ、サウンドはすべて生成。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — ブラウザで動くオープンソースのフライトシム"></a><br>
@@ -247,42 +250,42 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>作者が以前作ったゴッホのシーンをいくつか、GPT-6.3 Astraでフライトゲームに作り変えました。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://scrapjaw.vercel.app/"><img src="assets/gifs/669.gif" width="100%" alt="Scrapjaw"></a><br>
+<b><a href="https://scrapjaw.vercel.app/">Scrapjaw</a></b><br>
+<sub>🆕 · <a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 1.8k · <a href="https://x.com/vib3coded/status/2133669351354147004">▶ 動画</a></sub><br>
+<sub>3Dスペースシューティングが丸ごと164 KB。Three.jsも外部ライブラリも使わず、JavaScriptとWebGL 2だけ。GPT-6.3 Astraで22分、$8.58。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/storm-run"><img src="assets/gifs/238.gif" width="100%" alt="Storm Run"></a><br>
 <b><a href="https://starknightt.github.io/storm-run">Storm Run</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.8k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 動画</a></sub><br>
 <sub>与えた目標は、漁船を夜の嵐の中から港へ無事に届けること。月額 20 ドルの Plus プランで 40 分後に仕上がったのがこれ。Three.js 製で 3D モデルは未使用、Opus 5.5 がオーケストレーションしました。</sub><br>
 <sub><a href="https://github.com/StarKnightt/storm-run">ソースコード</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
-<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.8k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 動画</a></sub><br>
-<sub>サウジアラビア南部ファイファ山地を走るレースゲーム。Astra と約 9 時間で制作。山の形には実際の標高データを使用。スマホでもダウンロード不要。</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
+<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
+<sub><a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.8k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 動画</a></sub><br>
+<sub>サウジアラビア南部ファイファ山地を走るレースゲーム。Astra と約 9 時間で制作。山の形には実際の標高データを使用。スマホでもダウンロード不要。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://ashen-bell-iii.tokengremlin.chatgpt.site/"><img src="assets/gifs/594.gif" width="100%" alt="Ashen Bell III: Caerwyn"></a><br>
 <b><a href="https://ashen-bell-iii.tokengremlin.chatgpt.site/">Ashen Bell III: Caerwyn</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 1.5k · <a href="https://x.com/TokenGremlin/status/2133285790893633568">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 1.6k · <a href="https://x.com/TokenGremlin/status/2133285790893633568">▶ 動画</a></sub><br>
 <sub>The Witcher 3 に着想を得たオープンワールドの中世 RPG。プロンプト 3 回、1 時間 19 分で完成：乗馬、剣での戦闘、2 つのクエスト、マルチエンディング、街の上を飛べるドラゴン。51.72 MB の HTML ファイル 1 つにまとまっている。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
 <b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
-<sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ 動画</a></sub><br>
 <sub>手に持った紙の地図を折ると街も折れる。45.72 メートル離れた 2 つの屋上が 2.6 メートルまで近づく。飛び移って地図を開けば川の向こう側。すべては荷物 1 つを届けるため。8.47 MB の HTML ファイル 1 つ。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/gifs/004.gif" width="100%" alt="Paris Métro Simulator"></a><br>
-<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro Simulator</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 動画</a></sub><br>
-<sub>ライブデータを使ったパリ地下鉄の1:1シミュレーション。乗客として乗ることも、列車を運転することもできる。持続実行でほぼワンショットで作られた。</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ja.md">すべて見る（217）→</a></b></p>
+<p align="center"><b><a href="all/games.ja.md">すべて見る（222）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -293,7 +296,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
 <b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 動画</a></sub><br>
 <sub>ブラウザでそのまま体験できるプールのシーン。クリーンルーム方式のグローバルイルミネーション検証として始まり、そこから大きく発展した。</sub>
 </td>
 <td width="33%" valign="top">
@@ -314,13 +317,13 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y"><img src="assets/gifs/666.gif" width="100%" alt="San Francisco World's Fair 1915"></a><br>
 <b><a href="https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y">San Francisco World's Fair 1915</a></b><br>
-<sub>🆕 · <a href="https://x.com/snowmaker">@snowmaker</a> · ♥ 4.0k · <a href="https://x.com/snowmaker/status/2133667529038168225">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/snowmaker">@snowmaker</a> · ♥ 4.7k · <a href="https://x.com/snowmaker/status/2133667529038168225">▶ 動画</a></sub><br>
 <sub>1915年のサンフランシスコ万博には1,800万人が訪れましたが、その後ほぼすべてが取り壊され、残っているのはパレス・オブ・ファイン・アーツだけです。作者はAstra 6.3に当時の写真をもとに会場全体をフル3Dで再現させました。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nim442.github.io/cdmx-eagle/"><img src="assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
 <b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
-<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 4.0k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 4.5k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 動画</a></sub><br>
 <sub>メキシコシティを訪れた作者が、湖上のアステカ都市だった頃の姿を見たくなり、Astra 6.3 にワシになって全域を飛べるゲームを作らせた。three.js なし、WebGPU のみ、持続モードで 48 時間。コードもプロンプトも公開。</sub><br>
 <sub><a href="https://github.com/nim442/cdmx-eagle">ソースコード</a></sub>
 </td>
@@ -335,7 +338,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://patch.gg/rehan/sierra-water"><img src="assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
 <b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
-<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.7k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.7k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 動画</a></sub><br>
 <sub>ブラウザで動く川と湖のシミュレーション。作者によると GPT 6.3 が 72 時間動き続け、流体力学の研究を調べながら実装していった。オープンソース。</sub>
 </td>
 <td width="33%" valign="top">
@@ -388,14 +391,20 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>コードだけで生成されたドリームコア風の中国式3Dシーン。すべての要素を操作できる。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://patch.gg/blendi/supercell"><img src="assets/gifs/630.gif" width="100%" alt="Supercell"></a><br>
+<b><a href="https://patch.gg/blendi/supercell">Supercell</a></b><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 1.1k · <a href="https://x.com/BlendiByl/status/2133409253071171844">▶ 動画</a></sub><br>
+<sub>ブラウザで動く竜巻シミュレーター。激しく回転する上昇気流、気圧の急降下、最大270 km/hの風。オープンソース。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://jimliu.github.io/taohuayuan/"><img src="assets/gifs/256.gif" width="100%" alt="Peach Blossom Spring"></a><br>
 <b><a href="https://jimliu.github.io/taohuayuan/">Peach Blossom Spring</a></b><br>
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 1.0k · <a href="https://x.com/dotey/status/2131909617349480880">▶ 動画</a></sub><br>
 <sub>古典『桃花源記』を 3D ウェブで語り直し、GPT 6.3 Astra で作り直したもの。何度もやり取りして、舞い散る花びら、魚、鶏や犬、牛、牧童、あずまやが加わった。出来はずっと良くなったが、計算コストも増えたと制作者。</sub><br>
 <sub><a href="https://github.com/JimLiu/taohuayuan">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mossmere.netlify.app/"><img src="assets/gifs/007.gif" width="100%" alt="Mossmere: A Living Miniature"></a><br>
 <b><a href="https://mossmere.netlify.app/">Mossmere: A Living Miniature</a></b><br>
@@ -405,27 +414,21 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 984 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 987 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 動画</a></sub><br>
 <sub>台湾の日月潭からの帰り道に gpt-6.3 astra で作りました。WebGPU でブラウザ上をリアルタイムに動きます。音を出して、雨を降らせて、夕日まで眺めてみてください。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
-<b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
-<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 955 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 動画</a></sub><br>
-<sub>作者いわく、Astra 6.3 単体でも十分良いが、Nano Banana との組み合わせは別物。バラ畑の違いを見てほしい。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://patch.gg/blendi/supercell"><img src="assets/gifs/630.gif" width="100%" alt="Supercell"></a><br>
-<b><a href="https://patch.gg/blendi/supercell">Supercell</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 949 · <a href="https://x.com/BlendiByl/status/2133409253071171844">▶ 動画</a></sub><br>
-<sub>ブラウザで動く竜巻シミュレーター。激しく回転する上昇気流、気圧の急降下、最大270 km/hの風。オープンソース。</sub>
+<a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
+<b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
+<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 958 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 動画</a></sub><br>
+<sub>作者いわく、Astra 6.3 単体でも十分良いが、Nano Banana との組み合わせは別物。バラ畑の違いを見てほしい。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="assets/gifs/103.gif" width="100%" alt="Drowned neo-gothic city shader"></a><br>
 <b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">Drowned neo-gothic city shader</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 907 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 906 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 動画</a></sub><br>
 <sub>ちょうど1年後に、持続モードで同じ2つのプロンプトを実行。嵐の海に半ば沈んだ、ネオゴシック様式の塔が果てしなく並ぶ都市の twigl 用シェーダーを作り、さらに良くさせた。</sub>
 </td>
 <td width="33%" valign="top">
@@ -439,7 +442,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://alive2007.pedrofranceschi.com"><img src="assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
 <b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 863 · <a href="https://x.com/pedroh96/status/2132226446513012737">投稿</a></sub><br>
+<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 868 · <a href="https://x.com/pedroh96/status/2132226446513012737">投稿</a></sub><br>
 <sub>GPT 6.3 Astra に Daft Punk の Alive 2007 ライブの再現を依頼。Persistent モードで 12 時間かけてツアー映像を研究し、Three.js でライトショーを作り直した。</sub>
 </td>
 <td width="33%" valign="top">
@@ -457,7 +460,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ja.md">すべて見る（127）→</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ja.md">すべて見る（130）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -468,7 +471,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES 用 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES 用 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 動画</a></sub><br>
 <sub>NES 向けの実験的な 3D エンジンのプロトタイプ。3D アクセラレーションなしで実機（MMC5）上で動く。3D オブジェクトを表示したり、Mario 64 風のプラットフォーマーを動かしたりできる。</sub>
 </td>
 <td width="33%" valign="top">
@@ -480,7 +483,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://humanoit.dev/"><img src="assets/gifs/588.gif" width="100%" alt="Humanoit"></a><br>
 <b><a href="https://humanoit.dev/">Humanoit</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.3k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.5k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 動画</a></sub><br>
 <sub>ブラウザで使える 3D キャラクターエディター。解剖、布、髪、音声からの顔アニメーション、筋肉のつぶれに対応し、MCP もサポート。MIT ライセンスのオープンソースで、テクスチャのダウンロードと付属の GPU ヘルパーが必要。</sub><br>
 <sub><a href="https://github.com/azakhary/humanoit">ソースコード</a> · <a href="https://velvet-centrifuge-production.up.railway.app/hands">Hands</a></sub>
 </td>
@@ -501,7 +504,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://the-human-atlas.openai.chatgpt.site"><img src="assets/gifs/627.gif" width="100%" alt="The Human Atlas"></a><br>
 <b><a href="https://the-human-atlas.openai.chatgpt.site">The Human Atlas</a></b><br>
-<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 3.8k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 5.9k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 動画</a></sub><br>
 <sub>ブラウザで見られる人体解剖の3Dアトラス。男女の身体があり、検索や身体系統ごとの表示に対応。作者は OpenAI 勤務。</sub>
 </td>
 </tr>
@@ -509,7 +512,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://jmail.world/jshred"><img src="assets/gifs/628.gif" width="100%" alt="JShred"></a><br>
 <b><a href="https://jmail.world/jshred">JShred</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 3.8k · <a href="https://x.com/thijs/status/2133393150123393073">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.1k · <a href="https://x.com/thijs/status/2133393150123393073">投稿</a></sub><br>
 <sub>エプスタイン文書で公開されたシュレッダー紙片のスキャンを復元し、各文書を閲覧できるようにしたもの。作者によると、現時点で86%を復元済み。</sub>
 </td>
 <td width="33%" valign="top">
@@ -519,18 +522,18 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>1回のプロンプトから生まれたダブステップのライトショー。制作者いわく GPT-6.3 Astra はダブステップをよく分かっている。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://fruup.petergostev.chatgpt.site"><img src="assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
-<b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.3k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 動画</a></sub><br>
-<sub>ワンショットで作られたブランドサイト。ビジュアルは画像生成やSVGではなく、モデルが書いた C++ レンダラーによるもの。100万ポリゴンのシーン、BVH、最大12 CPUスレッド、手続き的マテリアルを使用。</sub>
+<a href="https://github.com/kevintngo/nightglass-afterstrike"><img src="assets/gifs/644.gif" width="100%" alt="Nightglass II: Afterstrike"></a><br>
+<b><a href="https://github.com/kevintngo/nightglass-afterstrike">Nightglass II: Afterstrike</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.6k · <a href="https://x.com/kevin_t_ngo/status/2133594565752021034">▶ 動画</a></sub><br>
+<sub>Three.js のゲームにそのまま組み込める攻撃エフェクト6種。作者は Muse Video 2 でVFXの試作を作り、Astra 6.3 にコードで再現させた。MITライセンス。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/kevintngo/nightglass-afterstrike"><img src="assets/gifs/644.gif" width="100%" alt="Nightglass II: Afterstrike"></a><br>
-<b><a href="https://github.com/kevintngo/nightglass-afterstrike">Nightglass II: Afterstrike</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2133594565752021034">▶ 動画</a></sub><br>
-<sub>Three.js のゲームにそのまま組み込める攻撃エフェクト6種。作者は Muse Video 2 でVFXの試作を作り、Astra 6.3 にコードで再現させた。MITライセンス。</sub>
+<a href="https://fruup.petergostev.chatgpt.site"><img src="assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
+<b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.3k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 動画</a></sub><br>
+<sub>ワンショットで作られたブランドサイト。ビジュアルは画像生成やSVGではなく、モデルが書いた C++ レンダラーによるもの。100万ポリゴンのシーン、BVH、最大12 CPUスレッド、手続き的マテリアルを使用。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/liquid-glass/"><img src="assets/gifs/281.gif" width="100%" alt="Liquid Glass"></a><br>
@@ -553,11 +556,19 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>作者が GPT-6.3 Astra に NAICS の1,012業種を順に見させ、AI でどう変わりうるかを考えさせました。すべてが良いわけではありませんが、ヒントにはなります。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report"><img src="assets/gifs/667.gif" width="100%" alt="Sightline"></a><br>
+<b><a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report">Sightline</a></b><br>
+<sub>🆕 · <a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 1.6k · <a href="https://x.com/everestchris6/status/2133607093362159773">▶ 動画</a></sub><br>
+<sub>ペンタゴンの最も有名なUFO映像3本をGPT-6.3 Astraに渡したところ、それぞれの遭遇を3Dで再現し、200,000回以上のシミュレーションを実行。最大の主張2つは成り立たないと結論づけました。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sashasaw.github.io/qwen-atlas/"><img src="assets/gifs/334.gif" width="100%" alt="Neural Atlas · 3D で見る Qwen4"></a><br>
 <b><a href="https://sashasaw.github.io/qwen-atlas/">Neural Atlas · 3D で見る Qwen4</a></b><br>
 <sub><a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ 動画</a></sub><br>
 <sub>three.js で可視化した Qwen4-35B-A3B のアーキテクチャ。1つのトークンを追いながら、LLM のニューラルネットワーク全体を巡ります。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://linaqruf.github.io/kurisu-04/"><img src="assets/gifs/626.gif" width="100%" alt="Kurisu 04、Live2D モデル"></a><br>
 <b><a href="https://linaqruf.github.io/kurisu-04/">Kurisu 04、Live2D モデル</a></b><br>
@@ -565,8 +576,6 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>Astra 6.3 と Live2D で作った非公式の牧瀬紅莉栖ファンメイドモデル。描画レイヤー280枚、パラメータ66個、物理演算15グループ、モーション26種、表情10種。.psd と .cmo3 のソース付きで無料ダウンロードでき、VTube Studio で使えます。</sub><br>
 <sub><a href="https://github.com/Linaqruf/kurisu-04">ソースコード</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="assets/gifs/452.gif" width="100%" alt="Opensky — Skydive のオープンソース代替"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky — Skydive のオープンソース代替</a></b><br>
@@ -577,15 +586,9 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://openpiano.net"><img src="assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
 <b><a href="https://openpiano.net">OpenPiano</a></b><br>
-<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.2k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.2k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 動画</a></sub><br>
 <sub>フォトリアルな three.js 製 MIDI ピアノプレーヤー。MCP で自分のエージェントをつなぐと、代わりに弾いてくれる。作者は Blender での GPT 6.3 Astra の仕事ぶりを評価。無料でオープンソース。</sub><br>
 <sub><a href="https://github.com/qiao/openpiano">ソースコード</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report"><img src="assets/gifs/667.gif" width="100%" alt="Sightline"></a><br>
-<b><a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report">Sightline</a></b><br>
-<sub>🆕 · <a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 1.2k · <a href="https://x.com/everestchris6/status/2133607093362159773">▶ 動画</a></sub><br>
-<sub>ペンタゴンの最も有名なUFO映像3本をGPT-6.3 Astraに渡したところ、それぞれの遭遇を3Dで再現し、200,000回以上のシミュレーションを実行。最大の主張2つは成り立たないと結論づけました。</sub>
 </td>
 </tr>
 <tr>
@@ -596,35 +599,35 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub>AIエージェントが書いた極小デモのベンチマーク。Astra 6.3 の作品は、コード、モデル、音楽、レンダラー、シンセサイザーのすべてを4,091バイトに収めている。</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="assets/gifs/591.gif" width="100%" alt="Pluck、ザクロの遊び場"></a><br>
-<b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck、ザクロの遊び場</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 784 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 動画</a></sub><br>
-<sub>回せるリアルなザクロで、52 粒の種を弾き出せる。作者によると、最初は PS1 の素材のような見た目で、プロンプトを書き直してようやくこうなった。</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
 <b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 771 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 802 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 動画</a></sub><br>
 <sub>Michel Gondry 監督による Daft Punk の「Around the World」のビデオを、Astra 6.3 が現実に。マイクで話しかけたり、歌ったり、音楽を聴かせたりできます。ブラウザで動きます。</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="assets/gifs/591.gif" width="100%" alt="Pluck、ザクロの遊び場"></a><br>
+<b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck、ザクロの遊び場</a></b><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 786 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 動画</a></sub><br>
+<sub>回せるリアルなザクロで、52 粒の種を弾き出せる。作者によると、最初は PS1 の素材のような見た目で、プロンプトを書き直してようやくこうなった。</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="assets/gifs/380.gif" width="100%" alt="Uravation — 青い蝶に導かれる 9 シーンの企業サイト"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation — 青い蝶に導かれる 9 シーンの企業サイト</a></b><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 685 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 686 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 動画</a></sub><br>
 <sub>GPT-6.3 Astra の Codex に自社サイトを作らせた。ざっくりしたフィードバックはたった 7 回、開始から完成まで約 1 時間 20 分。草原、森、海辺の電車、夕暮れと景色が移り変わり、20 枚の絵は Codex が自分で描き、音楽もコードで演奏している。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x"><img src="assets/gifs/540.gif" width="100%" alt="The Longest Second"></a><br>
 <b><a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x">The Longest Second</a></b><br>
-<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 662 · <a href="https://x.com/j4kcdq/status/2133134602428400008">投稿</a></sub><br>
+<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 664 · <a href="https://x.com/j4kcdq/status/2133134602428400008">投稿</a></sub><br>
 <sub>AI の応答をスローで見せるインタラクティブ映像。中国語と英語、ヘッドホン推奨。作者いわく、これがただのスライドだとは想像しにくい。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · 窓際の席"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 窓際の席</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 623 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 625 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 動画</a></sub><br>
 <sub>Astra 6.3 が、The Chemical Brothers「Star Guitar」の Michel Gondry によるミュージックビデオを再構築しました。電車の窓から見ているように、音楽に反応して風景が現れます。このバージョンは生成型で、マイクから好きな音楽を流したり、口笛や手拍子でも反応します。すべてブラウザ上でリアルタイムに動作します。</sub>
 </td>
 </tr>
@@ -676,7 +679,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
 <sub>Apple の1984年のCMを GPT 6.3 Astra MAX が20分でリメイク。疑う声があったため、制作者はモデルにこの技術解説を書かせた。独自の C++ ラスタライザーと Metal レンダラー、32.2万ポリゴンの顔再構築など。</sub>
 </td>
 </tr>
@@ -684,20 +687,20 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 636 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 動画</a></sub><br>
 <sub>Astra の3Dモデリングと動画編集のデモ。クォークのレベルから始まり、より大きな世界へと引いていく、途切れのない滑らかなカメラワーク。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 絵の中を歩く"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 絵の中を歩く</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 動画</a></sub><br>
 <sub>破壊される前の円明園の復元。Astra が『円明園四十景図』と史料を調べ、Blender でモデリング、Three.js でアニメーションを付けて 7 分間のツアーにした。映像とソースはリポジトリにある。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 394 · <a href="https://x.com/davis7/status/2132046338934374482">投稿</a></sub><br>
 <sub>すべてのモデルのギャラリー、Blender ファイルのダウンロード、イテレーションのタイムラインがあるサイト。どの船のモデルも GPT-6.3 Astra が Blender で作り、完全なシーンに組み上げて動画にレンダリングしました。惑星には加工した衛星データを使っています。</sub>
 </td>
 </tr>
@@ -705,7 +708,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="assets/gifs/385.gif" width="100%" alt="Roma — コロッセオを飛び抜ける"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — コロッセオを飛び抜ける</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 動画</a></sub><br>
 <sub>GPT-Astra 6.3 が Blender でコロッセオを再建。</sub>
 </td>
 <td width="33%" valign="top">
@@ -732,7 +735,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 動画</a></sub><br>
 <sub>制作者いわく、これを使えば 1 時間足らずで良いモーション動画が作れる。リポジトリには独立した 6 本のモーションデザイン習作が入っている。</sub>
 </td>
 <td width="33%" valign="top">
@@ -752,7 +755,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ja.md">すべて見る（24）→</a></b></p>
+<p align="center"><b><a href="all/animation.ja.md">すべて見る（25）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -767,7 +770,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="assets/gifs/268.gif" width="100%" alt="お絵描きタイムラプスのテスト"></a><br>
 <b><a href="https://x.com/toyxyz3/status/2131669576094249384">お絵描きタイムラプスのテスト</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.5k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -833,7 +836,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/KMkota0/status/2132877830362951779"><img src="assets/gifs/529.gif" width="100%" alt="Astra 6.3、mo1、ローカル Flux、ヘッドレス Blender で作った 3D ノート"></a><br>
 <b><a href="https://x.com/KMkota0/status/2132877830362951779">Astra 6.3、mo1、ローカル Flux、ヘッドレス Blender で作った 3D ノート</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -845,7 +848,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ja.md">すべて見る（49）→</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ja.md">すべて見る（51）→</a></b></p>
 
 ### 📚 解説と教育
 
@@ -854,13 +857,13 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="assets/gifs/526.gif" width="100%" alt="シュレッダーにかけた 4 枚の書類を 1 回のスキャンから復元"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">シュレッダーにかけた 4 枚の書類を 1 回のスキャンから復元</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 94.9k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/thijs">@thijs</a> · ♥ 95.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/localghost/status/2133295916090261980"><img src="assets/gifs/616.gif" width="100%" alt="キーボードなしでテーブルの上でタイピング"></a><br>
 <b><a href="https://x.com/localghost/status/2133295916090261980">キーボードなしでテーブルの上でタイピング</a></b><br>
-<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.8k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -886,7 +889,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="assets/gifs/371.gif" width="100%" alt="手とペンの動きから読み書きと描画を読み取る"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">手とペンの動きから読み書きと描画を読み取る</a></b><br>
-<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.3k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.4k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -894,7 +897,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/timbidefi/status/2133287294731702302"><img src="assets/gifs/618.gif" width="100%" alt="カップの下のサイコロを当てる"></a><br>
 <b><a href="https://x.com/timbidefi/status/2133287294731702302">カップの下のサイコロを当てる</a></b><br>
-<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.8k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.9k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -906,7 +909,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="assets/gifs/130.gif" width="100%" alt="10分未満でできたエムバペのゴール分析"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">10分未満でできたエムバペのゴール分析</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.6k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.7k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -918,21 +921,21 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="破いた書類を 1 枚の写真から復元"></a><br>
-<b><a href="https://x.com/skalskip92/status/2132916764879261709">破いた書類を 1 枚の写真から復元</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 動画</a></sub><br>
+<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="assets/gifs/677.gif" width="100%" alt="読唇術、ただし猫で"></a><br>
+<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">読唇術、ただし猫で</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 6.4k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="assets/gifs/496.gif" width="100%" alt="ESP32 の WiFi 信号で動きを検知"></a><br>
-<b><a href="https://x.com/josegarciaor/status/2132056423597322548">ESP32 の WiFi 信号で動きを検知</a></b><br>
-<sub>🆕 · <a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ 動画</a></sub><br>
+<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="破いた書類を 1 枚の写真から復元"></a><br>
+<b><a href="https://x.com/skalskip92/status/2132916764879261709">破いた書類を 1 枚の写真から復元</a></b><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.ja.md">すべて見る（40）→</a></b></p>
+<p align="center"><b><a href="all/video-explainers.ja.md">すべて見る（41）→</a></b></p>
 
 ### 🧊 3D とシミュレーション
 
@@ -947,13 +950,13 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="assets/gifs/122.gif" width="100%" alt="Blender で再現した、かつての Sutro Baths"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">Blender で再現した、かつての Sutro Baths</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.4k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.5k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/coolish/status/2133449115992506742"><img src="assets/gifs/656.gif" width="100%" alt="『インターステラー』のブラックホールを一人称で"></a><br>
 <b><a href="https://x.com/coolish/status/2133449115992506742">『インターステラー』のブラックホールを一人称で</a></b><br>
-<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 11.0k · <a href="https://x.com/coolish/status/2133449115992506742">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 11.4k · <a href="https://x.com/coolish/status/2133449115992506742">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -965,23 +968,23 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/gifs/126.gif" width="100%" alt="Blender で再建したクリスタル・パレス"></a><br>
-<b><a href="https://x.com/Dimillian/status/2131468152685121921">Blender で再建したクリスタル・パレス</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.1k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ 動画</a></sub><br>
+<a href="https://x.com/skalskip92/status/2133621869232160816"><img src="assets/gifs/676.gif" width="100%" alt="写真から3Dプリントした、実際に開く鍵"></a><br>
+<b><a href="https://x.com/skalskip92/status/2133621869232160816">写真から3Dプリントした、実際に開く鍵</a></b><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.2k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="assets/gifs/131.gif" width="100%" alt="清明上河図を世界として再現"></a><br>
-<b><a href="https://x.com/Khazix0918/status/2131535183144996911">清明上河図を世界として再現</a></b><br>
-<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 6.1k · <a href="https://x.com/Khazix0918/status/2131535183144996911">▶ 動画</a></sub><br>
+<a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/gifs/126.gif" width="100%" alt="Blender で再建したクリスタル・パレス"></a><br>
+<b><a href="https://x.com/Dimillian/status/2131468152685121921">Blender で再建したクリスタル・パレス</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.2k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2133621869232160816"><img src="assets/gifs/676.gif" width="100%" alt="写真から3Dプリントした、実際に開く鍵"></a><br>
-<b><a href="https://x.com/skalskip92/status/2133621869232160816">写真から3Dプリントした、実際に開く鍵</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.9k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ 動画</a></sub><br>
+<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="assets/gifs/131.gif" width="100%" alt="清明上河図を世界として再現"></a><br>
+<b><a href="https://x.com/Khazix0918/status/2131535183144996911">清明上河図を世界として再現</a></b><br>
+<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 6.1k · <a href="https://x.com/Khazix0918/status/2131535183144996911">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -993,7 +996,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2133341050500698177"><img src="assets/gifs/617.gif" width="100%" alt="ドラゴンボールの 1 コマを 3D 世界に"></a><br>
 <b><a href="https://x.com/skirano/status/2133341050500698177">ドラゴンボールの 1 コマを 3D 世界に</a></b><br>
-<sub>🆕 · <a href="https://x.com/skirano">@skirano</a> · ♥ 4.8k · <a href="https://x.com/skirano/status/2133341050500698177">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skirano">@skirano</a> · ♥ 4.9k · <a href="https://x.com/skirano/status/2133341050500698177">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -1005,26 +1008,32 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/303/status/2133813867142942839"><img src="assets/gifs/694.gif" width="100%" alt="「ブラウンノート」をシミュレーション"></a><br>
+<b><a href="https://x.com/303/status/2133813867142942839">「ブラウンノート」をシミュレーション</a></b><br>
+<sub>🆕 · <a href="https://x.com/303">@303</a> · ♥ 4.2k · <a href="https://x.com/303/status/2133813867142942839">▶ 動画</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="assets/gifs/139.gif" width="100%" alt="コードで再現した『スパイダーマン:ノー・ウェイ・ホーム』のワンシーン"></a><br>
 <b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">コードで再現した『スパイダーマン:ノー・ウェイ・ホーム』のワンシーン</a></b><br>
 <sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ 動画</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/azakhary/status/2132220626429424111"><img src="assets/gifs/454.gif" width="100%" alt="ブラウザで動く MetaHuman 風 three.js キャラクターエディター"></a><br>
-<b><a href="https://x.com/azakhary/status/2132220626429424111">ブラウザで動く MetaHuman 風 three.js キャラクターエディター</a></b><br>
-<sub><a href="https://x.com/azakhary">@azakhary</a> · ♥ 3.0k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ 動画</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.ja.md">すべて見る（60）→</a></b></p>
+<p align="center"><b><a href="all/video-3d.ja.md">すべて見る（62）→</a></b></p>
 
 ### 🕹 ゲームプレイ動画
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BlendiByl/status/2133817220274991531"><img src="assets/gifs/693.gif" width="100%" alt="1930年代アールデコの街が舞台のオープンワールドゲーム"></a><br>
+<b><a href="https://x.com/BlendiByl/status/2133817220274991531">1930年代アールデコの街が舞台のオープンワールドゲーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 6.9k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/JasonTurco/status/2131574932144521678"><img src="assets/gifs/135.gif" width="100%" alt="Unity で作ったポケモン ブラックのリメイク"></a><br>
 <b><a href="https://x.com/JasonTurco/status/2131574932144521678">Unity で作ったポケモン ブラックのリメイク</a></b><br>
@@ -1034,17 +1043,17 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="assets/gifs/453.gif" width="100%" alt="数時間でゼロから作ったゲームとエンジン"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">数時間でゼロから作ったゲームとエンジン</a></b><br>
-<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="assets/gifs/657.gif" width="100%" alt="古代ローマが舞台のオープンワールドアクションゲーム"></a><br>
-<b><a href="https://x.com/Christos_antono/status/2133474082456801493">古代ローマが舞台のオープンワールドアクションゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.0k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.1k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="assets/gifs/657.gif" width="100%" alt="古代ローマが舞台のオープンワールドアクションゲーム"></a><br>
+<b><a href="https://x.com/Christos_antono/status/2133474082456801493">古代ローマが舞台のオープンワールドアクションゲーム</a></b><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.4k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 動画</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="assets/gifs/326.gif" width="100%" alt="1 日で作ったロボットアクションゲーム"></a><br>
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">1 日で作ったロボットアクションゲーム</a></b><br>
@@ -1054,17 +1063,17 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="作業途中をのぞいたら：一人称のハンマーゲーム"></a><br>
 <b><a href="https://x.com/Lumen59408892/status/2132743711016808507">作業途中をのぞいたら：一人称のハンマーゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.7k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.8k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="assets/gifs/144.gif" width="100%" alt="Unreal Engine でライブ制作したゲーム丸ごと1本"></a><br>
 <b><a href="https://x.com/_MaxBlade/status/2131582084250567106">Unreal Engine でライブ制作したゲーム丸ごと1本</a></b><br>
 <sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.6k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="assets/gifs/141.gif" width="100%" alt="19分で作った Three.js ゲーム"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">19分で作った Three.js ゲーム</a></b><br>
@@ -1077,14 +1086,14 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ 動画</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="assets/gifs/142.gif" width="100%" alt="1回のプロンプトと1回の追加指示で作ったGTA風ゲーム"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">1回のプロンプトと1回の追加指示で作ったGTA風ゲーム</a></b><br>
 <sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.4k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 動画</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2131809418475966744"><img src="assets/gifs/322.gif" width="100%" alt="Unreal Engine で作った『ログ・ホライズン』ゲーム"></a><br>
 <b><a href="https://x.com/Arm4x/status/2131809418475966744">Unreal Engine で作った『ログ・ホライズン』ゲーム</a></b><br>
@@ -1094,19 +1103,13 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132739210604171482"><img src="assets/gifs/500.gif" width="100%" alt="『ディアブロ』風、2D スプライトと 3D シーンを組み合わせたゲーム"></a><br>
 <b><a href="https://x.com/MengTo/status/2132739210604171482">『ディアブロ』風、2D スプライトと 3D シーンを組み合わせたゲーム</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.2k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 動画</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/theo/status/2131600272317468776"><img src="assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
-<b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
-<sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.2k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-gameplay.ja.md">すべて見る（39）→</a></b></p>
+<p align="center"><b><a href="all/video-gameplay.ja.md">すべて見る（43）→</a></b></p>
 
 ### 🎵 音楽・MV・短編
 
@@ -1127,7 +1130,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="assets/gifs/401.gif" width="100%" alt="悟飯の超サイヤ人 2 変身を 10 分で再現"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">悟飯の超サイヤ人 2 変身を 10 分で再現</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.9k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 6.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 動画</a></sub><br>
 
 </td>
 </tr>
@@ -1155,7 +1158,7 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/randallsimx/status/2131852446620139771"><img src="assets/gifs/400.gif" width="100%" alt="Blender で一発生成した『崩壊：スターレイル』のカットシーン"></a><br>
 <b><a href="https://x.com/randallsimx/status/2131852446620139771">Blender で一発生成した『崩壊：スターレイル』のカットシーン</a></b><br>
-<sub><a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.8k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 動画</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1187,13 +1190,13 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 <td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="assets/gifs/505.gif" width="100%" alt="GPT-6.3 Astra と Tripo で作った 3D ダンス MV"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">GPT-6.3 Astra と Tripo で作った 3D ダンス MV</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.6k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.6k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 動画</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.ja.md">すべて見る（28）→</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ja.md">すべて見る（29）→</a></b></p>
 
 <div align="right"><a href="#-目次">↑ 目次に戻る</a></div>
 
@@ -1215,8 +1218,8 @@ GPT-6.3 Astra で作られた公開作品 451 件と動画デモ 216 件。リ�
 
 ## 📰 更新情報
 
+- **2026-12-19**：公開作品 +10、動画デモ +10。
 - **2026-12-18**：公開作品 +40、動画デモ +17。
-- **2026-12-17**：公開作品 +70、動画デモ +18。
+- **2026-12-17**：公開作品 +69、動画デモ +18。
 - **2026-12-16**：公開作品 +51、動画デモ +19。
-- **2026-12-15**：公開作品 +41、動画デモ +10。
 - **2026-12-13**：初版 — 公開作品 193 件 + 動画デモ 132 件（すべて GIF プレビュー付き）。

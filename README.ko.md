@@ -5,9 +5,9 @@
 <h3>GPT-6.3 Astra로 만든, 바로 열어 즐길 수 있는 작품들</h3>
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Works](https://img.shields.io/badge/작품-451-6b4eff)](#-게임)
-[![Demos](https://img.shields.io/badge/영상_데모-216-ff7a59)](#-영상-데모)
-[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--18-2ea44f)](#-기여하기)
+[![Works](https://img.shields.io/badge/작품-460-6b4eff)](#-게임)
+[![Demos](https://img.shields.io/badge/영상_데모-226-ff7a59)](#-영상-데모)
+[![Links checked](https://img.shields.io/badge/링크_확인-2026--12--19-2ea44f)](#-기여하기)
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](LICENSE)
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [繁體中文](README.zh-TW.md) · [日本語](README.ja.md) · **한국어** · [Español](README.es.md) · [Português](README.pt-BR.md) · [Français](README.fr.md) · [Deutsch](README.de.md) · [Русский](README.ru.md)
@@ -16,13 +16,13 @@
 
 </div>
 
-GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12-18에 모두 확인. 도움이 되면 ⭐ 눌러 주세요.
+GPT-6.3 Astra로 만든 작품 460개와 영상 데모 226개, 링크는 2026-12-19에 모두 확인. 도움이 되면 ⭐ 눌러 주세요.
 
 
 
 ## 📑 목차
 
-[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 217 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 127 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 83 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 24 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 49 · [📚 설명과 교육](#-설명과-교육) 40 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 60 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 39 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 28 · [🤝 기여하기](#-기여하기)
+[⭐ 가장 사랑받은 작품](#-가장-사랑받은-작품) · [🆕 최신](#-최신) · [🎮 게임](#-게임) 222 · [🌍 3D 월드와 장면](#-3d-월드와-장면) 130 · [🧰 웹 페이지와 도구](#-웹-페이지와-도구) 83 · [🎬 애니메이션과 영상](#-애니메이션과-영상) 25 · [🎞 모션 그래픽과 홍보 영상](#-모션-그래픽과-홍보-영상) 51 · [📚 설명과 교육](#-설명과-교육) 41 · [🧊 3D와 시뮬레이션](#-3d와-시뮬레이션) 62 · [🕹 게임 플레이 영상](#-게임-플레이-영상) 43 · [🎵 음악, 뮤직비디오와 단편](#-음악-뮤직비디오와-단편) 29 · [🤝 기여하기](#-기여하기)
 
 ## ⭐ 가장 사랑받은 작품
 
@@ -35,36 +35,37 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>제작자가 GPT-6.3 Astra가 한 번에 만들어 냈다고 말하는 파괴 게임. 다음 날 크루즈선 맵 Capsize가 추가되었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
-<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
-<sub>브라우저에서 바로 체험하는 수영장 장면. 클린룸 방식 글로벌 일루미네이션 테스트로 시작해 훨씬 멀리 나아갔습니다.</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 영상</a></sub><br>
+<sub>초기 이미지 모델에 "강에서 헤엄치는 연어"를 그려 달라고 하면 물에 떠 있는 연어 살이 나왔습니다. 이제 그게 게임이 됐습니다. WebGPU 강에서 연어 필레가 되어 쓰러진 나무 밑으로 잠수하고 급류를 뛰어넘습니다. GPT-6.3 Astra 제작, 오픈 소스.</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES용 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES용 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
 <sub>NES용 실험적 3D 엔진 프로토타입으로, 3D 가속 없이 원래 하드웨어(MMC5)에서 돌아간다. 3D 오브젝트를 띄우거나 Mario 64 스타일 플랫포머를 구동할 수 있다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
+<sub>브라우저에서 바로 체험하는 수영장 장면. 클린룸 방식 글로벌 일루미네이션 테스트로 시작해 훨씬 멀리 나아갔습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
 <sub>1시간 11분 만에 만든 3D 세계 전체로, 15 MB 미만의 HTML 파일 하나로 브라우저에서 바로 실행됩니다. 외부 에셋은 없습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
 <sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/byrohan/Vetamore"><img src="assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
-<b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 9.5k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">게시물</a></sub><br>
-<sub>제작자가 Astra 6.3으로 실종된 제1차 세계대전 선박의 위치를 찾았습니다. SS Vedamore가 사라질 당시의 지구 자기장을 복원해 정체불명의 난파선까지 추적했고, 사용 시간은 약 2.5시간이었습니다.</sub>
 </td>
 </tr>
 </table>
@@ -82,36 +83,37 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>제작자가 GPT-6.3 Astra가 한 번에 만들어 냈다고 말하는 파괴 게임. 다음 날 크루즈선 맵 Capsize가 추가되었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
-<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
-<sub>브라우저에서 바로 체험하는 수영장 장면. 클린룸 방식 글로벌 일루미네이션 테스트로 시작해 훨씬 멀리 나아갔습니다.</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 영상</a></sub><br>
+<sub>초기 이미지 모델에 "강에서 헤엄치는 연어"를 그려 달라고 하면 물에 떠 있는 연어 살이 나왔습니다. 이제 그게 게임이 됐습니다. WebGPU 강에서 연어 필레가 되어 쓰러진 나무 밑으로 잠수하고 급류를 뛰어넘습니다. GPT-6.3 Astra 제작, 오픈 소스.</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES용 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES용 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
 <sub>NES용 실험적 3D 엔진 프로토타입으로, 3D 가속 없이 원래 하드웨어(MMC5)에서 돌아간다. 3D 오브젝트를 띄우거나 Mario 64 스타일 플랫포머를 구동할 수 있다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
+<b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
+<sub>브라우저에서 바로 체험하는 수영장 장면. 클린룸 방식 글로벌 일루미네이션 테스트로 시작해 훨씬 멀리 나아갔습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
 <b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
 <sub>1시간 11분 만에 만든 3D 세계 전체로, 15 MB 미만의 HTML 파일 하나로 브라우저에서 바로 실행됩니다. 외부 에셋은 없습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
 <b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
 <sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://github.com/byrohan/Vetamore"><img src="assets/gifs/094.gif" width="100%" alt="SS Vedamore"></a><br>
-<b><a href="https://github.com/byrohan/Vetamore">SS Vedamore</a></b><br>
-<sub><a href="https://x.com/byrohanphilip">@byrohanphilip</a> · ♥ 9.5k · <a href="https://x.com/byrohanphilip/status/2131592830904918460">게시물</a></sub><br>
-<sub>제작자가 Astra 6.3으로 실종된 제1차 세계대전 선박의 위치를 찾았습니다. SS Vedamore가 사라질 당시의 지구 자기장을 복원해 정체불명의 난파선까지 추적했고, 사용 시간은 약 2.5시간이었습니다.</sub>
 </td>
 </tr>
 </table>
@@ -127,19 +129,26 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>제작자가 GPT-6.3 Astra가 한 번에 만들어 냈다고 말하는 파괴 게임. 다음 날 크루즈선 맵 Capsize가 추가되었습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
-<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
-<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 10.9k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
-<sub>1시간 11분 만에 만든 3D 세계 전체로, 15 MB 미만의 HTML 파일 하나로 브라우저에서 바로 실행됩니다. 외부 에셋은 없습니다.</sub>
+<a href="https://salmon.petergostev.chatgpt.site"><img src="assets/gifs/683.gif" width="100%" alt="Salmon Run"></a><br>
+<b><a href="https://salmon.petergostev.chatgpt.site">Salmon Run</a></b><br>
+<sub>🆕 · <a href="https://x.com/petergostev">@petergostev</a> · ♥ 17.0k · <a href="https://x.com/petergostev/status/2133740637417591225">▶ 영상</a></sub><br>
+<sub>초기 이미지 모델에 "강에서 헤엄치는 연어"를 그려 달라고 하면 물에 떠 있는 연어 살이 나왔습니다. 이제 그게 게임이 됐습니다. WebGPU 강에서 연어 필레가 되어 쓰러진 나무 밑으로 잠수하고 급류를 뛰어넘습니다. GPT-6.3 Astra 제작, 오픈 소스.</sub><br>
+<sub><a href="https://github.com/petergpt/salmon-run">소스 코드</a></sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
-<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
-<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 9.6k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
-<sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
+<a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/"><img src="assets/gifs/091.gif" width="100%" alt="Sunwind · Aurelia"></a><br>
+<b><a href="https://sunwind-cycling-h7k9.tokengremlin.chatgpt.site/">Sunwind · Aurelia</a></b><br>
+<sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 11.0k · <a href="https://x.com/TokenGremlin/status/2131553197080576035">▶ 영상</a></sub><br>
+<sub>1시간 11분 만에 만든 3D 세계 전체로, 15 MB 미만의 HTML 파일 하나로 브라우저에서 바로 실행됩니다. 외부 에셋은 없습니다.</sub>
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://playduskward.com"><img src="assets/gifs/413.gif" width="100%" alt="Duskward · Cinder Warden"></a><br>
+<b><a href="https://playduskward.com">Duskward · Cinder Warden</a></b><br>
+<sub><a href="https://x.com/MohammedAshraf">@MohammedAshraf</a> · ♥ 10.3k · <a href="https://x.com/MohammedAshraf/status/2132580143944319407">▶ 영상</a></sub><br>
+<sub>제작자는 GPT-6.3 Astra와 three.js로 브라우저 게임 이펙트를 어디까지 끌어올릴 수 있는지 보고 싶었다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://games.tslop.org/slopwater/"><img src="assets/gifs/042.gif" width="100%" alt="Slopwater"></a><br>
 <b><a href="https://games.tslop.org/slopwater/">Slopwater</a></b><br>
@@ -152,59 +161,53 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.8k · <a href="https://x.com/TokenGremlin/status/2131546330287784256">▶ 영상</a></sub><br>
 <sub>$200 Pro 한도의 2%로 50분 만에 만들었습니다: 폭풍우 속 전쟁으로 폐허가 된 유럽 도시, 불타는 차량, 볼류메트릭 안개, 실시간 반사, 좀비 떼. Astra가 Python 스크립트로 Blender에서 오리지널 메시 80개(삼각형 759,212개)를 생성했고, 천둥소리는 실시간으로 합성하며, 게임 전체가 9.86 MB입니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://shuto-edenfall.tokengremlin.chatgpt.site/"><img src="assets/gifs/330.gif" width="100%" alt="SHUTO / EDENFALL"></a><br>
 <b><a href="https://shuto-edenfall.tokengremlin.chatgpt.site/">SHUTO / EDENFALL</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 8.1k · <a href="https://x.com/TokenGremlin/status/2132062028676112460">▶ 영상</a></sub><br>
 <sub>프롬프트 두 개, 1시간 2분: 먼저 Forza Horizon에서 영감을 받은 오픈월드 레이싱 게임을 만들고, 그 세계를 기술과 자연이 공존하는 사이버펑크 대도시로 바꿨습니다. 외부 에셋은 0개, Three.js와 WebGPU로 만든 단일 HTML 파일이며, $200 Pro 요금제 한도의 3.6%만 사용했습니다.</sub>
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://split82.itch.io/no-flat-ground"><img src="assets/gifs/589.gif" width="100%" alt="No Flat Ground"></a><br>
+<b><a href="https://split82.itch.io/no-flat-ground">No Flat Ground</a></b><br>
+<sub>🆕 · <a href="https://x.com/Split82">@Split82</a> · ♥ 7.8k · <a href="https://x.com/Split82/status/2133258388536701074">▶ 영상</a></sub><br>
+<sub>YouTube 영상을 바탕으로 만든 도심 다운힐 자전거 레이스: 가상의 제노바의 돌계단과 좁은 골목을 1인칭으로 내달린다. 약 이틀 걸렸다.</sub>
+</td>
 <td width="33%" valign="top">
 <a href="https://vespers-requiem.tokengremlin.chatgpt.site/"><img src="assets/gifs/093.gif" width="100%" alt="Vespers of the Drowned"></a><br>
 <b><a href="https://vespers-requiem.tokengremlin.chatgpt.site/">Vespers of the Drowned</a></b><br>
 <sub><a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 5.7k · <a href="https://x.com/TokenGremlin/status/2131539183445446770">▶ 영상</a></sub><br>
 <sub>Three.js로 만든 다크 판타지 RPG: 웅장한 고딕 대성당, 물에 잠긴 안뜰, 거대한 조각상, 관절이 있는 갑옷과 역동적인 망토를 걸친 기사. 외부 에셋 없이 한 시간 미만에 만들었고, 캐릭터는 56본 스켈레톤과 애니메이션 10개를 갖추었으며, 모두 9.3 MB짜리 HTML 파일 하나에 들어 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://25d.earthtojake.com"><img src="assets/gifs/247.gif" width="100%" alt="2.5D"></a><br>
 <b><a href="https://25d.earthtojake.com">2.5D</a></b><br>
-<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.6k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/earthtojake">@earthtojake</a> · ♥ 5.7k · <a href="https://x.com/earthtojake/status/2131870709098107222">▶ 영상</a></sub><br>
 <sub>어릴 때 스파이더맨 게임을 좋아했고 스파이더버스 영화의 2.5D 회화풍도 좋아하는 제작자가 Astra 6.3에게 그 스타일의 웹 스윙 게임을 부탁했다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://split82.itch.io/no-flat-ground"><img src="assets/gifs/589.gif" width="100%" alt="No Flat Ground"></a><br>
-<b><a href="https://split82.itch.io/no-flat-ground">No Flat Ground</a></b><br>
-<sub>🆕 · <a href="https://x.com/Split82">@Split82</a> · ♥ 4.7k · <a href="https://x.com/Split82/status/2133258388536701074">▶ 영상</a></sub><br>
-<sub>YouTube 영상을 바탕으로 만든 도심 다운힐 자전거 레이스: 가상의 제노바의 돌계단과 좁은 골목을 1인칭으로 내달린다. 약 이틀 걸렸다.</sub>
+<a href="https://ruin-circuit.vercel.app/"><img src="assets/gifs/590.gif" width="100%" alt="Ruin Circuit"></a><br>
+<b><a href="https://ruin-circuit.vercel.app/">Ruin Circuit</a></b><br>
+<sub>🆕 · <a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 3.4k · <a href="https://x.com/chongdashu/status/2132032608813093243">▶ 영상</a></sub><br>
+<sub>평범한 1인칭 슈팅 게임처럼 시작했다가 메카에 탑승한다. Unreal Engine 5.9, Meshy, Blender, ElevenLabs로 제작했고, 약 276 MB를 내려받으면 브라우저에서 플레이할 수 있다.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://kevintngo.github.io/starglade-astra/"><img src="assets/gifs/412.gif" width="100%" alt="Starglade"></a><br>
 <b><a href="https://kevintngo.github.io/starglade-astra/">Starglade</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 3.3k · <a href="https://x.com/kevin_t_ngo/status/2132577679430037902">▶ 영상</a></sub><br>
 <sub>GPT-6.3 Astra, three.js, fal로 만든 배틀 아레나 게임. 데스크톱과 모바일 브라우저에서 바로 플레이할 수 있다.</sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://ruin-circuit.vercel.app/"><img src="assets/gifs/590.gif" width="100%" alt="Ruin Circuit"></a><br>
-<b><a href="https://ruin-circuit.vercel.app/">Ruin Circuit</a></b><br>
-<sub>🆕 · <a href="https://x.com/chongdashu">@chongdashu</a> · ♥ 3.2k · <a href="https://x.com/chongdashu/status/2132032608813093243">▶ 영상</a></sub><br>
-<sub>평범한 1인칭 슈팅 게임처럼 시작했다가 메카에 탑승한다. Unreal Engine 5.9, Meshy, Blender, ElevenLabs로 제작했고, 약 276 MB를 내려받으면 브라우저에서 플레이할 수 있다.</sub>
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://blacktide.ododo1981.chatgpt.site"><img src="assets/gifs/003.gif" width="100%" alt="BLACKTIDE: Duel of the Black Sails"></a><br>
 <b><a href="https://blacktide.ododo1981.chatgpt.site">BLACKTIDE: Duel of the Black Sails</a></b><br>
 <sub><a href="https://x.com/akakuma0219">@akakuma0219</a> · ♥ 3.1k · <a href="https://x.com/akakuma0219/status/2131561938668945746">▶ 영상</a></sub><br>
 <sub>한 번의 요청으로 20분 만에 만든 해적선 대포 대결. Blender 없이 Three.js 코드만 썼습니다.</sub>
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://rick-and-morty-game-ten.vercel.app/"><img src="assets/gifs/600.gif" width="100%" alt="The Garage, Rick and Morty 팬 게임"></a><br>
-<b><a href="https://rick-and-morty-game-ten.vercel.app/">The Garage, Rick and Morty 팬 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/konstipaulus">@konstipaulus</a> · ♥ 2.8k · <a href="https://x.com/konstipaulus/status/2133218342785720624">▶ 영상</a></sub><br>
-<sub>2일 만에 만든 오픈 월드 Rick and Morty 팬 게임: 스미스네 집 전체를 탐험하고, 포털을 만들어 차원 사이를 오갈 수 있다. 모든 모델, 텍스처, 사운드는 생성한 것이다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/felixpy/tailfin"><img src="assets/gifs/411.gif" width="100%" alt="Tailfin — 브라우저용 오픈소스 비행 시뮬레이터"></a><br>
@@ -247,42 +250,42 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>제작자가 예전에 만든 반 고흐 장면 몇 개를 GPT-6.3 Astra로 비행 게임으로 바꿨습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://scrapjaw.vercel.app/"><img src="assets/gifs/669.gif" width="100%" alt="Scrapjaw"></a><br>
+<b><a href="https://scrapjaw.vercel.app/">Scrapjaw</a></b><br>
+<sub>🆕 · <a href="https://x.com/vib3coded">@vib3coded</a> · ♥ 1.8k · <a href="https://x.com/vib3coded/status/2133669351354147004">▶ 영상</a></sub><br>
+<sub>3D 우주 슈팅 게임 전체가 164 KB. Three.js도 외부 라이브러리도 없이 JavaScript와 WebGL 2만 사용했습니다. GPT-6.3 Astra로 22분, $8.58.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://starknightt.github.io/storm-run"><img src="assets/gifs/238.gif" width="100%" alt="Storm Run"></a><br>
 <b><a href="https://starknightt.github.io/storm-run">Storm Run</a></b><br>
 <sub><a href="https://x.com/prasenx">@prasenx</a> · ♥ 1.8k · <a href="https://x.com/prasenx/status/2131815679796052441">▶ 영상</a></sub><br>
 <sub>목표는 단 하나, 밤 폭풍 속에서 어선을 항구까지 무사히 보내는 것. 월 20달러 Plus 플랜으로 40분 뒤 완성된 결과물입니다. Three.js 기반에 3D 모델은 쓰지 않았고, Opus 5.5가 오케스트레이션했습니다.</sub><br>
 <sub><a href="https://github.com/StarKnightt/storm-run">소스 코드</a></sub>
 </td>
-<td width="33%" valign="top">
-<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
-<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
-<sub>🆕 · <a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.8k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 영상</a></sub><br>
-<sub>사우디아라비아 남부 파이파 산맥을 달리는 레이싱 게임. Astra와 약 9시간 동안 만들었다. 실제 고도 데이터로 산 모양을 잡았고, 휴대폰에서도 다운로드 없이 된다.</sub>
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://fayfa-rush.n200n.chatgpt.site"><img src="assets/gifs/508.gif" width="100%" alt="سباق فيفاء — Fayfa Rush"></a><br>
+<b><a href="https://fayfa-rush.n200n.chatgpt.site">سباق فيفاء — Fayfa Rush</a></b><br>
+<sub><a href="https://x.com/NawafAi_">@NawafAi_</a> · ♥ 1.8k · <a href="https://x.com/NawafAi_/status/2132919590774816879">▶ 영상</a></sub><br>
+<sub>사우디아라비아 남부 파이파 산맥을 달리는 레이싱 게임. Astra와 약 9시간 동안 만들었다. 실제 고도 데이터로 산 모양을 잡았고, 휴대폰에서도 다운로드 없이 된다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://ashen-bell-iii.tokengremlin.chatgpt.site/"><img src="assets/gifs/594.gif" width="100%" alt="Ashen Bell III: Caerwyn"></a><br>
 <b><a href="https://ashen-bell-iii.tokengremlin.chatgpt.site/">Ashen Bell III: Caerwyn</a></b><br>
-<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 1.5k · <a href="https://x.com/TokenGremlin/status/2133285790893633568">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TokenGremlin">@TokenGremlin</a> · ♥ 1.6k · <a href="https://x.com/TokenGremlin/status/2133285790893633568">▶ 영상</a></sub><br>
 <sub>The Witcher 3에서 영감을 받은 오픈 월드 중세 RPG로, 프롬프트 3개로 1시간 19분 만에 만들었다: 승마, 검 전투, 퀘스트 2개, 멀티 엔딩, 도시 위를 날 수 있는 드래곤까지. 51.72 MB짜리 HTML 파일 하나다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://bench-portal.pages.dev/games/fold-here-astra63/"><img src="assets/gifs/507.gif" width="100%" alt="FOLD HERE"></a><br>
 <b><a href="https://bench-portal.pages.dev/games/fold-here-astra63/">FOLD HERE</a></b><br>
-<sub>🆕 · <a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/superalesha">@superalesha</a> · ♥ 1.5k · <a href="https://x.com/superalesha/status/2132696899031543844">▶ 영상</a></sub><br>
 <sub>손에 든 종이 지도를 접으면 도시도 접힌다. 45.72미터 떨어진 두 옥상이 2.6미터로 가까워진다. 건너뛴 뒤 지도를 펴면 강 건너편. 모두 소포 하나를 배달하기 위해서다. 8.47 MB짜리 HTML 파일 하나.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://metro-paris-simulator.openai.chatgpt.site/"><img src="assets/gifs/004.gif" width="100%" alt="Paris Métro Simulator"></a><br>
-<b><a href="https://metro-paris-simulator.openai.chatgpt.site/">Paris Métro Simulator</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 1.5k · <a href="https://x.com/Dimillian/status/2131480908460957867">▶ 영상</a></sub><br>
-<sub>실시간 데이터를 쓴 파리 지하철 1:1 시뮬레이션. 승객으로 타거나 열차를 직접 운전할 수 있습니다. 지속 실행으로 거의 한 번에 만들었습니다.</sub>
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/games.ko.md">전체 217개 보기 →</a></b></p>
+<p align="center"><b><a href="all/games.ko.md">전체 222개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -293,7 +296,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/gifs/002.gif" width="100%" alt="Afterlight: Piscine des Ormes"></a><br>
 <b><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight: Piscine des Ormes</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.6k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 12.7k · <a href="https://x.com/Dimillian/status/2131676819099361417">▶ 영상</a></sub><br>
 <sub>브라우저에서 바로 체험하는 수영장 장면. 클린룸 방식 글로벌 일루미네이션 테스트로 시작해 훨씬 멀리 나아갔습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -314,13 +317,13 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y"><img src="assets/gifs/666.gif" width="100%" alt="San Francisco World's Fair 1915"></a><br>
 <b><a href="https://astra-games.ycombinator.com/g/san-francisco-world-s-fair-1915-y">San Francisco World's Fair 1915</a></b><br>
-<sub>🆕 · <a href="https://x.com/snowmaker">@snowmaker</a> · ♥ 4.0k · <a href="https://x.com/snowmaker/status/2133667529038168225">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/snowmaker">@snowmaker</a> · ♥ 4.7k · <a href="https://x.com/snowmaker/status/2133667529038168225">▶ 영상</a></sub><br>
 <sub>1915년 샌프란시스코 만국박람회에는 1,800만 명이 다녀갔지만 이후 거의 전부 철거됐고, 지금은 팰리스 오브 파인 아츠만 남아 있습니다. 제작자는 Astra 6.3에게 옛 사진을 바탕으로 박람회장 전체를 풀 3D로 되살리게 했습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://nim442.github.io/cdmx-eagle/"><img src="assets/gifs/515.gif" width="100%" alt="Tenochtitlan • Flight of the Eagle"></a><br>
 <b><a href="https://nim442.github.io/cdmx-eagle/">Tenochtitlan • Flight of the Eagle</a></b><br>
-<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 4.0k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 4.5k · <a href="https://x.com/eminimnim/status/2132952592451829777">▶ 영상</a></sub><br>
 <sub>멕시코시티를 다녀온 제작자가 호수 위 아즈텍 도시였던 모습을 보고 싶어, Astra 6.3에 독수리가 되어 도시 전체를 나는 게임을 만들게 했다. three.js 없이 WebGPU만, 지속 모드로 48시간. 코드와 프롬프트 모두 오픈소스.</sub><br>
 <sub><a href="https://github.com/nim442/cdmx-eagle">소스 코드</a></sub>
 </td>
@@ -335,7 +338,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://patch.gg/rehan/sierra-water"><img src="assets/gifs/506.gif" width="100%" alt="Sierra Water"></a><br>
 <b><a href="https://patch.gg/rehan/sierra-water">Sierra Water</a></b><br>
-<sub>🆕 · <a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.7k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/rehan_shei">@rehan_shei</a> · ♥ 3.7k · <a href="https://x.com/rehan_shei/status/2132964165874782597">▶ 영상</a></sub><br>
 <sub>브라우저에서 돌아가는 강과 호수 시뮬레이션. 제작자에 따르면 GPT 6.3이 72시간 연속으로 유체역학 연구를 공부하며 바로 구현했다. 오픈소스.</sub>
 </td>
 <td width="33%" valign="top">
@@ -388,14 +391,20 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>코드만으로 생성한 드림코어 중국풍 3D 장면. 모든 요소가 상호작용합니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://patch.gg/blendi/supercell"><img src="assets/gifs/630.gif" width="100%" alt="Supercell"></a><br>
+<b><a href="https://patch.gg/blendi/supercell">Supercell</a></b><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 1.1k · <a href="https://x.com/BlendiByl/status/2133409253071171844">▶ 영상</a></sub><br>
+<sub>브라우저에서 돌아가는 토네이도 시뮬레이터. 격렬하게 회전하는 상승 기류, 급격한 기압 하강, 최대 270 km/h의 바람. 오픈 소스.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://jimliu.github.io/taohuayuan/"><img src="assets/gifs/256.gif" width="100%" alt="Peach Blossom Spring"></a><br>
 <b><a href="https://jimliu.github.io/taohuayuan/">Peach Blossom Spring</a></b><br>
 <sub><a href="https://x.com/dotey">@dotey</a> · ♥ 1.0k · <a href="https://x.com/dotey/status/2131909617349480880">▶ 영상</a></sub><br>
 <sub>고전 「도화원기」를 3D 웹으로 풀어낸 작품을 GPT 6.3 Astra로 다시 만들었다. 여러 차례 수정하며 흩날리는 꽃잎, 물고기, 닭과 개, 소, 목동, 정자가 더해졌다. 제작자는 훨씬 좋아졌지만 연산 비용도 늘었다고 말한다.</sub><br>
 <sub><a href="https://github.com/JimLiu/taohuayuan">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://mossmere.netlify.app/"><img src="assets/gifs/007.gif" width="100%" alt="Mossmere: A Living Miniature"></a><br>
 <b><a href="https://mossmere.netlify.app/">Mossmere: A Living Miniature</a></b><br>
@@ -405,27 +414,21 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://lake.ryo.lu"><img src="assets/gifs/284.gif" width="100%" alt="Sun Moon Lake"></a><br>
 <b><a href="https://lake.ryo.lu">Sun Moon Lake</a></b><br>
-<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 984 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/ryolu_">@ryolu_</a> · ♥ 987 · <a href="https://x.com/ryolu_/status/2131953317786083708">▶ 영상</a></sub><br>
 <sub>대만 일월담에서 돌아오는 길에 gpt-6.3 astra로 만들었습니다. WebGPU로 브라우저에서 실시간 실행됩니다. 소리를 켜고, 비를 내리게 하고, 해질녘까지 머물러 보세요.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
-<b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
-<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 955 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 영상</a></sub><br>
-<sub>제작자는 Astra 6.3 단독으로도 좋지만 Nano Banana와 조합하면 차원이 다르다고 말한다. 장미밭의 차이를 보라.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://patch.gg/blendi/supercell"><img src="assets/gifs/630.gif" width="100%" alt="Supercell"></a><br>
-<b><a href="https://patch.gg/blendi/supercell">Supercell</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 949 · <a href="https://x.com/BlendiByl/status/2133409253071171844">▶ 영상</a></sub><br>
-<sub>브라우저에서 돌아가는 토네이도 시뮬레이터. 격렬하게 회전하는 상승 기류, 급격한 기압 하강, 최대 270 km/h의 바람. 오픈 소스.</sub>
+<a href="https://artem-kaseka.github.io/route-to-grasse/"><img src="assets/gifs/410.gif" width="100%" alt="Route to Grasse · Provence"></a><br>
+<b><a href="https://artem-kaseka.github.io/route-to-grasse/">Route to Grasse · Provence</a></b><br>
+<sub><a href="https://x.com/sunset_evm">@sunset_evm</a> · ♥ 958 · <a href="https://x.com/sunset_evm/status/2131730180838228280">▶ 영상</a></sub><br>
+<sub>제작자는 Astra 6.3 단독으로도 좋지만 Nano Banana와 조합하면 차원이 다르다고 말한다. 장미밭의 차이를 보라.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9"><img src="assets/gifs/103.gif" width="100%" alt="Drowned neo-gothic city shader"></a><br>
 <b><a href="https://twigl.app?ol=true&ss=-P8cXXAb-Q96UOaq0Cz9">Drowned neo-gothic city shader</a></b><br>
-<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 907 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/emollick">@emollick</a> · ♥ 906 · <a href="https://x.com/emollick/status/2131606595498893821">▶ 영상</a></sub><br>
 <sub>정확히 1년 뒤 지속 모드에서 같은 프롬프트 두 개를 다시 썼습니다: 폭풍우 치는 바다에 일부 잠긴 네오고딕 탑이 끝없이 이어지는 도시를 twigl용 셰이더로 만들고, 그다음 더 낫게 개선하라는 것.</sub>
 </td>
 <td width="33%" valign="top">
@@ -439,7 +442,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://alive2007.pedrofranceschi.com"><img src="assets/gifs/379.gif" width="100%" alt="Daft Punk — Alive 2007"></a><br>
 <b><a href="https://alive2007.pedrofranceschi.com">Daft Punk — Alive 2007</a></b><br>
-<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 863 · <a href="https://x.com/pedroh96/status/2132226446513012737">게시물</a></sub><br>
+<sub><a href="https://x.com/pedroh96">@pedroh96</a> · ♥ 868 · <a href="https://x.com/pedroh96/status/2132226446513012737">게시물</a></sub><br>
 <sub>GPT 6.3 Astra에게 Daft Punk의 Alive 2007 공연을 재현해 달라고 했다. Persistent 모드에서 12시간 동안 투어 영상을 연구하고 Three.js로 조명 쇼를 다시 만들었다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -457,7 +460,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 </tr>
 </table>
 
-<p align="center"><b><a href="all/3d-worlds.ko.md">전체 127개 보기 →</a></b></p>
+<p align="center"><b><a href="all/3d-worlds.ko.md">전체 130개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -468,7 +471,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="assets/gifs/587.gif" width="100%" alt="NES용 BX3D Engine"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">NES용 BX3D Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.1k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 영상</a></sub><br>
 <sub>NES용 실험적 3D 엔진 프로토타입으로, 3D 가속 없이 원래 하드웨어(MMC5)에서 돌아간다. 3D 오브젝트를 띄우거나 Mario 64 스타일 플랫포머를 구동할 수 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -480,7 +483,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://humanoit.dev/"><img src="assets/gifs/588.gif" width="100%" alt="Humanoit"></a><br>
 <b><a href="https://humanoit.dev/">Humanoit</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.3k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.5k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 영상</a></sub><br>
 <sub>브라우저에서 쓰는 3D 캐릭터 에디터: 해부 구조, 옷감, 머리카락, 음성 기반 얼굴 애니메이션, 근육 눌림을 지원하고 MCP도 된다. MIT 라이선스 오픈소스이며, 텍스처 다운로드와 함께 쓰는 GPU 헬퍼가 필요하다.</sub><br>
 <sub><a href="https://github.com/azakhary/humanoit">소스 코드</a> · <a href="https://velvet-centrifuge-production.up.railway.app/hands">Hands</a></sub>
 </td>
@@ -501,7 +504,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://the-human-atlas.openai.chatgpt.site"><img src="assets/gifs/627.gif" width="100%" alt="The Human Atlas"></a><br>
 <b><a href="https://the-human-atlas.openai.chatgpt.site">The Human Atlas</a></b><br>
-<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 3.8k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 5.9k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 영상</a></sub><br>
 <sub>브라우저에서 보는 3D 인체 해부 아틀라스. 남녀 신체가 모두 있고, 검색과 신체 계통별 보기를 지원합니다. 제작자는 OpenAI에서 일합니다.</sub>
 </td>
 </tr>
@@ -509,7 +512,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://jmail.world/jshred"><img src="assets/gifs/628.gif" width="100%" alt="JShred"></a><br>
 <b><a href="https://jmail.world/jshred">JShred</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 3.8k · <a href="https://x.com/thijs/status/2133393150123393073">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.1k · <a href="https://x.com/thijs/status/2133393150123393073">게시물</a></sub><br>
 <sub>엡스타인 파일로 공개된 파쇄 문서 스캔본을 다시 이어 붙여, 문서마다 열람할 수 있게 했습니다. 제작자 말로는 지금까지 86%를 복원했습니다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -519,18 +522,18 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>프롬프트 하나로 만든 덥스텝 라이트 쇼. 제작자는 GPT-6.3 Astra가 덥스텝을 정말 잘 이해한다고 말합니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://fruup.petergostev.chatgpt.site"><img src="assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
-<b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.3k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 영상</a></sub><br>
-<sub>이미지 생성이나 SVG 대신 모델이 직접 작성한 C++ 렌더러로 비주얼을 만든 원샷 브랜드 사이트. 100만 삼각형 장면, BVH, 최대 12개 CPU 스레드, 절차적 머티리얼을 썼습니다.</sub>
+<a href="https://github.com/kevintngo/nightglass-afterstrike"><img src="assets/gifs/644.gif" width="100%" alt="Nightglass II: Afterstrike"></a><br>
+<b><a href="https://github.com/kevintngo/nightglass-afterstrike">Nightglass II: Afterstrike</a></b><br>
+<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.6k · <a href="https://x.com/kevin_t_ngo/status/2133594565752021034">▶ 영상</a></sub><br>
+<sub>Three.js 게임에 바로 넣을 수 있는 공격 이펙트 6종. 제작자는 Muse Video 2로 VFX 시안을 만든 뒤 Astra 6.3으로 코드로 재현했습니다. MIT 라이선스.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://github.com/kevintngo/nightglass-afterstrike"><img src="assets/gifs/644.gif" width="100%" alt="Nightglass II: Afterstrike"></a><br>
-<b><a href="https://github.com/kevintngo/nightglass-afterstrike">Nightglass II: Afterstrike</a></b><br>
-<sub>🆕 · <a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2133594565752021034">▶ 영상</a></sub><br>
-<sub>Three.js 게임에 바로 넣을 수 있는 공격 이펙트 6종. 제작자는 Muse Video 2로 VFX 시안을 만든 뒤 Astra 6.3으로 코드로 재현했습니다. MIT 라이선스.</sub>
+<a href="https://fruup.petergostev.chatgpt.site"><img src="assets/gifs/008.gif" width="100%" alt="Fruup! Small-batch fruit ice"></a><br>
+<b><a href="https://fruup.petergostev.chatgpt.site">Fruup! Small-batch fruit ice</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 2.3k · <a href="https://x.com/petergostev/status/2131720868820656458">▶ 영상</a></sub><br>
+<sub>이미지 생성이나 SVG 대신 모델이 직접 작성한 C++ 렌더러로 비주얼을 만든 원샷 브랜드 사이트. 100만 삼각형 장면, BVH, 최대 12개 CPU 스레드, 절차적 머티리얼을 썼습니다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://amirmushich.com/lab/liquid-glass/"><img src="assets/gifs/281.gif" width="100%" alt="Liquid Glass"></a><br>
@@ -553,11 +556,19 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>제작자가 GPT-6.3 Astra에게 NAICS 산업 1,012개를 훑으며 AI로 어떻게 바뀔 수 있을지 상상하게 했습니다. 다 좋지는 않지만 영감은 줄 수 있습니다.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report"><img src="assets/gifs/667.gif" width="100%" alt="Sightline"></a><br>
+<b><a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report">Sightline</a></b><br>
+<sub>🆕 · <a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 1.6k · <a href="https://x.com/everestchris6/status/2133607093362159773">▶ 영상</a></sub><br>
+<sub>펜타곤의 가장 유명한 UFO 영상 3편을 GPT-6.3 Astra에 넘겼더니, 각 조우 장면을 3D로 재구성하고 200,000회가 넘는 시뮬레이션을 돌려 가장 큰 주장 두 가지가 성립하지 않는다는 결론을 냈습니다.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://sashasaw.github.io/qwen-atlas/"><img src="assets/gifs/334.gif" width="100%" alt="Neural Atlas · 3D로 보는 Qwen4"></a><br>
 <b><a href="https://sashasaw.github.io/qwen-atlas/">Neural Atlas · 3D로 보는 Qwen4</a></b><br>
 <sub><a href="https://x.com/SashaSawX">@SashaSawX</a> · ♥ 1.6k · <a href="https://x.com/SashaSawX/status/2131923400427753764">▶ 영상</a></sub><br>
 <sub>three.js로 시각화한 Qwen4-35B-A3B 아키텍처. 토큰 하나를 따라 LLM의 신경망 전체를 지나가 볼 수 있습니다.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://linaqruf.github.io/kurisu-04/"><img src="assets/gifs/626.gif" width="100%" alt="Kurisu 04, Live2D 모델"></a><br>
 <b><a href="https://linaqruf.github.io/kurisu-04/">Kurisu 04, Live2D 모델</a></b><br>
@@ -565,8 +576,6 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>Astra 6.3과 Live2D로 만든 비공식 팬메이드 마키세 쿠리스 모델. 그린 레이어 280개, 파라미터 66개, 물리 그룹 15개, 모션 26개, 표정 10개. .psd와 .cmo3 소스와 함께 무료로 받을 수 있고, VTube Studio에서 쓸 수 있습니다.</sub><br>
 <sub><a href="https://github.com/Linaqruf/kurisu-04">소스 코드</a></sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/saadkamal/opensky"><img src="assets/gifs/452.gif" width="100%" alt="Opensky — Skydive의 오픈소스 대안"></a><br>
 <b><a href="https://github.com/saadkamal/opensky">Opensky — Skydive의 오픈소스 대안</a></b><br>
@@ -577,15 +586,9 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://openpiano.net"><img src="assets/gifs/509.gif" width="100%" alt="OpenPiano"></a><br>
 <b><a href="https://openpiano.net">OpenPiano</a></b><br>
-<sub>🆕 · <a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.2k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/xueqiaoxu">@xueqiaoxu</a> · ♥ 1.2k · <a href="https://x.com/xueqiaoxu/status/2132955113333629352">▶ 영상</a></sub><br>
 <sub>사실적인 three.js MIDI 피아노 플레이어. MCP로 내 에이전트를 연결하면 대신 연주해 준다. 제작자는 Blender에서의 GPT 6.3 Astra 솜씨를 높이 샀다. 무료 오픈소스.</sub><br>
 <sub><a href="https://github.com/qiao/openpiano">소스 코드</a></sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report"><img src="assets/gifs/667.gif" width="100%" alt="Sightline"></a><br>
-<b><a href="https://sightline-uap.neat-gnome-8152.chatgpt.site/report">Sightline</a></b><br>
-<sub>🆕 · <a href="https://x.com/everestchris6">@everestchris6</a> · ♥ 1.2k · <a href="https://x.com/everestchris6/status/2133607093362159773">▶ 영상</a></sub><br>
-<sub>펜타곤의 가장 유명한 UFO 영상 3편을 GPT-6.3 Astra에 넘겼더니, 각 조우 장면을 3D로 재구성하고 200,000회가 넘는 시뮬레이션을 돌려 가장 큰 주장 두 가지가 성립하지 않는다는 결론을 냈습니다.</sub>
 </td>
 </tr>
 <tr>
@@ -596,35 +599,35 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub>AI 에이전트가 작성한 초소형 데모 벤치마크. Astra 6.3의 출품작은 코드, 모델, 음악, 렌더러, 신시사이저를 모두 4,091바이트에 담았습니다.</sub>
 </td>
 <td width="33%" valign="top">
-<a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="assets/gifs/591.gif" width="100%" alt="Pluck, 석류 놀이터"></a><br>
-<b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck, 석류 놀이터</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 784 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 영상</a></sub><br>
-<sub>돌려 볼 수 있는 사실적인 석류로, 씨앗 52개를 튕겨 낼 수 있다. 제작자는 첫 시도가 PS1 에셋 같았는데 프롬프트를 다시 쓰고 나서야 달라졌다고 한다.</sub>
-</td>
-<td width="33%" valign="top">
 <a href="https://genmon.github.io/around-the-world/"><img src="assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
 <b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 771 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 802 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 영상</a></sub><br>
 <sub>Michel Gondry가 연출한 Daft Punk의 Around the World 뮤직비디오를 Astra 6.3로 현실에 옮겼습니다. 마이크로 말을 걸고, 노래하고, 음악을 들려줄 수 있습니다. 브라우저에서 실행됩니다.</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="assets/gifs/591.gif" width="100%" alt="Pluck, 석류 놀이터"></a><br>
+<b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck, 석류 놀이터</a></b><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 786 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 영상</a></sub><br>
+<sub>돌려 볼 수 있는 사실적인 석류로, 씨앗 52개를 튕겨 낼 수 있다. 제작자는 첫 시도가 PS1 에셋 같았는데 프롬프트를 다시 쓰고 나서야 달라졌다고 한다.</sub>
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
 <a href="https://uravation.com/ai-flight/"><img src="assets/gifs/380.gif" width="100%" alt="Uravation — 파란 나비를 따라가는 9개 장면의 회사 사이트"></a><br>
 <b><a href="https://uravation.com/ai-flight/">Uravation — 파란 나비를 따라가는 9개 장면의 회사 사이트</a></b><br>
-<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 685 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/SuguruKun_ai">@SuguruKun_ai</a> · ♥ 686 · <a href="https://x.com/SuguruKun_ai/status/2132303018859397300">▶ 영상</a></sub><br>
 <sub>제작자는 GPT-6.3 Astra를 쓰는 Codex에게 자기 회사 웹사이트를 맡겼다. 대략적인 피드백은 단 7번, 시작부터 완성까지 약 1시간 20분. 초원, 숲, 바닷가 기차, 해질녘으로 풍경이 이어지고, 20장의 그림은 Codex가 직접 그렸으며 음악도 코드로 연주한다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x"><img src="assets/gifs/540.gif" width="100%" alt="The Longest Second"></a><br>
 <b><a href="https://the-longest-second.upliftingboar1.chatgpt.site/?share=x">The Longest Second</a></b><br>
-<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 662 · <a href="https://x.com/j4kcdq/status/2133134602428400008">게시물</a></sub><br>
+<sub>🆕 · <a href="https://x.com/j4kcdq">@j4kcdq</a> · ♥ 664 · <a href="https://x.com/j4kcdq/status/2133134602428400008">게시물</a></sub><br>
 <sub>AI의 응답을 느리게 펼쳐 보이는 인터랙티브 영상. 중국어와 영어 지원, 헤드폰 권장. 제작자의 말: 이게 그냥 슬라이드라니 믿기 어렵다.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="assets/gifs/285.gif" width="100%" alt="Star Guitar · 창가 좌석"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar · 창가 좌석</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 623 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 625 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 영상</a></sub><br>
 <sub>Astra 6.3이 The Chemical Brothers의 “Star Guitar”를 위해 Michel Gondry가 만든 뮤직비디오를 재구성했습니다. 기차 창밖을 보듯, 음악에 반응해 풍경이 나타납니다. 이 버전은 생성형입니다. 마이크로 아무 음악이나 틀거나 휘파람, 박수를 쳐도 됩니다. 모두 브라우저에서 실시간으로 동작합니다.</sub>
 </td>
 </tr>
@@ -676,7 +679,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 영상</a></sub><br>
 <sub>Apple의 1984 광고를 GPT 6.3 Astra MAX가 20분 만에 다시 만들었습니다. 사람들이 믿지 않자 제작자가 모델에게 이 기술 해설을 쓰게 했습니다: 맞춤 C++ 래스터라이저와 Metal 렌더러, 32만 2천 폴리곤 얼굴 복원 등.</sub>
 </td>
 </tr>
@@ -684,20 +687,20 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 636 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ 영상</a></sub><br>
 <sub>Astra의 3D 모델링과 영상 편집을 보여 주는 데모: 쿼크 수준에서 시작해 훨씬 더 큰 무언가로 물러나는, 끊김 없이 이어지는 하나의 카메라 이동.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: 그림 속을 걷다"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: 그림 속을 걷다</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 영상</a></sub><br>
 <sub>파괴되기 전 원명원의 복원. Astra가 『원명원 사십경도』와 사료를 조사하고 Blender로 모델링, Three.js로 애니메이션을 만들어 7분짜리 투어를 완성했다. 영상과 소스는 저장소에 있다.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 394 · <a href="https://x.com/davis7/status/2132046338934374482">게시물</a></sub><br>
 <sub>모든 모델의 갤러리, Blender 파일 다운로드, 반복 개선 타임라인이 있는 사이트입니다. 모든 함선 모델은 GPT-6.3 Astra가 Blender에서 만들었고, 이를 완전한 장면으로 조립해 영상으로 렌더링했습니다. 행성에는 가공한 위성 데이터를 썼습니다.</sub>
 </td>
 </tr>
@@ -705,7 +708,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="assets/gifs/385.gif" width="100%" alt="Roma — 콜로세움을 가로지르는 비행"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — 콜로세움을 가로지르는 비행</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 영상</a></sub><br>
 <sub>GPT-Astra 6.3이 Blender로 콜로세움을 재건했다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -732,7 +735,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 영상</a></sub><br>
 <sub>제작자는 이것으로 한 시간도 안 되어 괜찮은 모션 영상을 만들 수 있다고 말한다. 저장소에는 서로 독립된 모션 디자인 습작 6편이 있다.</sub>
 </td>
 <td width="33%" valign="top">
@@ -752,7 +755,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 </tr>
 </table>
 
-<p align="center"><b><a href="all/animation.ko.md">전체 24개 보기 →</a></b></p>
+<p align="center"><b><a href="all/animation.ko.md">전체 25개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -767,7 +770,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="assets/gifs/268.gif" width="100%" alt="드로잉 타임랩스 테스트"></a><br>
 <b><a href="https://x.com/toyxyz3/status/2131669576094249384">드로잉 타임랩스 테스트</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.5k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -833,7 +836,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/KMkota0/status/2132877830362951779"><img src="assets/gifs/529.gif" width="100%" alt="Astra 6.3, mo1, 로컬 Flux, 헤드리스 Blender로 만든 3D 노트"></a><br>
 <b><a href="https://x.com/KMkota0/status/2132877830362951779">Astra 6.3, mo1, 로컬 Flux, 헤드리스 Blender로 만든 3D 노트</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -845,7 +848,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 49개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-motion-graphics.ko.md">전체 51개 보기 →</a></b></p>
 
 ### 📚 설명과 교육
 
@@ -854,13 +857,13 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="assets/gifs/526.gif" width="100%" alt="파쇄한 문서 네 장, 스캔 한 번으로 복원"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">파쇄한 문서 네 장, 스캔 한 번으로 복원</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 94.9k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/thijs">@thijs</a> · ♥ 95.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/localghost/status/2133295916090261980"><img src="assets/gifs/616.gif" width="100%" alt="키보드 없이 테이블 위에서 타이핑하기"></a><br>
 <b><a href="https://x.com/localghost/status/2133295916090261980">키보드 없이 테이블 위에서 타이핑하기</a></b><br>
-<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.8k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -886,7 +889,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="assets/gifs/371.gif" width="100%" alt="손과 펜의 움직임으로 읽기, 쓰기, 그리기 인식"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">손과 펜의 움직임으로 읽기, 쓰기, 그리기 인식</a></b><br>
-<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.3k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.4k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -894,7 +897,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/timbidefi/status/2133287294731702302"><img src="assets/gifs/618.gif" width="100%" alt="컵 아래 주사위 맞히기"></a><br>
 <b><a href="https://x.com/timbidefi/status/2133287294731702302">컵 아래 주사위 맞히기</a></b><br>
-<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.8k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.9k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -906,7 +909,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="assets/gifs/130.gif" width="100%" alt="10분 만에 끝낸 음바페 골 분석"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">10분 만에 끝낸 음바페 골 분석</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.6k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.7k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -918,21 +921,21 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="찢어진 문서를 사진 한 장으로 맞추기"></a><br>
-<b><a href="https://x.com/skalskip92/status/2132916764879261709">찢어진 문서를 사진 한 장으로 맞추기</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 영상</a></sub><br>
+<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="assets/gifs/677.gif" width="100%" alt="독순술, 이번엔 고양이로"></a><br>
+<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">독순술, 이번엔 고양이로</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 6.4k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="assets/gifs/496.gif" width="100%" alt="ESP32 WiFi 신호로 움직임 감지하기"></a><br>
-<b><a href="https://x.com/josegarciaor/status/2132056423597322548">ESP32 WiFi 신호로 움직임 감지하기</a></b><br>
-<sub>🆕 · <a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ 영상</a></sub><br>
+<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="assets/gifs/527.gif" width="100%" alt="찢어진 문서를 사진 한 장으로 맞추기"></a><br>
+<b><a href="https://x.com/skalskip92/status/2132916764879261709">찢어진 문서를 사진 한 장으로 맞추기</a></b><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-explainers.ko.md">전체 40개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-explainers.ko.md">전체 41개 보기 →</a></b></p>
 
 ### 🧊 3D와 시뮬레이션
 
@@ -947,13 +950,13 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/sharifshameem/status/2131470229683548483"><img src="assets/gifs/122.gif" width="100%" alt="Blender로 재현한 원조 Sutro Baths"></a><br>
 <b><a href="https://x.com/sharifshameem/status/2131470229683548483">Blender로 재현한 원조 Sutro Baths</a></b><br>
-<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.4k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/sharifshameem">@sharifshameem</a> · ♥ 15.5k · <a href="https://x.com/sharifshameem/status/2131470229683548483">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/coolish/status/2133449115992506742"><img src="assets/gifs/656.gif" width="100%" alt="1인칭으로 보는 인터스텔라의 블랙홀"></a><br>
 <b><a href="https://x.com/coolish/status/2133449115992506742">1인칭으로 보는 인터스텔라의 블랙홀</a></b><br>
-<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 11.0k · <a href="https://x.com/coolish/status/2133449115992506742">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/coolish">@coolish</a> · ♥ 11.4k · <a href="https://x.com/coolish/status/2133449115992506742">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -965,23 +968,23 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/gifs/126.gif" width="100%" alt="Blender로 재건한 Crystal Palace"></a><br>
-<b><a href="https://x.com/Dimillian/status/2131468152685121921">Blender로 재건한 Crystal Palace</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.1k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ 영상</a></sub><br>
+<a href="https://x.com/skalskip92/status/2133621869232160816"><img src="assets/gifs/676.gif" width="100%" alt="사진만으로 3D 프린트한, 실제로 열리는 열쇠"></a><br>
+<b><a href="https://x.com/skalskip92/status/2133621869232160816">사진만으로 3D 프린트한, 실제로 열리는 열쇠</a></b><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.2k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="assets/gifs/131.gif" width="100%" alt="세계로 만든 청명상하도"></a><br>
-<b><a href="https://x.com/Khazix0918/status/2131535183144996911">세계로 만든 청명상하도</a></b><br>
-<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 6.1k · <a href="https://x.com/Khazix0918/status/2131535183144996911">▶ 영상</a></sub><br>
+<a href="https://x.com/Dimillian/status/2131468152685121921"><img src="assets/gifs/126.gif" width="100%" alt="Blender로 재건한 Crystal Palace"></a><br>
+<b><a href="https://x.com/Dimillian/status/2131468152685121921">Blender로 재건한 Crystal Palace</a></b><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 7.2k · <a href="https://x.com/Dimillian/status/2131468152685121921">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2133621869232160816"><img src="assets/gifs/676.gif" width="100%" alt="사진만으로 3D 프린트한, 실제로 열리는 열쇠"></a><br>
-<b><a href="https://x.com/skalskip92/status/2133621869232160816">사진만으로 3D 프린트한, 실제로 열리는 열쇠</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.9k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ 영상</a></sub><br>
+<a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="assets/gifs/131.gif" width="100%" alt="세계로 만든 청명상하도"></a><br>
+<b><a href="https://x.com/Khazix0918/status/2131535183144996911">세계로 만든 청명상하도</a></b><br>
+<sub><a href="https://x.com/Khazix0918">@Khazix0918</a> · ♥ 6.1k · <a href="https://x.com/Khazix0918/status/2131535183144996911">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -993,7 +996,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2133341050500698177"><img src="assets/gifs/617.gif" width="100%" alt="드래곤볼 한 컷을 3D 세계로"></a><br>
 <b><a href="https://x.com/skirano/status/2133341050500698177">드래곤볼 한 컷을 3D 세계로</a></b><br>
-<sub>🆕 · <a href="https://x.com/skirano">@skirano</a> · ♥ 4.8k · <a href="https://x.com/skirano/status/2133341050500698177">▶ 영상</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skirano">@skirano</a> · ♥ 4.9k · <a href="https://x.com/skirano/status/2133341050500698177">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -1005,26 +1008,32 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/303/status/2133813867142942839"><img src="assets/gifs/694.gif" width="100%" alt="'브라운 노트' 시뮬레이션"></a><br>
+<b><a href="https://x.com/303/status/2133813867142942839">'브라운 노트' 시뮬레이션</a></b><br>
+<sub>🆕 · <a href="https://x.com/303">@303</a> · ♥ 4.2k · <a href="https://x.com/303/status/2133813867142942839">▶ 영상</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="assets/gifs/139.gif" width="100%" alt="코드로 재현한 스파이더맨: 노 웨이 홈의 한 장면"></a><br>
 <b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">코드로 재현한 스파이더맨: 노 웨이 홈의 한 장면</a></b><br>
 <sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ 영상</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/azakhary/status/2132220626429424111"><img src="assets/gifs/454.gif" width="100%" alt="브라우저에서 돌아가는 MetaHuman 스타일 three.js 캐릭터 에디터"></a><br>
-<b><a href="https://x.com/azakhary/status/2132220626429424111">브라우저에서 돌아가는 MetaHuman 스타일 three.js 캐릭터 에디터</a></b><br>
-<sub><a href="https://x.com/azakhary">@azakhary</a> · ♥ 3.0k · <a href="https://x.com/azakhary/status/2132220626429424111">▶ 영상</a></sub><br>
-
-</td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-3d.ko.md">전체 60개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-3d.ko.md">전체 62개 보기 →</a></b></p>
 
 ### 🕹 게임 플레이 영상
 
 <table>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/BlendiByl/status/2133817220274991531"><img src="assets/gifs/693.gif" width="100%" alt="1930년대 아르데코 도시가 배경인 오픈 월드 게임"></a><br>
+<b><a href="https://x.com/BlendiByl/status/2133817220274991531">1930년대 아르데코 도시가 배경인 오픈 월드 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 6.9k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/JasonTurco/status/2131574932144521678"><img src="assets/gifs/135.gif" width="100%" alt="Unity로 만든 포켓몬 블랙 리메이크"></a><br>
 <b><a href="https://x.com/JasonTurco/status/2131574932144521678">Unity로 만든 포켓몬 블랙 리메이크</a></b><br>
@@ -1034,17 +1043,17 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/CompAcademyVFX/status/2132295195505168625"><img src="assets/gifs/453.gif" width="100%" alt="몇 시간 만에 처음부터 만든 게임과 엔진"></a><br>
 <b><a href="https://x.com/CompAcademyVFX/status/2132295195505168625">몇 시간 만에 처음부터 만든 게임과 엔진</a></b><br>
-<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.0k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="assets/gifs/657.gif" width="100%" alt="고대 로마 배경의 오픈 월드 액션 게임"></a><br>
-<b><a href="https://x.com/Christos_antono/status/2133474082456801493">고대 로마 배경의 오픈 월드 액션 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.0k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/CompAcademyVFX">@CompAcademyVFX</a> · ♥ 4.1k · <a href="https://x.com/CompAcademyVFX/status/2132295195505168625">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="assets/gifs/657.gif" width="100%" alt="고대 로마 배경의 오픈 월드 액션 게임"></a><br>
+<b><a href="https://x.com/Christos_antono/status/2133474082456801493">고대 로마 배경의 오픈 월드 액션 게임</a></b><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.4k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 영상</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/AieAiillust/status/2131983240953229429"><img src="assets/gifs/326.gif" width="100%" alt="하루 만에 만든 로봇 액션 게임"></a><br>
 <b><a href="https://x.com/AieAiillust/status/2131983240953229429">하루 만에 만든 로봇 액션 게임</a></b><br>
@@ -1054,17 +1063,17 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/Lumen59408892/status/2132743711016808507"><img src="assets/gifs/528.gif" width="100%" alt="작업 도중 엿보기: 1인칭 대형 망치 게임"></a><br>
 <b><a href="https://x.com/Lumen59408892/status/2132743711016808507">작업 도중 엿보기: 1인칭 대형 망치 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.7k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Lumen59408892">@Lumen59408892</a> · ♥ 2.8k · <a href="https://x.com/Lumen59408892/status/2132743711016808507">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/_MaxBlade/status/2131582084250567106"><img src="assets/gifs/144.gif" width="100%" alt="Unreal Engine에서 라이브로 만든 완전한 게임"></a><br>
 <b><a href="https://x.com/_MaxBlade/status/2131582084250567106">Unreal Engine에서 라이브로 만든 완전한 게임</a></b><br>
 <sub><a href="https://x.com/_MaxBlade">@_MaxBlade</a> · ♥ 2.6k · <a href="https://x.com/_MaxBlade/status/2131582084250567106">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Avenoxai/status/2131502600424149452"><img src="assets/gifs/141.gif" width="100%" alt="19분 만에 만든 Three.js 게임"></a><br>
 <b><a href="https://x.com/Avenoxai/status/2131502600424149452">19분 만에 만든 Three.js 게임</a></b><br>
@@ -1077,14 +1086,14 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <sub><a href="https://x.com/EternalLink3D">@EternalLink3D</a> · ♥ 2.4k · <a href="https://x.com/EternalLink3D/status/2131878045426548948">▶ 영상</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kimmonismus/status/2131522912675156443"><img src="assets/gifs/142.gif" width="100%" alt="프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임"></a><br>
 <b><a href="https://x.com/kimmonismus/status/2131522912675156443">프롬프트 하나와 후속 요청 하나로 만든 GTA 풍 게임</a></b><br>
 <sub><a href="https://x.com/kimmonismus">@kimmonismus</a> · ♥ 2.4k · <a href="https://x.com/kimmonismus/status/2131522912675156443">▶ 영상</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2131809418475966744"><img src="assets/gifs/322.gif" width="100%" alt="Unreal Engine으로 만든 『로그 호라이즌』 게임"></a><br>
 <b><a href="https://x.com/Arm4x/status/2131809418475966744">Unreal Engine으로 만든 『로그 호라이즌』 게임</a></b><br>
@@ -1094,19 +1103,13 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132739210604171482"><img src="assets/gifs/500.gif" width="100%" alt="《디아블로》에서 영감을 받은, 2D 스프라이트와 3D 장면을 섞은 게임"></a><br>
 <b><a href="https://x.com/MengTo/status/2132739210604171482">《디아블로》에서 영감을 받은, 2D 스프라이트와 3D 장면을 섞은 게임</a></b><br>
-<sub>🆕 · <a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.2k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 영상</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/theo/status/2131600272317468776"><img src="assets/gifs/148.gif" width="100%" alt="Bellmore"></a><br>
-<b><a href="https://x.com/theo/status/2131600272317468776">Bellmore</a></b><br>
-<sub><a href="https://x.com/theo">@theo</a> · ♥ 2.0k · <a href="https://x.com/theo/status/2131600272317468776">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 2.2k · <a href="https://x.com/MengTo/status/2132739210604171482">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-gameplay.ko.md">전체 39개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-gameplay.ko.md">전체 43개 보기 →</a></b></p>
 
 ### 🎵 음악, 뮤직비디오와 단편
 
@@ -1127,7 +1130,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="assets/gifs/401.gif" width="100%" alt="오반의 초사이어인 2 변신을 10분 만에 재현"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">오반의 초사이어인 2 변신을 10분 만에 재현</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.9k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 6.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -1155,7 +1158,7 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/randallsimx/status/2131852446620139771"><img src="assets/gifs/400.gif" width="100%" alt="Blender로 한 번에 만든 〈붕괴: 스타레일〉 컷신"></a><br>
 <b><a href="https://x.com/randallsimx/status/2131852446620139771">Blender로 한 번에 만든 〈붕괴: 스타레일〉 컷신</a></b><br>
-<sub><a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.7k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/randallsimx">@randallsimx</a> · ♥ 2.8k · <a href="https://x.com/randallsimx/status/2131852446620139771">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -1187,13 +1190,13 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 <td width="33%" valign="top">
 <a href="https://x.com/Dstudio_ai/status/2132741370423243087"><img src="assets/gifs/505.gif" width="100%" alt="GPT-6.3 Astra와 Tripo로 만든 3D 댄스 MV"></a><br>
 <b><a href="https://x.com/Dstudio_ai/status/2132741370423243087">GPT-6.3 Astra와 Tripo로 만든 3D 댄스 MV</a></b><br>
-<sub>🆕 · <a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.6k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Dstudio_ai">@Dstudio_ai</a> · ♥ 1.6k · <a href="https://x.com/Dstudio_ai/status/2132741370423243087">▶ 영상</a></sub><br>
 
 </td>
 </tr>
 </table>
 
-<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 28개 보기 →</a></b></p>
+<p align="center"><b><a href="all/video-music-and-film.ko.md">전체 29개 보기 →</a></b></p>
 
 <div align="right"><a href="#-목차">↑ 목차로</a></div>
 
@@ -1215,8 +1218,8 @@ GPT-6.3 Astra로 만든 작품 451개와 영상 데모 216개, 링크는 2026-12
 
 ## 📰 소식
 
+- **2026-12-19**: 작품 +10, 영상 데모 +10.
 - **2026-12-18**: 작품 +40, 영상 데모 +17.
-- **2026-12-17**: 작품 +70, 영상 데모 +18.
+- **2026-12-17**: 작품 +69, 영상 데모 +18.
 - **2026-12-16**: 작품 +51, 영상 데모 +19.
-- **2026-12-15**: 작품 +41, 영상 데모 +10.
 - **2026-12-13**: 첫 공개 — 작품 193개 + 영상 데모 132개, 모두 GIF 미리보기 포함.

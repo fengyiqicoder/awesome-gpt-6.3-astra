@@ -1,4 +1,4 @@
-# 🎬 Animación y cine · los 24
+# 🎬 Animación y cine · los 25
 
 [← Volver a la lista](../README.es.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · **Español** · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -44,7 +44,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>El anuncio 1984 de Apple rehecho por GPT 6.3 Astra MAX en 20 minutos. Como la gente dudaba, el creador hizo que el modelo escribiera este desglose técnico: un rasterizador propio en C++ y un renderizador Metal, una reconstrucción de rostro de 322k polígonos y más.</sub>
 </td>
 </tr>
@@ -52,20 +52,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://strata-silicon-vista.openai.chatgpt.site/"><img src="../assets/gifs/105.gif" width="100%" alt="Strata: From Atom to Data Center"></a><br>
 <b><a href="https://strata-silicon-vista.openai.chatgpt.site/">Strata: From Atom to Data Center</a></b><br>
-<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 634 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 636 · <a href="https://x.com/Dimillian/status/2131474675746083104">▶ Video</a></sub><br>
 <sub>Una demostración del modelado 3D y la edición de vídeo de Astra: un único movimiento de cámara continuo y fluido que empieza a nivel de quark y se aleja hasta algo mucho mayor.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: un paseo por las pinturas"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: un paseo por las pinturas</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 528 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
 <sub>Una reconstrucción del Antiguo Palacio de Verano antes de su destrucción. Astra estudió el álbum de las Cuarenta Escenas y fuentes históricas, modeló en Blender y animó con Three.js un recorrido de 7 minutos. El metraje y el código están en el repositorio.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://vesper.davis7.sh"><img src="../assets/gifs/318.gif" width="100%" alt="Vesper · First Fleet"></a><br>
 <b><a href="https://vesper.davis7.sh">Vesper · First Fleet</a></b><br>
-<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 393 · <a href="https://x.com/davis7/status/2132046338934374482">Publicación</a></sub><br>
+<sub><a href="https://x.com/davis7">@davis7</a> · ♥ 394 · <a href="https://x.com/davis7/status/2132046338934374482">Publicación</a></sub><br>
 <sub>Un sitio con una galería de todos los modelos, descargas de los archivos de Blender y una línea de tiempo de las iteraciones. Cada modelo de nave fue creado por GPT-6.3 Astra en Blender y luego ensamblado en una escena completa que renderizó en el vídeo. El planeta usa datos de satélite transformados.</sub>
 </td>
 </tr>
@@ -73,7 +73,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — un vuelo a través del Coliseo"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — un vuelo a través del Coliseo</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 307 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 reconstruyó el Coliseo en Blender.</sub>
 </td>
 <td width="33%" valign="top">
@@ -100,7 +100,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 162 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
 <sub>El autor dice que con él se pueden hacer buenos vídeos de motion en menos de una hora. El repositorio reúne seis estudios independientes de motion design.</sub>
 </td>
 <td width="33%" valign="top">
@@ -140,7 +140,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://egebese.github.io/cutline/"><img src="../assets/gifs/520.gif" width="100%" alt="Sunset Run — Cutline"></a><br>
 <b><a href="https://egebese.github.io/cutline/">Sunset Run — Cutline</a></b><br>
-<sub>🆕 · <a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ Video</a></sub><br>
+<sub><a href="https://x.com/egebese">@egebese</a> · ♥ 27 · <a href="https://x.com/egebese/status/2131807874665877734">▶ Video</a></sub><br>
 <sub>Profundidad, normales y capas de Nano Banana 3 convierten una sola imagen en un mapa 3D, y dentro se rueda un videoclip. Se renderiza en vivo en el navegador: puedes pausar, mover la cámara y hacer que llueva.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">Código fuente</a></sub>
 </td>
@@ -159,11 +159,20 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un corto animado de 90 segundos. Su autor pidió a GPT 6.3 Astra que investigara primero y evitara los diseños de IA repetidos que hace todo el mundo. Fíjate en las transiciones; el repositorio se puede remezclar.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://evedensity.github.io/Density-List/"><img src="../assets/gifs/692.gif" width="100%" alt="The Last Relay"></a><br>
+<b><a href="https://evedensity.github.io/Density-List/">The Last Relay</a></b><br>
+<sub>🆕 · <a href="https://x.com/Densitylucky">@Densitylucky</a> · ♥ 19 · <a href="https://x.com/Densitylucky/status/2133898387124846756">▶ Video</a></sub><br>
+<sub>Día 10 del reto de prompts de 30 días del autor: un corto de ciencia ficción panorámico de 90 segundos que GPT 6.3 Astra generó con un solo prompt en puro código Three.js / WebGL2, sin Blender y sin modelos, texturas ni audio externos. El sitio guarda también las entregas anteriores y sus prompts.</sub><br>
+<sub><a href="https://github.com/EVEDensity/Density-List">Código fuente</a></sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: una película de arquitectura en 360°"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: una película de arquitectura en 360°</a></b><br>
 <sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Video</a></sub><br>
 <sub>Una película panorámica en la que puedes mirar a tu alrededor y que visita las pirámides de Guiza, la Gran Muralla, el Taj Mahal, la Sagrada Família, el Burj Khalifa y la catedral de Colonia. Modelada en Blender y renderizada en UE5 en unos 3 días y 36 rondas de chat.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

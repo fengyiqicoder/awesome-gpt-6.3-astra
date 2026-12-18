@@ -1,4 +1,4 @@
-# 📚 講解與科普 · 全部 40 個
+# 📚 講解與科普 · 全部 41 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · **繁體中文** · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · [Русский](video-explainers.ru.md)
 
@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="../assets/gifs/526.gif" width="100%" alt="四份碎掉的文件，靠一張掃描拼回來"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">四份碎掉的文件，靠一張掃描拼回來</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 94.9k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/thijs">@thijs</a> · ♥ 95.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/localghost/status/2133295916090261980"><img src="../assets/gifs/616.gif" width="100%" alt="在沒有鍵盤的桌面上打字"></a><br>
 <b><a href="https://x.com/localghost/status/2133295916090261980">在沒有鍵盤的桌面上打字</a></b><br>
-<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.4k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.8k · <a href="https://x.com/localghost/status/2133295916090261980">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -43,7 +43,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2132156440534270400"><img src="../assets/gifs/371.gif" width="100%" alt="從手部與筆的動作讀取書寫與繪畫"></a><br>
 <b><a href="https://x.com/skalskip92/status/2132156440534270400">從手部與筆的動作讀取書寫與繪畫</a></b><br>
-<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.3k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 12.4k · <a href="https://x.com/skalskip92/status/2132156440534270400">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -51,7 +51,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/timbidefi/status/2133287294731702302"><img src="../assets/gifs/618.gif" width="100%" alt="猜杯子底下的骰子"></a><br>
 <b><a href="https://x.com/timbidefi/status/2133287294731702302">猜杯子底下的骰子</a></b><br>
-<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.8k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/timbidefi">@timbidefi</a> · ♥ 8.9k · <a href="https://x.com/timbidefi/status/2133287294731702302">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -63,7 +63,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/TrungTPhan/status/2131568160235302977"><img src="../assets/gifs/130.gif" width="100%" alt="照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。"></a><br>
 <b><a href="https://x.com/TrungTPhan/status/2131568160235302977">照梅西那條的做法分析姆巴佩的進球：圖形、旁白、球員評分，不到 10 分鐘全部做完。</a></b><br>
-<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.6k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/TrungTPhan">@TrungTPhan</a> · ♥ 6.7k · <a href="https://x.com/TrungTPhan/status/2131568160235302977">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -75,19 +75,25 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="../assets/gifs/527.gif" width="100%" alt="撕碎的文件，靠一張照片拼回來"></a><br>
-<b><a href="https://x.com/skalskip92/status/2132916764879261709">撕碎的文件，靠一張照片拼回來</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 影片</a></sub><br>
+<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="../assets/gifs/677.gif" width="100%" alt="讀唇語，不過對象是貓"></a><br>
+<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">讀唇語，不過對象是貓</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 6.4k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="../assets/gifs/496.gif" width="100%" alt="用 ESP32 的 WiFi 訊號偵測動作"></a><br>
-<b><a href="https://x.com/josegarciaor/status/2132056423597322548">用 ESP32 的 WiFi 訊號偵測動作</a></b><br>
-<sub>🆕 · <a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ 影片</a></sub><br>
+<a href="https://x.com/skalskip92/status/2132916764879261709"><img src="../assets/gifs/527.gif" width="100%" alt="撕碎的文件，靠一張照片拼回來"></a><br>
+<b><a href="https://x.com/skalskip92/status/2132916764879261709">撕碎的文件，靠一張照片拼回來</a></b><br>
+<sub><a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 5.0k · <a href="https://x.com/skalskip92/status/2132916764879261709">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="../assets/gifs/496.gif" width="100%" alt="用 ESP32 的 WiFi 訊號偵測動作"></a><br>
+<b><a href="https://x.com/josegarciaor/status/2132056423597322548">用 ESP32 的 WiFi 訊號偵測動作</a></b><br>
+<sub><a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/gamemangaanime/status/2131524861654876578"><img src="../assets/gifs/137.gif" width="100%" alt="把一段《快打旋風 6》對戰影片交給它，做成了解說影片。"></a><br>
 <b><a href="https://x.com/gamemangaanime/status/2131524861654876578">把一段《快打旋風 6》對戰影片交給它，做成了解說影片。</a></b><br>
@@ -100,24 +106,18 @@
 <sub><a href="https://x.com/TacKn79">@TacKn79</a> · ♥ 3.3k · <a href="https://x.com/TacKn79/status/2131744659064172714">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HHAJIMINB/status/2132256680457175297"><img src="../assets/gifs/402.gif" width="100%" alt="用 WiFi 訊號感測整個家"></a><br>
 <b><a href="https://x.com/HHAJIMINB/status/2132256680457175297">用 WiFi 訊號感測整個家</a></b><br>
 <sub><a href="https://x.com/HHAJIMINB">@HHAJIMINB</a> · ♥ 3.0k · <a href="https://x.com/HHAJIMINB/status/2132256680457175297">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131507984966504682"><img src="../assets/gifs/157.gif" width="100%" alt="作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131507984966504682">作者認為是迄今最複雜的免疫細胞訊號模擬器，也是他第一個達到研究級的模擬。</a></b><br>
 <sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 2.7k · <a href="https://x.com/DeryaTR_/status/2131507984966504682">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="../assets/gifs/677.gif" width="100%" alt="讀唇語，不過對象是貓"></a><br>
-<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">讀唇語，不過對象是貓</a></b><br>
-<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 2.2k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -131,7 +131,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/_hansonw/status/2131932917278654816"><img src="../assets/gifs/498.gif" width="100%" alt="百葉窗該拉到多低"></a><br>
 <b><a href="https://x.com/_hansonw/status/2131932917278654816">百葉窗該拉到多低</a></b><br>
-<sub>🆕 · <a href="https://x.com/_hansonw">@_hansonw</a> · ♥ 2.0k · <a href="https://x.com/_hansonw/status/2131932917278654816">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/_hansonw">@_hansonw</a> · ♥ 2.0k · <a href="https://x.com/_hansonw/status/2131932917278654816">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -163,7 +163,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ANAg2bGOD/status/2131695018566201701"><img src="../assets/gifs/501.gif" width="100%" alt="幾分鐘內扒譜「おとわっか」"></a><br>
 <b><a href="https://x.com/ANAg2bGOD/status/2131695018566201701">幾分鐘內扒譜「おとわっか」</a></b><br>
-<sub>🆕 · <a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 1.3k · <a href="https://x.com/ANAg2bGOD/status/2131695018566201701">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 1.3k · <a href="https://x.com/ANAg2bGOD/status/2131695018566201701">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -171,7 +171,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/0xJeyx/status/2132887792556359762"><img src="../assets/gifs/531.gif" width="100%" alt="拆解 Ray Allen 2013 年總冠軍賽的那記三分球"></a><br>
 <b><a href="https://x.com/0xJeyx/status/2132887792556359762">拆解 Ray Allen 2013 年總冠軍賽的那記三分球</a></b><br>
-<sub>🆕 · <a href="https://x.com/0xJeyx">@0xJeyx</a> · ♥ 1.2k · <a href="https://x.com/0xJeyx/status/2132887792556359762">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/0xJeyx">@0xJeyx</a> · ♥ 1.3k · <a href="https://x.com/0xJeyx/status/2132887792556359762">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/RezAIT00/status/2133904778681839832"><img src="../assets/gifs/696.gif" width="100%" alt="從下一頁的筆壓痕讀出字條"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2133904778681839832">從下一頁的筆壓痕讀出字條</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.2k · <a href="https://x.com/RezAIT00/status/2133904778681839832">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -180,94 +186,94 @@
 <sub><a href="https://x.com/zubububu">@zubububu</a> · ♥ 1.2k · <a href="https://x.com/zubububu/status/2132004146098385295">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="../assets/gifs/502.gif" width="100%" alt="拆解 2021 阿布達比站最後兩圈"></a><br>
-<b><a href="https://x.com/vincenzolandino/status/2131914711684018509">拆解 2021 阿布達比站最後兩圈</a></b><br>
-<sub>🆕 · <a href="https://x.com/vincenzolandino">@vincenzolandino</a> · ♥ 1.1k · <a href="https://x.com/vincenzolandino/status/2131914711684018509">▶ 影片</a></sub><br>
-
-</td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/ali_nojoumi/status/2131749091768189081"><img src="../assets/gifs/504.gif" width="100%" alt="無線電鑽是怎麼運作的"></a><br>
-<b><a href="https://x.com/ali_nojoumi/status/2131749091768189081">無線電鑽是怎麼運作的</a></b><br>
-<sub>🆕 · <a href="https://x.com/ali_nojoumi">@ali_nojoumi</a> · ♥ 1.0k · <a href="https://x.com/ali_nojoumi/status/2131749091768189081">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。"></a><br>
-<b><a href="https://x.com/UniverseIce/status/2131562578136662109">一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。</a></b><br>
-<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 943 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 影片</a></sub><br>
+<a href="https://x.com/vincenzolandino/status/2131914711684018509"><img src="../assets/gifs/502.gif" width="100%" alt="拆解 2021 阿布達比站最後兩圈"></a><br>
+<b><a href="https://x.com/vincenzolandino/status/2131914711684018509">拆解 2021 阿布達比站最後兩圈</a></b><br>
+<sub><a href="https://x.com/vincenzolandino">@vincenzolandino</a> · ♥ 1.1k · <a href="https://x.com/vincenzolandino/status/2131914711684018509">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/synthwavedd/status/2133615711256002728"><img src="../assets/gifs/661.gif" width="100%" alt="GeoGuessr 拿下 24,993 分（滿分 25,000）"></a><br>
 <b><a href="https://x.com/synthwavedd/status/2133615711256002728">GeoGuessr 拿下 24,993 分（滿分 25,000）</a></b><br>
-<sub>🆕 · <a href="https://x.com/synthwavedd">@synthwavedd</a> · ♥ 941 · <a href="https://x.com/synthwavedd/status/2133615711256002728">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/synthwavedd">@synthwavedd</a> · ♥ 1.1k · <a href="https://x.com/synthwavedd/status/2133615711256002728">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/ali_nojoumi/status/2131749091768189081"><img src="../assets/gifs/504.gif" width="100%" alt="無線電鑽是怎麼運作的"></a><br>
+<b><a href="https://x.com/ali_nojoumi/status/2131749091768189081">無線電鑽是怎麼運作的</a></b><br>
+<sub><a href="https://x.com/ali_nojoumi">@ali_nojoumi</a> · ♥ 1.0k · <a href="https://x.com/ali_nojoumi/status/2131749091768189081">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。"></a><br>
-<b><a href="https://x.com/Av1dlive/status/2131735149650043323">讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。</a></b><br>
-<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 881 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 影片</a></sub><br>
+<a href="https://x.com/UniverseIce/status/2131562578136662109"><img src="../assets/gifs/178.gif" width="100%" alt="一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。"></a><br>
+<b><a href="https://x.com/UniverseIce/status/2131562578136662109">一句話要一段 15 秒的免疫細胞吞噬細菌的寫實動畫，連音樂和音效都是純程式碼生成：1080p、60 幀、900 幀，渲染 7 分 22 秒。</a></b><br>
+<sub><a href="https://x.com/UniverseIce">@UniverseIce</a> · ♥ 942 · <a href="https://x.com/UniverseIce/status/2131562578136662109">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。"></a><br>
+<b><a href="https://x.com/Av1dlive/status/2131735149650043323">讓它分析維斯塔潘怎麼贏下阿布達比大獎賽，替三位車手打分，做成帶箭頭和旁白的解說影片。</a></b><br>
+<sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 882 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/paz_al3x/status/2133245252785828194"><img src="../assets/gifs/623.gif" width="100%" alt="Voynich，一部紀錄片"></a><br>
+<b><a href="https://x.com/paz_al3x/status/2133245252785828194">Voynich，一部紀錄片</a></b><br>
+<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 754 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="../assets/gifs/460.gif" width="100%" alt="憑聽音扒譜、由翻唱做成的吉他教學影片"></a><br>
 <b><a href="https://x.com/Numbcoder/status/2132043007767781648">憑聽音扒譜、由翻唱做成的吉他教學影片</a></b><br>
-<sub><a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 702 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 704 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">給它一段自己的吉他課影片，它扒出了 TAB 譜，還做了一段逐個音符高亮的影片。</a></b><br>
-<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 693 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/paz_al3x/status/2133245252785828194"><img src="../assets/gifs/623.gif" width="100%" alt="Voynich，一部紀錄片"></a><br>
-<b><a href="https://x.com/paz_al3x/status/2133245252785828194">Voynich，一部紀錄片</a></b><br>
-<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 680 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LukeW">@LukeW</a> · ♥ 692 · <a href="https://x.com/LukeW/status/2131544195328512042">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/nikogrupen/status/2132318090809709028"><img src="../assets/gifs/622.gif" width="100%" alt="法律工作的幾何學"></a><br>
 <b><a href="https://x.com/nikogrupen/status/2132318090809709028">法律工作的幾何學</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 662 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 672 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/wesbos/status/2133568786024276241"><img src="../assets/gifs/679.gif" width="100%" alt="能用提示詞控制的 1,240 像素 LED 聖誕樹"></a><br>
+<b><a href="https://x.com/wesbos/status/2133568786024276241">能用提示詞控制的 1,240 像素 LED 聖誕樹</a></b><br>
+<sub>🆕 · <a href="https://x.com/wesbos">@wesbos</a> · ♥ 581 · <a href="https://x.com/wesbos/status/2133568786024276241">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/AshRathie/status/2133377613905486241"><img src="../assets/gifs/663.gif" width="100%" alt="不看參考圖拼完 1,000 片拼圖"></a><br>
 <b><a href="https://x.com/AshRathie/status/2133377613905486241">不看參考圖拼完 1,000 片拼圖</a></b><br>
-<sub>🆕 · <a href="https://x.com/AshRathie">@AshRathie</a> · ♥ 559 · <a href="https://x.com/AshRathie/status/2133377613905486241">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AshRathie">@AshRathie</a> · ♥ 567 · <a href="https://x.com/AshRathie/status/2133377613905486241">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="講解英語 /l/ 和 /r/ 發音部位的教學影片。"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">講解英語 /l/ 和 /r/ 發音部位的教學影片。</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 551 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/wesbos/status/2133568786024276241"><img src="../assets/gifs/679.gif" width="100%" alt="能用提示詞控制的 1,240 像素 LED 聖誕樹"></a><br>
-<b><a href="https://x.com/wesbos/status/2133568786024276241">能用提示詞控制的 1,240 像素 LED 聖誕樹</a></b><br>
-<sub>🆕 · <a href="https://x.com/wesbos">@wesbos</a> · ♥ 521 · <a href="https://x.com/wesbos/status/2133568786024276241">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。"></a><br>
-<b><a href="https://x.com/petergostev/status/2131481727939846470">讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。</a></b><br>
-<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 502 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 552 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。"></a><br>
+<b><a href="https://x.com/petergostev/status/2131481727939846470">讓 Astra 自己講解：怎麼用 Astra 做 C++ 影片。</a></b><br>
+<sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 503 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">作者讓媽媽出題：講講金閣寺的簡史和價值，這是它做的講解影片。</a></b><br>

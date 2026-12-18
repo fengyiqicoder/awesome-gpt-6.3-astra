@@ -1,4 +1,4 @@
-# 🎞 動態設計與宣傳片 · 全部 49 個
+# 🎞 動態設計與宣傳片 · 全部 51 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-motion-graphics.md) · [简体中文](video-motion-graphics.zh-CN.md) · **繁體中文** · [日本語](video-motion-graphics.ja.md) · [한국어](video-motion-graphics.ko.md) · [Español](video-motion-graphics.es.md) · [Português](video-motion-graphics.pt-BR.md) · [Français](video-motion-graphics.fr.md) · [Deutsch](video-motion-graphics.de.md) · [Русский](video-motion-graphics.ru.md)
 
@@ -11,7 +11,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/toyxyz3/status/2131669576094249384"><img src="../assets/gifs/268.gif" width="100%" alt="繪圖過程縮時測試"></a><br>
 <b><a href="https://x.com/toyxyz3/status/2131669576094249384">繪圖過程縮時測試</a></b><br>
-<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.5k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/toyxyz3">@toyxyz3</a> · ♥ 13.6k · <a href="https://x.com/toyxyz3/status/2131669576094249384">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/KMkota0/status/2132877830362951779"><img src="../assets/gifs/529.gif" width="100%" alt="用 Astra 6.3、mo1、本機 Flux 和無介面 Blender 做的 3D 手帳"></a><br>
 <b><a href="https://x.com/KMkota0/status/2132877830362951779">用 Astra 6.3、mo1、本機 Flux 和無介面 Blender 做的 3D 手帳</a></b><br>
-<sub>🆕 · <a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/KMkota0">@KMkota0</a> · ♥ 2.9k · <a href="https://x.com/KMkota0/status/2132877830362951779">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -163,7 +163,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/DotCSV/status/2132933748253409433"><img src="../assets/gifs/530.gif" width="100%" alt="Astra 完成的特效剪輯：捧在手上的迷你工作室"></a><br>
 <b><a href="https://x.com/DotCSV/status/2132933748253409433">Astra 完成的特效剪輯：捧在手上的迷你工作室</a></b><br>
-<sub>🆕 · <a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.4k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DotCSV">@DotCSV</a> · ♥ 1.4k · <a href="https://x.com/DotCSV/status/2132933748253409433">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MattiHaapoja/status/2133301992743190555"><img src="../assets/gifs/660.gif" width="100%" alt="在 DaVinci Resolve 裡剪片"></a><br>
 <b><a href="https://x.com/MattiHaapoja/status/2133301992743190555">在 DaVinci Resolve 裡剪片</a></b><br>
-<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 952 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 972 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -231,43 +231,49 @@
 <td width="33%" valign="top">
 <a href="https://x.com/798145343h/status/2131589568692732381"><img src="../assets/gifs/233.gif" width="100%" alt="一覺醒來 6.3 發布了，於是做了一段「6.3 勝利結算」動畫。"></a><br>
 <b><a href="https://x.com/798145343h/status/2131589568692732381">一覺醒來 6.3 發布了，於是做了一段「6.3 勝利結算」動畫。</a></b><br>
-<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 829 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/798145343h">@798145343h</a> · ♥ 827 · <a href="https://x.com/798145343h/status/2131589568692732381">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2132850601822175451"><img src="../assets/gifs/532.gif" width="100%" alt="連作者都還不敢相信的產品動效影片"></a><br>
 <b><a href="https://x.com/LexnLin/status/2132850601822175451">連作者都還不敢相信的產品動效影片</a></b><br>
-<sub>🆕 · <a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 729 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 734 · <a href="https://x.com/LexnLin/status/2132850601822175451">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示詞「用 LilyPond 寫一首巴赫風格的管風琴賦格」，Extra High 檔寫出的 D 小調賦格。"></a><br>
-<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示詞「用 LilyPond 寫一首巴赫風格的管風琴賦格」，Extra High 檔寫出的 D 小調賦格。</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 677 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 影片</a></sub><br>
+<a href="https://x.com/PROTONxkt8/status/2133541995390054473"><img src="../assets/gifs/665.gif" width="100%" alt="用《冰與火之歌：權力遊戲》片頭風格呈現比哈爾邦"></a><br>
+<b><a href="https://x.com/PROTONxkt8/status/2133541995390054473">用《冰與火之歌：權力遊戲》片頭風格呈現比哈爾邦</a></b><br>
+<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 691 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 影片</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/PROTONxkt8/status/2133541995390054473"><img src="../assets/gifs/665.gif" width="100%" alt="用《冰與火之歌：權力遊戲》片頭風格呈現比哈爾邦"></a><br>
-<b><a href="https://x.com/PROTONxkt8/status/2133541995390054473">用《冰與火之歌：權力遊戲》片頭風格呈現比哈爾邦</a></b><br>
-<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 619 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 影片</a></sub><br>
+<a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示詞「用 LilyPond 寫一首巴赫風格的管風琴賦格」，Extra High 檔寫出的 D 小調賦格。"></a><br>
+<b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示詞「用 LilyPond 寫一首巴赫風格的管風琴賦格」，Extra High 檔寫出的 D 小調賦格。</a></b><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 680 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="讓它把《星際牛仔》的《Rush》改成另一種曲風：它自己決定做成 drum & bass，扒下薩克斯風旋律再做數學倒影，寫成新的貝斯線。"></a><br>
 <b><a href="https://x.com/_mnat_/status/2131577159823294553">讓它把《星際牛仔》的《Rush》改成另一種曲風：它自己決定做成 drum & bass，扒下薩克斯風旋律再做數學倒影，寫成新的貝斯線。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 596 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 602 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 影片</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/davelee/status/2133596196325474775"><img src="../assets/gifs/680.gif" width="100%" alt="用 C++ 生成的 5 分鐘影片"></a><br>
+<b><a href="https://x.com/davelee/status/2133596196325474775">用 C++ 生成的 5 分鐘影片</a></b><br>
+<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 602 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="提示詞是「看看我電腦上有什麼，隨便做一個炸裂的影片」，15 分鐘後交了這支。"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">提示詞是「看看我電腦上有什麼，隨便做一個炸裂的影片」，15 分鐘後交了這支。</a></b><br>
 <sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/issui_ikeda/status/2131529364982641010"><img src="../assets/gifs/197.gif" width="100%" alt="設計師的測試：除了 UI 生成，整套品牌識別設計尤其出色。"></a><br>
 <b><a href="https://x.com/issui_ikeda/status/2131529364982641010">設計師的測試：除了 UI 生成，整套品牌識別設計尤其出色。</a></b><br>
@@ -280,24 +286,18 @@
 <sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 566 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="讓它做一支「大家第一天對它的反應」的影片，自己去 YouTube 和 X 找片段；一句提示詞、22 分鐘，配樂是它用 Python 逐個音符寫的。"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">讓它做一支「大家第一天對它的反應」的影片，自己去 YouTube 和 X 找片段；一句提示詞、22 分鐘，配樂是它用 Python 逐個音符寫的。</a></b><br>
 <sub><a href="https://x.com/argofowl">@argofowl</a> · ♥ 522 · <a href="https://x.com/argofowl/status/2131513920863232005">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/davelee/status/2133596196325474775"><img src="../assets/gifs/680.gif" width="100%" alt="用 C++ 生成的 5 分鐘影片"></a><br>
-<b><a href="https://x.com/davelee/status/2133596196325474775">用 C++ 生成的 5 分鐘影片</a></b><br>
-<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 496 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 影片</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/manju_summoner/status/2131546948188659731"><img src="../assets/gifs/202.gif" width="100%" alt="替它接上 YMM4 的 MCP，讓它做了一段自我介紹影片。"></a><br>
 <b><a href="https://x.com/manju_summoner/status/2131546948188659731">替它接上 YMM4 的 MCP，讓它做了一段自我介紹影片。</a></b><br>
-<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 471 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 470 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -309,9 +309,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/sandyyy_dev/status/2133889470948946366"><img src="../assets/gifs/701.gif" width="100%" alt="以班加羅爾為主角的影片"></a><br>
+<b><a href="https://x.com/sandyyy_dev/status/2133889470948946366">以班加羅爾為主角的影片</a></b><br>
+<sub>🆕 · <a href="https://x.com/sandyyy_dev">@sandyyy_dev</a> · ♥ 401 · <a href="https://x.com/sandyyy_dev/status/2133889470948946366">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="替作者即將推出的鍵盤和聽寫 app 做的宣傳片，一句提示詞、8 分鐘。"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">替作者即將推出的鍵盤和聽寫 app 做的宣傳片，一句提示詞、8 分鐘。</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 399 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 400 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -320,14 +326,20 @@
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/violet_offside/status/2133685828497084896"><img src="../assets/gifs/700.gif" width="100%" alt="15 分鐘做出的可玩球員介紹網站"></a><br>
+<b><a href="https://x.com/violet_offside/status/2133685828497084896">15 分鐘做出的可玩球員介紹網站</a></b><br>
+<sub>🆕 · <a href="https://x.com/violet_offside">@violet_offside</a> · ♥ 383 · <a href="https://x.com/violet_offside/status/2133685828497084896">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131619679534010583"><img src="../assets/gifs/218.gif" width="100%" alt="ultra 模式一次做出的產品引導流程。"></a><br>
 <b><a href="https://x.com/turingou/status/2131619679534010583">ultra 模式一次做出的產品引導流程。</a></b><br>
 <sub><a href="https://x.com/turingou">@turingou</a> · ♥ 375 · <a href="https://x.com/turingou/status/2131619679534010583">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/turingou/status/2131568180229456097"><img src="../assets/gifs/217.gif" width="100%" alt="把一首用 Suno 做的歌交給它，讓它做一支風格相符的 MV，一次成片。"></a><br>
 <b><a href="https://x.com/turingou/status/2131568180229456097">把一首用 Suno 做的歌交給它，讓它做一支風格相符的 MV，一次成片。</a></b><br>
