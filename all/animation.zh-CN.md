@@ -15,7 +15,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed 4K60 航拍短片"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed 4K60 航拍短片</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.3k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 视频</a></sub><br>
 <sub>一支 40 秒的 4K60 航拍短片，附源码。同一位作者的 Lacuna Cistern 连渲染不到 45 分钟。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用代码重拍苹果 1984 广告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用代码重拍苹果 1984 广告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
 <sub>让 GPT 6.3 Astra MAX 重拍苹果的 1984 广告，20 分钟后成片。因为有人不信，作者又让它生成了这份技术拆解：自写的 C++ 光栅器加 Metal 渲染器、32.2 万面的人脸重建等。</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="寻梦环游记亡灵之地"></a><br>
 <b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">寻梦环游记亡灵之地</a></b><br>
-<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 278 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 279 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 视频</a></sub><br>
 <sub>一天内重现《寻梦环游记》的亡灵之地：137,376 栋房子、2200 万个光点。先在 Blender 里搭场景，再自己写了一个叫 luz 的渲染器来打光。</sub>
 </td>
 <td width="33%" valign="top">
@@ -114,13 +114,13 @@
 <td width="33%" valign="top">
 <a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="八岐大蛇 松江城异闻"></a><br>
 <b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">八岐大蛇 松江城异闻</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 105 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 106 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 视频</a></sub><br>
 <sub>松江出身的作者一个人做的全 CG 怪兽短片：八岐大蛇来到松江城，城里 88,914 栋建筑都用 3D 重现。网页上能看 3D 正片，也能自由航拍和在街上走。用了 Tripo3D。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper 用 ARM64 汇编写的短片"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper 用 ARM64 汇编写的短片</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 54 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 55 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 视频</a></sub><br>
 <sub>Astra 6.3 用汇编写出的一部短片：改了 3 个半小时，一个 116.5 KiB 的程序生成每一帧画面和每一个节拍。</sub>
 </td>
 <td width="33%" valign="top">

@@ -15,7 +15,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/watershed"><img src="../assets/gifs/104.gif" width="100%" alt="Watershed"></a><br>
 <b><a href="https://github.com/Leonxlnx/watershed">Watershed</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.3k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 3.4k · <a href="https://x.com/LexnLin/status/2131793126889271687">▶ 動画</a></sub><br>
 <sub>ソース付きの40秒の4K60空撮フィルム。同じ制作者の Lacuna Cistern は、レンダリングを含めて45分未満で完成した。</sub><br>
 <sub><a href="https://github.com/Leonxlnx/lacuna-cistern">Lacuna Cistern</a></sub>
 </td>
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 715 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 動画</a></sub><br>
 <sub>Apple の1984年のCMを GPT 6.3 Astra MAX が20分でリメイク。疑う声があったため、制作者はモデルにこの技術解説を書かせた。独自の C++ ラスタライザーと Metal レンダラー、32.2万ポリゴンの顔再構築など。</sub>
 </td>
 </tr>
@@ -79,7 +79,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="『リメンバー・ミー』の死者の国"></a><br>
 <b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">『リメンバー・ミー』の死者の国</a></b><br>
-<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 278 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 279 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 動画</a></sub><br>
 <sub>『リメンバー・ミー』の死者の国を1日で再現。家137,376軒、光の点2,200万個。Blender で作り、自作レンダラー luz でライティング。</sub>
 </td>
 <td width="33%" valign="top">
@@ -114,13 +114,13 @@
 <td width="33%" valign="top">
 <a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi：松江城の物語"></a><br>
 <b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi：松江城の物語</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 105 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 動画</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 106 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 動画</a></sub><br>
 <sub>松江出身のクリエイターが一人で作ったフル CG 怪獣映画。ヤマタノオロチが松江城にやって来る。市内の建物 88,914 棟を 3D で再現。サイトでは 3D で鑑賞したり、自由に飛んだり、街を歩いたりできる。Tripo3D も使用。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/alexgetmancom/vesper-arm64"><img src="../assets/gifs/354.gif" width="100%" alt="Vesper"></a><br>
 <b><a href="https://github.com/alexgetmancom/vesper-arm64">Vesper</a></b><br>
-<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 54 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 動画</a></sub><br>
+<sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 55 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 動画</a></sub><br>
 <sub>Astra 6.3 がアセンブリで書いた映画。編集に3時間半。116.5 KiB の1つのプログラムがすべてのフレームとすべてのビートを生成します。</sub>
 </td>
 <td width="33%" valign="top">

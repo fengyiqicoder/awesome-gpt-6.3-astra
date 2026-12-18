@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.7k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.9k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="只给它听一段 56 秒的声音，不给画面，让它用纯代码重建声音背后的世界。上面是真实世界，下面是它听到的世界。"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">只给它听一段 56 秒的声音，不给画面，让它用纯代码重建声音背后的世界。上面是真实世界，下面是它听到的世界。</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.6k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.7k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -143,7 +143,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 951 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 955 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -157,13 +157,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 587 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 588 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="它控制鼠标在 Windows 画图里作画，主题是伦敦街头，全程三十几分钟。"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">它控制鼠标在 Windows 画图里作画，主题是伦敦街头，全程三十几分钟。</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 558 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 400 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
 
 </td>
 </tr>

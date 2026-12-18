@@ -23,7 +23,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="A transformação de Gohan em SSJ2 recriada em 10 minutos"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">A transformação de Gohan em SSJ2 recriada em 10 minutos</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.7k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.9k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -77,7 +77,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="Reconstruindo um mundo a partir de 56 segundos de som"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">Reconstruindo um mundo a partir de 56 segundos de som</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.6k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.7k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -143,7 +143,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="O Passeio Livre e Fácil, de Zhuangzi"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">O Passeio Livre e Fácil, de Zhuangzi</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 951 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 955 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -157,13 +157,13 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="Um curta animado em 3D"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">Um curta animado em 3D</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 587 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 588 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ Vídeo</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="Pintando uma rua de Londres no MS Paint"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">Pintando uma rua de Londres no MS Paint</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 558 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@ Os criadores postaram um vídeo, mas não um link. Clique na prévia para ver o 
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="Uma peça de piano estilo jogo de ritmo com visuais próprios"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">Uma peça de piano estilo jogo de ritmo com visuais próprios</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vídeo</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 400 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ Vídeo</a></sub><br>
 
 </td>
 </tr>

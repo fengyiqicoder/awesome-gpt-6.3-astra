@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="오반의 초사이어인 2 변신을 10분 만에 재현"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">오반의 초사이어인 2 변신을 10분 만에 재현</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.7k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 5.9k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -77,7 +77,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/lawery_rolin/status/2131565952256930149"><img src="../assets/gifs/182.gif" width="100%" alt="56초 분량의 소리로 세계를 재구성하다"></a><br>
 <b><a href="https://x.com/lawery_rolin/status/2131565952256930149">56초 분량의 소리로 세계를 재구성하다</a></b><br>
-<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.6k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lawery_rolin">@lawery_rolin</a> · ♥ 1.7k · <a href="https://x.com/lawery_rolin/status/2131565952256930149">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -143,7 +143,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="장자의 소요유"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">장자의 소요유</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 951 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 955 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -157,13 +157,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="3D 애니메이션 단편"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">3D 애니메이션 단편</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 587 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 588 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 영상</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/UFO2002616/status/2131494081184567652"><img src="../assets/gifs/195.gif" width="100%" alt="MS Paint로 그린 런던 거리"></a><br>
 <b><a href="https://x.com/UFO2002616/status/2131494081184567652">MS Paint로 그린 런던 거리</a></b><br>
-<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 557 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/UFO2002616">@UFO2002616</a> · ♥ 558 · <a href="https://x.com/UFO2002616/status/2131494081184567652">▶ 영상</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="전용 화면까지 갖춘 리듬 게임풍 피아노곡"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">전용 화면까지 갖춘 리듬 게임풍 피아노곡</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 399 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 영상</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 400 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 영상</a></sub><br>
 
 </td>
 </tr>
