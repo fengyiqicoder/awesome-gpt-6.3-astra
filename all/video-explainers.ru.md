@@ -1,4 +1,4 @@
-# 📚 Объяснения и обучение · все 41
+# 📚 Объяснения и обучение · все 43
 
 [← Назад к списку](../README.ru.md) · [English](video-explainers.md) · [简体中文](video-explainers.zh-CN.md) · [繁體中文](video-explainers.zh-TW.md) · [日本語](video-explainers.ja.md) · [한국어](video-explainers.ko.md) · [Español](video-explainers.es.md) · [Português](video-explainers.pt-BR.md) · [Français](video-explainers.fr.md) · [Deutsch](video-explainers.de.md) · **Русский**
 
@@ -11,13 +11,13 @@
 <td width="33%" valign="top">
 <a href="https://x.com/thijs/status/2132926162313920640"><img src="../assets/gifs/526.gif" width="100%" alt="Четыре документа из шредера, восстановленные по одному скану"></a><br>
 <b><a href="https://x.com/thijs/status/2132926162313920640">Четыре документа из шредера, восстановленные по одному скану</a></b><br>
-<sub><a href="https://x.com/thijs">@thijs</a> · ♥ 95.4k · <a href="https://x.com/thijs/status/2132926162313920640">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/thijs">@thijs</a> · ♥ 95.5k · <a href="https://x.com/thijs/status/2132926162313920640">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/localghost/status/2133295916090261980"><img src="../assets/gifs/616.gif" width="100%" alt="Печать на столе без клавиатуры"></a><br>
 <b><a href="https://x.com/localghost/status/2133295916090261980">Печать на столе без клавиатуры</a></b><br>
-<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.8k · <a href="https://x.com/localghost/status/2133295916090261980">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/localghost">@localghost</a> · ♥ 20.9k · <a href="https://x.com/localghost/status/2133295916090261980">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -69,15 +69,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="Разбор любимой песни с первого раза"></a><br>
-<b><a href="https://x.com/Nostroah/status/2131796004521603208">Разбор любимой песни с первого раза</a></b><br>
-<sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.6k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Видео</a></sub><br>
+<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="../assets/gifs/677.gif" width="100%" alt="Чтение по губам, только для котов"></a><br>
+<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">Чтение по губам, только для котов</a></b><br>
+<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 6.6k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/wtfdivyanshh/status/2133642691808579778"><img src="../assets/gifs/677.gif" width="100%" alt="Чтение по губам, только для котов"></a><br>
-<b><a href="https://x.com/wtfdivyanshh/status/2133642691808579778">Чтение по губам, только для котов</a></b><br>
-<sub>🆕 · <a href="https://x.com/wtfdivyanshh">@wtfdivyanshh</a> · ♥ 6.4k · <a href="https://x.com/wtfdivyanshh/status/2133642691808579778">▶ Видео</a></sub><br>
+<a href="https://x.com/Nostroah/status/2131796004521603208"><img src="../assets/gifs/369.gif" width="100%" alt="Разбор любимой песни с первого раза"></a><br>
+<b><a href="https://x.com/Nostroah/status/2131796004521603208">Разбор любимой песни с первого раза</a></b><br>
+<sub><a href="https://x.com/Nostroah">@Nostroah</a> · ♥ 6.6k · <a href="https://x.com/Nostroah/status/2131796004521603208">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -91,7 +91,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/josegarciaor/status/2132056423597322548"><img src="../assets/gifs/496.gif" width="100%" alt="Обнаружение движения по сигналам WiFi на ESP32"></a><br>
 <b><a href="https://x.com/josegarciaor/status/2132056423597322548">Обнаружение движения по сигналам WiFi на ESP32</a></b><br>
-<sub><a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.2k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/josegarciaor">@josegarciaor</a> · ♥ 4.3k · <a href="https://x.com/josegarciaor/status/2132056423597322548">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -135,15 +135,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Чтение рукописного текста по движению руки и звуку ручки"></a><br>
-<b><a href="https://x.com/saad_im5/status/2131861614479769869">Чтение рукописного текста по движению руки и звуку ручки</a></b><br>
-<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.8k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131706881626526128"><img src="../assets/gifs/206.gif" width="100%" alt="Физика варп-двигателя"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131706881626526128">Физика варп-двигателя</a></b><br>
 <sub><a href="https://x.com/Dr_Singularity">@Dr_Singularity</a> · ♥ 1.8k · <a href="https://x.com/Dr_Singularity/status/2131706881626526128">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/saad_im5/status/2131861614479769869"><img src="../assets/gifs/275.gif" width="100%" alt="Чтение рукописного текста по движению руки и звуку ручки"></a><br>
+<b><a href="https://x.com/saad_im5/status/2131861614479769869">Чтение рукописного текста по движению руки и звуку ручки</a></b><br>
+<sub><a href="https://x.com/saad_im5">@saad_im5</a> · ♥ 1.8k · <a href="https://x.com/saad_im5/status/2131861614479769869">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -155,15 +155,15 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/hideki_climax/status/2131576003990614360"><img src="../assets/gifs/403.gif" width="100%" alt="Короткое видео, которое разбирает BGM на части и собирает обратно"></a><br>
-<b><a href="https://x.com/hideki_climax/status/2131576003990614360">Короткое видео, которое разбирает BGM на части и собирает обратно</a></b><br>
-<sub><a href="https://x.com/hideki_climax">@hideki_climax</a> · ♥ 1.4k · <a href="https://x.com/hideki_climax/status/2131576003990614360">▶ Видео</a></sub><br>
+<a href="https://x.com/RezAIT00/status/2133904778681839832"><img src="../assets/gifs/696.gif" width="100%" alt="Чтение записки по вмятинам на нижнем листе"></a><br>
+<b><a href="https://x.com/RezAIT00/status/2133904778681839832">Чтение записки по вмятинам на нижнем листе</a></b><br>
+<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.6k · <a href="https://x.com/RezAIT00/status/2133904778681839832">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/ANAg2bGOD/status/2131695018566201701"><img src="../assets/gifs/501.gif" width="100%" alt="Расшифровка 「おとわっか」 за несколько минут"></a><br>
-<b><a href="https://x.com/ANAg2bGOD/status/2131695018566201701">Расшифровка 「おとわっか」 за несколько минут</a></b><br>
-<sub><a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 1.3k · <a href="https://x.com/ANAg2bGOD/status/2131695018566201701">▶ Видео</a></sub><br>
+<a href="https://x.com/hideki_climax/status/2131576003990614360"><img src="../assets/gifs/403.gif" width="100%" alt="Короткое видео, которое разбирает BGM на части и собирает обратно"></a><br>
+<b><a href="https://x.com/hideki_climax/status/2131576003990614360">Короткое видео, которое разбирает BGM на части и собирает обратно</a></b><br>
+<sub><a href="https://x.com/hideki_climax">@hideki_climax</a> · ♥ 1.4k · <a href="https://x.com/hideki_climax/status/2131576003990614360">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -175,9 +175,9 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/RezAIT00/status/2133904778681839832"><img src="../assets/gifs/696.gif" width="100%" alt="Чтение записки по вмятинам на нижнем листе"></a><br>
-<b><a href="https://x.com/RezAIT00/status/2133904778681839832">Чтение записки по вмятинам на нижнем листе</a></b><br>
-<sub>🆕 · <a href="https://x.com/RezAIT00">@RezAIT00</a> · ♥ 1.2k · <a href="https://x.com/RezAIT00/status/2133904778681839832">▶ Видео</a></sub><br>
+<a href="https://x.com/ANAg2bGOD/status/2131695018566201701"><img src="../assets/gifs/501.gif" width="100%" alt="Расшифровка 「おとわっか」 за несколько минут"></a><br>
+<b><a href="https://x.com/ANAg2bGOD/status/2131695018566201701">Расшифровка 「おとわっか」 за несколько минут</a></b><br>
+<sub><a href="https://x.com/ANAg2bGOD">@ANAg2bGOD</a> · ♥ 1.3k · <a href="https://x.com/ANAg2bGOD/status/2131695018566201701">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -215,25 +215,39 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/SkadooshGG/status/2133946512921276867"><img src="../assets/gifs/721.gif" width="100%" alt="Очки как чит для бильярда"></a><br>
+<b><a href="https://x.com/SkadooshGG/status/2133946512921276867">Очки как чит для бильярда</a></b><br>
+<sub>🆕 · <a href="https://x.com/SkadooshGG">@SkadooshGG</a> · ♥ 925 · <a href="https://x.com/SkadooshGG/status/2133946512921276867">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/Av1dlive/status/2131735149650043323"><img src="../assets/gifs/205.gif" width="100%" alt="Разбор Гран-при Абу-Даби"></a><br>
 <b><a href="https://x.com/Av1dlive/status/2131735149650043323">Разбор Гран-при Абу-Даби</a></b><br>
 <sub><a href="https://x.com/Av1dlive">@Av1dlive</a> · ♥ 882 · <a href="https://x.com/Av1dlive/status/2131735149650043323">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/noclipepe/status/2133978649854398942"><img src="../assets/gifs/722.gif" width="100%" alt="Восстановление размытого фона видеозвонка"></a><br>
+<b><a href="https://x.com/noclipepe/status/2133978649854398942">Восстановление размытого фона видеозвонка</a></b><br>
+<sub>🆕 · <a href="https://x.com/noclipepe">@noclipepe</a> · ♥ 839 · <a href="https://x.com/noclipepe/status/2133978649854398942">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/paz_al3x/status/2133245252785828194"><img src="../assets/gifs/623.gif" width="100%" alt="Voynich, документальный фильм"></a><br>
 <b><a href="https://x.com/paz_al3x/status/2133245252785828194">Voynich, документальный фильм</a></b><br>
-<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 754 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/paz_al3x">@paz_al3x</a> · ♥ 826 · <a href="https://x.com/paz_al3x/status/2133245252785828194">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Numbcoder/status/2132043007767781648"><img src="../assets/gifs/460.gif" width="100%" alt="Видеоурок по гитаре, расшифрованный на слух с кавера"></a><br>
 <b><a href="https://x.com/Numbcoder/status/2132043007767781648">Видеоурок по гитаре, расшифрованный на слух с кавера</a></b><br>
 <sub><a href="https://x.com/Numbcoder">@Numbcoder</a> · ♥ 704 · <a href="https://x.com/Numbcoder/status/2132043007767781648">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/LukeW/status/2131544195328512042"><img src="../assets/gifs/235.gif" width="100%" alt="Видеоурок по гитаре, превращённый в табулатуру нота за нотой"></a><br>
 <b><a href="https://x.com/LukeW/status/2131544195328512042">Видеоурок по гитаре, превращённый в табулатуру нота за нотой</a></b><br>
@@ -243,41 +257,41 @@
 <td width="33%" valign="top">
 <a href="https://x.com/nikogrupen/status/2132318090809709028"><img src="../assets/gifs/622.gif" width="100%" alt="Геометрия юридической работы"></a><br>
 <b><a href="https://x.com/nikogrupen/status/2132318090809709028">Геометрия юридической работы</a></b><br>
-<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 672 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/nikogrupen">@nikogrupen</a> · ♥ 677 · <a href="https://x.com/nikogrupen/status/2132318090809709028">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/wesbos/status/2133568786024276241"><img src="../assets/gifs/679.gif" width="100%" alt="LED-ёлка на 1,240 пикселей, которой управляют промптами"></a><br>
+<b><a href="https://x.com/wesbos/status/2133568786024276241">LED-ёлка на 1,240 пикселей, которой управляют промптами</a></b><br>
+<sub>🆕 · <a href="https://x.com/wesbos">@wesbos</a> · ♥ 590 · <a href="https://x.com/wesbos/status/2133568786024276241">▶ Видео</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/wesbos/status/2133568786024276241"><img src="../assets/gifs/679.gif" width="100%" alt="LED-ёлка на 1,240 пикселей, которой управляют промптами"></a><br>
-<b><a href="https://x.com/wesbos/status/2133568786024276241">LED-ёлка на 1,240 пикселей, которой управляют промптами</a></b><br>
-<sub>🆕 · <a href="https://x.com/wesbos">@wesbos</a> · ♥ 581 · <a href="https://x.com/wesbos/status/2133568786024276241">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/AshRathie/status/2133377613905486241"><img src="../assets/gifs/663.gif" width="100%" alt="Пазл из 1000 деталей без картинки-образца"></a><br>
 <b><a href="https://x.com/AshRathie/status/2133377613905486241">Пазл из 1000 деталей без картинки-образца</a></b><br>
-<sub>🆕 · <a href="https://x.com/AshRathie">@AshRathie</a> · ♥ 567 · <a href="https://x.com/AshRathie/status/2133377613905486241">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AshRathie">@AshRathie</a> · ♥ 574 · <a href="https://x.com/AshRathie/status/2133377613905486241">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/takeondo_k/status/2131527826792989036"><img src="../assets/gifs/207.gif" width="100%" alt="Как артикулируются английские /l/ и /r/"></a><br>
 <b><a href="https://x.com/takeondo_k/status/2131527826792989036">Как артикулируются английские /l/ и /r/</a></b><br>
-<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 552 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/takeondo_k">@takeondo_k</a> · ♥ 551 · <a href="https://x.com/takeondo_k/status/2131527826792989036">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/petergostev/status/2131481727939846470"><img src="../assets/gifs/244.gif" width="100%" alt="Astra объясняет, как делать видео на C++ с помощью Astra"></a><br>
 <b><a href="https://x.com/petergostev/status/2131481727939846470">Astra объясняет, как делать видео на C++ с помощью Astra</a></b><br>
 <sub><a href="https://x.com/petergostev">@petergostev</a> · ♥ 503 · <a href="https://x.com/petergostev/status/2131481727939846470">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/HarveenChadha/status/2131683015575400528"><img src="../assets/gifs/211.gif" width="100%" alt="Краткая история Золотого храма"></a><br>
 <b><a href="https://x.com/HarveenChadha/status/2131683015575400528">Краткая история Золотого храма</a></b><br>
-<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 495 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/HarveenChadha">@HarveenChadha</a> · ♥ 496 · <a href="https://x.com/HarveenChadha/status/2131683015575400528">▶ Видео</a></sub><br>
 
 </td>
 </tr>

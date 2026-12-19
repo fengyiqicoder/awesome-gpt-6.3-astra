@@ -9,7 +9,7 @@
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="../assets/gifs/587.gif" width="100%" alt="BX3D 红白机 3D 引擎"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">BX3D 红白机 3D 引擎</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 13.0k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ 视频</a></sub><br>
 <sub>给红白机（NES）做的实验性 3D 引擎原型，在原版硬件（MMC5）上跑，没有 3D 加速；能显示 3D 物体，也能做《马力欧 64》那样的平台游戏。</sub>
 </td>
 <td width="33%" valign="top">
@@ -21,7 +21,7 @@
 <td width="33%" valign="top">
 <a href="https://humanoit.dev/"><img src="../assets/gifs/588.gif" width="100%" alt="Humanoit 3D 角色编辑器"></a><br>
 <b><a href="https://humanoit.dev/">Humanoit 3D 角色编辑器</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.5k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.6k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ 视频</a></sub><br>
 <sub>在浏览器里捏 3D 人物：身体结构、布料、毛发、语音驱动表情、肌肉挤压都能调，还支持 MCP。MIT 开源；需要下载贴图，并在本地装一个 GPU 辅助程序。</sub><br>
 <sub><a href="https://github.com/azakhary/humanoit">源码</a> · <a href="https://velvet-centrifuge-production.up.railway.app/hands">Hands</a></sub>
 </td>
@@ -42,7 +42,7 @@
 <td width="33%" valign="top">
 <a href="https://the-human-atlas.openai.chatgpt.site"><img src="../assets/gifs/627.gif" width="100%" alt="The Human Atlas 人体图谱"></a><br>
 <b><a href="https://the-human-atlas.openai.chatgpt.site">The Human Atlas 人体图谱</a></b><br>
-<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 5.9k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 6.1k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ 视频</a></sub><br>
 <sub>浏览器里的 3D 人体解剖图谱，男女两套，可以搜索，也能按身体系统分开看。作者在 OpenAI 工作。</sub>
 </td>
 </tr>
@@ -50,7 +50,7 @@
 <td width="33%" valign="top">
 <a href="https://jmail.world/jshred"><img src="../assets/gifs/628.gif" width="100%" alt="JShred 碎纸拼接"></a><br>
 <b><a href="https://jmail.world/jshred">JShred 碎纸拼接</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.1k · <a href="https://x.com/thijs/status/2133393150123393073">原帖</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.2k · <a href="https://x.com/thijs/status/2133393150123393073">原帖</a></sub><br>
 <sub>把美国司法部公开的爱泼斯坦案碎纸扫描件重新拼起来，可以逐份查看。作者说目前恢复了 86%。</sub>
 </td>
 <td width="33%" valign="top">
@@ -139,13 +139,13 @@
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World 二十位舞者的五个声部"></a><br>
 <b><a href="https://genmon.github.io/around-the-world/">Around the World 二十位舞者的五个声部</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 802 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 819 · <a href="https://x.com/genmon/status/2132089244768464967">▶ 视频</a></sub><br>
 <sub>把 Michel Gondry 执导的 Daft Punk《Around the World》MV 做成了能玩的东西：打开麦克风，对它说话、唱歌、放音乐都行，在浏览器里就能试。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="../assets/gifs/591.gif" width="100%" alt="Pluck 剥石榴"></a><br>
 <b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck 剥石榴</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 786 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 788 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ 视频</a></sub><br>
 <sub>可以转、可以弹籽的写实石榴，52 颗籽一颗颗剥。作者说第一版像 PS1 素材，重写提示词后才变成这样。</sub>
 </td>
 </tr>
@@ -165,7 +165,7 @@
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="../assets/gifs/285.gif" width="100%" alt="Star Guitar 车窗音乐可视化"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar 车窗音乐可视化</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 625 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 626 · <a href="https://x.com/genmon/status/2131869392199901568">▶ 视频</a></sub><br>
 <sub>让 Astra 6.3 重建 Michel Gondry 给 The Chemical Brothers《Star Guitar》拍的 MV：像从火车车窗看出去，景物跟着音乐出现。这个版本是生成式的，对着麦克风放任何音乐、吹口哨、拍手都行，全部在浏览器里实时运行。</sub>
 </td>
 </tr>
@@ -173,7 +173,7 @@
 <td width="33%" valign="top">
 <a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ 梅田地下街导航"></a><br>
 <b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ 梅田地下街导航</a></b><br>
-<sub><a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 546 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 560 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ 视频</a></sub><br>
 <sub>GPT-6.3 Astra 做的梅田地下街 3D 地图加上了路线导航，网站已公开，谁都可以免费用。</sub>
 </td>
 <td width="33%" valign="top">
@@ -184,24 +184,24 @@
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">源码</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="周六野球赛的 AI 分析面板"></a><br>
+<b><a href="https://jotad.cc/partido">周六野球赛的 AI 分析面板</a></b><br>
+<sub><a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 496 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 视频</a></sub><br>
+<sub>周六踢球时聊到有没有试过 Astra，作者就拿比赛录像来测：用 GPT 6.3 Astra 和 pitch-replay，大约 15 分钟就有了能搭出面板的基础。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mengto.com"><img src="../assets/gifs/415.gif" width="100%" alt="Room 07 复古未来风的 3D 房间个人站"></a><br>
 <b><a href="https://mengto.com">Room 07 复古未来风的 3D 房间个人站</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 495 · <a href="https://x.com/MengTo/status/2131663119051350087">▶ 视频</a></sub><br>
 <sub>用 Astra 6.3 做的复古未来风 3D 房间：翻开书能看作者的技能和陪他长大的游戏卡带，坐到笔记本前能看他的项目，房间里还藏着线索，解开谜题有惊喜。做这个房间用的 5 个 three.js skill 也开源了。</sub><br>
 <sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="周六野球赛的 AI 分析面板"></a><br>
-<b><a href="https://jotad.cc/partido">周六野球赛的 AI 分析面板</a></b><br>
-<sub><a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 495 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ 视频</a></sub><br>
-<sub>周六踢球时聊到有没有试过 Astra，作者就拿比赛录像来测：用 GPT 6.3 Astra 和 pitch-replay，大约 15 分钟就有了能搭出面板的基础。</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://melon-pop-by-danylo.semichenko-4261.chatgpt.site"><img src="../assets/gifs/592.gif" width="100%" alt="Melon Pop 皮筋勒西瓜"></a><br>
 <b><a href="https://melon-pop-by-danylo.semichenko-4261.chatgpt.site">Melon Pop 皮筋勒西瓜</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 366 · <a href="https://x.com/semichenkko/status/2133333223279362356">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 375 · <a href="https://x.com/semichenkko/status/2133333223279362356">▶ 视频</a></sub><br>
 <sub>往西瓜上一根根套皮筋，看它能撑到第几根。</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@
 <td width="33%" valign="top">
 <a href="https://soundofmath.vercel.app"><img src="../assets/gifs/345.gif" width="100%" alt="Sound of Math 数学的声音"></a><br>
 <b><a href="https://soundofmath.vercel.app">Sound of Math 数学的声音</a></b><br>
-<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 288 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ 视频</a></sub><br>
 <sub>如果数学是宇宙的语言，它听起来是什么样？配乐和每一个声音背后的方程都是 GPT-6.3 Astra 写的。</sub>
 </td>
 <td width="33%" valign="top">
@@ -227,7 +227,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/madebysourasith-sudo/squeeze-club-hero"><img src="../assets/gifs/569.gif" width="100%" alt="Squeeze Club 汽水落地页"></a><br>
 <b><a href="https://github.com/madebysourasith-sudo/squeeze-club-hero">Squeeze Club 汽水落地页</a></b><br>
-<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 229 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 231 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ 视频</a></sub><br>
 <sub>单文件 Three.js 汽水落地页：罐子能倾斜，水珠能拨弄，晃动浏览器窗口还会喷出泡沫。</sub>
 </td>
 </tr>
@@ -242,7 +242,7 @@
 <td width="33%" valign="top">
 <a href="https://orbit.cobanov.dev"><img src="../assets/gifs/602.gif" width="100%" alt="Orbit 3D 模型查看器"></a><br>
 <b><a href="https://orbit.cobanov.dev">Orbit 3D 模型查看器</a></b><br>
-<sub>🆕 · <a href="https://x.com/mertcobanov">@mertcobanov</a> · ♥ 209 · <a href="https://x.com/mertcobanov/status/2133294038287794646">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mertcobanov">@mertcobanov</a> · ♥ 208 · <a href="https://x.com/mertcobanov/status/2133294038287794646">▶ 视频</a></sub><br>
 <sub>作者在 App Store 里找不到好用又完全免费的 3D 模型查看器，就自己做了一个。网页上也能直接拖文件进去看。</sub>
 </td>
 <td width="33%" valign="top">
@@ -276,7 +276,7 @@
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/tree-lab"><img src="../assets/gifs/607.gif" width="100%" alt="Tree Lab 树木模拟器"></a><br>
 <b><a href="https://patch.gg/blendi/tree-lab">Tree Lab 树木模拟器</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 182 · <a href="https://x.com/BlendiByl/status/2133296032381595867">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 181 · <a href="https://x.com/BlendiByl/status/2133296032381595867">▶ 视频</a></sub><br>
 <sub>浏览器里的树木模拟器：树会随地形生长，根在地下绕开障碍，每片叶子都不一样。开源，Agent 跑了约 30 小时，花费约 50 美元。</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,7 +296,7 @@
 <td width="33%" valign="top">
 <a href="https://tools.simonwillison.net/fits-in-grand-canyon"><img src="../assets/gifs/672.gif" width="100%" alt="英国山脉放进大峡谷"></a><br>
 <b><a href="https://tools.simonwillison.net/fits-in-grand-canyon">英国山脉放进大峡谷</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 148 · <a href="https://x.com/simonw/status/2133702879563465154">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 154 · <a href="https://x.com/simonw/status/2133702879563465154">▶ 视频</a></sub><br>
 <sub>威尔士的布雷肯比肯斯山能不能整个放进亚利桑那的大峡谷？作者用 GPT-6.3 Astra 随手做了个小工具来回答这个问题。</sub>
 </td>
 <td width="33%" valign="top">
@@ -309,7 +309,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/sajjadmrx/Trace"><img src="../assets/gifs/293.gif" width="100%" alt="Trace Windows 实时活动监视器"></a><br>
 <b><a href="https://github.com/sajjadmrx/Trace">Trace Windows 实时活动监视器</a></b><br>
-<sub><a href="https://x.com/sajjadmrx">@sajjadmrx</a> · ♥ 103 · <a href="https://x.com/sajjadmrx/status/2131822105398292615">原帖</a></sub><br>
+<sub><a href="https://x.com/sajjadmrx">@sajjadmrx</a> · ♥ 105 · <a href="https://x.com/sajjadmrx/status/2131822105398292615">原帖</a></sub><br>
 <sub>用 GPT-6.3 Astra 做的程序：实时看到 Windows 里在发生什么，防火墙有动静时发通知，还能看到程序在向哪里发请求。</sub>
 </td>
 </tr>
@@ -317,7 +317,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER 原生 macOS 粒子演出"></a><br>
 <b><a href="https://github.com/ivanfioravanti/aether">AETHER 原生 macOS 粒子演出</a></b><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 97 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 99 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ 视频</a></sub><br>
 <sub>Swift + Metal 写的原生 macOS 应用：200 万粒子、程序化 3D、HDR、C++ 合成器，不用任何外部素材，可执行文件加着色器只有 271 KB。</sub>
 </td>
 <td width="33%" valign="top">
@@ -424,7 +424,7 @@
 <td width="33%" valign="top">
 <a href="https://forma-headphone-studio.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/639.gif" width="100%" alt="Forma 耳机工作室"></a><br>
 <b><a href="https://forma-headphone-studio.thebuggeddev.chatgpt.site/">Forma 耳机工作室</a></b><br>
-<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 35 · <a href="https://x.com/thebuggeddev/status/2133531248455029132">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 36 · <a href="https://x.com/thebuggeddev/status/2133531248455029132">▶ 视频</a></sub><br>
 <sub>戴耳机的 3D 人物网页，头发有弹簧物理，眼皮会变形。作者利用工作间隙做的，模型来自 Tripo。</sub>
 </td>
 <td width="33%" valign="top">
@@ -468,13 +468,19 @@
 <sub>写实的机械键盘，87 个键帽可以一个个拔下来，也能转着看。</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-again.uxduck-8765.chatgpt.site"><img src="../assets/gifs/675.gif" width="100%" alt="Astra again.. 活动现场专属 DJ"></a><br>
+<b><a href="https://astra-again.uxduck-8765.chatgpt.site">Astra again.. 活动现场专属 DJ</a></b><br>
+<sub>🆕 · <a href="https://x.com/Foomingli">@Foomingli</a> · ♥ 19 · <a href="https://x.com/Foomingli/status/2133656548325138472">原帖</a></sub><br>
+<sub>在伦敦的 Codex 活动上做的：受 Fred again 启发，作者拍下现场视频，让 Astra 6.3 从里面找出并提取合适的声音做采样，再编成一首活动专属的曲子。</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works 弹珠机械乐团"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works 弹珠机械乐团</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 18 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ 视频</a></sub><br>
 <sub>一台会演奏宝可梦主题曲的弹珠机器。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://breeze-and-easel.vercel.app"><img src="../assets/gifs/306.gif" width="100%" alt="Breeze & Easel 像画家一样画照片"></a><br>
 <b><a href="https://breeze-and-easel.vercel.app">Breeze & Easel 像画家一样画照片</a></b><br>
@@ -486,12 +492,6 @@
 <b><a href="https://face-on-mars.pages.dev/">火星人面岩日照模拟</a></b><br>
 <sub>🆕 · <a href="https://x.com/sinkope">@sinkope</a> · ♥ 18 · <a href="https://x.com/sinkope/status/2133469589979996576">原帖</a></sub><br>
 <sub>让 Astra 读取 HiRISE 的火星地形数据，给「火星人脸」建模，可以从任意方向打太阳光看影子怎么变。</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://astra-again.uxduck-8765.chatgpt.site"><img src="../assets/gifs/675.gif" width="100%" alt="Astra again.. 活动现场专属 DJ"></a><br>
-<b><a href="https://astra-again.uxduck-8765.chatgpt.site">Astra again.. 活动现场专属 DJ</a></b><br>
-<sub>🆕 · <a href="https://x.com/Foomingli">@Foomingli</a> · ♥ 18 · <a href="https://x.com/Foomingli/status/2133656548325138472">原帖</a></sub><br>
-<sub>在伦敦的 Codex 活动上做的：受 Fred again 启发，作者拍下现场视频，让 Astra 6.3 从里面找出并提取合适的声音做采样，再编成一首活动专属的曲子。</sub>
 </td>
 </tr>
 <tr>

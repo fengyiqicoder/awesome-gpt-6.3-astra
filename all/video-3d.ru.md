@@ -1,4 +1,4 @@
-# 🧊 3D и симуляции · все 62
+# 🧊 3D и симуляции · все 66
 
 [← Назад к списку](../README.ru.md) · [English](video-3d.md) · [简体中文](video-3d.zh-CN.md) · [繁體中文](video-3d.zh-TW.md) · [日本語](video-3d.ja.md) · [한국어](video-3d.ko.md) · [Español](video-3d.es.md) · [Português](video-3d.pt-BR.md) · [Français](video-3d.fr.md) · [Deutsch](video-3d.de.md) · **Русский**
 
@@ -37,7 +37,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/skalskip92/status/2133621869232160816"><img src="../assets/gifs/676.gif" width="100%" alt="Рабочий ключ, напечатанный на 3D-принтере по фотографиям"></a><br>
 <b><a href="https://x.com/skalskip92/status/2133621869232160816">Рабочий ключ, напечатанный на 3D-принтере по фотографиям</a></b><br>
-<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.2k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/skalskip92">@skalskip92</a> · ♥ 8.6k · <a href="https://x.com/skalskip92/status/2133621869232160816">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -48,6 +48,12 @@
 </td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/303/status/2133813867142942839"><img src="../assets/gifs/694.gif" width="100%" alt="Симуляция «коричневой ноты»"></a><br>
+<b><a href="https://x.com/303/status/2133813867142942839">Симуляция «коричневой ноты»</a></b><br>
+<sub>🆕 · <a href="https://x.com/303">@303</a> · ♥ 6.3k · <a href="https://x.com/303/status/2133813867142942839">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Khazix0918/status/2131535183144996911"><img src="../assets/gifs/131.gif" width="100%" alt="Свиток «Цинмин» как мир"></a><br>
 <b><a href="https://x.com/Khazix0918/status/2131535183144996911">Свиток «Цинмин» как мир</a></b><br>
@@ -60,30 +66,44 @@
 <sub><a href="https://x.com/studio_yebisu">@studio_yebisu</a> · ♥ 5.5k · <a href="https://x.com/studio_yebisu/status/2131579293029597259">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/TahsinAmio/status/2133626748017459411"><img src="../assets/gifs/716.gif" width="100%" alt="День 1: строим Сан-Франциско в GTA 6"></a><br>
+<b><a href="https://x.com/TahsinAmio/status/2133626748017459411">День 1: строим Сан-Франциско в GTA 6</a></b><br>
+<sub>🆕 · <a href="https://x.com/TahsinAmio">@TahsinAmio</a> · ♥ 5.3k · <a href="https://x.com/TahsinAmio/status/2133626748017459411">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2133341050500698177"><img src="../assets/gifs/617.gif" width="100%" alt="Кадр из манги Dragon Ball превратили в 3D-мир"></a><br>
 <b><a href="https://x.com/skirano/status/2133341050500698177">Кадр из манги Dragon Ball превратили в 3D-мир</a></b><br>
 <sub>🆕 · <a href="https://x.com/skirano">@skirano</a> · ♥ 4.9k · <a href="https://x.com/skirano/status/2133341050500698177">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nacho_gorriti_/status/2132145783101325801"><img src="../assets/gifs/583.gif" width="100%" alt="Восстановление утраченной набережной Мар-дель-Платы"></a><br>
 <b><a href="https://x.com/nacho_gorriti_/status/2132145783101325801">Восстановление утраченной набережной Мар-дель-Платы</a></b><br>
 <sub>🆕 · <a href="https://x.com/nacho_gorriti_">@nacho_gorriti_</a> · ♥ 4.2k · <a href="https://x.com/nacho_gorriti_/status/2132145783101325801">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
-<a href="https://x.com/303/status/2133813867142942839"><img src="../assets/gifs/694.gif" width="100%" alt="Симуляция «коричневой ноты»"></a><br>
-<b><a href="https://x.com/303/status/2133813867142942839">Симуляция «коричневой ноты»</a></b><br>
-<sub>🆕 · <a href="https://x.com/303">@303</a> · ♥ 4.2k · <a href="https://x.com/303/status/2133813867142942839">▶ Видео</a></sub><br>
+<a href="https://x.com/samrags_/status/2134051777263640794"><img src="../assets/gifs/719.gif" width="100%" alt="Оптимизация посадки в 737 с помощью одной осы"></a><br>
+<b><a href="https://x.com/samrags_/status/2134051777263640794">Оптимизация посадки в 737 с помощью одной осы</a></b><br>
+<sub>🆕 · <a href="https://x.com/samrags_">@samrags_</a> · ♥ 3.7k · <a href="https://x.com/samrags_/status/2134051777263640794">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/TimTsuiAI/status/2131591980715221248"><img src="../assets/gifs/139.gif" width="100%" alt="Сцена из «Человека-паука: Нет пути домой», воссозданная кодом"></a><br>
 <b><a href="https://x.com/TimTsuiAI/status/2131591980715221248">Сцена из «Человека-паука: Нет пути домой», воссозданная кодом</a></b><br>
 <sub><a href="https://x.com/TimTsuiAI">@TimTsuiAI</a> · ♥ 3.6k · <a href="https://x.com/TimTsuiAI/status/2131591980715221248">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/psantloki/status/2134032660855218304"><img src="../assets/gifs/717.gif" width="100%" alt="Кресло Herman Miller с отслеживанием взгляда в мобильном Safari"></a><br>
+<b><a href="https://x.com/psantloki/status/2134032660855218304">Кресло Herman Miller с отслеживанием взгляда в мобильном Safari</a></b><br>
+<sub>🆕 · <a href="https://x.com/psantloki">@psantloki</a> · ♥ 3.5k · <a href="https://x.com/psantloki/status/2134032660855218304">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -175,19 +195,25 @@
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="Квартира Декарда, воссозданная в Unreal Engine"></a><br>
-<b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">Квартира Декарда, воссозданная в Unreal Engine</a></b><br>
-<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2131845061910372816">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/kevin_t_ngo/status/2132349886591013282"><img src="../assets/gifs/406.gif" width="100%" alt="Кинематографичное техдемо, сделанное за 1 день"></a><br>
 <b><a href="https://x.com/kevin_t_ngo/status/2132349886591013282">Кинематографичное техдемо, сделанное за 1 день</a></b><br>
 <sub><a href="https://x.com/kevin_t_ngo">@kevin_t_ngo</a> · ♥ 2.1k · <a href="https://x.com/kevin_t_ngo/status/2132349886591013282">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/echtzeittokyo/status/2131845061910372816"><img src="../assets/gifs/271.gif" width="100%" alt="Квартира Декарда, воссозданная в Unreal Engine"></a><br>
+<b><a href="https://x.com/echtzeittokyo/status/2131845061910372816">Квартира Декарда, воссозданная в Unreal Engine</a></b><br>
+<sub><a href="https://x.com/echtzeittokyo">@echtzeittokyo</a> · ♥ 2.1k · <a href="https://x.com/echtzeittokyo/status/2131845061910372816">▶ Видео</a></sub><br>
+
+</td>
 </tr>
 <tr>
+<td width="33%" valign="top">
+<a href="https://x.com/internetphysics/status/2134014047733375233"><img src="../assets/gifs/718.gif" width="100%" alt="Пробежка Beast Quake изнутри шлема"></a><br>
+<b><a href="https://x.com/internetphysics/status/2134014047733375233">Пробежка Beast Quake изнутри шлема</a></b><br>
+<sub>🆕 · <a href="https://x.com/internetphysics">@internetphysics</a> · ♥ 2.1k · <a href="https://x.com/internetphysics/status/2134014047733375233">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/kiaran_ritchie/status/2132892169233158294"><img src="../assets/gifs/578.gif" width="100%" alt="Astra 6.3 делает анимацию по ключевым кадрам"></a><br>
 <b><a href="https://x.com/kiaran_ritchie/status/2132892169233158294">Astra 6.3 делает анимацию по ключевым кадрам</a></b><br>
@@ -200,14 +226,14 @@
 <sub><a href="https://x.com/norio">@norio</a> · ♥ 1.9k · <a href="https://x.com/norio/status/2132485780388073814">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/aurai_aiart/status/2131555404312420671"><img src="../assets/gifs/153.gif" width="100%" alt="Разрушенный город"></a><br>
 <b><a href="https://x.com/aurai_aiart/status/2131555404312420671">Разрушенный город</a></b><br>
 <sub><a href="https://x.com/aurai_aiart">@aurai_aiart</a> · ♥ 1.9k · <a href="https://x.com/aurai_aiart/status/2131555404312420671">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2133020660733460905"><img src="../assets/gifs/533.gif" width="100%" alt="Клип из Fortnite, воссозданный в Three.js"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2133020660733460905">Клип из Fortnite, воссозданный в Three.js</a></b><br>
@@ -215,25 +241,33 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/eminimnim/status/2133641419982311867"><img src="../assets/gifs/695.gif" width="100%" alt="Венеция эпохи Возрождения в масштабе 1:1, в работе"></a><br>
+<b><a href="https://x.com/eminimnim/status/2133641419982311867">Венеция эпохи Возрождения в масштабе 1:1, в работе</a></b><br>
+<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 1.7k · <a href="https://x.com/eminimnim/status/2133641419982311867">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/hajimetwi3/status/2131531270819844483"><img src="../assets/gifs/158.gif" width="100%" alt="VRM-персонаж из одного рисунка"></a><br>
 <b><a href="https://x.com/hajimetwi3/status/2131531270819844483">VRM-персонаж из одного рисунка</a></b><br>
 <sub><a href="https://x.com/hajimetwi3">@hajimetwi3</a> · ♥ 1.6k · <a href="https://x.com/hajimetwi3/status/2131531270819844483">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/eminimnim/status/2133641419982311867"><img src="../assets/gifs/695.gif" width="100%" alt="Венеция эпохи Возрождения в масштабе 1:1, в работе"></a><br>
-<b><a href="https://x.com/eminimnim/status/2133641419982311867">Венеция эпохи Возрождения в масштабе 1:1, в работе</a></b><br>
-<sub>🆕 · <a href="https://x.com/eminimnim">@eminimnim</a> · ♥ 1.6k · <a href="https://x.com/eminimnim/status/2133641419982311867">▶ Видео</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://x.com/ChrisGPT/status/2131645663578653095"><img src="../assets/gifs/160.gif" width="100%" alt="ВАЛЛ·И, собранный с нуля в Blender"></a><br>
 <b><a href="https://x.com/ChrisGPT/status/2131645663578653095">ВАЛЛ·И, собранный с нуля в Blender</a></b><br>
 <sub><a href="https://x.com/ChrisGPT">@ChrisGPT</a> · ♥ 1.6k · <a href="https://x.com/ChrisGPT/status/2131645663578653095">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/eliott__mogenet/status/2133290569510043980"><img src="../assets/gifs/621.gif" width="100%" alt="Целый техасский городок ради одного трекинг-шота"></a><br>
+<b><a href="https://x.com/eliott__mogenet/status/2133290569510043980">Целый техасский городок ради одного трекинг-шота</a></b><br>
+<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 1.5k · <a href="https://x.com/eliott__mogenet/status/2133290569510043980">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/dkundel/status/2131537806073684464"><img src="../assets/gifs/162.gif" width="100%" alt="40-секундная поездка по лесу на рендерере, написанном с нуля"></a><br>
 <b><a href="https://x.com/dkundel/status/2131537806073684464">40-секундная поездка по лесу на рендерере, написанном с нуля</a></b><br>
@@ -246,24 +280,10 @@
 <sub><a href="https://x.com/Melothemyth777">@Melothemyth777</a> · ♥ 1.5k · <a href="https://x.com/Melothemyth777/status/2131670599596650608">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/eliott__mogenet/status/2133290569510043980"><img src="../assets/gifs/621.gif" width="100%" alt="Целый техасский городок ради одного трекинг-шота"></a><br>
-<b><a href="https://x.com/eliott__mogenet/status/2133290569510043980">Целый техасский городок ради одного трекинг-шота</a></b><br>
-<sub>🆕 · <a href="https://x.com/eliott__mogenet">@eliott__mogenet</a> · ♥ 1.5k · <a href="https://x.com/eliott__mogenet/status/2133290569510043980">▶ Видео</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/udiWertheimer/status/2131618575257346511"><img src="../assets/gifs/167.gif" width="100%" alt="Astra 6.3: Doomsday"></a><br>
 <b><a href="https://x.com/udiWertheimer/status/2131618575257346511">Astra 6.3: Doomsday</a></b><br>
 <sub><a href="https://x.com/udiWertheimer">@udiWertheimer</a> · ♥ 1.4k · <a href="https://x.com/udiWertheimer/status/2131618575257346511">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="../assets/gifs/156.gif" width="100%" alt="3D-модель PS5 с нуля"></a><br>
-<b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">3D-модель PS5 с нуля</a></b><br>
-<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 1.4k · <a href="https://x.com/JaydenDavisNC/status/2131377384796618921">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -275,19 +295,25 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/JaydenDavisNC/status/2131377384796618921"><img src="../assets/gifs/156.gif" width="100%" alt="3D-модель PS5 с нуля"></a><br>
+<b><a href="https://x.com/JaydenDavisNC/status/2131377384796618921">3D-модель PS5 с нуля</a></b><br>
+<sub><a href="https://x.com/JaydenDavisNC">@JaydenDavisNC</a> · ♥ 1.4k · <a href="https://x.com/JaydenDavisNC/status/2131377384796618921">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/bai_kang14431/status/2131725052747931925"><img src="../assets/gifs/204.gif" width="100%" alt="Капля из «Задачи трёх тел»"></a><br>
 <b><a href="https://x.com/bai_kang14431/status/2131725052747931925">Капля из «Задачи трёх тел»</a></b><br>
 <sub><a href="https://x.com/bai_kang14431">@bai_kang14431</a> · ♥ 1.3k · <a href="https://x.com/bai_kang14431/status/2131725052747931925">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/MengTo/status/2132368758350225447"><img src="../assets/gifs/455.gif" width="100%" alt="Тематический парк по Elden Ring, 30 часов в Blender"></a><br>
 <b><a href="https://x.com/MengTo/status/2132368758350225447">Тематический парк по Elden Ring, 30 часов в Blender</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 1.2k · <a href="https://x.com/MengTo/status/2132368758350225447">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/eliott__mogenet/status/2132546182865920083"><img src="../assets/gifs/461.gif" width="100%" alt="Целый техасский город в 3D для короткометражки"></a><br>
 <b><a href="https://x.com/eliott__mogenet/status/2132546182865920083">Целый техасский город в 3D для короткометражки</a></b><br>
@@ -300,34 +326,34 @@
 <sub><a href="https://x.com/pradeepXkapoor">@pradeepXkapoor</a> · ♥ 1.1k · <a href="https://x.com/pradeepXkapoor/status/2132203912140562936">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/JuanCereigido/status/2132250486514581953"><img src="../assets/gifs/456.gif" width="100%" alt="Рендер продукта в реальном времени на three.js"></a><br>
 <b><a href="https://x.com/JuanCereigido/status/2132250486514581953">Рендер продукта в реальном времени на three.js</a></b><br>
 <sub><a href="https://x.com/JuanCereigido">@JuanCereigido</a> · ♥ 1.0k · <a href="https://x.com/JuanCereigido/status/2132250486514581953">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Yokohara_h/status/2133167525286522959"><img src="../assets/gifs/582.gif" width="100%" alt="Битва роботов-трансформеров в Blender"></a><br>
+<b><a href="https://x.com/Yokohara_h/status/2133167525286522959">Битва роботов-трансформеров в Blender</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 1.0k · <a href="https://x.com/Yokohara_h/status/2133167525286522959">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/Yokohara_h/status/2131779633070977345"><img src="../assets/gifs/236.gif" width="100%" alt="Сцена в Blender, сделанная за 30 минут работы"></a><br>
 <b><a href="https://x.com/Yokohara_h/status/2131779633070977345">Сцена в Blender, сделанная за 30 минут работы</a></b><br>
 <sub><a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 994 · <a href="https://x.com/Yokohara_h/status/2131779633070977345">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/Yokohara_h/status/2133167525286522959"><img src="../assets/gifs/582.gif" width="100%" alt="Битва роботов-трансформеров в Blender"></a><br>
-<b><a href="https://x.com/Yokohara_h/status/2133167525286522959">Битва роботов-трансформеров в Blender</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yokohara_h">@Yokohara_h</a> · ♥ 993 · <a href="https://x.com/Yokohara_h/status/2133167525286522959">▶ Видео</a></sub><br>
-
-</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/CuiMao/status/2131624880613577041"><img src="../assets/gifs/183.gif" width="100%" alt="Короткометражка по свитку «Цинмин» в Blender"></a><br>
 <b><a href="https://x.com/CuiMao/status/2131624880613577041">Короткометражка по свитку «Цинмин» в Blender</a></b><br>
 <sub><a href="https://x.com/CuiMao">@CuiMao</a> · ♥ 930 · <a href="https://x.com/CuiMao/status/2131624880613577041">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/skirano/status/2131528006225084892"><img src="../assets/gifs/179.gif" width="100%" alt="Обыденные сцены, снятые симулированной киноплёночной камерой"></a><br>
 <b><a href="https://x.com/skirano/status/2131528006225084892">Обыденные сцены, снятые симулированной киноплёночной камерой</a></b><br>
@@ -337,17 +363,17 @@
 <td width="33%" valign="top">
 <a href="https://x.com/chatgpt_liberty/status/2131680316586967496"><img src="../assets/gifs/407.gif" width="100%" alt="Сцена облачения Железного человека в броню, смоделированная в 3D"></a><br>
 <b><a href="https://x.com/chatgpt_liberty/status/2131680316586967496">Сцена облачения Железного человека в броню, смоделированная в 3D</a></b><br>
-<sub><a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 853 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/chatgpt_liberty">@chatgpt_liberty</a> · ♥ 861 · <a href="https://x.com/chatgpt_liberty/status/2131680316586967496">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/nemumusitocha/status/2131504258235445485"><img src="../assets/gifs/184.gif" width="100%" alt="Бенчмарк с замком"></a><br>
 <b><a href="https://x.com/nemumusitocha/status/2131504258235445485">Бенчмарк с замком</a></b><br>
 <sub><a href="https://x.com/nemumusitocha">@nemumusitocha</a> · ♥ 796 · <a href="https://x.com/nemumusitocha/status/2131504258235445485">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Octoberry/status/2130941699446734966"><img src="../assets/gifs/185.gif" width="100%" alt="Целиком на Three.js за час"></a><br>
 <b><a href="https://x.com/Octoberry/status/2130941699446734966">Целиком на Three.js за час</a></b><br>
@@ -360,20 +386,28 @@
 <sub><a href="https://x.com/thtbee_">@thtbee_</a> · ♥ 729 · <a href="https://x.com/thtbee_/status/2131487743868051797">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/jaredpalmer/status/2131558535834345569"><img src="../assets/gifs/243.gif" width="100%" alt="Сделано GPT-6.3 Astra с первой попытки"></a><br>
 <b><a href="https://x.com/jaredpalmer/status/2131558535834345569">Сделано GPT-6.3 Astra с первой попытки</a></b><br>
 <sub><a href="https://x.com/jaredpalmer">@jaredpalmer</a> · ♥ 670 · <a href="https://x.com/jaredpalmer/status/2131558535834345569">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/FredrikGateh/status/2132859432161939688"><img src="../assets/gifs/581.gif" width="100%" alt="Стимпанк-город с механической собакой"></a><br>
 <b><a href="https://x.com/FredrikGateh/status/2132859432161939688">Стимпанк-город с механической собакой</a></b><br>
-<sub>🆕 · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · ♥ 637 · <a href="https://x.com/FredrikGateh/status/2132859432161939688">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/FredrikGateh">@FredrikGateh</a> · ♥ 638 · <a href="https://x.com/FredrikGateh/status/2132859432161939688">▶ Видео</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="../assets/gifs/534.gif" width="100%" alt="Виртуальный 3D-тур по гостиничному люксу"></a><br>
+<b><a href="https://x.com/HamidoAI1/status/2132739224537383337">Виртуальный 3D-тур по гостиничному люксу</a></b><br>
+<sub><a href="https://x.com/HamidoAI1">@HamidoAI1</a> · ♥ 600 · <a href="https://x.com/HamidoAI1/status/2132739224537383337">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dr_Singularity/status/2131869270233522260"><img src="../assets/gifs/409.gif" width="100%" alt="Внутри цилиндра О'Нила"></a><br>
 <b><a href="https://x.com/Dr_Singularity/status/2131869270233522260">Внутри цилиндра О'Нила</a></b><br>
@@ -386,28 +420,20 @@
 <sub><a href="https://x.com/notjazii">@notjazii</a> · ♥ 596 · <a href="https://x.com/notjazii/status/2131508389771460956">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/HamidoAI1/status/2132739224537383337"><img src="../assets/gifs/534.gif" width="100%" alt="Виртуальный 3D-тур по гостиничному люксу"></a><br>
-<b><a href="https://x.com/HamidoAI1/status/2132739224537383337">Виртуальный 3D-тур по гостиничному люксу</a></b><br>
-<sub><a href="https://x.com/HamidoAI1">@HamidoAI1</a> · ♥ 584 · <a href="https://x.com/HamidoAI1/status/2132739224537383337">▶ Видео</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/emollick/status/2131837838727467199"><img src="../assets/gifs/276.gif" width="100%" alt="Кенотаф Ньютона, воссозданный в Blender"></a><br>
 <b><a href="https://x.com/emollick/status/2131837838727467199">Кенотаф Ньютона, воссозданный в Blender</a></b><br>
 <sub><a href="https://x.com/emollick">@emollick</a> · ♥ 575 · <a href="https://x.com/emollick/status/2131837838727467199">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Dimillian/status/2131619082755555557"><img src="../assets/gifs/180.gif" width="100%" alt="Демо дома в нативном 4K на Blender Cycles"></a><br>
 <b><a href="https://x.com/Dimillian/status/2131619082755555557">Демо дома в нативном 4K на Blender Cycles</a></b><br>
 <sub><a href="https://x.com/Dimillian">@Dimillian</a> · ♥ 507 · <a href="https://x.com/Dimillian/status/2131619082755555557">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/cfenghub/status/2131588853458755916"><img src="../assets/gifs/216.gif" width="100%" alt="30-секундный пролёт дрона в Blender"></a><br>
 <b><a href="https://x.com/cfenghub/status/2131588853458755916">30-секундный пролёт дрона в Blender</a></b><br>

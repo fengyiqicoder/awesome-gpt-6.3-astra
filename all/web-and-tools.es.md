@@ -9,7 +9,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://www.bxfoundry.com/bx3d/"><img src="../assets/gifs/587.gif" width="100%" alt="BX3D Engine para NES"></a><br>
 <b><a href="https://www.bxfoundry.com/bx3d/">BX3D Engine para NES</a></b><br>
-<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 12.9k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/benjedwards">@benjedwards</a> · ♥ 13.0k · <a href="https://x.com/benjedwards/status/2133306912720486587">▶ Video</a></sub><br>
 <sub>Un prototipo experimental de motor 3D para la NES que funciona en el hardware original (MMC5) sin aceleración 3D. Puede mostrar objetos 3D o mover un plataformas al estilo Mario 64.</sub>
 </td>
 <td width="33%" valign="top">
@@ -21,7 +21,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://humanoit.dev/"><img src="../assets/gifs/588.gif" width="100%" alt="Humanoit"></a><br>
 <b><a href="https://humanoit.dev/">Humanoit</a></b><br>
-<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.5k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/azakhary">@azakhary</a> · ♥ 7.6k · <a href="https://x.com/azakhary/status/2133222828396724334">▶ Video</a></sub><br>
 <sub>Un editor de personajes 3D en el navegador: anatomía, ropa, pelo, animación facial a partir de la voz y deformación de músculos, con soporte para MCP. Código abierto con licencia MIT; necesita descargar texturas y un asistente de GPU complementario.</sub><br>
 <sub><a href="https://github.com/azakhary/humanoit">Código fuente</a> · <a href="https://velvet-centrifuge-production.up.railway.app/hands">Hands</a></sub>
 </td>
@@ -42,7 +42,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://the-human-atlas.openai.chatgpt.site"><img src="../assets/gifs/627.gif" width="100%" alt="The Human Atlas"></a><br>
 <b><a href="https://the-human-atlas.openai.chatgpt.site">The Human Atlas</a></b><br>
-<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 5.9k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/aarti_bagul">@aarti_bagul</a> · ♥ 6.1k · <a href="https://x.com/aarti_bagul/status/2133596927119986726">▶ Video</a></sub><br>
 <sub>Un atlas 3D de anatomía humana en el navegador, con cuerpo masculino y femenino, búsqueda y sistemas corporales por separado. El creador trabaja en OpenAI.</sub>
 </td>
 </tr>
@@ -50,7 +50,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://jmail.world/jshred"><img src="../assets/gifs/628.gif" width="100%" alt="JShred"></a><br>
 <b><a href="https://jmail.world/jshred">JShred</a></b><br>
-<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.1k · <a href="https://x.com/thijs/status/2133393150123393073">Publicación</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thijs">@thijs</a> · ♥ 4.2k · <a href="https://x.com/thijs/status/2133393150123393073">Publicación</a></sub><br>
 <sub>Reconstruye las tiras de papel triturado escaneadas que se publicaron en los archivos Epstein, y cada documento se puede consultar. Según el creador, ya se ha recuperado el 86%.</sub>
 </td>
 <td width="33%" valign="top">
@@ -139,13 +139,13 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/around-the-world/"><img src="../assets/gifs/342.gif" width="100%" alt="Around the World"></a><br>
 <b><a href="https://genmon.github.io/around-the-world/">Around the World</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 802 · <a href="https://x.com/genmon/status/2132089244768464967">▶ Video</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 819 · <a href="https://x.com/genmon/status/2132089244768464967">▶ Video</a></sub><br>
 <sub>El videoclip de Around the World de Daft Punk, dirigido por Michel Gondry, hecho realidad por Astra 6.3: usa el micrófono, háblale, cántale, ponle música. Funciona en tu navegador.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site"><img src="../assets/gifs/591.gif" width="100%" alt="Pluck, un patio de juegos con una granada"></a><br>
 <b><a href="https://pluck-pomegranate.semichenko-4261.chatgpt.site">Pluck, un patio de juegos con una granada</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 786 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 788 · <a href="https://x.com/semichenkko/status/2132274545406984596">▶ Video</a></sub><br>
 <sub>Una granada realista que puedes girar, con 52 granos para sacar de un toque. El creador dice que el primer intento parecía un asset de PS1 hasta que reescribió el prompt.</sub>
 </td>
 </tr>
@@ -165,7 +165,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://genmon.github.io/star-guitar/"><img src="../assets/gifs/285.gif" width="100%" alt="Star Guitar · Asiento junto a la ventana"></a><br>
 <b><a href="https://genmon.github.io/star-guitar/">Star Guitar · Asiento junto a la ventana</a></b><br>
-<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 625 · <a href="https://x.com/genmon/status/2131869392199901568">▶ Video</a></sub><br>
+<sub><a href="https://x.com/genmon">@genmon</a> · ♥ 626 · <a href="https://x.com/genmon/status/2131869392199901568">▶ Video</a></sub><br>
 <sub>Astra 6.3 reconstruyó el videoclip de Michel Gondry para Star Guitar de The Chemical Brothers: como desde la ventanilla de un tren, los elementos del paisaje aparecen según la música. Esta versión es generativa. Reproduce cualquier música por el micrófono, o silba o aplaude. Todo en tiempo real, todo en el navegador.</sub>
 </td>
 </tr>
@@ -173,7 +173,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://umeda.zizly.co/"><img src="../assets/gifs/466.gif" width="100%" alt="梅田地下ダンジョンナビ — Navegador del subterráneo de Umeda"></a><br>
 <b><a href="https://umeda.zizly.co/">梅田地下ダンジョンナビ — Navegador del subterráneo de Umeda</a></b><br>
-<sub><a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 546 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ Video</a></sub><br>
+<sub><a href="https://x.com/sumihiro">@sumihiro</a> · ♥ 560 · <a href="https://x.com/sumihiro/status/2132627814503661784">▶ Video</a></sub><br>
 <sub>Un mapa 3D del laberinto subterráneo de Umeda, en Osaka, que GPT-6.3 Astra ha ido construyendo y que ahora incluye navegación de rutas. El sitio es público y gratuito para todos.</sub>
 </td>
 <td width="33%" valign="top">
@@ -184,24 +184,24 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub><a href="https://github.com/SamG-Coder/ProcThreeTree">Código fuente</a></sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="Un partido de fútbol del sábado, analizado con IA"></a><br>
+<b><a href="https://jotad.cc/partido">Un partido de fútbol del sábado, analizado con IA</a></b><br>
+<sub><a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 496 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ Video</a></sub><br>
+<sub>Tras charlar en el fútbol del sábado sobre si alguien había probado Astra, el creador lo probó con el vídeo del partido: con GPT 6.3 Astra y pitch-replay, tuvo la base de un panel en unos 15 minutos.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://mengto.com"><img src="../assets/gifs/415.gif" width="100%" alt="Room 07 — una habitación 3D retrofuturista"></a><br>
 <b><a href="https://mengto.com">Room 07 — una habitación 3D retrofuturista</a></b><br>
 <sub><a href="https://x.com/MengTo">@MengTo</a> · ♥ 495 · <a href="https://x.com/MengTo/status/2131663119051350087">▶ Video</a></sub><br>
 <sub>Una habitación 3D retrofuturista hecha con Astra 6.3. Abre los libros para explorar las habilidades del creador y los cartuchos de videojuegos de su infancia, siéntate ante el portátil para ver sus proyectos y sigue las pistas por la habitación para resolver un misterio. Las 5 skills de three.js que hay detrás son de código abierto.</sub><br>
 <sub><a href="https://github.com/MengTo/Skills">Skills</a></sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://jotad.cc/partido"><img src="../assets/gifs/420.gif" width="100%" alt="Un partido de fútbol del sábado, analizado con IA"></a><br>
-<b><a href="https://jotad.cc/partido">Un partido de fútbol del sábado, analizado con IA</a></b><br>
-<sub><a href="https://x.com/jota_dcc">@jota_dcc</a> · ♥ 495 · <a href="https://x.com/jota_dcc/status/2132548820726677736">▶ Video</a></sub><br>
-<sub>Tras charlar en el fútbol del sábado sobre si alguien había probado Astra, el creador lo probó con el vídeo del partido: con GPT 6.3 Astra y pitch-replay, tuvo la base de un panel en unos 15 minutos.</sub>
-</td>
 <td width="33%" valign="top">
 <a href="https://melon-pop-by-danylo.semichenko-4261.chatgpt.site"><img src="../assets/gifs/592.gif" width="100%" alt="Melon Pop"></a><br>
 <b><a href="https://melon-pop-by-danylo.semichenko-4261.chatgpt.site">Melon Pop</a></b><br>
-<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 366 · <a href="https://x.com/semichenkko/status/2133333223279362356">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/semichenkko">@semichenkko</a> · ♥ 375 · <a href="https://x.com/semichenkko/status/2133333223279362356">▶ Video</a></sub><br>
 <sub>Pon gomas elásticas a una sandía una a una y mira cuántas hacen falta.</sub>
 </td>
 <td width="33%" valign="top">
@@ -215,7 +215,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://soundofmath.vercel.app"><img src="../assets/gifs/345.gif" width="100%" alt="El sonido de las matemáticas"></a><br>
 <b><a href="https://soundofmath.vercel.app">El sonido de las matemáticas</a></b><br>
-<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 288 · <a href="https://x.com/ailker/status/2132166573490077993">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ailker">@ailker</a> · ♥ 289 · <a href="https://x.com/ailker/status/2132166573490077993">▶ Video</a></sub><br>
 <sub>Si las matemáticas son el lenguaje del universo, ¿cómo suenan? GPT-6.3 Astra escribió la partitura y las ecuaciones detrás de cada sonido que oyes.</sub>
 </td>
 <td width="33%" valign="top">
@@ -227,7 +227,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/madebysourasith-sudo/squeeze-club-hero"><img src="../assets/gifs/569.gif" width="100%" alt="Squeeze Club Hero"></a><br>
 <b><a href="https://github.com/madebysourasith-sudo/squeeze-club-hero">Squeeze Club Hero</a></b><br>
-<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 229 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/titepommee">@titepommee</a> · ♥ 231 · <a href="https://x.com/titepommee/status/2132871345281126519">▶ Video</a></sub><br>
 <sub>Una landing de refrescos en un solo archivo con Three.js: inclina la lata, juega con las gotas y agita el navegador hasta que estalle.</sub>
 </td>
 </tr>
@@ -242,7 +242,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://orbit.cobanov.dev"><img src="../assets/gifs/602.gif" width="100%" alt="Orbit"></a><br>
 <b><a href="https://orbit.cobanov.dev">Orbit</a></b><br>
-<sub>🆕 · <a href="https://x.com/mertcobanov">@mertcobanov</a> · ♥ 209 · <a href="https://x.com/mertcobanov/status/2133294038287794646">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/mertcobanov">@mertcobanov</a> · ♥ 208 · <a href="https://x.com/mertcobanov/status/2133294038287794646">▶ Video</a></sub><br>
 <sub>El creador no encontraba en la App Store un visor de modelos 3D bueno y totalmente gratis, así que hizo uno. También puedes soltar un archivo directamente en la página web.</sub>
 </td>
 <td width="33%" valign="top">
@@ -276,7 +276,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://patch.gg/blendi/tree-lab"><img src="../assets/gifs/607.gif" width="100%" alt="Tree Lab"></a><br>
 <b><a href="https://patch.gg/blendi/tree-lab">Tree Lab</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 182 · <a href="https://x.com/BlendiByl/status/2133296032381595867">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 181 · <a href="https://x.com/BlendiByl/status/2133296032381595867">▶ Video</a></sub><br>
 <sub>Un simulador de árboles en el navegador: el crecimiento depende del terreno, las raíces se dividen bajo tierra para esquivar obstáculos y cada hoja es única. Código abierto; unas 30 horas de agente y 50 $.</sub>
 </td>
 <td width="33%" valign="top">
@@ -296,7 +296,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://tools.simonwillison.net/fits-in-grand-canyon"><img src="../assets/gifs/672.gif" width="100%" alt="Montañas del Reino Unido en el Gran Cañón"></a><br>
 <b><a href="https://tools.simonwillison.net/fits-in-grand-canyon">Montañas del Reino Unido en el Gran Cañón</a></b><br>
-<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 148 · <a href="https://x.com/simonw/status/2133702879563465154">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/simonw">@simonw</a> · ♥ 154 · <a href="https://x.com/simonw/status/2133702879563465154">▶ Video</a></sub><br>
 <sub>¿Cabrían los Brecon Beacons de Gales enteros dentro del Gran Cañón de Arizona? Una pequeña herramienta que lo responde, fruto de un arranque de vibe coding con GPT-6.3 Astra.</sub>
 </td>
 <td width="33%" valign="top">
@@ -309,7 +309,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/sajjadmrx/Trace"><img src="../assets/gifs/293.gif" width="100%" alt="Trace"></a><br>
 <b><a href="https://github.com/sajjadmrx/Trace">Trace</a></b><br>
-<sub><a href="https://x.com/sajjadmrx">@sajjadmrx</a> · ♥ 103 · <a href="https://x.com/sajjadmrx/status/2131822105398292615">Publicación</a></sub><br>
+<sub><a href="https://x.com/sajjadmrx">@sajjadmrx</a> · ♥ 105 · <a href="https://x.com/sajjadmrx/status/2131822105398292615">Publicación</a></sub><br>
 <sub>Un programa hecho con GPT-6.3 Astra que muestra en tiempo real lo que ocurre en Windows, te avisa cuando pasa algo en el firewall y muestra a dónde envían solicitudes los programas.</sub>
 </td>
 </tr>
@@ -317,7 +317,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://github.com/ivanfioravanti/aether"><img src="../assets/gifs/033.gif" width="100%" alt="AETHER"></a><br>
 <b><a href="https://github.com/ivanfioravanti/aether">AETHER</a></b><br>
-<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 97 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ Video</a></sub><br>
+<sub><a href="https://x.com/ivanfioravanti">@ivanfioravanti</a> · ♥ 99 · <a href="https://x.com/ivanfioravanti/status/2131621317094875325">▶ Video</a></sub><br>
 <sub>Una app nativa de macOS en Swift y Metal: 2 millones de partículas, 3D procedural, HDR y un sintetizador en C++, sin ningún recurso externo. El ejecutable y los shaders pesan 271 KB.</sub>
 </td>
 <td width="33%" valign="top">
@@ -424,7 +424,7 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <td width="33%" valign="top">
 <a href="https://forma-headphone-studio.thebuggeddev.chatgpt.site/"><img src="../assets/gifs/639.gif" width="100%" alt="Forma Headphone Studio"></a><br>
 <b><a href="https://forma-headphone-studio.thebuggeddev.chatgpt.site/">Forma Headphone Studio</a></b><br>
-<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 35 · <a href="https://x.com/thebuggeddev/status/2133531248455029132">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/thebuggeddev">@thebuggeddev</a> · ♥ 36 · <a href="https://x.com/thebuggeddev/status/2133531248455029132">▶ Video</a></sub><br>
 <sub>Una web 3D de auriculares con un personaje cuyo pelo tiene física de muelles y cuyos párpados se deforman. Hecha en los descansos del trabajo, con el modelo de Tripo.</sub>
 </td>
 <td width="33%" valign="top">
@@ -468,13 +468,19 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <sub>Un teclado mecánico realista: quita sus 87 teclas una a una o gíralo para verlo desde todos los ángulos.</sub>
 </td>
 <td width="33%" valign="top">
+<a href="https://astra-again.uxduck-8765.chatgpt.site"><img src="../assets/gifs/675.gif" width="100%" alt="Astra again.."></a><br>
+<b><a href="https://astra-again.uxduck-8765.chatgpt.site">Astra again..</a></b><br>
+<sub>🆕 · <a href="https://x.com/Foomingli">@Foomingli</a> · ♥ 19 · <a href="https://x.com/Foomingli/status/2133656548325138472">Publicación</a></sub><br>
+<sub>Hecho en el evento de Codex en Londres: inspirado por Fred again, el autor grabó el evento e hizo que Astra 6.3 encontrara y extrajera sonidos como samples y después compusiera un tema para el evento.</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://marble-orchestra.vercel.app/?film=pokemon"><img src="../assets/gifs/070.gif" width="100%" alt="Marble Works"></a><br>
 <b><a href="https://marble-orchestra.vercel.app/?film=pokemon">Marble Works</a></b><br>
 <sub><a href="https://x.com/OdinLovis">@OdinLovis</a> · ♥ 18 · <a href="https://x.com/OdinLovis/status/2131698073143590913">▶ Video</a></sub><br>
 <sub>Una máquina de canicas que toca el tema de Pokémon.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://breeze-and-easel.vercel.app"><img src="../assets/gifs/306.gif" width="100%" alt="Breeze & Easel"></a><br>
 <b><a href="https://breeze-and-easel.vercel.app">Breeze & Easel</a></b><br>
@@ -486,12 +492,6 @@ La página principal muestra como máximo las 24 entradas con más «me gusta» 
 <b><a href="https://face-on-mars.pages.dev/">Simulador de luz solar de la Cara de Marte</a></b><br>
 <sub>🆕 · <a href="https://x.com/sinkope">@sinkope</a> · ♥ 18 · <a href="https://x.com/sinkope/status/2133469589979996576">Publicación</a></sub><br>
 <sub>Astra leyó los datos de terreno de HiRISE y modeló la Cara de Marte, para que puedas iluminarla desde cualquier dirección y ver cómo cambian las sombras.</sub>
-</td>
-<td width="33%" valign="top">
-<a href="https://astra-again.uxduck-8765.chatgpt.site"><img src="../assets/gifs/675.gif" width="100%" alt="Astra again.."></a><br>
-<b><a href="https://astra-again.uxduck-8765.chatgpt.site">Astra again..</a></b><br>
-<sub>🆕 · <a href="https://x.com/Foomingli">@Foomingli</a> · ♥ 18 · <a href="https://x.com/Foomingli/status/2133656548325138472">Publicación</a></sub><br>
-<sub>Hecho en el evento de Codex en Londres: inspirado por Fred again, el autor grabó el evento e hizo que Astra 6.3 encontrara y extrajera sonidos como samples y después compusiera un tema para el evento.</sub>
 </td>
 </tr>
 <tr>

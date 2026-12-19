@@ -1,4 +1,4 @@
-# 🕹 Геймплей · все 43
+# 🕹 Геймплей · все 44
 
 [← Назад к списку](../README.ru.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · [繁體中文](video-gameplay.zh-TW.md) · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · **Русский**
 
@@ -11,7 +11,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/BlendiByl/status/2133817220274991531"><img src="../assets/gifs/693.gif" width="100%" alt="Игра с открытым миром в городе ар-деко 1930-х"></a><br>
 <b><a href="https://x.com/BlendiByl/status/2133817220274991531">Игра с открытым миром в городе ар-деко 1930-х</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 6.9k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 11.6k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="../assets/gifs/657.gif" width="100%" alt="Экшен с открытым миром в Древнем Риме"></a><br>
 <b><a href="https://x.com/Christos_antono/status/2133474082456801493">Экшен с открытым миром в Древнем Риме</a></b><br>
-<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.4k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.5k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -123,7 +123,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AllanLomie/status/2133465725465510296"><img src="../assets/gifs/659.gif" width="100%" alt="Dernier Relais — шутер от первого лица по мотивам камерунской глубинки"></a><br>
 <b><a href="https://x.com/AllanLomie/status/2133465725465510296">Dernier Relais — шутер от первого лица по мотивам камерунской глубинки</a></b><br>
-<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.2k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.3k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -135,23 +135,29 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Yeq6X/status/2133815212247798193"><img src="../assets/gifs/698.gif" width="100%" alt="Милая игра, сделанная за 10 минут"></a><br>
+<b><a href="https://x.com/Yeq6X/status/2133815212247798193">Милая игра, сделанная за 10 минут</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yeq6X">@Yeq6X</a> · ♥ 1.1k · <a href="https://x.com/Yeq6X/status/2133815212247798193">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/dabit3/status/2133243930598682907"><img src="../assets/gifs/620.gif" width="100%" alt="GTA6, но на Арракисе"></a><br>
 <b><a href="https://x.com/dabit3/status/2133243930598682907">GTA6, но на Арракисе</a></b><br>
 <sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 972 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="Гонка в духе Forza Horizon, собранная за ночь"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">Гонка в духе Forza Horizon, собранная за ночь</a></b><br>
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 912 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ Видео</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="Игра на Blender и Unreal Engine"></a><br>
 <b><a href="https://x.com/agrande/status/2133245786293178399">Игра на Blender и Unreal Engine</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 888 · <a href="https://x.com/agrande/status/2133245786293178399">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 892 · <a href="https://x.com/agrande/status/2133245786293178399">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -160,10 +166,24 @@
 <sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 879 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ Видео</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Alex_Vainshtein/status/2133899430436753844"><img src="../assets/gifs/699.gif" width="100%" alt="Meridian Valley — фрагмент стратегической игры на Unreal Engine 5.9"></a><br>
+<b><a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">Meridian Valley — фрагмент стратегической игры на Unreal Engine 5.9</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 867 · <a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">▶ Видео</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="Симулятор для обучения сборщиков заказов Instacart"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">Симулятор для обучения сборщиков заказов Instacart</a></b><br>
-<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 850 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 851 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ Видео</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VolcanicQT/status/2133817021523747011"><img src="../assets/gifs/702.gif" width="100%" alt="Целая игра за 18 часов"></a><br>
+<b><a href="https://x.com/VolcanicQT/status/2133817021523747011">Целая игра за 18 часов</a></b><br>
+<sub>🆕 · <a href="https://x.com/VolcanicQT">@VolcanicQT</a> · ♥ 845 · <a href="https://x.com/VolcanicQT/status/2133817021523747011">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -189,9 +209,9 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Yeq6X/status/2133815212247798193"><img src="../assets/gifs/698.gif" width="100%" alt="Милая игра, сделанная за 10 минут"></a><br>
-<b><a href="https://x.com/Yeq6X/status/2133815212247798193">Милая игра, сделанная за 10 минут</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yeq6X">@Yeq6X</a> · ♥ 662 · <a href="https://x.com/Yeq6X/status/2133815212247798193">▶ Видео</a></sub><br>
+<a href="https://x.com/nottorarewawon/status/2133621701925892524"><img src="../assets/gifs/720.gif" width="100%" alt="Экшен про роботов с разрушаемым ландшафтом"></a><br>
+<b><a href="https://x.com/nottorarewawon/status/2133621701925892524">Экшен про роботов с разрушаемым ландшафтом</a></b><br>
+<sub>🆕 · <a href="https://x.com/nottorarewawon">@nottorarewawon</a> · ♥ 674 · <a href="https://x.com/nottorarewawon/status/2133621701925892524">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -203,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">Шутер с видом сверху и эвакуацией, с дорожной картой на 40 страниц</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 614 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -211,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Тест Astra 6.3 × Unity"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Тест Astra 6.3 × Unity</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 599 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 598 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -223,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961"><img src="../assets/gifs/662.gif" width="100%" alt="Игра в стиле Super Robot Wars"></a><br>
 <b><a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">Игра в стиле Super Robot Wars</a></b><br>
-<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 576 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ Видео</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 578 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ Видео</a></sub><br>
 
 </td>
 </tr>
@@ -249,25 +269,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Alex_Vainshtein/status/2133899430436753844"><img src="../assets/gifs/699.gif" width="100%" alt="Meridian Valley — фрагмент стратегической игры на Unreal Engine 5.9"></a><br>
-<b><a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">Meridian Valley — фрагмент стратегической игры на Unreal Engine 5.9</a></b><br>
-<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 497 · <a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">▶ Видео</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="Сборка с отслеживанием рук для Quest 3 на собственном движке WebXR"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">Сборка с отслеживанием рук для Quest 3 на собственном движке WebXR</a></b><br>
 <sub><a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ Видео</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/VolcanicQT/status/2133817021523747011"><img src="../assets/gifs/702.gif" width="100%" alt="Целая игра за 18 часов"></a><br>
-<b><a href="https://x.com/VolcanicQT/status/2133817021523747011">Целая игра за 18 часов</a></b><br>
-<sub>🆕 · <a href="https://x.com/VolcanicQT">@VolcanicQT</a> · ♥ 434 · <a href="https://x.com/VolcanicQT/status/2133817021523747011">▶ Видео</a></sub><br>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="Демо игры по Log Horizon на Unreal Engine"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">Демо игры по Log Horizon на Unreal Engine</a></b><br>
@@ -275,23 +281,23 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/cheery9998/status/2133447685332181309"><img src="../assets/gifs/682.gif" width="100%" alt="3D-раннер примерно за 3 часа"></a><br>
+<b><a href="https://x.com/cheery9998/status/2133447685332181309">3D-раннер примерно за 3 часа</a></b><br>
+<sub>🆕 · <a href="https://x.com/cheery9998">@cheery9998</a> · ♥ 381 · <a href="https://x.com/cheery9998/status/2133447685332181309">▶ Видео</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/RyanSael/status/2133404000167104769"><img src="../assets/gifs/681.gif" width="100%" alt="Пробуем механики AAA-игр"></a><br>
 <b><a href="https://x.com/RyanSael/status/2133404000167104769">Пробуем механики AAA-игр</a></b><br>
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 375 · <a href="https://x.com/RyanSael/status/2133404000167104769">▶ Видео</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cheery9998/status/2133447685332181309"><img src="../assets/gifs/682.gif" width="100%" alt="3D-раннер примерно за 3 часа"></a><br>
-<b><a href="https://x.com/cheery9998/status/2133447685332181309">3D-раннер примерно за 3 часа</a></b><br>
-<sub>🆕 · <a href="https://x.com/cheery9998">@cheery9998</a> · ♥ 375 · <a href="https://x.com/cheery9998/status/2133447685332181309">▶ Видео</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="Платформер по мотивам классики Amiga"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">Платформер по мотивам классики Amiga</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 340 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ Видео</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 341 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ Видео</a></sub><br>
 
 </td>
 </tr>

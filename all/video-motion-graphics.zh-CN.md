@@ -57,7 +57,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MiraMusic_AI/status/2131577164231512152"><img src="../assets/gifs/138.gif" width="100%" alt="给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。"></a><br>
 <b><a href="https://x.com/MiraMusic_AI/status/2131577164231512152">给它一段舞蹈视频和一个 YouTube 参考链接，5 分钟剪好，连封面都做了，只用了 2% 的额度。</a></b><br>
-<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 3.4k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/MiraMusic_AI">@MiraMusic_AI</a> · ♥ 3.5k · <a href="https://x.com/MiraMusic_AI/status/2131577164231512152">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -123,7 +123,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/LexnLin/status/2131512792993943833"><img src="../assets/gifs/151.gif" width="100%" alt="给 Codex 的 persistent 模式做的介绍视频，连渲染不到一小时。"></a><br>
 <b><a href="https://x.com/LexnLin/status/2131512792993943833">给 Codex 的 persistent 模式做的介绍视频，连渲染不到一小时。</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.5k · <a href="https://x.com/LexnLin/status/2131512792993943833">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 1.6k · <a href="https://x.com/LexnLin/status/2131512792993943833">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -217,7 +217,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/MattiHaapoja/status/2133301992743190555"><img src="../assets/gifs/660.gif" width="100%" alt="电影人让 Astra 6.3 直接在 DaVinci Resolve 里剪片子。"></a><br>
 <b><a href="https://x.com/MattiHaapoja/status/2133301992743190555">电影人让 Astra 6.3 直接在 DaVinci Resolve 里剪片子。</a></b><br>
-<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 972 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/MattiHaapoja">@MattiHaapoja</a> · ♥ 973 · <a href="https://x.com/MattiHaapoja/status/2133301992743190555">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -243,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/PROTONxkt8/status/2133541995390054473"><img src="../assets/gifs/665.gif" width="100%" alt="用《权力的游戏》片头的风格呈现印度比哈尔邦。"></a><br>
 <b><a href="https://x.com/PROTONxkt8/status/2133541995390054473">用《权力的游戏》片头的风格呈现印度比哈尔邦。</a></b><br>
-<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 691 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/PROTONxkt8">@PROTONxkt8</a> · ♥ 690 · <a href="https://x.com/PROTONxkt8/status/2133541995390054473">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -251,27 +251,33 @@
 <td width="33%" valign="top">
 <a href="https://x.com/aug5thmusic/status/2131501359803642098"><img src="../assets/gifs/199.gif" width="100%" alt="提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。"></a><br>
 <b><a href="https://x.com/aug5thmusic/status/2131501359803642098">提示词「用 LilyPond 写一首巴赫风格的管风琴赋格」，Extra High 档写出的 D 小调赋格。</a></b><br>
-<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 680 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
-<b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
-<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 602 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/aug5thmusic">@aug5thmusic</a> · ♥ 681 · <a href="https://x.com/aug5thmusic/status/2131501359803642098">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
 <a href="https://x.com/davelee/status/2133596196325474775"><img src="../assets/gifs/680.gif" width="100%" alt="作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。"></a><br>
 <b><a href="https://x.com/davelee/status/2133596196325474775">作者这几天在试 Astra 6.3 做视频的极限：一段 5 分钟的视频，全部由 C++ 生成，没用 Blender。</a></b><br>
-<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 602 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/davelee">@davelee</a> · ♥ 619 · <a href="https://x.com/davelee/status/2133596196325474775">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/sandyyy_dev/status/2133889470948946366"><img src="../assets/gifs/701.gif" width="100%" alt="作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。"></a><br>
+<b><a href="https://x.com/sandyyy_dev/status/2133889470948946366">作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。</a></b><br>
+<sub>🆕 · <a href="https://x.com/sandyyy_dev">@sandyyy_dev</a> · ♥ 615 · <a href="https://x.com/sandyyy_dev/status/2133889470948946366">▶ 视频</a></sub><br>
 
 </td>
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://x.com/_mnat_/status/2131577159823294553"><img src="../assets/gifs/129.gif" width="100%" alt="让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。"></a><br>
+<b><a href="https://x.com/_mnat_/status/2131577159823294553">让它把《星际牛仔》的《Rush》改成另一种曲风：它自己决定做成 drum & bass，扒下萨克斯旋律再做数学倒影，写成新的贝斯线。</a></b><br>
+<sub><a href="https://x.com/_mnat_">@_mnat_</a> · ♥ 604 · <a href="https://x.com/_mnat_/status/2131577159823294553">▶ 视频</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/rvm0n_/status/2131517376009298160"><img src="../assets/gifs/196.gif" width="100%" alt="提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。"></a><br>
 <b><a href="https://x.com/rvm0n_/status/2131517376009298160">提示词是「看看我电脑上有什么，随便做一个炸裂的视频」，15 分钟后交了这支。</a></b><br>
-<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 580 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/rvm0n_">@rvm0n_</a> · ♥ 581 · <a href="https://x.com/rvm0n_/status/2131517376009298160">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -280,14 +286,14 @@
 <sub><a href="https://x.com/issui_ikeda">@issui_ikeda</a> · ♥ 578 · <a href="https://x.com/issui_ikeda/status/2131529364982641010">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/zaramentic/status/2131673268151300293"><img src="../assets/gifs/245.gif" width="100%" alt="用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。"></a><br>
 <b><a href="https://x.com/zaramentic/status/2131673268151300293">用它调整 Grok Imagine 生成的动画：480p 升到 4K、找出作画崩坏并保持角色一致地重画、调整帧率。</a></b><br>
 <sub><a href="https://x.com/zaramentic">@zaramentic</a> · ♥ 566 · <a href="https://x.com/zaramentic/status/2131673268151300293">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/argofowl/status/2131513920863232005"><img src="../assets/gifs/200.gif" width="100%" alt="让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。"></a><br>
 <b><a href="https://x.com/argofowl/status/2131513920863232005">让它做一支「大家第一天对它的反应」的视频，自己去 YouTube 和 X 找片段；一句提示词、22 分钟，配乐是它用 Python 逐个音符写的。</a></b><br>
@@ -300,38 +306,32 @@
 <sub><a href="https://x.com/manju_summoner">@manju_summoner</a> · ♥ 470 · <a href="https://x.com/manju_summoner/status/2131546948188659731">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/kieranklaassen/status/2131499602310472147"><img src="../assets/gifs/215.gif" width="100%" alt="它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。"></a><br>
 <b><a href="https://x.com/kieranklaassen/status/2131499602310472147">它听了作者随手弹的一段钢琴，改编成弦乐，再一起做完整首曲子，每次修改后都自己回听。</a></b><br>
 <sub><a href="https://x.com/kieranklaassen">@kieranklaassen</a> · ♥ 401 · <a href="https://x.com/kieranklaassen/status/2131499602310472147">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/sandyyy_dev/status/2133889470948946366"><img src="../assets/gifs/701.gif" width="100%" alt="作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。"></a><br>
-<b><a href="https://x.com/sandyyy_dev/status/2133889470948946366">作者用 GPT 6.3 Astra 做的一支班加罗尔主题视频。</a></b><br>
-<sub>🆕 · <a href="https://x.com/sandyyy_dev">@sandyyy_dev</a> · ♥ 401 · <a href="https://x.com/sandyyy_dev/status/2133889470948946366">▶ 视频</a></sub><br>
-
-</td>
 <td width="33%" valign="top">
 <a href="https://x.com/viticci/status/2131481874816278683"><img src="../assets/gifs/208.gif" width="100%" alt="给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。"></a><br>
 <b><a href="https://x.com/viticci/status/2131481874816278683">给作者即将推出的键盘和听写 app 做的宣传片，一句提示词、8 分钟。</a></b><br>
-<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 400 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/viticci">@viticci</a> · ♥ 399 · <a href="https://x.com/viticci/status/2131481874816278683">▶ 视频</a></sub><br>
 
 </td>
+<td width="33%" valign="top">
+<a href="https://x.com/violet_offside/status/2133685828497084896"><img src="../assets/gifs/700.gif" width="100%" alt="作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。"></a><br>
+<b><a href="https://x.com/violet_offside/status/2133685828497084896">作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。</a></b><br>
+<sub>🆕 · <a href="https://x.com/violet_offside">@violet_offside</a> · ♥ 399 · <a href="https://x.com/violet_offside/status/2133685828497084896">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/chetaslua/status/2131480885203710069"><img src="../assets/gifs/209.gif" width="100%" alt="作者更新过的「鹈鹕骑自行车」测试，纯代码生成。"></a><br>
 <b><a href="https://x.com/chetaslua/status/2131480885203710069">作者更新过的「鹈鹕骑自行车」测试，纯代码生成。</a></b><br>
 <sub><a href="https://x.com/chetaslua">@chetaslua</a> · ♥ 386 · <a href="https://x.com/chetaslua/status/2131480885203710069">▶ 视频</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
-<a href="https://x.com/violet_offside/status/2133685828497084896"><img src="../assets/gifs/700.gif" width="100%" alt="作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。"></a><br>
-<b><a href="https://x.com/violet_offside/status/2133685828497084896">作者让 6.3 Astra 做一个可以玩的球员介绍网站，15 分钟就做出了这个。</a></b><br>
-<sub>🆕 · <a href="https://x.com/violet_offside">@violet_offside</a> · ♥ 383 · <a href="https://x.com/violet_offside/status/2133685828497084896">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

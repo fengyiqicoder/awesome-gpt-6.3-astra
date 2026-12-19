@@ -1,4 +1,4 @@
-# 🎬 Animation & Film · alle 25
+# 🎬 Animation & Film · alle 26
 
 [← Zurück zur Liste](../README.de.md) · [English](animation.md) · [简体中文](animation.zh-CN.md) · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · **Deutsch** · [Русский](animation.ru.md)
 
@@ -44,7 +44,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 719 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ Video</a></sub><br>
 <sub>Apples 1984-Werbespot, von GPT 6.3 Astra MAX in 20 Minuten nachgebaut. Weil Leute zweifelten, ließ der Entwickler das Modell diese technische Aufschlüsselung schreiben: ein eigener C++-Rasterizer und Metal-Renderer, eine Gesichtsrekonstruktion mit 322.000 Polygonen und mehr.</sub>
 </td>
 </tr>
@@ -58,7 +58,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="Yuanmingyuan: Ein Gang durch die Gemälde"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">Yuanmingyuan: Ein Gang durch die Gemälde</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 526 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ Video</a></sub><br>
 <sub>Eine Rekonstruktion des Alten Sommerpalasts vor seiner Zerstörung. Astra studierte das Album der Vierzig Szenen und historische Quellen, modellierte in Blender und animierte mit Three.js eine 7-minütige Tour. Filmmaterial und Quellcode liegen im Repo.</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">Watch online</a></sub>
 </td>
@@ -73,13 +73,13 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma — ein Flug durch das Kolosseum"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma — ein Flug durch das Kolosseum</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 310 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ Video</a></sub><br>
 <sub>GPT-Astra 6.3 hat das Kolosseum in Blender nachgebaut.</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="Das Land der Toten aus Coco – Lebendiger als das Leben!"></a><br>
 <b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">Das Land der Toten aus Coco – Lebendiger als das Leben!</a></b><br>
-<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 279 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 282 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ Video</a></sub><br>
 <sub>Das Land der Toten aus „Coco“ an einem einzigen Tag nachgebaut: 137.376 Häuser und 22 Millionen Lichtpunkte, gebaut in Blender und ausgeleuchtet mit einem eigenen Renderer namens luz.</sub>
 </td>
 <td width="33%" valign="top">
@@ -100,7 +100,7 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 164 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ Video</a></sub><br>
 <sub>Laut Ersteller lassen sich damit in unter einer Stunde gute Motion-Videos machen. Das Repo enthält sechs unabhängige Motion-Design-Studien.</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,9 +112,15 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://chernobyl.thursdai.news/"><img src="../assets/gifs/707.gif" width="100%" alt="Long Distance"></a><br>
+<b><a href="https://chernobyl.thursdai.news/">Long Distance</a></b><br>
+<sub>🆕 · <a href="https://x.com/altryne">@altryne</a> · ♥ 129 · <a href="https://x.com/altryne/status/2134014967339004112">▶ Video</a></sub><br>
+<sub>Ein Kurzfilm über die Kindheit des Erstellers in der Ukraine; er wurde weniger als drei Monate nach Tschernobyl geboren und rief zweimal seine Mutter an, um die Details zu klären. Regie führte er selbst, produziert hat 6.3 Astra in rund 500 CoreWeave-GPU-Stunden; ein Making-of gibt es auf der Website.</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="Yamata no Orochi: Eine Geschichte von Burg Matsue"></a><br>
 <b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">Yamata no Orochi: Eine Geschichte von Burg Matsue</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 106 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 107 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ Video</a></sub><br>
 <sub>Ein komplett computeranimierter Monsterfilm, allein gemacht von einem Ersteller aus Matsue: Yamata no Orochi kommt zur Burg Matsue, mit 88.914 Gebäuden der Stadt in 3D nachgebaut. Auf der Website kann man ihn in 3D ansehen, frei fliegen oder durch die Straßen gehen. Auch Tripo3D kam zum Einsatz.</sub>
 </td>
 <td width="33%" valign="top">
@@ -123,14 +129,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 55 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ Video</a></sub><br>
 <sub>Ein Film, den Astra 6.3 in Assembly programmiert hat. 3½ Stunden Schnitt; ein einziges Programm mit 116.5 KiB erzeugt jedes Bild und jeden Beat.</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="Kowloon Walled City, 1989 — ein Blender-Rundgang"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">Kowloon Walled City, 1989 — ein Blender-Rundgang</a></b><br>
 <sub><a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ Video</a></sub><br>
 <sub>Wie wäre es, 1989 durch Hongkongs Kowloon Walled City zu laufen? Der Ersteller hat in Blender eine Route nachgebaut, von der Wäsche auf dem Dach 48 Stufen hinunter zu den Marktständen und hinaus auf einen Hof; das 4K-Rendering dauerte über 15 Stunden. Gemacht mit 6.3 Astra in Capy.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice</a></b><br>
@@ -144,14 +150,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Tiefe, Normalen und Ebenen aus Nano Banana 3 machen aus einem einzigen Bild eine 3D-Karte, in der ein Musikvideo gedreht wird. Es rendert live im Browser: anhalten, Kamera bewegen, regnen lassen.</sub><br>
 <sub><a href="https://github.com/egebese/cutline">Quellcode</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim"><img src="../assets/gifs/597.gif" width="100%" alt="The Ride of the Rohirrim"></a><br>
 <b><a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim">The Ride of the Rohirrim</a></b><br>
-<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ Video</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 25 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ Video</a></sub><br>
 <sub>Der Angriff der Rohirrim aus Der Herr der Ringe, von Grund auf in C++ nachgebaut: 14 Einstellungen, etwa 48 Sekunden. Laut dem Ersteller hat es unter einer Stunde gedauert.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread</a></b><br>
@@ -165,14 +171,14 @@ Die Hauptseite zeigt pro Bereich höchstens die 24 Einträge mit den meisten Lik
 <sub>Tag 10 der 30-Tage-Prompt-Challenge des Erstellers: ein 90-sekündiger Sci-Fi-Kurzfilm im Breitbild, den GPT 6.3 Astra aus einem einzigen Prompt in reinem Three.js-/WebGL2-Code erzeugt hat, ohne Blender und ohne externe Modelle, Texturen oder Audio. Auf der Seite finden sich auch frühere Beiträge samt Prompts.</sub><br>
 <sub><a href="https://github.com/EVEDensity/Density-List">Quellcode</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="Six Realms: ein 360°-Architekturfilm"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">Six Realms: ein 360°-Architekturfilm</a></b><br>
 <sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ Video</a></sub><br>
 <sub>Ein Panoramafilm zum Umschauen, der die Pyramiden von Gizeh, die Chinesische Mauer, das Taj Mahal, die Sagrada Família, den Burj Khalifa und den Kölner Dom besucht. In Blender modelliert und in UE5 gerendert, in etwa 3 Tagen und 36 Chat-Runden.</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater</a></b><br>

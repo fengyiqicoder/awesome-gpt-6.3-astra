@@ -23,7 +23,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/teKa088/status/2132298548297204207"><img src="../assets/gifs/401.gif" width="100%" alt="把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。"></a><br>
 <b><a href="https://x.com/teKa088/status/2132298548297204207">把《龙珠 Z》里悟饭变身超级赛亚人 2 的经典场面交给 GPT-6.3 Astra 完整重现，不用任何视频生成，10 分钟做完；作者说看得出一些瑕疵。</a></b><br>
-<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 6.0k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/teKa088">@teKa088</a> · ♥ 6.1k · <a href="https://x.com/teKa088/status/2132298548297204207">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -101,13 +101,19 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/routeking_/status/2133811472706969884"><img src="../assets/gifs/697.gif" width="100%" alt="《大宋人间·汴京迎亲》：Plus 用户用掉 5 小时额度和 10000 字提示词，让 GPT-6.3 Astra 生成的宋朝古风娶亲视频。作者说还有不少瑕疵，额度用完了。"></a><br>
+<b><a href="https://x.com/routeking_/status/2133811472706969884">《大宋人间·汴京迎亲》：Plus 用户用掉 5 小时额度和 10000 字提示词，让 GPT-6.3 Astra 生成的宋朝古风娶亲视频。作者说还有不少瑕疵，额度用完了。</a></b><br>
+<sub>🆕 · <a href="https://x.com/routeking_">@routeking_</a> · ♥ 1.3k · <a href="https://x.com/routeking_/status/2133811472706969884">▶ 视频</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/cbot_build/status/2131515350026260753"><img src="../assets/gifs/194.gif" width="100%" alt="约 1 小时做出的《迦太基围城》。"></a><br>
 <b><a href="https://x.com/cbot_build/status/2131515350026260753">约 1 小时做出的《迦太基围城》。</a></b><br>
 <sub><a href="https://x.com/cbot_build">@cbot_build</a> · ♥ 1.2k · <a href="https://x.com/cbot_build/status/2131515350026260753">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/danielfradin/status/2131474793073692736"><img src="../assets/gifs/163.gif" width="100%" alt="整部短片都是用 GPT-6.3 Astra 做的，作者说这是他用过最好的视觉模型。"></a><br>
 <b><a href="https://x.com/danielfradin/status/2131474793073692736">整部短片都是用 GPT-6.3 Astra 做的，作者说这是他用过最好的视觉模型。</a></b><br>
@@ -120,24 +126,18 @@
 <sub><a href="https://x.com/nayuengin">@nayuengin</a> · ♥ 1.1k · <a href="https://x.com/nayuengin/status/2131495293971832968">▶ 视频</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/maxescu/status/2131840036022665419"><img src="../assets/gifs/274.gif" width="100%" alt="这首歌从作曲、混音到母带都是它完成的：没用 Suno、ElevenLabs，也没用 Ableton 或 FL Studio，靠的是 Python、NumPy、SciPy 和一个自己写的 C++ 合成器。"></a><br>
 <b><a href="https://x.com/maxescu/status/2131840036022665419">这首歌从作曲、混音到母带都是它完成的：没用 Suno、ElevenLabs，也没用 Ableton 或 FL Studio，靠的是 Python、NumPy、SciPy 和一个自己写的 C++ 合成器。</a></b><br>
 <sub><a href="https://x.com/maxescu">@maxescu</a> · ♥ 1.1k · <a href="https://x.com/maxescu/status/2131840036022665419">▶ 视频</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/coolish/status/2131806258634305973"><img src="../assets/gifs/503.gif" width="100%" alt="把《复仇者联盟 4》变成 Dota 式的俯视版：只用一句提示词，耗时 26 分钟。"></a><br>
 <b><a href="https://x.com/coolish/status/2131806258634305973">把《复仇者联盟 4》变成 Dota 式的俯视版：只用一句提示词，耗时 26 分钟。</a></b><br>
 <sub><a href="https://x.com/coolish">@coolish</a> · ♥ 1.1k · <a href="https://x.com/coolish/status/2131806258634305973">▶ 视频</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
-<a href="https://x.com/routeking_/status/2133811472706969884"><img src="../assets/gifs/697.gif" width="100%" alt="《大宋人间·汴京迎亲》：Plus 用户用掉 5 小时额度和 10000 字提示词，让 GPT-6.3 Astra 生成的宋朝古风娶亲视频。作者说还有不少瑕疵，额度用完了。"></a><br>
-<b><a href="https://x.com/routeking_/status/2133811472706969884">《大宋人间·汴京迎亲》：Plus 用户用掉 5 小时额度和 10000 字提示词，让 GPT-6.3 Astra 生成的宋朝古风娶亲视频。作者说还有不少瑕疵，额度用完了。</a></b><br>
-<sub>🆕 · <a href="https://x.com/routeking_">@routeking_</a> · ♥ 989 · <a href="https://x.com/routeking_/status/2133811472706969884">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -151,7 +151,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/lanshu/status/2131498828822085869"><img src="../assets/gifs/181.gif" width="100%" alt="28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。"></a><br>
 <b><a href="https://x.com/lanshu/status/2131498828822085869">28 分 5 秒做出的庄子《逍遥游》：全片用原创代码做三维渲染，光影、海浪、羽翼、粒子和体积云都是自己写的，配乐和环境音也由代码合成。</a></b><br>
-<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 962 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/lanshu">@lanshu</a> · ♥ 963 · <a href="https://x.com/lanshu/status/2131498828822085869">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -163,7 +163,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/pvncher/status/2131468714155622405"><img src="../assets/gifs/192.gif" width="100%" alt="用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。"></a><br>
 <b><a href="https://x.com/pvncher/status/2131468714155622405">用 persistent 模式加音视频理解，和它一起迭代出来的 3D 动画短片。</a></b><br>
-<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 589 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/pvncher">@pvncher</a> · ♥ 590 · <a href="https://x.com/pvncher/status/2131468714155622405">▶ 视频</a></sub><br>
 
 </td>
 </tr>
@@ -191,7 +191,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237"><img src="../assets/gifs/277.gif" width="100%" alt="请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。"></a><br>
 <b><a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">请它用 MIDI 写一首音游最高难度那样的钢琴曲，结果它连画面也一起做了：日食背景下落下水色和金色的音符。</a></b><br>
-<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 413 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Ada_Lovelace49">@Ada_Lovelace49</a> · ♥ 414 · <a href="https://x.com/Ada_Lovelace49/status/2131552878150226237">▶ 视频</a></sub><br>
 
 </td>
 <td width="33%" valign="top">

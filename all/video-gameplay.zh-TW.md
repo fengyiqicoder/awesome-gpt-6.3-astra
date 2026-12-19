@@ -1,4 +1,4 @@
-# 🕹 遊戲實機 · 全部 43 個
+# 🕹 遊戲實機 · 全部 44 個
 
 [← 回到首頁](../README.zh-TW.md) · [English](video-gameplay.md) · [简体中文](video-gameplay.zh-CN.md) · **繁體中文** · [日本語](video-gameplay.ja.md) · [한국어](video-gameplay.ko.md) · [Español](video-gameplay.es.md) · [Português](video-gameplay.pt-BR.md) · [Français](video-gameplay.fr.md) · [Deutsch](video-gameplay.de.md) · [Русский](video-gameplay.ru.md)
 
@@ -11,7 +11,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/BlendiByl/status/2133817220274991531"><img src="../assets/gifs/693.gif" width="100%" alt="1930 年代裝飾藝術風城市裡的開放世界遊戲"></a><br>
 <b><a href="https://x.com/BlendiByl/status/2133817220274991531">1930 年代裝飾藝術風城市裡的開放世界遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 6.9k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/BlendiByl">@BlendiByl</a> · ♥ 11.6k · <a href="https://x.com/BlendiByl/status/2133817220274991531">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -31,7 +31,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/Christos_antono/status/2133474082456801493"><img src="../assets/gifs/657.gif" width="100%" alt="古羅馬背景的開放世界動作遊戲"></a><br>
 <b><a href="https://x.com/Christos_antono/status/2133474082456801493">古羅馬背景的開放世界動作遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.4k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/Christos_antono">@Christos_antono</a> · ♥ 3.5k · <a href="https://x.com/Christos_antono/status/2133474082456801493">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -123,7 +123,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AllanLomie/status/2133465725465510296"><img src="../assets/gifs/659.gif" width="100%" alt="Dernier Relais：以喀麥隆鄉村為靈感的 FPS"></a><br>
 <b><a href="https://x.com/AllanLomie/status/2133465725465510296">Dernier Relais：以喀麥隆鄉村為靈感的 FPS</a></b><br>
-<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.2k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/AllanLomie">@AllanLomie</a> · ♥ 1.3k · <a href="https://x.com/AllanLomie/status/2133465725465510296">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -135,23 +135,29 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/Yeq6X/status/2133815212247798193"><img src="../assets/gifs/698.gif" width="100%" alt="10 分鐘做出的可愛遊戲"></a><br>
+<b><a href="https://x.com/Yeq6X/status/2133815212247798193">10 分鐘做出的可愛遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/Yeq6X">@Yeq6X</a> · ♥ 1.1k · <a href="https://x.com/Yeq6X/status/2133815212247798193">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
 <a href="https://x.com/dabit3/status/2133243930598682907"><img src="../assets/gifs/620.gif" width="100%" alt="GTA6，但舞台在 Arrakis"></a><br>
 <b><a href="https://x.com/dabit3/status/2133243930598682907">GTA6，但舞台在 Arrakis</a></b><br>
 <sub>🆕 · <a href="https://x.com/dabit3">@dabit3</a> · ♥ 972 · <a href="https://x.com/dabit3/status/2133243930598682907">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/SadAlbert10/status/2131618042371354793"><img src="../assets/gifs/152.gif" width="100%" alt="在一台 10 代 i5 內顯筆電上用 Persistent 模式跑了一夜（約 7 小時），做出類似《極限競速：地平線》的賽車遊戲：3 輛車、4.5 公里海岸地圖，全部裝進一個 6.1 MB 的離線 HTML；預告片也是它自己拍的。"></a><br>
 <b><a href="https://x.com/SadAlbert10/status/2131618042371354793">在一台 10 代 i5 內顯筆電上用 Persistent 模式跑了一夜（約 7 小時），做出類似《極限競速：地平線》的賽車遊戲：3 輛車、4.5 公里海岸地圖，全部裝進一個 6.1 MB 的離線 HTML；預告片也是它自己拍的。</a></b><br>
 <sub><a href="https://x.com/SadAlbert10">@SadAlbert10</a> · ♥ 912 · <a href="https://x.com/SadAlbert10/status/2131618042371354793">▶ 影片</a></sub><br>
 
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/agrande/status/2133245786293178399"><img src="../assets/gifs/624.gif" width="100%" alt="用 Blender 和 Unreal Engine 做的遊戲"></a><br>
 <b><a href="https://x.com/agrande/status/2133245786293178399">用 Blender 和 Unreal Engine 做的遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 888 · <a href="https://x.com/agrande/status/2133245786293178399">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/agrande">@agrande</a> · ♥ 892 · <a href="https://x.com/agrande/status/2133245786293178399">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -160,10 +166,24 @@
 <sub><a href="https://x.com/KrisLachance">@KrisLachance</a> · ♥ 879 · <a href="https://x.com/KrisLachance/status/2131879754135408709">▶ 影片</a></sub><br>
 
 </td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://x.com/Alex_Vainshtein/status/2133899430436753844"><img src="../assets/gifs/699.gif" width="100%" alt="Meridian Valley，Unreal Engine 5.9 裡的策略遊戲切片"></a><br>
+<b><a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">Meridian Valley，Unreal Engine 5.9 裡的策略遊戲切片</a></b><br>
+<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 867 · <a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">▶ 影片</a></sub><br>
+
+</td>
 <td width="33%" valign="top">
 <a href="https://x.com/venturetwins/status/2132205251981877555"><img src="../assets/gifs/408.gif" width="100%" alt="訓練 Instacart 代購員的模擬器"></a><br>
 <b><a href="https://x.com/venturetwins/status/2132205251981877555">訓練 Instacart 代購員的模擬器</a></b><br>
-<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 850 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/venturetwins">@venturetwins</a> · ♥ 851 · <a href="https://x.com/venturetwins/status/2132205251981877555">▶ 影片</a></sub><br>
+
+</td>
+<td width="33%" valign="top">
+<a href="https://x.com/VolcanicQT/status/2133817021523747011"><img src="../assets/gifs/702.gif" width="100%" alt="18 小時做出的完整遊戲"></a><br>
+<b><a href="https://x.com/VolcanicQT/status/2133817021523747011">18 小時做出的完整遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/VolcanicQT">@VolcanicQT</a> · ♥ 845 · <a href="https://x.com/VolcanicQT/status/2133817021523747011">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -189,9 +209,9 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Yeq6X/status/2133815212247798193"><img src="../assets/gifs/698.gif" width="100%" alt="10 分鐘做出的可愛遊戲"></a><br>
-<b><a href="https://x.com/Yeq6X/status/2133815212247798193">10 分鐘做出的可愛遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/Yeq6X">@Yeq6X</a> · ♥ 662 · <a href="https://x.com/Yeq6X/status/2133815212247798193">▶ 影片</a></sub><br>
+<a href="https://x.com/nottorarewawon/status/2133621701925892524"><img src="../assets/gifs/720.gif" width="100%" alt="地形可破壞的機器人動作遊戲"></a><br>
+<b><a href="https://x.com/nottorarewawon/status/2133621701925892524">地形可破壞的機器人動作遊戲</a></b><br>
+<sub>🆕 · <a href="https://x.com/nottorarewawon">@nottorarewawon</a> · ♥ 674 · <a href="https://x.com/nottorarewawon/status/2133621701925892524">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -203,7 +223,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AlexFinn/status/2131489665664664023"><img src="../assets/gifs/191.gif" width="100%" alt="一句提示詞做出的 3D 俯視角撤離射擊遊戲，另附一份 40 頁的 3A 級開發路線圖。"></a><br>
 <b><a href="https://x.com/AlexFinn/status/2131489665664664023">一句提示詞做出的 3D 俯視角撤離射擊遊戲，另附一份 40 頁的 3A 級開發路線圖。</a></b><br>
-<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 612 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AlexFinn">@AlexFinn</a> · ♥ 614 · <a href="https://x.com/AlexFinn/status/2131489665664664023">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -211,7 +231,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/AmirMushich/status/2131664180268728370"><img src="../assets/gifs/213.gif" width="100%" alt="Astra 6.3 搭配 Unity 的測試。作者建議想要這種品質就從 Unity 或 Unreal 開始，別全交給 Three.js。"></a><br>
 <b><a href="https://x.com/AmirMushich/status/2131664180268728370">Astra 6.3 搭配 Unity 的測試。作者建議想要這種品質就從 Unity 或 Unreal 開始，別全交給 Three.js。</a></b><br>
-<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 599 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/AmirMushich">@AmirMushich</a> · ♥ 598 · <a href="https://x.com/AmirMushich/status/2131664180268728370">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
@@ -223,7 +243,7 @@
 <td width="33%" valign="top">
 <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961"><img src="../assets/gifs/662.gif" width="100%" alt="《超級機器人大戰》風格的遊戲"></a><br>
 <b><a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">《超級機器人大戰》風格的遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 576 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ 影片</a></sub><br>
+<sub>🆕 · <a href="https://x.com/ko_to_ba_no_aya">@ko_to_ba_no_aya</a> · ♥ 578 · <a href="https://x.com/ko_to_ba_no_aya/status/2133189510657908961">▶ 影片</a></sub><br>
 
 </td>
 </tr>
@@ -249,25 +269,11 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
-<a href="https://x.com/Alex_Vainshtein/status/2133899430436753844"><img src="../assets/gifs/699.gif" width="100%" alt="Meridian Valley，Unreal Engine 5.9 裡的策略遊戲切片"></a><br>
-<b><a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">Meridian Valley，Unreal Engine 5.9 裡的策略遊戲切片</a></b><br>
-<sub>🆕 · <a href="https://x.com/Alex_Vainshtein">@Alex_Vainshtein</a> · ♥ 497 · <a href="https://x.com/Alex_Vainshtein/status/2133899430436753844">▶ 影片</a></sub><br>
-
-</td>
-<td width="33%" valign="top">
 <a href="https://x.com/moxous1/status/2132158614508830998"><img src="../assets/gifs/462.gif" width="100%" alt="在自製 WebXR 引擎中的 Quest 3 手部追蹤作品"></a><br>
 <b><a href="https://x.com/moxous1/status/2132158614508830998">在自製 WebXR 引擎中的 Quest 3 手部追蹤作品</a></b><br>
 <sub><a href="https://x.com/moxous1">@moxous1</a> · ♥ 463 · <a href="https://x.com/moxous1/status/2132158614508830998">▶ 影片</a></sub><br>
 
 </td>
-<td width="33%" valign="top">
-<a href="https://x.com/VolcanicQT/status/2133817021523747011"><img src="../assets/gifs/702.gif" width="100%" alt="18 小時做出的完整遊戲"></a><br>
-<b><a href="https://x.com/VolcanicQT/status/2133817021523747011">18 小時做出的完整遊戲</a></b><br>
-<sub>🆕 · <a href="https://x.com/VolcanicQT">@VolcanicQT</a> · ♥ 434 · <a href="https://x.com/VolcanicQT/status/2133817021523747011">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://x.com/Arm4x/status/2132604668077576469"><img src="../assets/gifs/535.gif" width="100%" alt="用 Unreal Engine 做的《記錄的地平線》遊戲演示"></a><br>
 <b><a href="https://x.com/Arm4x/status/2132604668077576469">用 Unreal Engine 做的《記錄的地平線》遊戲演示</a></b><br>
@@ -275,23 +281,23 @@
 
 </td>
 <td width="33%" valign="top">
+<a href="https://x.com/cheery9998/status/2133447685332181309"><img src="../assets/gifs/682.gif" width="100%" alt="約 3 小時做成的 3D 無盡跑酷"></a><br>
+<b><a href="https://x.com/cheery9998/status/2133447685332181309">約 3 小時做成的 3D 無盡跑酷</a></b><br>
+<sub>🆕 · <a href="https://x.com/cheery9998">@cheery9998</a> · ♥ 381 · <a href="https://x.com/cheery9998/status/2133447685332181309">▶ 影片</a></sub><br>
+
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
 <a href="https://x.com/RyanSael/status/2133404000167104769"><img src="../assets/gifs/681.gif" width="100%" alt="試做各種 3A 遊戲機制"></a><br>
 <b><a href="https://x.com/RyanSael/status/2133404000167104769">試做各種 3A 遊戲機制</a></b><br>
 <sub>🆕 · <a href="https://x.com/RyanSael">@RyanSael</a> · ♥ 375 · <a href="https://x.com/RyanSael/status/2133404000167104769">▶ 影片</a></sub><br>
 
 </td>
 <td width="33%" valign="top">
-<a href="https://x.com/cheery9998/status/2133447685332181309"><img src="../assets/gifs/682.gif" width="100%" alt="約 3 小時做成的 3D 無盡跑酷"></a><br>
-<b><a href="https://x.com/cheery9998/status/2133447685332181309">約 3 小時做成的 3D 無盡跑酷</a></b><br>
-<sub>🆕 · <a href="https://x.com/cheery9998">@cheery9998</a> · ♥ 375 · <a href="https://x.com/cheery9998/status/2133447685332181309">▶ 影片</a></sub><br>
-
-</td>
-</tr>
-<tr>
-<td width="33%" valign="top">
 <a href="https://x.com/DeryaTR_/status/2131516075418567002"><img src="../assets/gifs/219.gif" width="100%" alt="照作者幾十年前玩過的 Amiga 老遊戲做的平台跳躍遊戲。"></a><br>
 <b><a href="https://x.com/DeryaTR_/status/2131516075418567002">照作者幾十年前玩過的 Amiga 老遊戲做的平台跳躍遊戲。</a></b><br>
-<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 340 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ 影片</a></sub><br>
+<sub><a href="https://x.com/DeryaTR_">@DeryaTR_</a> · ♥ 341 · <a href="https://x.com/DeryaTR_/status/2131516075418567002">▶ 影片</a></sub><br>
 
 </td>
 </tr>

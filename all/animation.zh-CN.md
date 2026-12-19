@@ -1,4 +1,4 @@
-# 🎬 动画与短片（附源码） · 全部 25 个
+# 🎬 动画与短片（附源码） · 全部 26 个
 
 [← 回到首页](../README.zh-CN.md) · [English](animation.md) · **简体中文** · [繁體中文](animation.zh-TW.md) · [日本語](animation.ja.md) · [한국어](animation.ko.md) · [Español](animation.es.md) · [Português](animation.pt-BR.md) · [Français](animation.fr.md) · [Deutsch](animation.de.md) · [Русский](animation.ru.md)
 
@@ -44,7 +44,7 @@
 <td width="33%" valign="top">
 <a href="https://flowith-ai.github.io/rebuilding-1984/"><img src="../assets/gifs/108.gif" width="100%" alt="Rebuilding 1984 用代码重拍苹果 1984 广告"></a><br>
 <b><a href="https://flowith-ai.github.io/rebuilding-1984/">Rebuilding 1984 用代码重拍苹果 1984 广告</a></b><br>
-<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 716 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/DerekNee">@DerekNee</a> · ♥ 719 · <a href="https://x.com/DerekNee/status/2131590661862478314">▶ 视频</a></sub><br>
 <sub>让 GPT 6.3 Astra MAX 重拍苹果的 1984 广告，20 分钟后成片。因为有人不信，作者又让它生成了这份技术拆解：自写的 C++ 光栅器加 Metal 渲染器、32.2 万面的人脸重建等。</sub>
 </td>
 </tr>
@@ -58,7 +58,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/yuanyang749/yuanmingyuan"><img src="../assets/gifs/251.gif" width="100%" alt="圆明三园 · 画中行"></a><br>
 <b><a href="https://github.com/yuanyang749/yuanmingyuan">圆明三园 · 画中行</a></b><br>
-<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 527 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/Delroy715">@Delroy715</a> · ♥ 526 · <a href="https://x.com/Delroy715/status/2131678339857625329">▶ 视频</a></sub><br>
 <sub>让它复原被毁前的圆明园：它查了《圆明园四十景图》和历史资料，用 Blender 建模、Three.js 做动画，做成一段 7 分钟的漫游，从四十景走到长春园和绮春园。样片和源码都在仓库里。</sub><br>
 <sub><a href="https://yuanyang749.github.io/yuanmingyuan/">在线观看</a></sub>
 </td>
@@ -73,13 +73,13 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/roma"><img src="../assets/gifs/385.gif" width="100%" alt="Roma 飞越罗马斗兽场"></a><br>
 <b><a href="https://github.com/Leonxlnx/roma">Roma 飞越罗马斗兽场</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 309 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 310 · <a href="https://x.com/LexnLin/status/2132177357368627676">▶ 视频</a></sub><br>
 <sub>GPT-Astra 6.3 在 Blender 里重建了罗马斗兽场。</sub>
 </td>
 <td width="33%" valign="top">
 <a href="https://github.com/krishnerkar/coco-land-of-the-dead"><img src="../assets/gifs/642.gif" width="100%" alt="寻梦环游记亡灵之地"></a><br>
 <b><a href="https://github.com/krishnerkar/coco-land-of-the-dead">寻梦环游记亡灵之地</a></b><br>
-<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 279 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/krishnerkar">@krishnerkar</a> · ♥ 282 · <a href="https://x.com/krishnerkar/status/2132613289121382888">▶ 视频</a></sub><br>
 <sub>一天内重现《寻梦环游记》的亡灵之地：137,376 栋房子、2200 万个光点。先在 Blender 里搭场景，再自己写了一个叫 luz 的渲染器来打光。</sub>
 </td>
 <td width="33%" valign="top">
@@ -100,7 +100,7 @@
 <td width="33%" valign="top">
 <a href="https://github.com/Leonxlnx/cinetic-films"><img src="../assets/gifs/254.gif" width="100%" alt="Cinetic Films 六支动效短片"></a><br>
 <b><a href="https://github.com/Leonxlnx/cinetic-films">Cinetic Films 六支动效短片</a></b><br>
-<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 163 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
+<sub><a href="https://x.com/LexnLin">@LexnLin</a> · ♥ 164 · <a href="https://x.com/LexnLin/status/2131868897544642664">▶ 视频</a></sub><br>
 <sub>作者说用它不到一小时就能做出像样的动效视频；仓库里是六支各自独立的动效习作。</sub>
 </td>
 <td width="33%" valign="top">
@@ -112,9 +112,15 @@
 </tr>
 <tr>
 <td width="33%" valign="top">
+<a href="https://chernobyl.thursdai.news/"><img src="../assets/gifs/707.gif" width="100%" alt="Long Distance 切尔诺贝利的长途电话"></a><br>
+<b><a href="https://chernobyl.thursdai.news/">Long Distance 切尔诺贝利的长途电话</a></b><br>
+<sub>🆕 · <a href="https://x.com/altryne">@altryne</a> · ♥ 129 · <a href="https://x.com/altryne/status/2134014967339004112">▶ 视频</a></sub><br>
+<sub>作者出生在切尔诺贝利事故后不到三个月，这是一部讲他乌克兰童年的短片：他为核对细节给母亲打了两次电话，自己导演，由 6.3 Astra 用约 500 个 CoreWeave GPU 小时制作。网站上还有制作过程。</sub>
+</td>
+<td width="33%" valign="top">
 <a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/"><img src="../assets/gifs/603.gif" width="100%" alt="八岐大蛇 松江城异闻"></a><br>
 <b><a href="https://matsue-orochi.yasei-no-otoko.chatgpt.site/">八岐大蛇 松江城异闻</a></b><br>
-<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 106 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/yasei_no_otoko">@yasei_no_otoko</a> · ♥ 107 · <a href="https://x.com/yasei_no_otoko/status/2132672001357545741">▶ 视频</a></sub><br>
 <sub>松江出身的作者一个人做的全 CG 怪兽短片：八岐大蛇来到松江城，城里 88,914 栋建筑都用 3D 重现。网页上能看 3D 正片，也能自由航拍和在街上走。用了 Tripo3D。</sub>
 </td>
 <td width="33%" valign="top">
@@ -123,14 +129,14 @@
 <sub><a href="https://x.com/alexgetmancom">@alexgetmancom</a> · ♥ 55 · <a href="https://x.com/alexgetmancom/status/2132154342085939576">▶ 视频</a></sub><br>
 <sub>Astra 6.3 用汇编写出的一部短片：改了 3 个半小时，一个 116.5 KiB 的程序生成每一帧画面和每一个节拍。</sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/shubhu121/kowloon-walled-city"><img src="../assets/gifs/435.gif" width="100%" alt="1989 年的九龙城寨 Blender 漫游"></a><br>
 <b><a href="https://github.com/shubhu121/kowloon-walled-city">1989 年的九龙城寨 Blender 漫游</a></b><br>
 <sub><a href="https://x.com/positronx_">@positronx_</a> · ♥ 42 · <a href="https://x.com/positronx_/status/2132041537068618058">▶ 视频</a></sub><br>
 <sub>走进 1989 年的香港九龙城寨是什么感觉？作者在 Blender 里重建了一条路线：从天台晾衣处走下 48 级台阶到集市摊位，再出到天井；4K 渲染花了 15 个多小时。用 6.3 Astra 在 Capy 里做的。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/ishuagrawal/procedural-anime-duel"><img src="../assets/gifs/226.gif" width="100%" alt="Solstice 程序化动画对决"></a><br>
 <b><a href="https://github.com/ishuagrawal/procedural-anime-duel">Solstice 程序化动画对决</a></b><br>
@@ -144,14 +150,14 @@
 <sub>先用 Nano Banana 3 生成的深度、法线和图层把一张图变成 3D 地图，再在里面拍了一支 MV。画面在浏览器里实时渲染，可以暂停、转镜头、一键下雨下雪。</sub><br>
 <sub><a href="https://github.com/egebese/cutline">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim"><img src="../assets/gifs/597.gif" width="100%" alt="洛汗骑兵冲锋"></a><br>
 <b><a href="https://github.com/TheDudeCommits/ride-of-the-rohirrim">洛汗骑兵冲锋</a></b><br>
-<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 24 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ 视频</a></sub><br>
+<sub>🆕 · <a href="https://x.com/TheDudee">@TheDudee</a> · ♥ 25 · <a href="https://x.com/TheDudee/status/2132094838669713614">▶ 视频</a></sub><br>
 <sub>用 C++ 从零重现《指环王》里洛汗骑兵的冲锋，14 个镜头、约 48 秒，作者说不到一小时。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/pradeepxkapoor/loose-thread"><img src="../assets/gifs/553.gif" width="100%" alt="Loose Thread 90 秒动画短片"></a><br>
 <b><a href="https://github.com/pradeepxkapoor/loose-thread">Loose Thread 90 秒动画短片</a></b><br>
@@ -165,14 +171,14 @@
 <sub>作者「30 天 AI 提示词擂台赛」第 10 天的作品：GPT 6.3 Astra 用一条提示词、纯 Three.js / WebGL2 代码生成的 90 秒宽银幕科幻短片，没用 Blender，没有外部模型、贴图和音频素材。网站里还能看往期作品和提示词。</sub><br>
 <sub><a href="https://github.com/EVEDensity/Density-List">源码</a></sub>
 </td>
+</tr>
+<tr>
 <td width="33%" valign="top">
 <a href="https://0xmulight.github.io/liujing-360/"><img src="../assets/gifs/613.gif" width="100%" alt="六境 360° 建筑短片"></a><br>
 <b><a href="https://0xmulight.github.io/liujing-360/">六境 360° 建筑短片</a></b><br>
 <sub>🆕 · <a href="https://x.com/Mulight">@Mulight</a> · ♥ 18 · <a href="https://x.com/Mulight/status/2133409054005596650">▶ 视频</a></sub><br>
 <sub>可以转动视角的全景短片，走过吉萨金字塔、长城、泰姬陵、圣家堂、哈利法塔和科隆大教堂。用 Blender 建模、UE5 渲染，近 3 天、36 轮对话。</sub>
 </td>
-</tr>
-<tr>
 <td width="33%" valign="top">
 <a href="https://github.com/michaelpersonal/stillwater"><img src="../assets/gifs/366.gif" width="100%" alt="Stillwater 8 秒钟的湖畔世界"></a><br>
 <b><a href="https://github.com/michaelpersonal/stillwater">Stillwater 8 秒钟的湖畔世界</a></b><br>
